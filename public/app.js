@@ -1281,14 +1281,36 @@ function offers() {
 
 function sourceResults() {
   const r = $('source-results');
-
   if (!r) return;
 
   const q = filters.sourceQuery
     .toLowerCase()
     .trim();
 
-  const list = (latest?.sources || []).filter(s =>
+  const descriptions = {
+    'OpenAI': 'ChatGPT offers, premium trials, referrals and subscription promotions.',
+    'Claude': 'Claude subscription offers, discounts and official announcements.',
+    'Google Gemini': 'Google AI plans, student benefits and premium access.',
+    'Perplexity': 'Premium subscriptions, free trials and partner promotions.',
+    'GitHub Copilot': 'AI coding subscriptions and developer benefits.',
+    'GitHub Education': 'Student developer benefits and educational offers.',
+    'Microsoft Copilot': 'AI productivity plans and subscription promotions.',
+    'Jio / Gemini': 'India-specific partner offers and redemption benefits.',
+    'Perplexity / Airtel': 'Telecom partner offers and premium access.',
+    'Grok': 'AI subscriptions and official promotional announcements.',
+    'DeepSeek': 'AI access, API pricing and official updates.',
+    'Cursor': 'AI coding plans, student benefits and credits.',
+    'Windsurf': 'AI coding subscriptions and promotional credits.',
+    'Lovable': 'AI development plans and promotional benefits.',
+    'Replit': 'AI development subscriptions and credits.',
+    'ElevenLabs': 'Voice AI subscriptions and generation credits.',
+    'Midjourney': 'Image generation plans and promotional offers.',
+    'Adobe Firefly': 'Generative AI plans and creative credits.'
+  };
+
+  const all = latest?.sources || [];
+
+  const list = all.filter(s =>
     (
       filters.sourceStatus === 'All sources' ||
       sourceState(s) === filters.sourceStatus
@@ -1304,41 +1326,119 @@ function sourceResults() {
   r.replaceChildren();
 
   if (!list.length) {
-    r.append(
-      empty(
-        'No matching sources',
-        'Try clearing the search or status filter.'
-      )
-    );
-
+    r.append(empty(
+      latest ? 'No matching platforms' : 'Loading platforms',
+      'Try changing your search or source filters.'
+    ));
     return;
   }
 
-  r.append(
-    table(
-      [
-        'Provider',
-        'Official source',
-        'Mode',
-        'Status',
-        'Last checked',
-        'Last change'
-      ],
-      list.map(s => [
-        provider(s.provider),
+  // Group official sources by provider.
+  const groups = new Map();
+
+  for (const s of list) {
+    const name = s.provider || 'Unknown';
+
+    if (!groups.has(name)) {
+      groups.set(name, []);
+    }
+
+    groups.get(name).push(s);
+  }
+
+  const expanded = new Set();
+
+  const heading = box(
+    'platform-heading',
+    node('strong', '', 'All platforms'),
+    node('span', 'muted', `${groups.size} platforms`)
+  );
+
+  const grid = box('platform-grid');
+
+  for (const [name, sources] of groups) {
+    const reached = sources.filter(
+      s => sourceState(s) === 'Reached'
+    ).length;
+
+    const errors = sources.filter(
+      s => sourceState(s) === 'Error'
+    ).length;
+
+    const unchecked = sources.length - reached - errors;
+
+    const card = box('platform-card');
+
+    // Reuse existing monochrome provider logo.
+    const brand = provider(name);
+    const mark = brand.querySelector('.provider-mark');
+
+    const health = pill(
+      errors
+        ? 'Needs attention'
+        : unchecked
+          ? 'Unchecked'
+          : 'Operational',
+      errors ? 'warn' : unchecked ? '' : 'good'
+    );
+
+    const top = box(
+      'platform-top',
+      mark || icon('globe'),
+      health
+    );
+
+    const description = node(
+      'p',
+      'platform-description',
+      descriptions[name] ||
+        `Official offers and announcements from ${name}.`
+    );
+
+    const stats = box(
+      'platform-stats',
+      labeledSourceStat(
+        'layers',
+        `${sources.length} sources`
+      ),
+      labeledSourceStat(
+        'check',
+        `${reached} reached`
+      ),
+      labeledSourceStat(
+        'alert',
+        `${errors} errors`
+      )
+    );
+
+    const sourceList = box('platform-source-list');
+    sourceList.hidden = true;
+
+    for (const s of sources) {
+      const row = box(
+        'platform-source-row',
         box(
-          '',
+          'source-info',
           link(
             sourceHost(s),
             s.url,
-            '',
+            'source-domain',
             'arrow'
           ),
-          node('small', '', s.url)
+          node('small', 'source-url', s.url),
+          node(
+            'small',
+            'muted',
+            `Checked: ${fmt(s.checked)}`
+          ),
+          node(
+            'small',
+            'muted',
+            `Last change: ${fmt(s.changed)}`
+          )
         ),
-        s.mode || '—',
         box(
-          '',
+          'source-status',
           pill(
             sourceState(s),
             s.error
@@ -1347,17 +1447,85 @@ function sourceResults() {
                 ? 'good'
                 : 'warn'
           ),
-          node('small', '', s.error || '')
-        ),
-        fmt(s.checked),
-        fmt(s.changed)
-      ])
-    ),
+          node('small', 'muted', s.error || '')
+        )
+      );
+
+      sourceList.append(row);
+    }
+
+    const toggle = button(
+      'View sources',
+      () => {
+        const open = !expanded.has(name);
+
+        if (open) {
+          expanded.add(name);
+        } else {
+          expanded.delete(name);
+        }
+
+        sourceList.hidden = !open;
+
+        toggle.replaceChildren(
+          icon('layers'),
+          document.createTextNode(
+            open ? 'Hide sources' : 'View sources'
+          )
+        );
+
+        toggle.setAttribute(
+          'aria-expanded',
+          String(open)
+        );
+      },
+      'layers',
+      true
+    );
+
+    toggle.setAttribute('aria-expanded', 'false');
+
+    const actions = box(
+      'platform-actions',
+      toggle,
+      link(
+        'Official page',
+        sources[0]?.url,
+        'btn',
+        'arrow'
+      )
+    );
+
+    card.append(
+      top,
+      node('h3', 'platform-title', name),
+      description,
+      stats,
+      actions,
+      sourceList
+    );
+
+    grid.append(card);
+  }
+
+  r.append(heading, grid);
+
+  r.append(
     node(
-      'div',
-      'table-note',
-      `${list.length} of ${latest?.sources.length || 0} monitored sources. Reached does not mean an offer is verified.`
+      'p',
+      'platform-footer',
+      `${list.length} of ${all.length} sources across ` +
+      `${groups.size} platforms. Source reachability ` +
+      'does not confirm an active offer.'
     )
+  );
+}
+
+function labeledSourceStat(symbol, label) {
+  return box(
+    'platform-stat',
+    icon(symbol),
+    node('span', '', label)
   );
 }
 
@@ -1367,10 +1535,10 @@ function sources() {
   const v = box(
     '',
     header(
-      'Sources',
-      'Track official provider pages, reachability and source changes.',
-      refreshButton(),
-      runLink()
+    'Monitored platforms',
+    'Track AI offers and subscription benefits across official sources.',
+    refreshButton(),
+    runLink()
     ),
     box(
       'stats',
@@ -1404,7 +1572,7 @@ function sources() {
     )
   );
 
-  const r = box('panel');
+  const r = box('platform-container');
 
   r.id = 'source-results';
 
