@@ -1,0 +1,38 @@
+name: AI Offers Scan
+on:
+  schedule:
+    - cron: '30 * * * *' # hourly; 03:30 UTC = 09:00 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: offers-scan
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Scan sources
+        run: python scanner.py
+        env:
+          DISCORD_ENABLED: ${{ secrets.DISCORD_WEBHOOK != '' }}
+      - name: Save state before sending alerts
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/data.json
+          git diff --cached --quiet || git commit -m 'Update offer monitor data [skip ci]'
+          git push origin HEAD:${GITHUB_REF_NAME}
+      - name: Discord notification
+        if: ${{ success() }}
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: |
+          if [ -n "$DISCORD_WEBHOOK" ]; then python scanner.py notify; fi
