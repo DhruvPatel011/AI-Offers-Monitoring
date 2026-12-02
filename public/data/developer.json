@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "checked": "2026-12-02T02:00:49+00:00",
+  "records": [
+    {
+      "id": "vscode-copilot-setup",
+      "title": "GitHub Copilot in VS Code",
+      "provider": "GitHub Copilot",
+      "category": "Coding agents and editors",
+      "summary": "Set up the coding assistant in VS Code and check the features in your GitHub plan.",
+      "access": "Free tier",
+      "platforms": ["VS Code"],
+      "source": "https://code.visualstudio.com/docs/copilot/setup",
+      "facts": {"Requirements": "VS Code and a GitHub account.", "Usage terms": "GitHub Copilot service terms and plan allowances apply."},
+      "links": [{"label": "GitHub plans", "href": "https://docs.github.com/en/copilot/get-started/plans"}]
+    },
+    {
+      "id": "ollama-cli",
+      "title": "Ollama CLI",
+      "provider": "Ollama",
+      "category": "Terminal tools",
+      "summary": "List installed models and test local inference from the terminal.",
+      "access": "Open source",
+      "platforms": ["macOS", "Linux", "Windows"],
+      "source": "https://docs.ollama.com/quickstart",
+      "facts": {"Requirements": "Install Ollama before running the command.", "License": "MIT for the client. Model weights have separate terms."},
+      "links": [{"label": "Client license", "href": "https://github.com/ollama/ollama/blob/main/LICENSE"}],
+      "snippet": "ollama list"
+    },
+    {
+      "id": "review-test-failure",
+      "title": "Diagnose a test failure",
+      "provider": "AI Offers Monitoring",
+      "category": "Prompts",
+      "summary": "Narrow a failure to the changed behavior before proposing a fix.",
+      "access": "Copy and adapt",
+      "platforms": ["Markdown"],
+      "source": "https://docs.python.org/3/library/unittest.html",
+      "sourceLabel": "Python test reference",
+      "facts": {"Provenance": "Original example for this project. You may copy and adapt the example."},
+      "links": [],
+      "download": "diagnose-test-failure.md",
+      "snippet": "# Diagnose a test failure\n\nUse the failing command and the smallest relevant diff. Identify the failing assertion and what behavior it protects. Trace the input through the normal entry point. Reproduce the failure with local fixtures. Make the smallest coherent fix and run the focused test and affected regression tests. Report actual results and remaining uncertainty.\n"
+    },
+    {
+      "id": "static-site-regression-skill",
+      "title": "Static site regression skill",
+      "provider": "AI Offers Monitoring",
+      "category": "Skills and templates",
+      "summary": "A reusable SKILL.md for checking routes, keyboard access and stale data in a static site.",
+      "access": "Copy and adapt",
+      "platforms": ["Markdown"],
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog",
+      "sourceLabel": "Dialog reference",
+      "facts": {"Provenance": "Original example for this project. You may copy and adapt the example."},
+      "links": [],
+      "download": "SKILL.md",
+      "snippet": "---\nname: static-site-regression\ndescription: Verify changed static routes and interactive controls in a local browser.\n---\n\n# Static site regression\n\nRead the repository instructions and identify the changed routes. Serve the existing static output locally. Test desktop and phone widths, keyboard navigation, visible focus, return focus after dialogs, and valid and invalid data fixtures. Preserve production data. Record exact checks and any failures.\n"
+    },
+    {
+      "id": "github-student-developer-pack",
+      "title": "GitHub Student Developer Pack",
+      "provider": "GitHub Education",
+      "category": "Student resources",
+      "summary": "Browse benefits for verified students and check the conditions of each partner offer.",
+      "access": "Student eligibility",
+      "platforms": ["Web"],
+      "source": "https://education.github.com/pack",
+      "facts": {"Requirements": "Student verification and each partner's current eligibility rules.", "Terms": "Partners provide their own conditions, limits and renewal terms."},
+      "links": [{"label": "GitHub Education documentation", "href": "https://docs.github.com/en/education"}]
+    }
+  ]
+}

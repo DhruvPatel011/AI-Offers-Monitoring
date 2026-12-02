@@ -1,0 +1,52 @@
+import { openDrawer } from './drawer.mjs';
+import { box, link, node } from './ui.mjs';
+
+export function comparableBenchmarks(records) {
+  if (records.length < 2) return [];
+  const first = records[0].benchmarks || [];
+  return first.map(benchmark => records.map(record => (record.benchmarks || []).find(item =>
+    item.name === benchmark.name && item.method === benchmark.method && item.evaluator === benchmark.evaluator)))
+    .filter(matches => matches.every(Boolean));
+}
+
+export function openModelComparison(records, trigger) {
+  const table = node('table');
+  const head = node('thead');
+  const row = node('tr');
+  for (const label of ['Specification', ...records.map(item => item.title)]) {
+    const th = node('th', '', label);
+    th.scope = 'col';
+    row.append(th);
+  }
+  head.append(row);
+  const body = node('tbody');
+  function add(label, values) {
+    const tr = node('tr');
+    const th = node('th', '', label);
+    th.scope = 'row';
+    tr.append(th);
+    for (const value of values) {
+      const cell = node('td');
+      cell.append(value);
+      tr.append(cell);
+    }
+    body.append(tr);
+  }
+  for (const label of new Set(records.flatMap(item => Object.keys(item.facts)))) {
+    add(label, records.map(item => item.facts[label] || 'Unknown'));
+  }
+  const comparable = comparableBenchmarks(records);
+  for (const values of comparable) {
+    const sample = values[0];
+    add(`${sample.name} · ${sample.method} · ${sample.evaluator}`,
+      values.map(item => link(item.score, item.source)));
+  }
+  table.append(head, body);
+  const scroll = box('table-wrap', table);
+  scroll.tabIndex = 0;
+  scroll.setAttribute('role', 'region');
+  scroll.setAttribute('aria-label', 'Model specifications');
+  const note = comparable.length ? 'Benchmark scores link to the published evaluation.'
+    : 'The selected models have no documented benchmark with matching methodology.';
+  openDrawer('Compare models', box('', scroll, node('p', 'muted result-count', note)), trigger);
+}

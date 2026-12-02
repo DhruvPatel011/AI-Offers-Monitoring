@@ -1,0 +1,203 @@
+import { httpsUrl } from './data.mjs';
+
+const paths = {
+  search: 'M21 21l-4-4M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0',
+  sun: 'M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6 7 7m10 10 1.4 1.4m0-12.8L17 7M7 17l-1.4 1.4M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0',
+  moon: 'M20 15a8 8 0 0 1-11-11A8 8 0 1 0 20 15',
+  layers: 'M12 3 3 8l9 5 9-5-9-5ZM3 12l9 5 9-5M3 16l9 5 9-5',
+  check: 'm5 12 4 4L19 6',
+  clock: 'M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0',
+  alert: 'M12 3 2.5 20h19L12 3Zm0 6v4m0 3v.1',
+  refresh: 'M20 11a8 8 0 1 0-2 6m2-12v6h-6',
+  arrow: 'M7 17 17 7M7 7h10v10',
+  inbox: 'M4 4h16v16H4V4Zm0 10h5l1 3h4l1-3h5',
+  download: 'M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4',
+  globe: 'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM3 12h18M12 3c4 4 4 14 0 18-4-4-4-14 0-18',
+  bell: 'M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4',
+  shield: 'M12 3 4 6v6c0 5 4 8 8 10 4-2 8-5 8-10V6l-8-3Zm-4 9 3 3 5-6',
+  chart: 'M4 3v17h17M8 15l4-5 4 3 5-7',
+  play: 'm8 5 12 7-12 7V5Z',
+  git: 'M6 6v12m12-12v5c0 3-3 4-6 4H6M8 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0m0 16a2 2 0 1 1-4 0 2 2 0 0 1 4 0M20 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0',
+  dashboard: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+  gift: 'M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8H8a3 3 0 1 1 3-3l1 3zm0 0h4a3 3 0 1 0-3-3l-1 3z',
+  settings: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2',
+  bot: 'M5 8h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zM12 4v4M9 13h.1m6 0h.1M8 17h8',
+  student: 'm2 9 10-5 10 5-10 5L2 9zm4 2v6c4 3 8 3 12 0v-6m4-2v7',
+  flask: 'M9 3h6m-5 0v7L4 19a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3M7 15h10',
+  key: 'M15 3a6 6 0 0 0-5 9L3 19v2h4l2-2v-2h2l3-3a6 6 0 1 0 1-11zM17 7h.1',
+  tag: 'M3 3h8l10 10-8 8L3 11V3zm5 5h.1',
+  users: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm8-7a4 4 0 0 1 0 7m5 10v-2a4 4 0 0 0-4-4',
+  map: 'M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0zM12 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6z',
+  spark: 'M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2z',
+  ban: 'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0zM6 6l12 12',
+  help: 'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0zM9 9a3 3 0 1 1 4 3c-1 1-1 2-1 2m0 3h.1',
+  github: 'M6 18c-3 1-3-2-4-2m12 6v-3c0-1 .1-2-1-3 5 0 8-2 8-6 0-2-1-3-2-4 0-1 0-2-.5-3-1 0-3 1-4 2a13 13 0 0 0-5 0c-1-1-3-2-4-2-.5 1-.5 2-.5 3-1 1-2 2-2 4 0 4 3 6 8 6-1 1-1 2-1 3v3'
+};
+
+export function node(tag, cls, text) {
+  const e = document.createElement(tag);
+
+  if (cls) e.className = cls;
+
+  if (text !== undefined) {
+    e.textContent = String(text);
+  }
+
+  return e;
+}
+
+export function svg(tag, attrs) {
+  const e = document.createElementNS(
+    'http://www.w3.org/2000/svg',
+    tag
+  );
+
+  for (const [k, v] of Object.entries(attrs)) {
+    e.setAttribute(k, v);
+  }
+
+  return e;
+}
+
+export function icon(name) {
+  const s = svg('svg', {
+    viewBox: '0 0 24 24',
+    class: 'icon',
+    'aria-hidden': 'true'
+  });
+
+  s.append(
+    svg('path', {
+      d: paths[name] || paths.layers
+    })
+  );
+
+  return s;
+}
+
+export function box(cls, ...children) {
+  const e = node('div', cls);
+  e.append(...children);
+  return e;
+}
+
+export function button(label, action, i, primary = false) {
+  const b = node(
+    'button',
+    `btn${primary ? ' primary' : ''}`
+  );
+
+  b.type = 'button';
+
+  if (i) b.append(icon(i));
+
+  b.append(document.createTextNode(label));
+  b.addEventListener('click', action);
+
+  return b;
+}
+
+export function link(label, url, cls = '', i) {
+  const u = httpsUrl(url);
+  if (!u) return node('span', cls, label);
+
+  const a = node('a', cls);
+
+  a.href = u.href;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+
+  a.append(document.createTextNode(label));
+
+  if (i) a.append(icon(i));
+
+  return a;
+}
+
+export function select(label, opts, value, fn, id) {
+  const s = node('select');
+
+  s.setAttribute('aria-label', label);
+  if (id) s.id = id;
+
+  for (const x of opts) {
+    const opt = node('option', '', x);
+
+    opt.value = x;
+    s.append(opt);
+  }
+
+  s.value = value;
+
+  s.addEventListener(
+    'change',
+    () => fn(s.value)
+  );
+
+  return s;
+}
+
+export function search(value, placeholder, fn, id) {
+  const i = node('input');
+
+  i.type = 'search';
+  i.value = value;
+  i.placeholder = placeholder;
+  i.id = id;
+  i.name = id;
+  i.autocomplete = 'off';
+
+  i.setAttribute('aria-label', placeholder);
+
+  i.addEventListener(
+    'input',
+    () => fn(i.value)
+  );
+
+  return box(
+    'search',
+    icon('search'),
+    i
+  );
+}
+
+export function empty(title, description, i = 'inbox') {
+  return box(
+    'empty',
+    icon(i),
+    node('strong', '', title),
+    node('p', '', description)
+  );
+}
+
+export function table(headers, rows, label) {
+  const element = node('table');
+  if (label) element.setAttribute('aria-label', label);
+  const head = node('thead');
+  const headings = node('tr');
+  for (const heading of headers) {
+    const column = node('th', '', heading);
+    column.scope = 'col';
+    headings.append(column);
+  }
+  head.append(headings);
+  const body = node('tbody');
+  for (const row of rows) {
+    const tr = node('tr');
+    for (const value of row) {
+      const td = node('td');
+      if (value instanceof Node) td.append(value);
+      else td.textContent = value ?? '—';
+      tr.append(td);
+    }
+    body.append(tr);
+  }
+  element.append(head, body);
+  const wrapper = box('table-wrap', element);
+  if (label) {
+    wrapper.tabIndex = 0;
+    wrapper.setAttribute('role', 'region');
+    wrapper.setAttribute('aria-label', label);
+  }
+  return wrapper;
+}

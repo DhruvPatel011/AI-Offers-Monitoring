@@ -2,4 +2,5 @@ __pycache__/
 .venv/
 .env
 pending-alerts.json
+delivery-receipts.json
 *.tmp

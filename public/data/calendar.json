@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "checked": "2026-12-02T02:27:28+00:00",
+  "records": [
+    {
+      "id": "neurips-2026-sydney-main",
+      "title": "NeurIPS 2026 main conference (Sydney)",
+      "date": "2026-12-08",
+      "end": "2026-12-10",
+      "timezone": "Australia/Sydney",
+      "source": "https://neurips.cc/Conferences/2026/Dates"
+    }
+  ]
+}

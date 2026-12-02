@@ -1,0 +1,546 @@
+{
+  "schema": 1,
+  "checked": "2026-12-02T02:00:49+00:00",
+  "feeds": [
+    {
+      "id": "openai",
+      "provider": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "checked": "2026-12-02T02:00:49+00:00",
+      "lastSuccess": "2026-12-02T02:00:49+00:00",
+      "error": null
+    },
+    {
+      "id": "google",
+      "provider": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "checked": "2026-12-02T02:00:49+00:00",
+      "lastSuccess": "2026-12-02T02:00:49+00:00",
+      "error": null
+    },
+    {
+      "id": "github-copilot",
+      "provider": "GitHub",
+      "url": "https://blog.github.com/changelog/feed/",
+      "checked": "2026-12-02T02:00:49+00:00",
+      "lastSuccess": "2026-12-02T02:00:49+00:00",
+      "error": null
+    }
+  ],
+  "records": [
+    {
+      "id": "news-03131219414bb0369d3a",
+      "provider": "GitHub",
+      "feed": "github-copilot",
+      "title": "Targeted organization model rules are closing down",
+      "category": "Retired",
+      "tags": [
+        "Retired",
+        "Enterprise Management Tools",
+        "Copilot"
+      ],
+      "source": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+      "published": "2026-12-01T22:10:45+00:00"
+    },
+    {
+      "id": "news-0578a492dd719d534746",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "category": "Company",
+      "tags": [
+        "Company"
+      ],
+      "source": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published": "2026-12-01T16:30:00+00:00"
+    },
+    {
+      "id": "news-bf3a42422129d9e12bfa",
+      "provider": "GitHub",
+      "feed": "github-copilot",
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "category": "Retired",
+      "tags": [
+        "Retired",
+        "Copilot"
+      ],
+      "source": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "published": "2026-11-30T21:12:27+00:00"
+    },
+    {
+      "id": "news-8a901234fcd146b9737a",
+      "provider": "GitHub",
+      "feed": "github-copilot",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "category": "Release",
+      "tags": [
+        "Release",
+        "Copilot"
+      ],
+      "source": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "published": "2026-11-30T19:59:59+00:00"
+    },
+    {
+      "id": "news-af6f245f558be2b21504",
+      "provider": "Google",
+      "feed": "google",
+      "title": "How agents are reshaping software engineering",
+      "category": "Gemini models",
+      "tags": [
+        "Gemini models",
+        "Google DeepMind",
+        "Developer tools",
+        "AI"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "published": "2026-11-30T17:00:00+00:00"
+    },
+    {
+      "id": "news-2e598992e77a1b9f2b8c",
+      "provider": "Google",
+      "feed": "google",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "category": "Search",
+      "tags": [
+        "Search",
+        "AI"
+      ],
+      "source": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "published": "2026-11-30T15:00:00+00:00"
+    },
+    {
+      "id": "news-c342853d324ffd162b14",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "category": "Startup",
+      "tags": [
+        "Startup"
+      ],
+      "source": "https://openai.com/business/customer-stories/netomi-2026",
+      "published": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "id": "news-ed36a6f663ddfbb00cf6",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "People must remain in control of the future",
+      "category": "Company",
+      "tags": [
+        "Company"
+      ],
+      "source": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "published": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "news-a435f3dde9cf1dba2e55",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "published": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "news-3bbb672e7b646bafa310",
+      "provider": "GitHub",
+      "feed": "github-copilot",
+      "title": "Copilot code review billing will default to the organization",
+      "category": "Improvement",
+      "tags": [
+        "Improvement",
+        "Copilot"
+      ],
+      "source": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "published": "2026-11-25T22:18:03+00:00"
+    },
+    {
+      "id": "news-a7a0adf7d6c734e350c9",
+      "provider": "Google",
+      "feed": "google",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "category": "Gemini App",
+      "tags": [
+        "Gemini App",
+        "Gemini",
+        "AI"
+      ],
+      "source": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
+      "published": "2026-11-24T16:00:00+00:00"
+    },
+    {
+      "id": "news-ac2f786b30f6d45772c4",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "category": "Science",
+      "tags": [
+        "Science"
+      ],
+      "source": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "published": "2026-11-24T13:00:00+00:00"
+    },
+    {
+      "id": "news-7758c04a629331bf9638",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Searching for distant planets with Astra",
+      "category": "Science",
+      "tags": [
+        "Science"
+      ],
+      "source": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "published": "2026-11-24T11:00:00+00:00"
+    },
+    {
+      "id": "news-7e14b56be67443085907",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "How Intentful uses dots to make more time for growth",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/business/customer-stories/intentful-dots",
+      "published": "2026-11-24T00:00:00+00:00"
+    },
+    {
+      "id": "news-a3c9028eefd69cfd15ff",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "published": "2026-11-24T00:00:00+00:00"
+    },
+    {
+      "id": "news-89a905d5eae9fa3ef5a8",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/business/customer-stories/ifood",
+      "published": "2026-11-24T00:00:00+00:00"
+    },
+    {
+      "id": "news-b0689cf87ab570a441c8",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "category": "Security",
+      "tags": [
+        "Security"
+      ],
+      "source": "https://openai.com/index/introducing-shirudo",
+      "published": "2026-11-23T21:20:00+00:00"
+    },
+    {
+      "id": "news-4f5fe20de68e9dfdec37",
+      "provider": "Google",
+      "feed": "google",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "category": "Search",
+      "tags": [
+        "Search",
+        "Gemini",
+        "Google Play",
+        "AI"
+      ],
+      "source": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
+      "published": "2026-11-23T17:00:00+00:00"
+    },
+    {
+      "id": "news-10878202550bbbf922d1",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Connected intelligence for in-house legal",
+      "category": "Webinars",
+      "tags": [
+        "Webinars"
+      ],
+      "source": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "published": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "id": "news-1259b534687dd8b31711",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "category": "Startup",
+      "tags": [
+        "Startup"
+      ],
+      "source": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "published": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "id": "news-1a10f1676d46fc01a909",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Perplexity and Intelligence",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "source": "https://openai.com/index/perplexity-and-intelligence",
+      "published": "2026-11-22T00:00:00+00:00"
+    },
+    {
+      "id": "news-7ad44f990f0c53ef2e2a",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Combatting adversarial distillation",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/index/combatting-adversarial-distillation",
+      "published": "2026-11-20T10:00:00+00:00"
+    },
+    {
+      "id": "news-8145fefb47ff1ca9fa55",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/business/customer-stories/hebbia",
+      "published": "2026-11-20T00:00:00+00:00"
+    },
+    {
+      "id": "news-c1a2af93db54bfcf7c21",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "source": "https://openai.com/index/introducing-medchembench",
+      "published": "2026-11-20T00:00:00+00:00"
+    },
+    {
+      "id": "news-056cf0b58a3dbace6833",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "category": "Developer tools",
+      "tags": [
+        "Developer tools",
+        "AI"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+      "published": "2026-11-19T18:00:00+00:00"
+    },
+    {
+      "id": "news-63610b904de29506452a",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+      "category": "AI",
+      "tags": [
+        "AI"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson",
+      "published": "2026-11-19T17:00:00+00:00"
+    },
+    {
+      "id": "news-9342dbf934e428aa00c1",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+      "category": "Engineering",
+      "tags": [
+        "Engineering"
+      ],
+      "source": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+      "published": "2026-11-19T08:00:00+00:00"
+    },
+    {
+      "id": "news-a890a236270cc5e31862",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Deploying Daybreak Red",
+      "category": "Guides",
+      "tags": [
+        "Guides"
+      ],
+      "source": "https://openai.com/business/learn/deploying-daybreak-red",
+      "published": "2026-11-19T00:00:00+00:00"
+    },
+    {
+      "id": "news-0191a8cf5007a7e305ee",
+      "provider": "Google",
+      "feed": "google",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "category": "Gemini App",
+      "tags": [
+        "Gemini App",
+        "Android",
+        "AI"
+      ],
+      "source": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+      "published": "2026-11-18T17:00:00+00:00"
+    },
+    {
+      "id": "news-830da74434e8505c737e",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Put Gemini to work for you",
+      "category": "Gemini App",
+      "tags": [
+        "Gemini App",
+        "Google Labs",
+        "Google Pay",
+        "AI"
+      ],
+      "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
+      "published": "2026-11-17T17:00:00+00:00"
+    },
+    {
+      "id": "news-11608d311d0047796796",
+      "provider": "Google",
+      "feed": "google",
+      "title": "New Ask Maps features to help with holiday travel and prep",
+      "category": "Travel",
+      "tags": [
+        "Travel",
+        "Maps",
+        "AI"
+      ],
+      "source": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026",
+      "published": "2026-11-16T14:00:00+00:00"
+    },
+    {
+      "id": "news-d6d23163b98ddfa1ea7a",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+      "category": "Search",
+      "tags": [
+        "Search",
+        "Gemini models",
+        "AI"
+      ],
+      "source": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade",
+      "published": "2026-11-12T18:00:00+00:00"
+    },
+    {
+      "id": "news-02bfed5e7aa817ea9dcb",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+      "category": "Developer tools",
+      "tags": [
+        "Developer tools",
+        "AI"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
+      "published": "2026-11-11T18:00:00+00:00"
+    },
+    {
+      "id": "news-3d65ccc2f5cdce6978b3",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
+      "category": "Google Labs",
+      "tags": [
+        "Google Labs",
+        "AI"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop",
+      "published": "2026-11-11T16:00:00+00:00"
+    },
+    {
+      "id": "news-e09fad6dcc25f1ba697c",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Experience the art and legacy of Dr. Esther Mahlangu",
+      "category": "Arts & Culture",
+      "tags": [
+        "Arts & Culture",
+        "Google in Africa",
+        "AI"
+      ],
+      "source": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu",
+      "published": "2026-11-11T09:00:00+00:00"
+    },
+    {
+      "id": "news-fafff4292c09fd9370c5",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Gemini Intelligence: New features, on more devices",
+      "category": "Gemini App",
+      "tags": [
+        "Gemini App",
+        "Android",
+        "Gemini Notebook",
+        "AI"
+      ],
+      "source": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices",
+      "published": "2026-11-10T19:00:00+00:00"
+    },
+    {
+      "id": "news-e192e4f92a704298f96f",
+      "provider": "Google",
+      "feed": "google",
+      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+      "category": "Google DeepMind",
+      "tags": [
+        "Google DeepMind",
+        "Company announcements (DEPRECATED)",
+        "Google Workspace",
+        "Google Cloud",
+        "AI",
+        "Gemini App",
+        "Gemini models"
+      ],
+      "source": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration",
+      "published": "2026-11-10T14:00:00+00:00"
+    },
+    {
+      "id": "news-c979be8e72cc92b8a0fb",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Google Cloud launches Gemini for healthcare.",
+      "category": "Google Cloud",
+      "tags": [
+        "Google Cloud",
+        "AI"
+      ],
+      "source": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare",
+      "published": "2026-11-10T13:00:00+00:00"
+    },
+    {
+      "id": "news-485654c1f98a7cdcb606",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "category": "Gemini models",
+      "tags": [
+        "Gemini models",
+        "Developer tools",
+        "AI"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
+      "published": "2026-11-05T17:00:00+00:00"
+    },
+    {
+      "id": "news-996c88dfa31d64c0a9d6",
+      "provider": "Google",
+      "feed": "google",
+      "title": "The latest AI news we announced in October 2026",
+      "category": "Google DeepMind",
+      "tags": [
+        "Google DeepMind",
+        "Quantum computing",
+        "AI",
+        "Gemini App",
+        "Gemini models",
+        "Fitbit",
+        "Google Research"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
+      "published": "2026-11-02T17:45:00+00:00"
+    }
+  ]
+}

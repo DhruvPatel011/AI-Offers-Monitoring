@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "checked": "2026-12-02T02:22:15+00:00",
+  "runs": [
+    {
+      "checked": "2026-12-01T07:06:47+00:00",
+      "started": null,
+      "successful": 21,
+      "failed": 13,
+      "durationSeconds": null
+    }
+  ],
+  "changes": [],
+  "prices": {
+    "apis:cloudflare-workers-ai": {
+      "title": "Workers AI",
+      "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "fields": {
+        "Free allowance": "10,000 Neurons per day, resetting at 00:00 UTC.",
+        "Billing": "Usage above the free allocation requires Workers Paid. Some models require paid billing access."
+      }
+    },
+    "apis:gemini-api": {
+      "title": "Gemini API",
+      "source": "https://aistudio.google.com/docs/rate-limits",
+      "fields": {
+        "Free allowance": "Model and project specific. View current limits in Google AI Studio.",
+        "Billing": "The free tier uses an eligible active project. Paid tiers require linked billing."
+      }
+    },
+    "apis:openrouter": {
+      "title": "OpenRouter",
+      "source": "https://openrouter.ai/collections/free-models/",
+      "fields": {
+        "Free allowance": "Documented baseline for :free variants is 20 requests per minute and 50 requests per day.",
+        "Billing": "The :free variants do not require a credit purchase. Other zero-priced models can require account funding."
+      }
+    },
+    "models:llama-32-1b-instruct": {
+      "title": "Llama 3.2 1B Instruct",
+      "source": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct",
+      "fields": {
+        "Hosted pricing": "Depends on the hosting provider. Self-hosting uses your own compute."
+      }
+    },
+    "models:llama-32-3b-instruct": {
+      "title": "Llama 3.2 3B Instruct",
+      "source": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct",
+      "fields": {
+        "Hosted pricing": "Depends on the hosting provider. Self-hosting uses your own compute."
+      }
+    },
+    "models:cloudflare-llama-33-70b-fp8": {
+      "title": "Llama 3.3 70B Instruct FP8",
+      "source": "https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/",
+      "fields": {
+        "Hosted pricing": "USD 0.293 input and USD 2.253 output per million tokens on Workers AI. Free allocation and billing rules apply."
+      }
+    }
+  },
+  "services": [
+    {
+      "provider": "GitHub",
+      "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
+      "checked": "2026-12-02T02:22:15+00:00",
+      "lastSuccess": "2026-12-02T02:22:15+00:00",
+      "incidents": [],
+      "error": null
+    },
+    {
+      "provider": "Cloudflare",
+      "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
+      "checked": "2026-12-02T02:22:15+00:00",
+      "lastSuccess": "2026-12-02T02:22:15+00:00",
+      "incidents": [
+        {
+          "id": "0ocqieaifg7h",
+          "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
+          "state": "identified",
+          "updated": "2026-11-11T05:05:06+00:00",
+          "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
+        }
+      ],
+      "error": null
+    }
+  ]
+}

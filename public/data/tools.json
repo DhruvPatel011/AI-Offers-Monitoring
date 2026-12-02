@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "checked": "2026-12-02T02:00:49+00:00",
+  "records": [
+    {
+      "id": "chatgpt",
+      "title": "ChatGPT",
+      "provider": "OpenAI",
+      "category": "Research and writing",
+      "summary": "Chat, search the web and work with attachments. Free-tier tools have usage limits.",
+      "access": "Free tier",
+      "platforms": ["Web", "Mobile", "Desktop"],
+      "tags": ["Research", "Writing", "File analysis"],
+      "source": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+      "facts": {
+        "Free access": "Chat and selected tools with usage limits. Check the service for your current allowance.",
+        "Local alternative": "Ollama runs downloadable models locally. It requires compatible hardware and does not include ChatGPT's web tools."
+      },
+      "links": [{"label": "Open ChatGPT", "href": "https://chatgpt.com/"}, {"label": "Ollama downloads", "href": "https://ollama.com/download"}]
+    },
+    {
+      "id": "github-copilot",
+      "title": "GitHub Copilot",
+      "provider": "GitHub Copilot",
+      "category": "Coding",
+      "summary": "Editor assistance for writing, reviewing and explaining code.",
+      "access": "Free tier",
+      "platforms": ["Web", "IDE"],
+      "tags": ["Development", "Code completion"],
+      "source": "https://docs.github.com/en/copilot/get-started/plans",
+      "facts": {
+        "Free access": "GitHub documents a Free plan with usage limits. Check the plan and your account for current allowances.",
+        "Editor setup": "Use a supported editor and sign in to GitHub."
+      },
+      "links": [{"label": "Copilot documentation", "href": "https://docs.github.com/en/copilot"}]
+    },
+    {
+      "id": "ollama",
+      "title": "Ollama",
+      "provider": "Ollama",
+      "category": "Local AI",
+      "summary": "Run a supported downloadable model on your own computer or use the optional hosted service.",
+      "access": "Open source",
+      "platforms": ["Linux", "macOS", "Windows"],
+      "tags": ["Research", "Writing", "Development", "Offline after download"],
+      "source": "https://ollama.com/download",
+      "facts": {
+        "License": "MIT license for the client. Check the chosen model's license separately.",
+        "Requirements": "Local speed and available models depend on your hardware and memory.",
+        "Hosted access": "Cloud model plans and billing are separate from local inference."
+      },
+      "links": [{"label": "Client license", "href": "https://github.com/ollama/ollama/blob/main/LICENSE"}, {"label": "Model library", "href": "https://ollama.com/search"}]
+    }
+  ]
+}

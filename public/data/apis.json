@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "checked": "2026-12-02T02:00:49+00:00",
+  "records": [
+    {
+      "id": "cloudflare-workers-ai",
+      "title": "Workers AI",
+      "provider": "Cloudflare",
+      "category": "Hosted inference",
+      "summary": "A daily free compute allocation covers eligible models. Usage is measured in Neurons.",
+      "access": "Free allocation",
+      "platforms": ["REST", "Workers"],
+      "tags": ["Text", "Vision"],
+      "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "facts": {
+        "Free allowance": "10,000 Neurons per day, resetting at 00:00 UTC.",
+        "Rate limits": "Model-specific limits apply. Check the platform limits for the chosen model.",
+        "Model example": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "Billing": "Usage above the free allocation requires Workers Paid. Some models require paid billing access.",
+        "Authentication": "Cloudflare API token and account ID for REST.",
+        "India eligibility": "Unknown. The pricing page does not specify an India-only allowance."
+      },
+      "links": [{"label": "REST setup", "href": "https://developers.cloudflare.com/workers-ai/get-started/rest-api/"}, {"label": "Model details", "href": "https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/"}, {"label": "Model catalog", "href": "https://developers.cloudflare.com/workers-ai/models/"}]
+    },
+    {
+      "id": "gemini-api",
+      "title": "Gemini API",
+      "provider": "Google Gemini",
+      "category": "Hosted inference",
+      "summary": "Eligible models offer a free usage tier. Limits depend on the model, project and account tier.",
+      "access": "Free tier",
+      "platforms": ["SDK", "REST"],
+      "tags": ["Text", "Vision"],
+      "source": "https://aistudio.google.com/docs/rate-limits",
+      "snippet": "curl https://generativelanguage.googleapis.com/v1beta/models -H \"x-goog-api-key: $GEMINI_API_KEY\"",
+      "facts": {
+        "Free allowance": "Model and project specific. View current limits in Google AI Studio.",
+        "Units": "Requests per minute, input tokens per minute, and requests per day. Daily request quotas reset at midnight Pacific time.",
+        "Billing": "The free tier uses an eligible active project. Paid tiers require linked billing.",
+        "Authentication": "Gemini API key. Keep it in your own server or local environment.",
+        "India eligibility": "Check the supported regions and the conditions for your account."
+      },
+      "links": [{"label": "API keys and setup", "href": "https://aistudio.google.com/docs/api-key"}, {"label": "Models and versions", "href": "https://aistudio.google.com/docs/models"}, {"label": "Pricing and free models", "href": "https://ai.google.dev/gemini-api/docs/pricing"}]
+    },
+    {
+      "id": "openrouter",
+      "title": "OpenRouter",
+      "provider": "OpenRouter",
+      "category": "Model router",
+      "summary": "Call eligible free variants through the model router. Providers and free variants may change.",
+      "access": "Free model variants",
+      "platforms": ["REST"],
+      "tags": ["Text", "Model discovery"],
+      "source": "https://openrouter.ai/collections/free-models/",
+      "snippet": "curl https://openrouter.ai/api/v1/models",
+      "facts": {
+        "Free allowance": "Documented baseline for :free variants is 20 requests per minute and 50 requests per day.",
+        "Routing alias": "openrouter/free selects an eligible free model at the time of the request.",
+        "Billing": "The :free variants do not require a credit purchase. Other zero-priced models can require account funding.",
+        "Authentication": "Use an OpenRouter API key in your own environment.",
+        "India eligibility": "Unknown. Check provider access conditions for the model and account."
+      },
+      "links": [{"label": "Quickstart", "href": "https://openrouter.ai/docs/quickstart"}, {"label": "Manage API keys", "href": "https://openrouter.ai/settings/keys"}, {"label": "Rate-limit documentation", "href": "https://openrouter.ai/docs/api_reference/limits"}]
+    }
+  ]
+}
