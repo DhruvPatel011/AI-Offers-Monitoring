@@ -4,15 +4,20 @@
 
 ## [Unreleased]
 
-### Verification — 2026-12-02
+## Release — 2026-12-02
 
-- Release preflight validated the upstream scanner snapshot against the current frontend schema and found no overlapping local edits. Reran 50 Python tests, 12 Node tests, JavaScript syntax and Actionlint successfully. Hosted verification awaits release approval.
+- Published `e62362d` to GitHub `main` and verified the matching Vercel production assets. Live Chrome checks covered all nine main pages, mobile layout and GitHub-hosted snapshot requests. [Production site](https://ai-offers-monitoring.vercel.app/)
+- Hosted scan `46796602738` succeeded and published `6087e8f`. The workflow reported 23 sources reached and 13 errors. Discord steps were skipped because the repository webhook secret is absent. The hourly schedule is active and a post-release scheduled run remains unobserved. [Hosted scan](https://github.com/DhruvPatel011/AI-Offers-Monitoring/actions/runs/46796602738)
+
+### Verification
+
+- Release preflight validated the upstream scanner snapshot against the current frontend schema and found no overlapping local edits. Reran 50 Python tests, 12 Node tests, JavaScript syntax and Actionlint successfully.
 
 ### Added — 2026-12-02
 
 - T60 adds bounded scan, offer and pricing history, official GitHub and Cloudflare incident reports, and a News calendar with documented model release dates, verified offer dates and an official conference schedule. The seed contains one published scan and two provider status reports.
 - T61 records up to 100 sanitized Discord webhook outcomes when available. Claims are persisted before sending, and recording outcomes can retry a Git race without resending the webhook. The local snapshot starts empty.
-- Verified 50 Python tests, 12 Node tests, JavaScript syntax, Actionlint and Chrome regression checks at 320–1440px. Tests covered concurrent outcome publication, and Discord requests were mocked. The updated workflow has no hosted run yet.
+- Verified 50 Python tests, 12 Node tests, JavaScript syntax, Actionlint and Chrome regression checks at 320–1440px. Tests covered concurrent outcome publication and used mocked Discord requests.
 
 ### Added — 2026-12-02
 

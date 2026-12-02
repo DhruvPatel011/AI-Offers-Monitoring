@@ -10,9 +10,9 @@
 - `DONE`: acceptance criteria met with actual evidence. Record test outcome and changed paths.
 - `DEFERRED`: outside current scope; requires approval or prerequisites.
 
-**Approved queue** Phases 0–6 complete and verified locally. **Next gate** Owner approval for cloud release and hosted verification. Phase 7 remains deferred.
+**Approved queue** Phases 0–6 released. Production UI, data fetch and a manually triggered hosted scan passed. Phase 7 remains deferred.
 
-- Release preflight on 2026-12-02 IST verified that the sole upstream change at `a35aa08` is a valid scanner snapshot with no overlapping local edits. All 50 Python and 12 Node tests, JavaScript syntax and Actionlint passed again. Release actions await authorization under `AGENTS.md`.
+- Release on 2026-12-02 IST preserved scanner state and passed 50 Python and 12 Node tests, JavaScript syntax, Actionlint and local Chrome regressions. Live Vercel assets matched `e62362d`. A hosted scan published valid snapshots. The active hourly schedule has yet to show a post-release scheduled run, and Discord is unconfigured. See `MEMORY.md` for evidence.
 
 ## Reconciled baseline
 
@@ -99,4 +99,4 @@ When starting a batch, set its selected IDs to `IN PROGRESS`. After verification
 | 2026-12-02 | T20–T22 | DONE | `news_collector.py`, `source_reader.py`, `publish_scan.py`, `public/data/`, `public/js/catalog.mjs` and navigation. All 42 Python and 5 Node tests passed. Chrome verified real catalogs, filters, saved tools, clipboard, cached News on fetch failure and layout at 320–1440px. Initial local collection returned 40 headlines from all three feeds. |
 | 2026-12-02 | T30 and T40 | DONE | `public/data/models.json`, `public/data/developer.json`, `public/js/catalog.mjs`, comparison and download helpers. Six Node tests passed. Chrome verified matching and unmatched benchmarks, keyboard close, clipboard and Markdown download. |
 | 2026-12-02 | T50 | DONE | `public/js/hub.mjs`, `hub-state.mjs`, shared bookmarks and navigation. Ten Node tests passed. Chrome used isolated local storage to test watches, bookmarks, subscriptions, reminders, calendar import/export, backup and confirmed clear/restore. |
-| 2026-12-02 | T60–T61 | DONE | `monitor_collector.py`, `publish_scan.py`, `scanner.py`, `.github/workflows/scan.yml`, monitoring, calendar and delivery JSON, and shared frontend components. All 50 Python and 12 Node tests, JavaScript syntax and Actionlint passed, including the receipt publication race and offer snapshot gate. Chrome verified the updated views and earlier flows at 320–1440px. Hosted publication and live Discord remain unverified and require approval. |
+| 2026-12-02 | T60–T61 | DONE | `monitor_collector.py`, `publish_scan.py`, `scanner.py`, `.github/workflows/scan.yml`, monitoring, calendar and delivery JSON, and shared frontend components. All 50 Python and 12 Node tests, JavaScript syntax and Actionlint passed, including the receipt publication race and offer snapshot gate. Chrome verified the updated views and earlier flows at 320–1440px. The hosted workflow published monitoring data and skipped Discord because it is unconfigured. |
