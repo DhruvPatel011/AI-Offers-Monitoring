@@ -1,4 +1,5 @@
 import { fmt, snapshotStaleMs } from './data.mjs';
+import { activeOffer as active, claimDeadline, offerDate } from './offer-lifecycle.mjs';
 import { dropdown, popup } from './filter-controls.mjs';
 import { openDrawer } from './drawer.mjs';
 import { downloadText } from './download.mjs';
@@ -6,23 +7,22 @@ import { loadHub, toggleBookmark } from './hub-state.mjs';
 import { monitoringView } from './monitoring.mjs';
 import { readPreference, writePreference } from './preferences.mjs';
 import { recordHref, routeQuery } from './routes.mjs';
-import { box, button, icon, iconButton as sharedIconButton, link, node, search } from './ui.mjs';
+import { accessChip, box, button, icon, iconButton as sharedIconButton, link, node, search } from './ui.mjs';
 
 const all = 'All offers';
 const categories = [all, 'Free premium', 'Trial', 'Student/partner', 'Discount', 'Saved', 'Credits', 'Referral', 'Other', 'India'];
+const regions = ['All regions', 'Confirmed India', 'Global (supported markets)', 'Selected markets', 'Outside India', 'Region varies'];
 const labels = {'Student/partner': 'Student / partner', Trial: 'Trials', Discount: 'Discounts'};
 const categoryLabel = value => labels[value] || value;
 const sorts = ['Free premium first', 'Soonest expiry', 'Title'];
 const summaries = [
   ['Active', 'check'], ['Upcoming', 'calendar'], ['Expiring soon', 'clock'], ['Expired', 'ban']
 ];
-const lifecycles = ['All statuses', ...summaries.map(([name]) => name), 'Needs recheck', 'Unknown'];
-const defaults = { category: all, lifecycle: 'All statuses', provider: 'All providers', query: '' };
+const lifecycles = ['All statuses', ...summaries.map(([name]) => name), 'Account-specific', 'Existing users only', 'Ongoing benefit', 'Needs recheck', 'Unknown'];
+const defaults = { category: all, lifecycle: 'All statuses', provider: 'All providers', region: 'All regions', query: '' };
 const state = {...defaults, sort: sorts[0], layout: readPreference('aow-offer-layout', 'Cards') === 'Table' ? 'List' : 'Grid'};
 let linkedQuery = '';
 let shareOpened = false;
-const active = 'Active (reviewed terms)';
-
 function matchesLifecycle(item, filter, status, expiring) {
   if (filter === 'All statuses') return true;
   if (filter === 'Expiring soon') return expiring(item);
@@ -34,6 +34,7 @@ export function selectOffers(records, filters, saved, status, expiring) {
   return records.filter(item => {
     if (query && !Object.values(item).join(' ').toLowerCase().includes(query)) return false;
     if (filters.provider !== 'All providers' && filters.provider !== item.provider) return false;
+    if (filters.region && filters.region !== defaults.region && filters.region !== item.india) return false;
     if (!matchesLifecycle(item, filters.lifecycle, status, expiring)) return false;
     if (filters.category === all) return true;
     if (filters.category === 'Saved') return saved.has(item.id);
@@ -41,11 +42,12 @@ export function selectOffers(records, filters, saved, status, expiring) {
     return filters.category === item.kind;
   }).sort((a, b) => {
     if (filters.sort === 'Soonest expiry') {
-      const date = item => item.expiry === 'Unknown' ? '9999-99-99' : item.expiry;
+      const date = item => claimDeadline(item) === 'Unknown' ? '9999-99-99' : claimDeadline(item);
       return date(a).localeCompare(date(b)) || a.title.localeCompare(b.title);
     }
     if (filters.sort === sorts[0]) {
-      const rank = item => Number(status(item) !== active) * 2 + Number(item.kind !== 'Free premium');
+      const rank = item => Number(status(item) !== active) * 4 + Number(item.kind !== 'Free premium') * 2 +
+        Number(item.india !== 'Confirmed India');
       return rank(a) - rank(b) || a.title.localeCompare(b.title);
     }
     return a.title.localeCompare(b.title);
@@ -72,7 +74,7 @@ export function accessLabel(item) {
   return item.kind === 'Student/partner' ? 'Student / partner benefit' : item.kind;
 }
 
-export function offersView({latest, config, busy, loadError, hash, routeChanged, today, refreshButton, status, expiry, expiring, provider, statusPill}) {
+export function offersView({latest, config, busy, loadError, origin, hash, routeChanged, today, refreshButton, status, expiry, expiring, provider, statusPill}) {
   const params = new URLSearchParams(hash.includes('?') ? hash.slice(hash.indexOf('?') + 1) : '');
   const history = params.get('view') === 'history';
   const shareId = history ? '' : params.get('offer');
@@ -87,7 +89,7 @@ export function offersView({latest, config, busy, loadError, hash, routeChanged,
   const scanned = Boolean(latest?.checked);
   const stale = scanned && Date.now() - Date.parse(latest.checked) > snapshotStaleMs;
   const freshnessText = scanned ? (loadError && !busy ? 'Refresh failed · Showing saved snapshot from ' :
-    stale ? 'Older snapshot from ' : 'Published snapshot · ') + fmt(latest.checked) : '';
+    stale ? 'Older snapshot from ' : (origin || 'Published snapshot') + ' · ') + fmt(latest.checked) : '';
   const records = latest?.offers || [];
   const view = box('offers-module');
   const actions = box('actions', refreshButton());
@@ -97,6 +99,10 @@ export function offersView({latest, config, busy, loadError, hash, routeChanged,
     const freshness = box('offers-freshness', icon(stale || loadError ? 'clock' : 'check'), node('span', '', freshnessText));
     freshness.setAttribute('role', 'status');
     view.append(freshness);
+  }
+  if (scanned && latest.failed > 0) {
+    view.append(box('offers-freshness', icon('info'), node('span', '',
+      `Incomplete source coverage · ${latest.failed} of ${latest.sources.length} checks failed`)));
   }
 
   const tabs = node('nav', 'offers-page-tabs');
@@ -141,7 +147,6 @@ export function offersView({latest, config, busy, loadError, hash, routeChanged,
   }, 'download');
   const more = popup('More options', 'more', exportChoice);
   more.trigger.disabled = !scanned;
-  more.trigger.disabled = !latest;
   actions.append(more.element);
 
   const categoryBar = box('offers-category-bar');
@@ -161,6 +166,7 @@ export function offersView({latest, config, busy, loadError, hash, routeChanged,
   const list = [
     ['Category', categories, 'category'],
     ['Provider', [defaults.provider, ...providers], 'provider'],
+    ['Region', regions, 'region'],
     ['Status', lifecycles, 'lifecycle']
   ].map(([label, values, key]) => {
     const choice = dropdown(label, values, () => state[key], change(key), categoryLabel);
@@ -233,9 +239,13 @@ export function offersView({latest, config, busy, loadError, hash, routeChanged,
   function openDetails(item, trigger) {
     const terms = node('dl', 'detail-terms');
     for (const [name, value] of Object.entries({
-      'Offer type': accessLabel(item), Price: item.price, Availability: item.india, Eligibility: item.eligibility,
-      Payment: item.payment, 'Renewal and cancellation': item.renewal, Starts: item.start, Expires: expiry(item)
-    })) terms.append(node('dt', '', name), node('dd', '', value || 'Unknown'));
+      'Offer type': accessLabel(item), Plan: item.plan, Benefit: item.benefit, Price: item.price,
+      Currency: item.currency === 'None' ? null : item.currency, Region: item.region || item.india, Eligibility: item.eligibility,
+      Payment: item.payment, Renewal: item.renewal, Cancellation: item.cancellation, Starts: item.start,
+      'Claim deadline': expiry(item), 'Benefit duration': item.benefitDuration, 'Benefit expiry': item.benefitExpiry && offerDate(item.benefitExpiry)
+    })) {
+      if (value != null) terms.append(node('dt', '', name), node('dd', '', value || 'Unknown'));
+    }
 
     const notice = node('p', 'offers-feedback');
     notice.setAttribute('role', 'status');
@@ -271,12 +281,18 @@ export function offersView({latest, config, busy, loadError, hash, routeChanged,
     recorded.addEventListener('toggle', () => {
       if (recorded.open && recorded.children.length === 1) recorded.append(monitoringView('offers', config, undefined, item.id));
     });
-    const current = status(item) === active;
+    const lifecycle = status(item);
+    const current = lifecycle === active;
+    const restricted = ['Existing users only', 'Account-specific', 'Ongoing benefit'].includes(lifecycle);
     openDrawer(item.title, box('offer-details',
       box('offers-detail-intro', provider(item.provider), statusPill(item)),
-      node('p', 'offers-detail-stamp', freshnessText || 'Snapshot date unavailable'),
-      terms, box('offers-redemption-block', node('h3', '', current ? 'How to redeem' : 'Official terms and claim information'),
-        current ? instructions : box('actions', link('Official terms', item.source, 'btn', 'arrow'), link('Official claim page', item.claim, 'btn', 'arrow'))),
+      node('p', 'offers-detail-stamp', item.verifiedAt ? 'Official terms verified · ' + fmt(item.verifiedAt) : 'Record verification time unavailable'),
+      terms,
+      ...(item.evidenceExcerpt ? [box('offers-redemption-block', node('h3', '', 'Official evidence'),
+        node('p', 'muted', '“' + item.evidenceExcerpt + '”'))] : []),
+      box('offers-redemption-block', node('h3', '', current ? 'How to redeem' : 'Official terms and claim information'),
+        current ? instructions : box('actions', link('Official terms', item.source, 'btn', 'arrow'),
+          ...(restricted && item.claim !== item.source ? [link('Check official access', item.claim, 'btn', 'arrow')] : []))),
       box('actions', bookmark(item, true, notice), share), manual, notice, recorded), trigger);
   }
 
@@ -285,14 +301,22 @@ export function offersView({latest, config, busy, loadError, hash, routeChanged,
     const detail = button('View offer', () => openDetails(item, detail), 'arrow-right');
     detail.setAttribute('aria-label', 'View offer: ' + item.title);
     detail.dataset.focusKey = 'offer:' + item.id;
-    const dates = box('offers-card-dates', icon('clock'), node('span', '', item.expiry === 'Unknown' ? 'Expiry unknown' : expiry(item)));
+    const deadline = claimDeadline(item);
+    const hasBenefitEnd = item.benefitExpiry && item.benefitExpiry !== 'Unknown';
+    const lifecycleDate = status(item) === 'Ended' ?
+      (item.availability === 'benefit' && hasBenefitEnd ? 'Benefit ended · ' + offerDate(item.benefitExpiry) :
+        deadline === 'Unknown' ? 'Claims closed' : 'Closed · ' + offerDate(deadline)) :
+      deadline !== 'Unknown' ? 'Claim by ' + expiry(item) :
+        hasBenefitEnd ? 'Benefit until ' + offerDate(item.benefitExpiry) : 'Claim deadline unknown';
+    const dates = box('offers-card-dates', icon('clock'), node('span', '', lifecycleDate));
     if (expiring(item)) dates.classList.add('offers-expiring');
     const facts = node('dl', 'offers-card-facts');
-    for (const [name, value] of [['Eligibility', item.eligibility], ['Payment', item.payment]]) {
+    for (const [name, value] of [['Region', item.region || item.india], ['Eligibility', item.eligibility], ['Payment', item.payment]]) {
+      if (!value) continue;
       facts.append(node('dt', '', name), node('dd', '', value));
     }
     article.append(box('offers-card-top', provider(item.provider), bookmark(item)),
-      box('offers-card-main', box('offers-card-tags', node('span', 'offers-kind', accessLabel(item)), statusPill(item)),
+      box('offers-card-main', box('offers-card-tags', accessChip(accessLabel(item), 'offers-kind'), statusPill(item)),
         node('h2', '', item.title), node('p', 'offers-price', item.price), facts),
       box('offers-card-foot', dates, detail));
     return article;
@@ -327,6 +351,9 @@ export function offersView({latest, config, busy, loadError, hash, routeChanged,
     else if (state.category === 'Saved' && !saved.size) output.replaceChildren(emptyState('No saved offers', 'Bookmark an offer to find it here later.',
       button('Browse offers', () => { state.category = all; update(); categoryItems[0][1].focus(); }, 'arrow-right')));
     else if (!records.length) output.replaceChildren(emptyState('No reviewed offers published', 'Offers appear here once their official terms have been reviewed.'));
+    else if (state.lifecycle === 'Active' && !records.some(item => status(item) === active)) output.replaceChildren(
+      emptyState('No verified active offers', 'Browse the other lifecycle statuses or refresh the published snapshot.',
+        button('Show all statuses', () => { state.lifecycle = defaults.lifecycle; update(); }, 'arrow-right')));
     else output.replaceChildren(emptyState('No matching offers', 'Try a different search or clear your filters.',
       button('Clear filters', () => { reset.click(); field.querySelector('input').focus(); })));
   }

@@ -1,4 +1,5 @@
 import json
+from datetime import date
 import tempfile
 import unittest
 from pathlib import Path
@@ -124,9 +125,12 @@ class ExtractionTests(unittest.TestCase):
             data_path.parent.mkdir()
             previous = dict(provider='OpenAI', url=URL, mode='page', checked='2026-12-01T00:00:00+00:00')
             previous = scanner.update_page(previous, 'Earlier valid offer terms', {})
-            prior_offer = {'id': 'reviewed', 'status': 'Active (reviewed terms)'}
+            reviewed = dict(id='reviewed', title='Trial', provider='OpenAI', kind='Trial', eligibility='India',
+                            price='Unknown', payment='Unknown', renewal='Unknown', start='Unknown', expiry='Unknown',
+                            source=URL, claim=URL, india='Confirmed India', evidence='Earlier valid offer terms')
+            prior_offer = scanner.validate_offer(reviewed, reviewed['evidence'], date(2026, 12, 1))
             scanner.write(data_path, {'sources': [previous], 'offers': [prior_offer]})
-            scanner.write(root / 'offers.json', [{'id': 'reviewed', 'provider': 'OpenAI', 'source': URL}])
+            scanner.write(root / 'offers.json', [reviewed])
             scanner.write(root / 'sources.json', [['OpenAI', URL, 'page']])
             with (
                 patch.object(scanner, 'ROOT', root),

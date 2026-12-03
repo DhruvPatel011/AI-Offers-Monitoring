@@ -2,6 +2,7 @@ name: AI Offers Scan
 on:
   schedule:
     - cron: '30 * * * *' # hourly; 03:30 UTC = 09:00 IST
+    - cron: '53 * * * *' # recover a missed primary run when the snapshot is stale
   workflow_dispatch:
 permissions: {}
 jobs:
@@ -23,9 +24,21 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
+      - name: Check whether the backup scan is needed
+        id: freshness
+        if: github.event.schedule == '53 * * * *'
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          from publish_scan import backup_needed
+          print(f"needed={str(backup_needed()).lower()}")
+          PY
       - run: python -m unittest discover -s tests -v
+        if: steps.freshness.outputs.needed != 'false'
+      - run: node --test tests/*.mjs
+        if: steps.freshness.outputs.needed != 'false'
       - name: Scan and publish state
         id: publish
+        if: steps.freshness.outputs.needed != 'false'
         run: python publish_scan.py
         env:
           DISCORD_ENABLED: ${{ secrets.DISCORD_WEBHOOK != '' }}
@@ -42,3 +55,15 @@ jobs:
         run: python publish_scan.py delivery
         env:
           SCAN_PUSH_TOKEN: ${{ github.token }}
+      - name: Summarize published offer coverage
+        if: ${{ always() && steps.publish.outcome == 'success' }}
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+          snapshot = json.loads(Path('public/data.json').read_bytes())
+          print(f"Published scan at {snapshot['checked']}")
+          print(f"- {snapshot['successful']} successful checks, {snapshot['failed']} failed checks")
+          print(f"- {len(snapshot['offers'])} verified or retained offer records")
+          print("- Hourly GitHub scheduling is best effort. Compare consecutive scan timestamps for gaps.")
+          PY

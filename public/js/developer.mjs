@@ -1,4 +1,4 @@
-﻿import { providerMark } from './brand.mjs';
+﻿import { productMark } from './brand.mjs';
 import { catalogState } from './catalog.mjs';
 import { fmt } from './data.mjs';
 import { developerHref, developerRank, developerSections, developerSystems } from './developer-data.mjs';
@@ -7,7 +7,7 @@ import { openDrawer } from './drawer.mjs';
 import { dropdown, popup } from './filter-controls.mjs';
 import { loadHub, toggleBookmark } from './hub-state.mjs';
 import { searchHref } from './routes.mjs';
-import { box, button, empty, icon, link, node, search, table } from './ui.mjs';
+import { accessChip, box, button, empty, icon, link, node, scrollableCode, search, table } from './ui.mjs';
 
 const defaults = {type:'All types', platform:'Any platform', access:'Any access'};
 const endpoints = {apis:'api', models:'model', offers:'offer'};
@@ -42,7 +42,7 @@ function download(item, label = 'Download') {
 }
 
 function intro(item) {
-  return box('dev-identity', providerMark(item.provider, developerSections[item.section]?.[1] || 'git'),
+  return box('dev-identity', productMark(item, developerSections[item.section]?.[1] || 'git'),
     box('', node('p', 'tools-meta', item.provider + ' · ' + item.category), node('h2', '', item.title)));
 }
 
@@ -183,8 +183,7 @@ export function developerView({config, query, hash, getOffers}) {
   }
 
   function codeBlock(label, text, copy) {
-    const pre = node('pre', 'api-code');
-    pre.append(node('code', '', text));
+    const pre = scrollableCode(label, node('code', '', text));
     return box('dev-code', node('p', 'tools-meta', label), pre, box('actions',
       button('Copy ' + label.toLowerCase(), () => copy(text, label))));
   }
@@ -299,7 +298,7 @@ export function developerView({config, query, hash, getOffers}) {
     const footer = box('tools-card-foot', ...(item.section === 'agents' ? [agentCheck(item)] : []),
       box('actions', show, ...(official ? [official] : [])));
     row.append(box('dev-card-header', intro(item), bookmark(item)), node('p', 'dev-summary', item.summary),
-      box('tools-card-tags', node('span', 'tool-chip', item.access), ...item.platforms.map(platform => node('span', 'tool-chip', platform))),
+      box('tools-card-tags', accessChip(item.access), ...item.platforms.map(platform => node('span', 'tool-chip', platform))),
       footer);
     return row;
   }

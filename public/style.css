@@ -15,6 +15,8 @@
   --amber-bg: #fff4dc;
   --blue: #3259ae;
   --blue-bg: #edf2ff;
+  --violet: #63419d;
+  --violet-bg: #f3edfc;
   --button: #141414;
   --button-ink: #fff;
   --shadow: 0 1px 2px #00000005;
@@ -37,6 +39,8 @@ html[data-theme=dark] {
   --amber-bg: #40351e;
   --blue: #a7bfff;
   --blue-bg: #27344b;
+  --violet: #d7b9ff;
+  --violet-bg: #38294f;
   --button: #f4f4f4;
   --button-ink: #171717;
 }
@@ -178,6 +182,10 @@ nav a:focus-visible {
 nav a .icon {
   width: 15px;
   height: 15px;
+}
+
+#nav a.active .icon {
+  color: var(--blue);
 }
 
 .nav-actions {
@@ -501,6 +509,29 @@ html[data-theme=dark] .brand-logo {
   filter: brightness(0) invert(1);
 }
 
+.brand-slot.brand-variants > .brand-logo,
+.brand-slot.brand-original > .brand-logo {
+  filter: none;
+}
+
+.brand-logo-dark,
+html[data-theme=dark] .brand-variants > .brand-logo:not(.brand-logo-dark) {
+  display: none;
+}
+
+html[data-theme=dark] .brand-variants > .icon {
+  visibility: visible;
+}
+
+html[data-theme=dark] .brand-variants.loaded-dark > .icon {
+  visibility: hidden;
+}
+
+html[data-theme=dark] .brand-variants.loaded-dark > .brand-logo-dark {
+  display: block;
+  visibility: visible;
+}
+
 .partner-mark {
   width: 47px;
 }
@@ -554,6 +585,32 @@ html[data-theme=dark] .brand-logo {
 .pill.blue, .stat-icon.blue {
   background: var(--blue-bg);
   color: var(--blue);
+}
+
+[data-access-tone=free] {
+  --access-ink: var(--green);
+  --access-bg: var(--green-bg);
+}
+
+[data-access-tone=limited] {
+  --access-ink: var(--amber);
+  --access-bg: var(--amber-bg);
+}
+
+[data-access-tone=local] {
+  --access-ink: var(--blue);
+  --access-bg: var(--blue-bg);
+}
+
+[data-access-tone=paid] {
+  --access-ink: var(--violet);
+  --access-bg: var(--violet-bg);
+}
+
+.tool-chip[data-access-tone], .offers-kind[data-access-tone] {
+  color: var(--access-ink);
+  background: var(--access-bg);
+  border-color: transparent;
 }
 
 .muted {
@@ -765,19 +822,23 @@ html[data-theme=dark] .brand-logo {
   color: var(--ink);
 }
 
+.detail-drawer[open] {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
 .detail-drawer::backdrop {
-  background: rgb(0 0 0 / 45%);
+  background: rgb(12 21 37 / 51%);
 }
 
 .drawer-heading {
-  position: sticky;
-  top: 0;
-  z-index: 1;
+  flex: none;
   display: flex;
-  align-items: start;
+  align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: 20px;
+  padding: 12px 20px;
   border-bottom: 1px solid var(--line);
   background: var(--surface);
 }
@@ -786,9 +847,44 @@ html[data-theme=dark] .brand-logo {
   overflow-wrap: anywhere;
 }
 
+.drawer-close {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  justify-content: center;
+  color: var(--blue);
+}
+
+.drawer-close:hover {
+  background: var(--blue-bg);
+}
+
+.drawer-close > .icon {
+  width: 20px;
+  height: 20px;
+}
+
 .drawer-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
   padding: 20px;
   overflow-wrap: anywhere;
+}
+
+.drawer-body:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: -3px;
+}
+
+.drawer-body a[target="_blank"]:not(.primary) {
+  color: var(--blue);
+}
+
+.drawer-body a.btn[target="_blank"]:not(.primary):hover {
+  background: var(--blue-bg);
 }
 
 .detail-terms {

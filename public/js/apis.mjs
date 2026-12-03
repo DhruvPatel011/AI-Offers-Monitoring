@@ -6,7 +6,7 @@ import { dropdown, popup } from './filter-controls.mjs';
 import { loadHub, toggleBookmark, toggleWatch } from './hub-state.mjs';
 import { loadMonitoring, monitoringView } from './monitoring.mjs';
 import { recordHref, searchHref } from './routes.mjs';
-import { box, button, icon, iconButton, link, node, search, table } from './ui.mjs';
+import { accessChip, box, button, icon, iconButton, link, node, scrollableCode, search, table } from './ui.mjs';
 
 const groups = ['All providers', 'Hosted allowances', 'Local & self-hosted', 'Paid access'];
 const state = {group:groups[0], query:'', access:'All access types', compatible:'All compatibility', visible:12};
@@ -70,8 +70,7 @@ function smallEmpty(title, explanation, action) {
 function scripts(item) {
   if (!item.example && !item.snippet) return node('p','muted','Use the setup examples in the official documentation.');
   const output = node('code');
-  const pre = node('pre','api-code');
-  pre.append(output);
+  const pre = scrollableCode('API setup example', output);
   const msg = node('p','tools-meta');
   msg.setAttribute('role','status');
   const entries = item.example ? metadataExamples(item.example) : [['cURL',item.snippet]];
@@ -281,7 +280,7 @@ export function apisView({config, hash, routeChanged, query}) {
     tile.append(box('tools-card-top',providerMark(item.provider,local(item)?'cpu':'key'),
       node('p','tools-meta',item.provider),bookmark(item)),
       box('tools-card-copy',node('h2','',item.title),
-        box('tools-card-tags',node('span','tool-chip',item.access),
+        box('tools-card-tags',accessChip(item.access),
           ...(compatibility(item) === 'Documented' ? [node('span','tool-chip','OpenAI-compatible')] : [])),
         node('p','',item.facts['Free allowance'] || item.summary),
         ...(item.facts.Billing?[node('p','api-billing','Billing · ' + item.facts.Billing)]:[]),
@@ -386,7 +385,7 @@ export function apisView({config, hash, routeChanged, query}) {
       if (history.open && history.children.length === 1) history.append(monitoringView('apis',config,undefined,'apis:' + item.id));
     });
     openDrawer(item.title,box('api-detail',
-      box('tools-detail-brand',providerMark(item.provider,'key'),node('strong','',item.provider),node('span','tool-chip',item.access)),
+      box('tools-detail-brand',providerMark(item.provider,'key'),node('strong','',item.provider),accessChip(item.access)),
       node('p','tools-meta',item.verified ? 'Sources reviewed ' + fmt(item.verified) : 'Individual review date unavailable'),
       node('p','',item.summary),factsList(terms),box('tools-detail-section',node('h3','','Official links'),docs),
       box('actions',bookmark(item,true,message),follow,shareButton),manual,message,models(item),

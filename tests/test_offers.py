@@ -38,7 +38,7 @@ class OfferValidationTests(unittest.TestCase):
 
     def test_unknown_terms_remain_explicit(self):
         verified = self.validate(dict(start='Unknown', expiry='Unknown', payment='Unknown', renewal='Unknown'))
-        self.assertEqual(verified['status'], 'Active (reviewed terms)')
+        self.assertEqual(verified['status'], 'Unknown')
         for field in ('start', 'expiry', 'payment', 'renewal'):
             self.assertEqual(verified[field], 'Unknown')
 

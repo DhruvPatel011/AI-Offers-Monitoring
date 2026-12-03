@@ -1,4 +1,5 @@
 import { calendarDate, fmt, freshestSnapshot, getJSON, httpsUrl, scanTimestamp, snapshotStaleMs } from './data.mjs';
+import { activeOffer, claimDeadline, offerStatus } from './offer-lifecycle.mjs';
 import { openDrawer } from './drawer.mjs';
 import { box, empty, link, node, svg, table } from './ui.mjs';
 
@@ -190,9 +191,15 @@ export function calendarEntries(offers, models, today) {
   const releaseDates = models.filter(model => calendarDate(model.facts.Release)).map(model => ({
     date: model.facts.Release, title: model.title, event: 'Model release', source: model.source
   }));
-  const offerDates = offers.filter(offer => ['Active (reviewed terms)', 'Upcoming'].includes(offer.status)).flatMap(offer =>
-    [[offer.start, 'Offer starts'], [offer.expiry, 'Offer expires']].filter(([date]) => calendarDate(date) && date >= today)
-      .map(([date, event]) => ({ date, title: offer.title, event, source: offer.source })));
+  const istDate = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Asia/Kolkata', dateStyle: 'short'});
+  const offerDates = offers.filter(offer => [activeOffer, 'Upcoming', 'Ongoing benefit'].includes(offerStatus(offer, today)))
+    .flatMap(offer => [
+      [offer.start, 'Offer starts'],
+      [claimDeadline(offer), offer.claimDeadline === undefined ? 'Offer expires' : 'Claim deadline'],
+      [offer.benefitExpiry, 'Benefit ends']
+    ].map(([date, event]) => [scanTimestamp(date) ? istDate.format(new Date(date)) : date, event])
+      .filter(([date]) => calendarDate(date) && date >= today)
+      .map(([date, event]) => ({date, title: offer.title, event, source: offer.source})));
   return [...releaseDates, ...offerDates].sort((a, b) => a.date.localeCompare(b.date));
 }
 

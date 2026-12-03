@@ -9,6 +9,7 @@ import { settingsView } from './js/settings.mjs';
 import { providerMark } from './js/brand.mjs';
 import { dashboardView } from './js/dashboard.mjs';
 import { offersView } from './js/offers.mjs';
+import { activeOffer, claimDays, claimDeadline, offerDate, offerStatus } from './js/offer-lifecycle.mjs';
 import { toolsView } from './js/tools.mjs';
 import { apisView } from './js/apis.mjs';
 import { modelsView } from './js/models.mjs';
@@ -111,45 +112,16 @@ function day() {
   return `${p.year}-${p.month}-${p.day}`;
 }
 
-function daysLeft(x) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(x || '')) {
-    return null;
-  }
-
-  const n =
-    (Date.parse(x) - Date.parse(day())) / 86400000;
-
-  return Number.isFinite(n) ? n : null;
-}
-
 function status(o) {
-  if (o.status === 'Needs recheck') {
-    return o.status;
-  }
-
-  const d = daysLeft(o.expiry);
-
-  if (d !== null && d < 0) {
-    return 'Ended';
-  }
-
-  const s = daysLeft(o.start);
-
-  if (s !== null && s > 0) {
-    return 'Upcoming';
-  }
-
-  if (s !== null && o.status === 'Upcoming') return 'Active (reviewed terms)';
-
-  return o.status || 'Unknown';
+  return offerStatus(o, day());
 }
 
 function active(o) {
-  return status(o) === 'Active (reviewed terms)';
+  return status(o) === activeOffer;
 }
 
 function expiring(o) {
-  const d = daysLeft(o.expiry);
+  const d = claimDays(o, day());
 
   return active(o) &&
     d !== null &&
@@ -158,11 +130,12 @@ function expiring(o) {
 }
 
 function expiry(o) {
-  const n = daysLeft(o.expiry);
+  const n = claimDays(o, day());
+  const deadline = offerDate(claimDeadline(o));
 
   return n === null
-    ? (o.expiry || 'Unknown')
-    : o.expiry + (
+    ? deadline
+    : deadline + (
       n < 0
         ? ' · Ended'
         : n === 0
@@ -184,10 +157,9 @@ function pill(label, type = '') {
 
 function statusPill(o) {
   const s = status(o);
-
   return pill(
-    s === 'Active (reviewed terms)'
-      ? 'Reviewed · Active'
+    s === activeOffer
+      ? (expiring(o) ? 'Expiring soon' : 'Reviewed · Active')
       : s,
     active(o)
       ? 'good'
@@ -278,7 +250,7 @@ function render() {
 
   const views = {
     dashboard,
-    offers: () => offersView({latest, config, busy, loadError, hash: renderedHash, routeChanged,
+    offers: () => offersView({latest, config, busy, loadError, origin, hash: renderedHash, routeChanged,
       today: day(), refreshButton, status, expiry, expiring, provider, statusPill}),
     tools: () => toolsView({latest, config, active, query, hash: renderedHash, routeChanged}),
     apis: () => apisView({config, query, hash: renderedHash, routeChanged}),

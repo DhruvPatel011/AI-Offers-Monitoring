@@ -1,4 +1,4 @@
-import { providerMark } from './brand.mjs';
+import { productMark } from './brand.mjs';
 import { catalogSearchText, catalogState } from './catalog.mjs';
 import { fmt } from './data.mjs';
 import { openDrawer } from './drawer.mjs';
@@ -7,7 +7,7 @@ import { loadHub, toggleBookmark, toggleWatch } from './hub-state.mjs';
 import { offerShareHash } from './offers.mjs';
 import { readPreference, writePreference } from './preferences.mjs';
 import { recordHref } from './routes.mjs';
-import { box, button, icon, iconButton as glyphButton, link, node, search, table } from './ui.mjs';
+import { accessChip, box, button, icon, iconButton as glyphButton, link, node, search, table } from './ui.mjs';
 
 const groups = [
   ['All categories', 'dashboard'], ['Research and writing', 'globe'], ['Coding', 'git'],
@@ -206,7 +206,7 @@ export function toolsView({config, latest, active, query, hash, routeChanged}) {
     const details = button('Details', () => openTool(item,details), 'arrow-right');
     details.dataset.focusKey = 'tool:' + item.id;
     details.setAttribute('aria-label','Details for ' + item.title);
-    const mark = providerMark(item.provider, groupIcon.get(item.category) || 'layers');
+    const mark = productMark(item, groupIcon.get(item.category));
     const choose = node('input');
     choose.type = 'checkbox';
     choose.checked = compared.has(item.id);
@@ -224,7 +224,7 @@ export function toolsView({config, latest, active, query, hash, routeChanged}) {
     const tile = node('article', 'tools-card');
     tile.append(box('tools-card-top', mark, node('p', 'tools-meta', item.provider), bookmark(item)),
       box('tools-card-copy', node('h2', '', item.title), node('p', '', item.summary),
-        box('tools-card-tags', node('span', 'tool-chip', item.category), node('span', 'tool-chip', item.access))),
+        box('tools-card-tags', node('span', 'tool-chip', item.category), accessChip(item.access))),
       box('tools-card-foot', box('actions', external(item), details), node('label', 'tools-compare-check')));
     tile.lastElementChild.lastElementChild.append(choose, document.createTextNode('Compare'));
     return tile;
@@ -309,8 +309,8 @@ export function toolsView({config, latest, active, query, hash, routeChanged}) {
     if (related.length && latest.checked && Date.now() - Date.parse(latest.checked) > 3 * 3600000) {
       offers.append(node('p','tools-meta','Offer snapshot from ' + fmt(latest.checked)));
     }
-    openDrawer(item.title, box('tools-detail', box('tools-detail-brand', providerMark(item.provider,groupIcon.get(item.category)),
-      node('strong','',item.provider), node('span','tool-chip',item.access)),
+    openDrawer(item.title, box('tools-detail', box('tools-detail-brand', productMark(item, groupIcon.get(item.category)),
+      node('strong','',item.provider), accessChip(item.access)),
       node('p','tools-meta',item.verified ? 'Sources reviewed ' + fmt(item.verified) : 'Individual review date unavailable'),
       node('p','',item.summary), details, box('tools-detail-section',node('h3','','Official links'),docs),
       box('actions',bookmark(item,true,message),follow,share),manual,message,alternates,offers),trigger);

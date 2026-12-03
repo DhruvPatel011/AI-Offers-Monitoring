@@ -93,6 +93,32 @@ export function iconButton(label, action, glyph, className = 'tool-icon-button')
   return control;
 }
 
+const accessTones = new Map([
+  ...['Free tier', 'Free tier documented', 'Free allocation', 'Free model variants', 'Free premium']
+    .map(label => [label, 'free']),
+  ...['Free credits', 'Initial allowance', 'Initial credits', 'Recurring credits', 'Temporary credits', 'Trial key',
+    'Trial', 'Card-required trial', 'Credits'].map(label => [label, 'limited']),
+  ...['Downloadable models', 'Downloadable weights', 'Local API', 'Open source', 'Self-hosted']
+    .map(label => [label, 'local']),
+  ...['Paid plans', 'Paid API', 'Prepaid API', 'User-billed access'].map(label => [label, 'paid'])
+]);
+
+export function accessChip(label, className = 'tool-chip') {
+  const chip = node('span', className, label);
+  const tone = accessTones.get(label);
+  if (tone) chip.dataset.accessTone = tone;
+  return chip;
+}
+
+export function scrollableCode(label, code) {
+  const pre = node('pre', 'api-code');
+  pre.tabIndex = 0;
+  pre.setAttribute('role', 'region');
+  pre.setAttribute('aria-label', label);
+  pre.append(code);
+  return pre;
+}
+
 export function link(label, url, cls = '', i) {
   const u = httpsUrl(url);
   if (!u) return node('span', cls, label);

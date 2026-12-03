@@ -1,4 +1,4 @@
-import { box, button, node } from './ui.mjs';
+import { box, iconButton, node } from './ui.mjs';
 
 let drawerId = 0;
 
@@ -8,8 +8,29 @@ export function openDrawer(title, content, trigger) {
   const heading = node('h2', '', title);
   heading.id = 'detail-title-' + ++drawerId;
   drawer.setAttribute('aria-labelledby', heading.id);
-  const close = button('Close', () => drawer.close());
-  drawer.append(box('drawer-heading', heading, close), box('drawer-body', content));
+  const close = iconButton('Close', () => drawer.close(), 'x', 'drawer-close');
+  const body = box('drawer-body', content);
+  body.tabIndex = 0;
+  body.setAttribute('role', 'region');
+  body.setAttribute('aria-labelledby', heading.id);
+  drawer.append(box('drawer-heading', heading, close), body);
+  // Native dialogs retarget backdrop events to the dialog. Require both ends of
+  // the gesture to be outside so an in-drawer drag cannot dismiss the panel.
+  let backdropPress = false;
+  const onBackdrop = event => {
+    if (event.target !== drawer) return false;
+    const rect = drawer.getBoundingClientRect();
+    return event.clientX < rect.left || event.clientX >= rect.right ||
+      event.clientY < rect.top || event.clientY >= rect.bottom;
+  };
+  drawer.addEventListener('pointerdown', event => {
+    backdropPress = event.isPrimary && event.button === 0 && onBackdrop(event);
+  });
+  drawer.addEventListener('pointercancel', () => { backdropPress = false; });
+  drawer.addEventListener('click', event => {
+    if (backdropPress && onBackdrop(event)) drawer.close();
+    backdropPress = false;
+  });
   drawer.addEventListener('close', () => {
     const focused = document.activeElement;
     const focusMoved = focused?.isConnected && focused !== previous && focused !== document.body &&

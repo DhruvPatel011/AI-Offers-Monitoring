@@ -10,6 +10,7 @@ from unicodedata import normalize
 from urllib.parse import urlsplit
 
 from scanner import offer_terms, read, stamp, write
+from offers_pipeline import BASE_FIELDS, DETAIL_FIELDS
 from source_reader import SourceReadError, clean, fetch, sha, valid_url
 
 
@@ -19,7 +20,7 @@ STATUS = (
     ('GitHub', 'https://www.githubstatus.com/api/v2/incidents/unresolved.json'),
     ('Cloudflare', 'https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json'),
 )
-OFFER_TERMS = ('provider', 'title', 'kind', 'india', 'eligibility', 'price', 'payment', 'renewal', 'start', 'expiry', 'claim', 'source')
+OFFER_TERMS = tuple(field for field in BASE_FIELDS if field not in ('id', 'expiry')) + DETAIL_FIELDS
 PRICE_FIELDS = ('Free allowance', 'Billing', 'Hosted pricing', 'Pricing', 'Rate limits', 'Quota scope',
                 'RPM', 'RPD', 'TPM', 'TPD', 'Lifecycle', 'Context')
 OPENROUTER_MODELS = 'https://openrouter.ai/api/v1/models'
@@ -72,10 +73,12 @@ def history(previous, baseline, current, prices, duration=None, started=None):
 
     for offer in current.get('offers', []):
         prior = previous_offers.get(offer['id'])
-        if offer['status'] == 'Needs recheck':
+        if offer.get('stale') or offer['status'] == 'Needs recheck':
             continue
         if prior:
-            fields = term_changes(offer_terms(prior) or prior, offer_terms(offer) or offer, OFFER_TERMS)
+            before, after = offer_terms(prior) or prior, offer_terms(offer) or offer
+            fields = term_changes({'claimDeadline': before.get('expiry'), **before},
+                                  {'claimDeadline': after.get('expiry'), **after}, OFFER_TERMS)
         elif utc_timestamp(baseline.get('checked')):
             fields = [{'field': 'Review', 'before': None, 'after': 'First seen in reviewed offers'}]
         else:
@@ -191,8 +194,8 @@ def api_models(previous, checked):
     return current
 
 
-def run(duration=None, started=None):
-    baseline = json.loads(subprocess.check_output(['git', 'show', 'HEAD:public/data.json'], cwd=ROOT))
+def run(duration=None, started=None, baseline_commit='HEAD'):
+    baseline = json.loads(subprocess.check_output(['git', 'show', f'{baseline_commit}:public/data.json'], cwd=ROOT))
     current = read(ROOT / 'public/data.json', {})
     previous = read(DESTINATION, {})
     checked = stamp()
@@ -204,4 +207,4 @@ def run(duration=None, started=None):
 
 
 if __name__ == '__main__':
-    run(float(sys.argv[1]) if len(sys.argv) > 1 else None, sys.argv[2] if len(sys.argv) > 2 else None)
+    run(float(sys.argv[1]) if len(sys.argv) > 1 else None, *sys.argv[2:4])

@@ -66,6 +66,10 @@
   color: var(--ink);
   font-size: 12px;
 }
+.api-code:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
 .api-setup .tools-collections { display: flex; gap: 5px; }
 .api-calculator-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
 .api-token-field { display: grid; gap: 4px; font-size: 13px; }

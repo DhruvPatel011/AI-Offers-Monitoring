@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { accessLabel, offerShareHash, selectOffers } from '../public/js/offers.mjs';
+import { claimDays, offerStatus } from '../public/js/offer-lifecycle.mjs';
+import { validSnapshot } from '../public/js/data.mjs';
 import { readRoute } from '../public/js/routes.mjs';
 
 const reviewed = 'Active (reviewed terms)';
@@ -34,4 +37,27 @@ test('Offer IDs are shareable inside the existing Offers route', () => {
   assert.equal(hash, '#/offers?offer=reviewed-offer-1');
   assert.deepEqual(readRoute(hash), {page: 'offers', section: null});
   assert.deepEqual(readRoute('#/offers?view=history'), {page: 'offers', section: null});
+});
+
+test('published records satisfy the UI schema and filter by confirmed region', () => {
+  const data = JSON.parse(readFileSync(new URL('../public/data.json', import.meta.url)));
+  assert.ok(validSnapshot(data));
+  const regions = selectOffers(data.offers, {...filters, region: 'Outside India'}, new Set(), item => item.status, () => false);
+  assert.ok(regions.some(item => item.id === 'google-ai-pro-us-student-2026'));
+  assert.ok(regions.every(item => item.india === 'Outside India'));
+  assert.ok(data.offers.some(item => item.id === 'airtel-adobe-express-2026' && item.claimDeadline !== item.benefitExpiry));
+});
+
+test('lifecycle does not promise active access from missing or stale terms', () => {
+  const checked = '2026-12-03T15:00:00+00:00';
+  const today = checked.slice(0, 10);
+  const now = Date.parse(checked);
+  const offer = {status: reviewed, expiry: 'Unknown', start: 'Unknown', verifiedAt: checked};
+  assert.equal(offerStatus(offer, today, now), 'Unknown');
+  assert.equal(offerStatus({...offer, claimDeadline: '2026-12-03'}, today, now), reviewed);
+  assert.equal(claimDays({...offer, claimDeadline: '2026-12-03'}, today, now), 0);
+  assert.equal(offerStatus({...offer, claimDeadline: '2026-12-03'}, '2026-12-04', now), 'Ended');
+  assert.equal(offerStatus({...offer, claimDeadline: '2026-12-31'}, today, now + 4 * 3600000), 'Needs recheck');
+  const benefit = {...offer, status: 'Ongoing benefit', availability: 'benefit', benefitExpiry: '2026-12-04T00:00:00+00:00'};
+  assert.equal(offerStatus(benefit, today, Date.parse(benefit.benefitExpiry)), 'Ended');
 });

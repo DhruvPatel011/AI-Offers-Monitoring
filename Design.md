@@ -8,7 +8,7 @@
 
 - Light is the default theme; dark and system themes share the same layout and hierarchy.
 - Use white and near-white surfaces, near-black text, thin neutral borders, small outline icons, understated rounded corners and restrained shadows.
-- Use authentic black-and-white provider logos. Color is functional, not decorative: limited to meaningful success, warning, error and informational states, official external links where helpful, and data visualization.
+- Use authentic provider logos. Prefer monochrome marks and preserve an approved original palette where appropriate. Use color to distinguish access types, status, selected navigation and official external links.
 - Keep the interface compact, calm, legible and information-rich. Favor useful content over oversized heroes, visual decoration or repeated explanations.
 - Use consistent typography and shared components across every module. A new module should look like part of the same product, not a separate website.
 - Preserve current branding until a new product name or identity is approved. Do not use another product's name or logo as the site's own identity.
@@ -131,7 +131,7 @@ Avoid inconsistent corner radii, double borders, unnecessary nested cards and ar
 - Use recognizable authentic logos for OpenAI/ChatGPT, Claude/Anthropic, Gemini/Google, Perplexity, GitHub, Microsoft Copilot, Grok, DeepSeek, Cursor, Windsurf, Lovable, Replit, ElevenLabs, Midjourney, Adobe, Jio, Airtel and future providers when appropriate and permitted.
 - Prefer versioned, locally bundled SVG assets from official brand resources or a reputable licensed icon collection. Check each asset's license, trademark restrictions and correct product identity. Use a permitted monochrome variant; do not recolor logos contrary to brand rules.
 - Keep a central provider-ID → asset registry, normalize provider aliases and verify paths exist. A partner card may display two correct logos side by side. Never reuse a different brand as a substitute.
-- Normal mode: black logo on light gray tile. Dark mode: approved white/neutral variant on dark gray tile. If a usable monochrome brand asset is unavailable, show a neutral generic icon rather than fake artwork, broken images or initials such as `O`, `GG`, `JG`.
+- Use supplied black and white variants where available. Preserve approved full-color artwork when it works in both themes. If a usable brand asset is unavailable, show a neutral outline icon beside the visible provider or product name.
 - Typical logo tile: 40–44px in cards, 28–32px in tables; glyph 20–24px / 16–18px respectively. Keep aspect ratio and optical alignment.
 - Decorative logo beside visible provider text: empty alt or `aria-hidden`. Standalone meaningful logo: accessible provider name. Never use a logo alone to communicate verification.
 - Maintain strict CSP. Do not load remote executable scripts or open broad CSP permissions to fix icons. If existing remote images cannot load, migrate to vetted local assets. Sanitize any external SVG before bundling.
@@ -193,7 +193,7 @@ Do not use each reference screenshot as a new route. Follow `PROJECT_BLUEPRINT.m
 | Search / selects | Compact neutral fields with icons; search by meaningful text; visible label or accessible name; real result count. |
 | Data table | Neutral header, row separators, readable aligned values, clear sortable columns when implemented. Horizontal overflow confined to table, not whole page. |
 | Status chip | Short text with semantic icon/tint only where useful. Separate access type, lifecycle, review state and source health. |
-| Detail drawer | Right-side panel ~520–680px desktop, full-screen on mobile; scroll body, persistent title and close; Escape, focus trap if modal and focus restoration. Support shareable deep links when implemented. |
+| Detail drawer | Right-side panel ~520–680px desktop and full-screen on mobile. Keep the title and labeled × visible. Support closing with ×, Escape and clicks on the visible backdrop. Restore focus and keep the content and code samples keyboard-scrollable. Support shareable deep links where available. |
 | Detail rows | Consistent icon, label and value; two columns when room allows. Long text wraps. Unknown values stay explicit. |
 | Evidence panel | Official source/claim URLs, verification time, region/eligibility and caveats; link safely and distinguish facts from review status. |
 | Timeline | Real recorded changes in chronological order; date, changed field, previous/new value and evidence. Empty history is valid. |

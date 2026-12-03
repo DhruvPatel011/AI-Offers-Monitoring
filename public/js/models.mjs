@@ -8,7 +8,7 @@ import { openModelComparison } from './model-compare.mjs';
 import { loadMonitoring, monitoringView } from './monitoring.mjs';
 import { readPreference, writePreference } from './preferences.mjs';
 import { recordHref, searchHref } from './routes.mjs';
-import { box, button, icon, iconButton as glyph, link, node, search, table } from './ui.mjs';
+import { accessChip, box, button, icon, iconButton as glyph, link, node, scrollableCode, search, table } from './ui.mjs';
 
 const categories = [
   ['All models','layers'], ['Coding','git'], ['Reasoning','cpu'], ['Multimodal','image'],
@@ -291,7 +291,7 @@ export function modelsView({config,query,hash,routeChanged,today}) {
       identity(item),box('',node('p','',item.facts.Context||'Unknown'),node('p','tools-meta',item.facts.Parameters||'Parameters unknown')),
       box('',node('p','',(item.modalities||[]).join(' · ')||item.facts.Modalities||'Unknown inputs'),
         node('p','tools-meta',capabilities(item).join(' · '))),
-      box('',node('span','tool-chip',item.access),...(freeAPI(item)?[node('p','tools-meta','Free plan documented')]:[])),
+      box('',accessChip(item.access),...(freeAPI(item)?[node('p','tools-meta','Free plan documented')]:[])),
       item.facts['Hosted pricing']|| (item.access==='Downloadable weights'?'Deployment costs vary':'Check official rates'),
       box('',node('p','',item.facts.Lifecycle||'Unknown'),node('p','tools-meta',recentDate(item))),
       box('model-table-actions',check(item),box('actions',detailsButton(item),bookmark(item)))
@@ -303,7 +303,7 @@ export function modelsView({config,query,hash,routeChanged,today}) {
       const card=node('article','tools-card model-card');
       card.append(box('tools-card-top',modelMark(item),node('p','tools-meta',modelMeta(item)),bookmark(item)),
         box('tools-card-copy',node('h2','',item.title),node('p','',item.summary),
-          box('tools-card-tags',node('span','tool-chip',item.access),node('span','tool-chip',item.facts.Context||'Context unknown'))),
+          box('tools-card-tags',accessChip(item.access),node('span','tool-chip',item.facts.Context||'Context unknown'))),
         box('tools-card-foot',detailsButton(item),check(item)));
       return card;
     }));
@@ -355,8 +355,7 @@ export function modelsView({config,query,hash,routeChanged,today}) {
       link(item.setup?'Official local setup':'Model card and setup',item.setup?.url||item.source,'btn','arrow')) :
       node('p','muted','This record describes a hosted version.');
     if (item.setup?.command) {
-      const code=node('pre','api-code');
-      code.append(node('code','',item.setup.command));
+      const code=scrollableCode('Setup command', node('code','',item.setup.command));
       setup.append(code,box('actions',button('Copy setup command',()=>copy(item.setup.command,'Setup command'))));
     }
     const official=box('actions',link('Official model source',item.source,'btn','arrow'),

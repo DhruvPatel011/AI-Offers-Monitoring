@@ -1,4 +1,4 @@
-import { modelMark, providerMark } from './brand.mjs';
+import { modelMark, productMark, providerMark } from './brand.mjs';
 import { catalogState } from './catalog.mjs';
 import { moduleIcons } from './command.mjs';
 import { calendarDate, fmt } from './data.mjs';
@@ -55,7 +55,7 @@ function catalogContent(container, state, key, render, emptyMessage) {
 function recordRow(item, group, description, external = false) {
   const a = external ? link('', item.source, 'dash-row') : node('a', 'dash-row');
   if (!external) a.href = recordHref(group, item.id);
-  const mark = group === 'models' ? modelMark(item) : providerMark(item.provider, moduleIcons[group]);
+  const mark = group === 'models' ? modelMark(item) : productMark(item, moduleIcons[group]);
   a.append(mark, box('dash-row-copy', node('span', 'dash-row-title', item.title),
     node('span', 'dash-row-meta', description)), icon(external ? 'arrow' : 'arrow-right'));
   return a;

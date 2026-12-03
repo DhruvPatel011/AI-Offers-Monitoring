@@ -95,7 +95,7 @@ function providerDetails(group, records, trigger) {
     }
     row.append(box('settings-source-detail-head', node('h3', '', url.hostname), badge(state, sourceIcon(state))),
       link(source.url, source.url, 'settings-source-url'),
-      node('p', 'muted', source.mode === 'index' ? 'Discovery index' : 'Monitored page'), dates);
+      node('p', 'muted', {index: 'Discovery index', feed: 'Official feed', page: 'Monitored page'}[source.mode]), dates);
     if (source.error) row.append(node('p', 'settings-source-error', source.error));
     content.append(row);
   }

@@ -1,6 +1,7 @@
 """Publish scan state from a clean Actions checkout of the default branch."""
 
 import base64
+from datetime import datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
@@ -10,7 +11,7 @@ import sys
 import time
 
 from monitor_collector import utc_timestamp
-from scanner import stamp, write
+from scanner import CANDIDATES, stamp, valid_state, write
 
 
 STATE = 'public/data.json'
@@ -20,22 +21,34 @@ DELIVERY_STATE = 'public/data/delivery.json'
 RECEIPTS = 'delivery-receipts.json'
 PENDING = 'pending-alerts.json'
 SCAN_INPUTS = (
-    'scanner.py', 'source_reader.py', 'news_collector.py', 'monitor_collector.py', 'publish_scan.py', 'sources.json',
+    'scanner.py', 'offers_pipeline.py', 'source_reader.py', 'news_collector.py', 'monitor_collector.py', 'publish_scan.py', 'sources.json',
     'offers.json', 'news_reviewed.json', 'requirements.txt', 'tests', '.github/workflows/scan.yml', 'public/data/apis.json',
-    'public/data/models.json',
+    'public/data/models.json', 'public/js/data.mjs', 'public/js/offer-lifecycle.mjs',
 )
 MAX_ATTEMPTS = 3
 
 
+def backup_needed(path=Path(STATE), now=None):
+    try:
+        state = json.loads(path.read_bytes())
+        checked = utc_timestamp(state.get('checked')) if valid_state(state) else None
+        if not checked or not state.get('successful'):
+            return True
+        age = (now or datetime.now(timezone.utc)) - datetime.fromisoformat(checked)
+        return not timedelta(0) <= age <= timedelta(minutes=75)
+    except (OSError, ValueError):
+        return True
+
+
 def git(*args, env=None, capture=False, check=True):
     return subprocess.run(
-        ['git', *args], env=env, text=True,
+        ['git', *args], env=env, encoding='utf-8',
         stdout=subprocess.PIPE if capture else None, check=check,
     )
 
 
 def remote_tip(ref, credentials):
-    git('fetch', '--no-tags', '--depth=1', '--refmap=', 'origin', ref, env=credentials)
+    git('fetch', '--no-tags', '--depth=12', '--refmap=', 'origin', ref, env=credentials)
     return git('rev-parse', 'FETCH_HEAD', capture=True).stdout.strip()
 
 
@@ -44,6 +57,8 @@ def has_claimed_alerts():
     state = json.loads(Path(STATE).read_text(encoding='utf-8'))
     if not isinstance(state, dict) or state.get('schema') != 1 or not isinstance(state.get('notified'), list):
         raise RuntimeError('Scanner produced invalid publication state')
+    if state.get('offerSchema') == 2 and not valid_state(state):
+        raise RuntimeError('Scanner produced invalid offer records')
     if not isinstance(pending, list) or any(
         not isinstance(offer, dict) or not isinstance(offer.get('version'), str)
         or offer['version'] not in state['notified'] for offer in pending
@@ -72,6 +87,31 @@ def commit_and_push(outputs, ref, credentials, message):
     return git('push', 'origin', f'HEAD:{ref}', env=credentials, check=False).returncode == 0
 
 
+def recover_snapshot():
+    path = Path(STATE)
+    if not path.exists():
+        raise RuntimeError('Expected a tracked scan snapshot')
+    try:
+        current = json.loads(path.read_bytes())
+    except ValueError:
+        current = None
+    if valid_state(current):
+        return None
+    # Restore only from Git history of the current tip. A corrupt tip must not reset
+    # the published offers or the notification claims to empty state.
+    commits = git('log', '-n', '10', '--format=%H', '--', STATE, capture=True).stdout.splitlines()[1:]
+    for commit in commits:
+        try:
+            prior = json.loads(git('show', f'{commit}:{STATE}', capture=True).stdout)
+        except ValueError:
+            continue
+        if valid_state(prior):
+            write(path, prior)
+            print(f'::warning::Recovered the previous valid offer snapshot from {commit[:12]}')
+            return commit
+    raise RuntimeError('No valid offer snapshot found in the recent default-branch history')
+
+
 def publish(branch, credentials=None):
     ref = f'refs/heads/{branch}'
     git('check-ref-format', ref)
@@ -84,12 +124,17 @@ def publish(branch, credentials=None):
         ensure_tested_inputs(tested, tip)
 
         git('switch', '--detach', tip)
+        recovered = recover_snapshot()
         started = stamp()
         start = time.monotonic()
-        subprocess.run([sys.executable, 'scanner.py'], check=True)
+        scan_env = {**os.environ, 'DISCORD_ENABLED': 'false'} if recovered else None
+        subprocess.run([sys.executable, 'scanner.py'], env=scan_env, check=True)
         duration = str(round(time.monotonic() - start, 2))
         outputs = [STATE]
-        for script, path, args in (('news_collector.py', NEWS_STATE, []), ('monitor_collector.py', MONITOR_STATE, [duration, started])):
+        if Path(CANDIDATES).exists():
+            outputs.append(CANDIDATES)
+        monitoring_args = [duration, started] + ([recovered] if recovered else [])
+        for script, path, args in (('news_collector.py', NEWS_STATE, []), ('monitor_collector.py', MONITOR_STATE, monitoring_args)):
             collector = subprocess.run([sys.executable, script, *args], check=False)
             if collector.returncode == 0:
                 outputs.append(path)

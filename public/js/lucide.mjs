@@ -1,5 +1,9 @@
 // Lucide 0.468.0 icon geometry. See ../assets/LICENSE-lucide.txt.
 export const lucide = {
+  'x': [
+    ['path', {"d":"m18 6-12 12"}],
+    ['path', {"d":"m6 6 12 12"}]
+  ],
   'plus': [
     ['path', {"d":"M5 12h14"}],
     ['path', {"d":"M12 5v14"}]

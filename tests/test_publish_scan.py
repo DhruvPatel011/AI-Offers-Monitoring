@@ -1,4 +1,5 @@
 import json
+from datetime import datetime, timezone
 import os
 from pathlib import Path
 import subprocess
@@ -19,7 +20,7 @@ assert 'DISCORD_WEBHOOK' not in os.environ
 path = Path('public/data.json')
 state = json.loads(path.read_text(encoding='utf-8'))
 alerts = []
-if 'new-offer' not in state['notified']:
+if 'new-offer' not in state['notified'] and os.environ.get('DISCORD_ENABLED') != 'false':
     state['notified'].append('new-offer')
     alerts.append({'version': 'new-offer'})
 state['checked'] = '2026-12-02T00:00:00+00:00'
@@ -97,7 +98,7 @@ class PublishTests(unittest.TestCase):
         def advance_on_push(*args, **kwargs):
             nonlocal winner
             if args[0] == 'push' and winner is None:
-                state = {**self.initial, 'sources': [{'provider': 'Fixture provider'}],
+                state = {**self.initial, 'sources': [{'provider': 'Fixture provider', 'url': 'https://openai.com/fixture'}],
                          'notified': ['old-offer', 'new-offer', 'concurrent-offer']}
                 self.write_state(state)
                 (self.writer / 'README.md').write_text('Concurrent edit', encoding='utf-8')
@@ -110,7 +111,7 @@ class PublishTests(unittest.TestCase):
         self.assertEqual(self.git(self.remote, 'rev-parse', 'main^'), winner)
         self.assertEqual(self.read_remote('README.md'), 'Concurrent edit')
         state = json.loads(self.read_remote(publish_scan.STATE))
-        self.assertEqual(state['sources'], [{'provider': 'Fixture provider'}])
+        self.assertEqual(state['sources'], [{'provider': 'Fixture provider', 'url': 'https://openai.com/fixture'}])
         self.assertEqual(state['notified'], ['old-offer', 'new-offer', 'concurrent-offer'])
         self.assertEqual(json.loads(Path(publish_scan.PENDING).read_text(encoding='utf-8')), [])
 
@@ -121,6 +122,23 @@ class PublishTests(unittest.TestCase):
             publish_scan.publish('main')
         self.assertEqual(self.git(self.remote, 'rev-parse', 'main'), updated)
         self.assertFalse(Path(publish_scan.PENDING).exists())
+
+    def test_recovers_corrupt_tip_without_queueing_alerts(self):
+        (self.writer / publish_scan.STATE).write_text('{corrupt', encoding='utf-8')
+        self.push_writer()
+        self.assertFalse(publish_scan.publish('main'))
+        published = json.loads(self.read_remote(publish_scan.STATE))
+        self.assertEqual(published['notified'], ['old-offer'])
+        self.assertEqual(published['checked'], '2026-12-02T00:00:00+00:00')
+
+    def test_backup_requires_stale_or_failed_snapshot(self):
+        path = Path(publish_scan.STATE)
+        state = {**self.initial, 'checked': '2026-12-02T00:00:00+00:00', 'successful': 15}
+        path.write_text(json.dumps(state), encoding='utf-8')
+        self.assertFalse(publish_scan.backup_needed(path, datetime(2026, 12, 2, 1, 15, tzinfo=timezone.utc)))
+        self.assertTrue(publish_scan.backup_needed(path, datetime(2026, 12, 2, 1, 16, tzinfo=timezone.utc)))
+        path.write_text('{invalid', encoding='utf-8')
+        self.assertTrue(publish_scan.backup_needed(path))
 
     def test_push_failure_does_not_release_alert_step(self):
         original_git = publish_scan.git

@@ -14,6 +14,12 @@
 
 - The 2026-12-02 IST release preserved scanner state. Live Vercel assets matched `e62362d`, and both manual and scheduled hosted runs published snapshots. Discord was unconfigured at release verification. See `MEMORY.md` for evidence.
 
+| ID | Status | Task / acceptance evidence |
+| --- | --- | --- |
+| T64 | DONE | Local official scan produced 11 verified offers, including one automatic registration, with 39 successful checks, three failures and zero alerts. 64 Python tests, 44 Node tests, Actionlint and desktop/mobile Chrome passed. [Audit](AUDIT.md) |
+| T65 | IN PROGRESS | Owner authorized a direct push to GitHub main. Preserve scanner history and verify the published snapshot. Hosted scheduling continuity and live Discord delivery remain open. |
+| T66 | DONE | Shared drawer ×, backdrop dismissal and keyboard scrolling verified in Chrome at 320–1440 px. Bundled authentic marks cover 61 of 66 Models, 22 of 25 APIs and 39 of 58 Tools. Verified light/dark badge contrast, drawer accessibility, and all 44 Node tests. [Asset provenance](public/assets/logos/README.md) |
+
 ## Reconciled baseline
 
 - Production Vercel returned HTTP 200 with the grouped Sources UI. GitHub recorded one successful manual run and one successful scheduled run. See the baseline in `MEMORY.md` for dates, snapshot counts, skill inventory and outstanding checks.

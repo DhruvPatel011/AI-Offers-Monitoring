@@ -1,7 +1,21 @@
 {
   "schema": 1,
-  "checked": "2026-12-03T05:22:11+00:00",
+  "checked": "2026-12-03T18:29:16+00:00",
   "runs": [
+    {
+      "checked": "2026-12-03T18:29:16+00:00",
+      "started": "2026-12-03T18:29:04+00:00",
+      "successful": 39,
+      "failed": 3,
+      "durationSeconds": 12.47
+    },
+    {
+      "checked": "2026-12-03T18:25:37+00:00",
+      "started": "2026-12-03T18:25:23+00:00",
+      "successful": 39,
+      "failed": 3,
+      "durationSeconds": 14.12
+    },
     {
       "checked": "2026-12-03T05:22:08+00:00",
       "started": "2026-12-03T05:22:01+00:00",
@@ -32,6 +46,171 @@
     }
   ],
   "changes": [
+    {
+      "id": "a406d19c07bd3ca177fb0ab0220931e8543fe27a42ca83a6bf5fb4f758e33184",
+      "kind": "offer",
+      "record": "google-ai-plus-student-2026",
+      "title": "Google AI Plus student trial",
+      "source": "https://blog.google/intl/en-in/products/start-the-academic-year-with-one-year-of-gemini-on-us/",
+      "observed": "2026-12-03T18:25:37+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "9739f2cadc9f5435ea2a0ac54b6fad4f1d6348874fa87db166e390bd5cea2926",
+      "kind": "offer",
+      "record": "google-ai-pro-us-student-2026",
+      "title": "Google AI Pro student trial (US)",
+      "source": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/",
+      "observed": "2026-12-03T18:25:37+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "909555cee43fdce8162801641624f24e9f5b042fb29b7408b63eb654e617c80a",
+      "kind": "offer",
+      "record": "airtel-adobe-express-2026",
+      "title": "Airtel Adobe Express Premium",
+      "source": "https://www.airtel.in/mobile/terms-conditions",
+      "observed": "2026-12-03T18:25:37+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "802d77bf72123094265e858b7dbda43fffc70e69d72388c0b28f3b1a0db7b141",
+      "kind": "offer",
+      "record": "github-education-copilot-student",
+      "title": "GitHub Copilot Student",
+      "source": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students",
+      "observed": "2026-12-03T18:25:37+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "ffdd5e3d134fac2d64b109f607201bdfa78ad4307d1cb101c84e97ba5a3d56c7",
+      "kind": "offer",
+      "record": "chatgpt-go-india-continuation",
+      "title": "ChatGPT Go India continuation discount",
+      "source": "https://help.openai.com/en/articles/20001631-chatgpt-go-india-trial-renewals-and-continuation-offers",
+      "observed": "2026-12-03T18:25:37+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "2a296286ef6983efe6f9f81650beda45d46817f7e5032a2ed0c00255c0d48d1c",
+      "kind": "offer",
+      "record": "chatgpt-promotional-invites",
+      "title": "ChatGPT trial invitations and promotions",
+      "source": "https://help.openai.com/en/articles/8381046-chatgpt-promotional-subscriptionsfree-trial-invites-faq",
+      "observed": "2026-12-03T18:25:37+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "07d86c1858f74ee9a15f074f63f876e690f479670ad3d44f57fde91d427208e1",
+      "kind": "offer",
+      "record": "claude-security-launch-credits",
+      "title": "Claude Security launch credits",
+      "source": "https://support.claude.com/en/articles/14661296-use-claude-security",
+      "observed": "2026-12-03T18:25:37+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "b6b3eb98c25e962923c97e62f51e6e41c73fe822efedec30a8b2bbeb9e71a65c",
+      "kind": "offer",
+      "record": "chatgpt-go-india-2025",
+      "title": "ChatGPT Go India free-year promotion",
+      "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "observed": "2026-12-03T18:25:37+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "3dd41d75019ce14c56e1d1920ba40997a2884d0c0f2124bc2842d8f66e966570",
+      "kind": "offer",
+      "record": "airtel-perplexity-pro-2025",
+      "title": "Airtel Perplexity Pro",
+      "source": "https://www.airtel.in/airtel-app/faq/",
+      "observed": "2026-12-03T18:25:37+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "d1a99b953b9564e0aaeab944eeb6cfdc91fbf48874f730d04863af770ae4d6a7",
+      "kind": "offer",
+      "record": "jio-google-ai-pro-2025",
+      "title": "Jio Google AI Pro",
+      "source": "https://www.jio.com/en-in/jio-google-gemini-terms-and-conditions/",
+      "observed": "2026-12-03T18:25:37+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "56b69d66086b49a835a80996941067e79b3083462c6cd9c0bba69d6e598fda21",
+      "kind": "offer",
+      "record": "chatgpt-free-referral-2026-08-18",
+      "title": "ChatGPT Free referral rewards",
+      "source": "https://help.openai.com/en/articles/20001479-chatgpt-free-referral-campaign",
+      "observed": "2026-12-03T18:25:37+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
     {
       "id": "580589c091889f608b02b1a57e77b2d7dbd5b2faf5ae0b37d60f059a18aab1d2",
       "kind": "pricing",
@@ -889,16 +1068,16 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-03T05:22:11+00:00",
-      "lastSuccess": "2026-12-03T05:22:11+00:00",
+      "checked": "2026-12-03T18:25:37+00:00",
+      "lastSuccess": "2026-12-03T18:25:37+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-03T05:22:11+00:00",
-      "lastSuccess": "2026-12-03T05:22:11+00:00",
+      "checked": "2026-12-03T18:25:37+00:00",
+      "lastSuccess": "2026-12-03T18:25:37+00:00",
       "incidents": [
         {
           "id": "90i6uc320kvj",
@@ -920,8 +1099,8 @@
   ],
   "apiModels": {
     "source": "https://openrouter.ai/api/v1/models",
-    "checked": "2026-12-03T05:22:11+00:00",
-    "lastSuccess": "2026-12-03T05:22:11+00:00",
+    "checked": "2026-12-03T18:25:37+00:00",
+    "lastSuccess": "2026-12-03T18:25:37+00:00",
     "records": [
       "baidu/ernie-5.5-flash-preview:free",
       "google/gemma-4-26b-a4b-it:free",

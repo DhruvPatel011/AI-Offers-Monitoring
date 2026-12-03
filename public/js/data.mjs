@@ -54,7 +54,7 @@ export async function freshestSnapshot(path, config, validate, previous, cacheBu
   } catch (failure) {
     error = failure.message;
   }
-  if (remote?.checked && time(remote) >= time(previous) && Date.now() - time(remote) <= snapshotStaleMs) {
+  if (remote?.checked && time(remote) >= time(previous) && Date.now() - time(remote) <= snapshotStaleMs && path !== 'data.json') {
     return {data: remote, origin: 'GitHub snapshot', cached: false};
   }
   const bundled = await read(path).catch(() => null);
@@ -79,27 +79,38 @@ export function scanTimestamp(value) {
 }
 
 export function validSnapshot(snapshot) {
-  if (snapshot?.schema !== 1 || !Array.isArray(snapshot.sources) || !Array.isArray(snapshot.offers)) return false;
+  if (snapshot?.schema !== 1 || ![undefined, 2].includes(snapshot.offerSchema) ||
+      !Array.isArray(snapshot.sources) || !Array.isArray(snapshot.offers)) return false;
   // The shipped starter snapshot has no scans or records yet.
   if (snapshot.checked === null) return !snapshot.sources.length && !snapshot.offers.length;
   if (!scanTimestamp(snapshot.checked)) return false;
 
   const text = value => typeof value === 'string' && value.trim() !== '';
   const validSources = snapshot.sources.every(source => source && text(source.provider) &&
-    httpsUrl(source.url) && ['index', 'page'].includes(source.mode) &&
+    httpsUrl(source.url) && ['index', 'page', 'feed'].includes(source.mode) &&
     (source.error == null || text(source.error)) &&
     [source.checked, source.last_success, source.changed].every(value => value == null || scanTimestamp(value)));
   const offerText = ['provider', 'title', 'kind', 'eligibility', 'price', 'payment', 'renewal'];
-  const offerStatuses = ['Active (reviewed terms)', 'Upcoming', 'Ended', 'Needs recheck', 'Unknown'];
+  const offerStatuses = ['Active (reviewed terms)', 'Upcoming', 'Ended', 'Needs recheck', 'Unknown',
+    'Account-specific', 'Existing users only', 'Ongoing benefit'];
+  const regions = ['Confirmed India', 'Global (supported markets)', 'Selected markets', 'Outside India', 'Region varies'];
+  const newTerms = ['plan', 'benefit', 'currency', 'region', 'cancellation', 'benefitDuration'];
+  const validDate = value => value === 'Unknown' || calendarDate(value) || scanTimestamp(value);
   const ids = new Set();
   const validOffers = snapshot.offers.every(offer => {
     if (!offer || typeof offer.id !== 'string' || !/^[a-z0-9-]{1,80}$/.test(offer.id) || ids.has(offer.id)) return false;
     ids.add(offer.id);
     return offerText.every(key => text(offer[key])) &&
-      offer.india === 'Confirmed India' && offerStatuses.includes(offer.status) &&
+      regions.includes(offer.india) && offerStatuses.includes(offer.status) &&
       httpsUrl(offer.source) && httpsUrl(offer.claim) &&
       [offer.start, offer.expiry].every(value => value === 'Unknown' || calendarDate(value)) &&
-      (offer.start === 'Unknown' || offer.expiry === 'Unknown' || offer.start <= offer.expiry);
+      (offer.start === 'Unknown' || offer.expiry === 'Unknown' || offer.start <= offer.expiry) &&
+      (offer.availability === undefined || (newTerms.every(key => text(offer[key])) &&
+        ['public', 'account', 'existing', 'benefit', 'closed', 'unknown'].includes(offer.availability) &&
+        [offer.claimDeadline, offer.benefitExpiry].every(validDate) && scanTimestamp(offer.verifiedAt) &&
+        scanTimestamp(offer.firstSeen) && (offer.evidenceExcerpt === undefined ||
+          (text(offer.evidenceExcerpt) && offer.evidenceExcerpt.length <= 300)) &&
+        (offer.stale === undefined || typeof offer.stale === 'boolean')));
   });
   return validSources && validOffers;
 }

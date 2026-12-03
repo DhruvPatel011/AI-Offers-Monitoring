@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "provider": "Claude",
+      "title": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and t",
+      "firstSeen": "2026-12-03T18:20:45+00:00",
+      "lastSeen": "2026-12-03T18:29:15+00:00",
+      "reason": "Awaiting campaign review",
+      "lastChecked": "2026-12-03T18:29:16+00:00"
+    },
+    {
+      "url": "https://support.google.com/googleone/answer/17422238",
+      "provider": "Google Gemini",
+      "title": "Claim a Google One student offer",
+      "firstSeen": "2026-12-03T18:20:45+00:00",
+      "lastSeen": "2026-12-03T18:20:45+00:00",
+      "lastChecked": "2026-12-03T18:29:07+00:00",
+      "reason": "Awaiting campaign review"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/11107691-why-is-a-coupon-or-promotion-not-available-for-my-account",
+      "provider": "Claude",
+      "title": "Why is a coupon or promotion not available for my account?",
+      "firstSeen": "2026-12-03T18:20:45+00:00",
+      "lastSeen": "2026-12-03T18:20:45+00:00",
+      "lastChecked": "2026-12-03T18:29:06+00:00",
+      "reason": "Awaiting campaign review"
+    },
+    {
+      "url": "https://one.google.com/offer/specialoffer?g1_landing_page=0",
+      "provider": "Google Gemini",
+      "title": "Google One Special Pricing Offer Terms",
+      "firstSeen": "2026-12-03T18:20:45+00:00",
+      "lastSeen": "2026-12-03T18:20:45+00:00",
+      "lastChecked": "2026-12-03T18:29:07+00:00",
+      "reason": "Awaiting campaign review"
+    },
+    {
+      "url": "https://education.github.com/pack",
+      "provider": "GitHub Education",
+      "title": "GitHub Student Developer Pack",
+      "firstSeen": "2026-12-03T18:20:45+00:00",
+      "lastSeen": "2026-12-03T18:20:45+00:00",
+      "lastChecked": "2026-12-03T18:29:12+00:00",
+      "reason": "Awaiting campaign review"
+    }
+  ]
+}

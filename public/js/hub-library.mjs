@@ -1,5 +1,6 @@
-﻿import { modelMark, providerMark } from './brand.mjs';
+﻿import { modelMark, productMark, providerMark } from './brand.mjs';
 import { fmt } from './data.mjs';
+import { activeOffer, offerStatus } from './offer-lifecycle.mjs';
 import { dropdown } from './filter-controls.mjs';
 import { choiceField, compactEmpty, confirmDrawer, editDrawer, field, formatDay, internal } from './hub-controls.mjs';
 import { bookmarkGroups, bookmarkKey, loadHub, toggleBookmark } from './hub-state.mjs';
@@ -23,7 +24,7 @@ export function savedRecords(state, catalog) {
 
 function recordMark(group,item) {
   if (!item) return providerMark('',icons[group] || 'bookmark');
-  return group==='models' ? modelMark(item) : providerMark(item.provider,icons[group]);
+  return group==='models' ? modelMark(item) : productMark(item, icons[group]);
 }
 
 export function compactResource(row) {
@@ -48,8 +49,8 @@ export function followingUpdates(state, catalog, today) {
     ...(catalog.news||[]).filter(followed).map(item=>({item,group:'news',label:'Official news',date:newsDay(item.published)})),
     ...(catalog.models||[]).filter(item=>followed(item) && /^\d{4}-\d{2}-\d{2}$/.test(item.facts.Release||'') && item.facts.Release<=today)
       .map(item=>({item,group:'models',label:'Model release',date:item.facts.Release})),
-    ...(catalog.offers||[]).filter(item=>followed(item) && item.status==='Active (reviewed terms)' &&
-      item.start!=='Unknown' && item.start<=today && (item.expiry==='Unknown'||item.expiry>=today))
+    ...(catalog.offers||[]).filter(item=>followed(item) && offerStatus(item, today)===activeOffer &&
+      item.start!=='Unknown' && item.start<=today)
       .map(item=>({item,group:'offers',label:'Reviewed offer',date:item.start}))
   ].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,8);
 }

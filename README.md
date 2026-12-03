@@ -22,17 +22,17 @@ git push -u origin main
 
 ## Scan publication
 
-The workflow runs its tests before scanning from the latest default-branch snapshot. If the branch advances during a push, the job rescans against the newer snapshot, using up to three publication attempts. A change to scanner code, registries, dependencies, tests, the pricing catalogs or the workflow requires a new run from the updated branch. The publication stages the generated offer, News and monitoring snapshots. If an optional collector fails, the offer scan can still publish and the previous collector snapshot stays available. An identical snapshot skips the commit.
+The minute-30 UTC workflow runs Python and Node tests before scanning from the latest default-branch snapshot. A minute-53 UTC backup scans only if the snapshot is unreadable, has zero successful checks or is older than 75 minutes. GitHub event delivery is best effort. If the branch advances during a push, the job rescans against the newer snapshot, using up to three publication attempts. A change to scanner code, registries, dependencies, tests, the pricing catalogs or the workflow requires a new run from the updated branch. Publication stages the offer, News and monitoring snapshots and the candidate queue. A damaged tip snapshot can recover from a valid recent Git revision. The recovery scan suppresses notifications. If an optional collector fails, the offer scan can still publish and the previous collector snapshot stays available. An identical snapshot skips the commit.
 
 ## Optional Discord notification
-Create a Discord channel webhook. In GitHub repository Settings > Secrets and variables > Actions > New repository secret, name it `DISCORD_WEBHOOK` and set its value to the webhook URL. Do not paste the URL into JSON, source code, Vercel frontend variables, commits, logs or chat. The workflow passes the webhook only to the notification step. It queues a reviewed offer when its normalized terms have a new fingerprint and the evidence excerpt still matches. Whitespace, equivalent Unicode, equivalent URL authority spelling, lifecycle transitions and excerpt edits alone do not trigger an alert. The scanner recognizes previous alert claims from legacy hashes when they match current terms or equivalent terms in the saved snapshot.
+Create a Discord channel webhook. In GitHub repository Settings > Secrets and variables > Actions > New repository secret, name it `DISCORD_WEBHOOK` and set its value to the webhook URL. Do not paste the URL into JSON, source code, Vercel frontend variables, commits, logs or chat. The workflow passes the webhook only to the notification step. It queues newly claimable or announced promotions and meaningful changes to claimable terms only after evidence validation. Initial imports, account-specific guidance, historical records and previously seen versions do not queue alerts. Whitespace, equivalent Unicode, equivalent URL authority spelling, lifecycle transitions and excerpt edits alone do not trigger an alert. The scanner recognizes previous alert claims from legacy hashes when they match current terms or equivalent terms in the saved snapshot.
 
 A successful push persists each claim before the workflow attempts its webhook once. Rate limits, timeouts and other failures get no automatic resend. The workflow publishes up to 100 recorded outcomes with the event ID, offer ID, attempt time and HTTP status when available. **Accepted by Discord** means the webhook returned HTTP 2xx. A failure or cancellation can leave a claimed alert without an outcome, including if the runner stops before recording or publishing the response. Check the channel and workflow logs before any manual resend. Alerts are optional.
 
 ## Verification and limitations
 The scan reads public HTML from the sources in `sources.json`, including official Airtel terms and Replit documentation. It uses an exact HTTPS host allowlist, request timeouts and bounded discovery and concurrency. Transient connection failures and selected HTTP errors get at most one retry. Access denials, rate limits and responses with `Retry-After` are left for a later scan.
 
-The schema 1 snapshot publishes source fingerprints and health. Source errors identify blocked access, disallowed redirects, unreadable pages or missing offer-related content. A readable index can have zero discovery candidates. On failure, the scanner retains the last valid source fingerprint, change time and success time, and keeps previously reviewed offers marked `Needs recheck`. Legacy fingerprints of empty page extracts are discarded when rechecked. The snapshot contains no raw page text.
+The schema 1 snapshot publishes source fingerprints and health. Source errors identify blocked access, disallowed redirects, unreadable pages or missing offer-related content. A readable index can have zero discovery candidates. On failure, the scanner retains the last valid source fingerprint, change time and success time, and keeps previously reviewed offers marked `Needs recheck`. Legacy fingerprints of empty page extracts are discarded when rechecked. The snapshot includes short approved evidence excerpts. It excludes downloaded HTML and account details.
 
 The browser validates the schema 1 snapshot and its links and dates before displaying it. A failed reload can use the last valid snapshot or the bundled copy and shows the snapshot's origin and time. Sources displays totals and health across each provider's monitored rows. Filters narrow drawer results and show the matching counts. Provider marks are served locally, with [asset attribution](public/assets/logos/README.md) and a neutral fallback.
 
@@ -54,30 +54,15 @@ Settings → Analytics retains up to 168 published scan reports (reported source
 
 My Hub keeps personal data in the current browser. Overview summarizes follows, bookmarks, deadlines and recorded spending. Organize bookmarks with collections and private notes. Subscriptions keeps manual payments and monthly budgets separate by currency, alongside estimated recurring costs. Archive plans to remove them from forecasts. Calendar shows local reminders, trial ends and calculated renewal dates while the app is open. It imports deduplicated single all-day events and exports upcoming dates. Settings → Privacy & Data exports schema 2 JSON backups, accepts schema 1 backups and requires confirmation before replacing or clearing the workspace.
 
-Source reachability and fingerprint changes are monitoring signals. A human must check India eligibility, dates, payment, renewal and cancellation before adding a reviewed offer to `offers.json`. Record account restrictions under `eligibility` and cancellation conditions under `renewal`. Use `Unknown` for terms the approved source leaves unspecified. Publication requires confirmed India availability, approved HTTPS links, and a matching evidence excerpt. The excerpt recheck may cover only part of the terms.
+## Offer discovery and registry
 
-Use stable unique IDs and update the record when official terms change. The current schema accepts calendar dates as `YYYY-MM-DD` or `Unknown`. Enter a date only when the official terms support treating it as a calendar date in IST. Start and expiry dates are inclusive in IST. Leave an unconfirmed date as `Unknown`, including when the source gives a cutoff the date-only field cannot express. The website does not expose write access or a public admin panel.
+The scanner collects official HTML indexes, supported RSS and Atom feeds, structured Offer links and campaign-specific terms. Discovery links enter `offer-candidates.json`, a bounded review queue outside the served `public/` directory. Structured metadata and keyword matches suggest reviewable sources. They do not establish a promotion. Airtel, Google and OpenAI adapters use scoped terms and independent evidence checks. The OpenAI referral adapter can register a supported campaign without a registry entry.
 
-Example schema (placeholder values only; do NOT insert without verifying actual terms):
-```json
-{
-  "id": "stable-provider-promotion-id",
-  "provider": "Provider",
-  "title": "Actual offer title",
-  "kind": "Free premium",
-  "india": "Confirmed India",
-  "eligibility": "Actual India terms",
-  "price": "Actual price/value",
-  "payment": "Actual payment requirement",
-  "renewal": "Actual renewal conditions",
-  "start": "Unknown",
-  "expiry": "Unknown",
-  "claim": "https://openai.com/actual-claim-page",
-  "source": "https://openai.com/actual-terms-page",
-  "evidence": "Exact excerpt of at least 20 characters from official terms"
-}
-```
-Use an array of such entries in `offers.json`. Categories: `Free premium`, `Trial`, `Credits`, `Student/partner`, `Discount`, `Referral`, `Other`. `Free premium` should only be used if the reviewed terms justify it. The source and claim must be on the approved host list in `source_reader.py`. Keep evidence quotes brief and do not add any personal/account-specific data. On the next run, the site will display eligible reviewed offers and Discord will send new/changed versions if configured. An offer whose evidence changes must be re-reviewed. The public site is not a substitute for official redemption terms.
+`offers.json` remains the reviewed registry. Use stable IDs, approved HTTPS evidence and access URLs, an exact short evidence excerpt, and independent `checks` for the material terms. Keep separate plan, benefit, region, India eligibility, price, currency, payment, renewal and cancellation fields. Use `Unknown` wherever official terms leave a detail unspecified. Mark initial or archived imports with `imported: true`.
+
+`public/data.json` keeps envelope schema 1 and adds `offerSchema: 2`. The date-only `expiry` field mirrors the claim deadline for legacy readers. New readers use `claimDeadline`, `benefitExpiry`, `benefitDuration`, and `availability` separately. Calendar dates are inclusive by the project's IST day convention where the provider supplies only a date. Explicit cutoffs and recorded verification times carry a UTC offset. Even where the date is known, the exact local checkout cutoff remains provider-specific. Per-account and per-redemption expiries can remain unknown while a duration is documented.
+
+The source page, campaign terms and timestamps appear in the Offers drawer. Publicly claimable records need a documented claim window. Restricted access, ongoing benefits, unknown availability, expired offers, and rechecks have their own states. Failed rechecks retain previous terms and verification timestamps, and the UI stops presenting stale records as verified active. See [AUDIT.md](AUDIT.md) for initial campaign evidence and remaining source coverage.
 
 ## Tests and troubleshooting
 `python -m pip install -r requirements.txt` in a virtual environment, then `python -m unittest discover -s tests -v`. `node --test tests/*.mjs` runs the frontend tests and `node --check public/app.js` checks the entry point's syntax. For local preview, run `python -m http.server 8765 --directory public` and visit http://127.0.0.1:8765. If Actions cannot push, check workflow permissions, branch protections and concurrent repository updates before rerunning. If no data appears, check the public repository and branch in `public/config.json` and look for a successful scan in Actions. Check actual Discord delivery in the destination channel if alerts are configured. Free-tier usage limits and terms may change.

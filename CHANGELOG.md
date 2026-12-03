@@ -4,6 +4,14 @@
 
 ## [Unreleased]
 
+### Changed — 2026-12-04
+
+- T66 adds a labeled × and backdrop dismissal to shared details drawers, with keyboard-scrollable content and setup examples. Bundled provider and model marks now reach more catalog records. Access badges and official drawer links use restrained semantic color in both themes.
+- Verified 44 Node tests, Chrome at 320–1440 px, and axe on the API drawer at 390 and 1440 px. Checked logo loading across Models, APIs, Tools, Developer and News. Changes are local.
+- T64 adds official offer discovery, deterministic provider adapters, a review queue, India and global eligibility, separate claim and benefit deadlines, and per-record evidence and verification. Replaced retired sources and kept unavailable sources visible in coverage.
+- Added guarded backup scheduling, last-valid Git recovery, normalized alert deduplication and historical import suppression. The Offers grid, list, filters, bookmarks, drawers and history now use verified snapshots.
+- Live local collection produced 11 verified offers from 39 successful checks, with three source failures, five candidates and zero pending alerts. 64 Python and 44 Node tests, Actionlint, JavaScript syntax, Git whitespace and Chrome at 320–1440px passed. Hosted publication awaits approval. [Audit](AUDIT.md)
+
 ### Changed — 2026-12-03
 
 - T63 audits the nine redesigns together. Exact titles rank ahead of release-note prefixes, and Dashboard, search and My Hub use canonical record links. Shared icon buttons and bundled marks replace duplicated implementations. Drawers have unique titles and preserve focus when it has already moved to another control. Removed unused Sources styles and a redundant Dashboard catalog request.
