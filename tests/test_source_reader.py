@@ -7,7 +7,7 @@ from unittest.mock import patch
 import requests
 
 import scanner
-from source_reader import SourceReadError, extract, fetch
+from source_reader import SourceReadError, extract, fetch, valid_url
 
 
 URL = 'https://openai.com/news/'
@@ -33,6 +33,15 @@ class FetchTests(unittest.TestCase):
         session = self.enterContext(patch('source_reader.requests.Session'))
         self.get = session.return_value.__enter__.return_value.get
         self.sleep = self.enterContext(patch('source_reader.sleep'))
+
+    def test_current_pricing_source_uses_exact_official_host(self):
+        registry = json.loads((scanner.ROOT / 'sources.json').read_text(encoding='utf-8'))
+        self.assertIn(['Grok', 'https://grok.com/pricing', 'page'], registry)
+        self.assertIn(['Cursor', 'https://cursor.com/terms/pricing', 'page'], registry)
+        self.assertIn(['Jio / Gemini', 'https://www.jio.com/en-in/jio-google-gemini-terms-and-conditions/', 'page'], registry)
+        self.assertFalse(any(url == 'https://www.jio.com/google-gemini-offer/' for _, url, _ in registry))
+        self.assertTrue(valid_url('https://grok.com/pricing'))
+        self.assertFalse(valid_url('https://login.grok.com/pricing'))
 
     def test_retries_once_then_returns_content(self):
         self.get.side_effect = [requests.Timeout(), response()]

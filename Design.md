@@ -170,12 +170,12 @@ Prefer icon + concise label for normal actions; icon-only controls require acces
 
 Do not use each reference screenshot as a new route. Follow `PROJECT_BLUEPRINT.md` and `AGENTS.md`.
 
-- Main navigation: **Dashboard · Offers · Tools · APIs · Models · News · Developer**. Only show implemented modules.
+- Main navigation: **Dashboard · News · Tools · APIs · Models · Offers · Developer**. Only show implemented modules.
 - Utility menu: **My Hub**, **Settings**, theme, global search (`Ctrl+K` / `Cmd+K`), and optionally saved-item access when implemented.
 - Offers contains offer browsing, status filters, details, history and expired archive. No separate top-level ChatGPT report, offer history, source or offer details page.
-- Settings contains Appearance, Sources, Analytics, Alerts and About as internal tabs. No standalone monitoring navigation clutter.
+- Settings uses a grouped sidebar on desktop and a disclosure menu on mobile. Preferences and system monitoring keep separate, directly addressable views.
 - Keep the same header, active-route treatment, typography, toolbar, panel styles and footer across modules. Existing legacy routes should map to compatible destinations; do not break links unnecessarily.
-- Desktop: horizontal nav like the references, restrained active underline or neutral active background. Small screens: accessible overflow/menu; do not compress every label into a single line.
+- Desktop: horizontal navigation with a neutral active background. On smaller screens, move navigation under the brand and utilities, then switch to four columns. Keep every route visible.
 - Page header: title + one concise description, with relevant actions aligned right on desktop and wrapped below on mobile.
 - Footer: actual data freshness, attribution and limitations where relevant; no fake uptime or scan status.
 - Refresh means reload published data. `Run scan on GitHub` is an external authorized workflow link, not a public privileged action. Never expose secrets or put an unauthenticated admin toggle on a public page.
@@ -208,33 +208,81 @@ The following specify the target visuals, not permission to implement every futu
 
 | Module | Main composition | Secondary views |
 | --- | --- | --- |
-| Dashboard | Compact daily briefing, relevant KPIs, latest official updates, free opportunities, quick access | Saved items preview and service incidents only when supported; avoid duplicating full catalogs |
-| Offers | Header, actual counts, search + filters, card/table switch, free-first ordering | Details drawer, history tab, upcoming/expiring/expired filters |
-| Tools | Search/categories, 3-column catalog, concise capability/access chips | Tool detail drawer, alternatives, saved tools |
-| APIs | Provider card grid + compact documented limits table with explicit units | Setup guide, official docs, rate-limit details, pricing history when available |
-| Models | Filterable model catalog with lifecycle and capability symbols | 2–4 model comparison, benchmarks with methodology, pricing details |
+| Dashboard | Latest official headline and three recent updates beside quick access and saved resources. Show compact previews of tools, documented free APIs, models by known release date and verified offers. | Route expanded browsing into the catalogs. Link monitoring to Settings. |
+| Offers | Clickable lifecycle summaries, primary category filters, search, advanced filters and an icon grid/list toggle. Grid is the default for new preferences. | Discover and History tabs, shareable detail drawer and filtered JSON export under More options. |
+| Tools | Category rail, ranked search, shared filter popovers and responsive grid/list controls. Show product facts, access and launch links on cards. | Side-by-side comparison, local collections, shareable details, category-related alternatives and evidence-matched offers. |
+| APIs | Clickable access summaries, provider card grid, accessible filters and visibly scoped quota units | Provider comparison, shareable setup and model details, token cost calculator, bookmarks and pricing or quota history |
+| Models | Searchable specification table with capability shortcuts and a grid toggle | 2–4 model comparison, compatible benchmarks, variant-specific details and recorded changes |
 | News | Chronological compact feed, provider filters and date groups | Release calendar, source links, article summary |
 | Developer | Category tabs, card grid for agents/tools and compact resource list | Prompt preview/copy, skills/template download, official setup guides |
-| My Hub | Local watchlist, bookmarks, subscriptions and reminders as internal tabs | Local backup/export/import, clear-data confirmation; no implied cloud sync |
-| Settings | Internal tabs with consistent cards and tables | Appearance, Sources, Analytics, Alerts, About |
+| My Hub | Private overview, followed-provider cards, organized bookmarks, expense ledger and keyboard calendar | Local budget and plan editors, all-day ICS, and a link to Privacy & Data |
+| Settings | Grouped sidebar, aligned preference rows, theme previews, and compact monitoring panels | General, Appearance, Notifications, Privacy & Data, Sources, Analytics, Automation, Service Status, Alert Delivery and About |
+
+### Daily briefing and command palette
+
+- Use the shared neutral surfaces and system sans. Lead with one featured headline, then use divided rows for the other records. Stack the same reading order on phones.
+- Show static skeletons while the first data request is pending. A failed refresh keeps a validated snapshot if available and shows its date. Empty offer and bookmark sections use a short message and link.
+- Use [bundled Lucide SVGs](public/assets/LICENSE-lucide.txt) for dashboard and navigation controls, and permitted provider marks alongside visible text. Use an outline icon where a provider asset is unavailable.
+- Open search with Ctrl+K, Cmd+K or the header button. Group results by module, rank exact titles ahead of title prefixes and incidental mentions, and support arrows, Enter and Escape. Record results use the same ID-based links as catalog details and bookmarks. Keep keyboard focus visible and restore it on close.
 
 ### Offers detail (reference 6 + reference 3)
 
 - Header with provider/partner logos, title, benefit and review/lifecycle labels.
 - Compact label/value grid: plan, pricing, eligibility, India availability, account restrictions, start, expiry, payment, renewal and cancellation.
 - Official terms and claim actions; show actual prerequisites and source caveats. Never default missing payment requirement to `No` or price to `₹0`.
-- Redemption steps as ordered text or compact numbered cards when supported by official evidence.
-- History and notes in a secondary panel or collapsible section; on mobile stack after core terms.
+- Render the published title, price, eligibility and payment as written. Call out a card-required trial or a no-payment free offer only when the recorded terms support that label.
+- Link to the official terms and claim page in redemption order. The current schema has no provider-specific instructions, so do not add signup or activation steps.
+- Show offer-specific recorded changes in a collapsible timeline after the terms. The History tab shows the complete published offer history.
+- Use labeled radio choices inside monochrome popovers. Support arrow keys, Enter and Escape, surface selected options, and keep panels within the mobile viewport.
 - Do not clone a full separate page for each provider. Use existing module routing and reusable detail UI.
+
+### Tools directory
+
+- Group categories by task and use outline icons. Keep advanced access and platform filters in the shared keyboard-operable popover.
+- Use the catalog review date and per-tool source timestamps for freshness. Use the official plan or license as evidence for access types. List precise prices and allowances only when the source supports them.
+- Use real project or product destinations for Open Tool. For self-hosted software, that action opens its official setup or project page. Related alternatives share a category or a documented use case.
+- Recently added uses catalog entry dates. Recently visited records Open Tool actions in this browser. Saved tools and follows use My Hub storage.
+
+### Free AI API Hub
+
+- Use the provider's units and scope for every limit. Keep model-specific or plan-specific thresholds visible and preserve unknown values. Separate hosted allocations, trial or initial credits, card requirements, paid access and self-hosted costs.
+- Show catalog source review and automated metadata checks as distinct dates. Use the provider's official links for API keys and pricing. Render setup examples as copyable text and keep the calculator local.
+- Comparison uses published fields. Show a Models link only for an exact catalog ID match, and label model aliases separately.
+
+### Official News feed
+
+- Lead with a few dated updates from distinct providers and keep the remaining feed in compact date groups. Use explicit release, pricing, API, deprecation and India cues.
+- Link headline-only updates directly to their official article. Use the drawer for source excerpts or reviewed details and show calendar dates separately from publication.
+- Keep News freshness independent from offer scans. Use compact feed health, read state, provider follows and shared bookmarks.
+
+### AI Model Explorer
+
+- Default to the specification table. Keep horizontal scrolling inside its labelled region on small screens. Keep the grid preference local and preserve access to details, bookmarking and comparison in both views.
+- Use explicit labels for base, instruction-tuned, quantized and hosted variants. Display unknown specifications where the official evidence leaves gaps. Scope hosted pricing and free access to the documented provider and routing ID.
+- Keep comparison selection visible in a removable tray. Show only shared benchmark protocols in the comparison and export. Details can show individually sourced evaluations with their evaluator and method.
+- Date Latest releases using official variant dates. Keep curated review, sampled API availability and recorded changes identifiable by their own timestamps and evidence.
+
+### Developer Hub
+
+- Use an Overview with a useful starter download and a compact index of six resource sections. Use agent cards for search and comparison and denser rows for prompts, skills and downloads.
+- Put compatibility, prerequisites, installation scope and terms beside the workflow they affect. Keep OS selectors visible where they change commands or documentation.
+- Render commands and prompt text as plain text with copy and fallback. Keep ZIP and Markdown downloads local. Display official sources and reviewed dates separately from browser-local saves.
+
+### My Hub workspace
+
+- Start with a compact overview of real saves, follows, deadlines and recorded spending. Keep quick actions beside their workspace context.
+- Show recurring estimates separately from manual payments and retain original currencies. Use an archive for inactive plans and put dated trials on the calendar.
+- Use small in-place empty states. Match the shared popover and drawer controls, and support typing ISO dates or choosing them with the keyboard calendar.
+- Show browser-local storage and backup status inside Workspace settings. Keep restore and clear behind explicit confirmation.
 
 ### Settings → Sources (reference 1)
 
 - Show actual total/reached/errors/unchecked counts. Reached is fetch/extraction status as defined by the scanner, not offer verification or long-term uptime.
-- Group source records by provider. Three columns desktop, two tablet, one mobile. Show provider logo, name, concise purpose, actual grouped counts and a descriptive health label.
-- `View sources` expands official links, mode, last checked, last successful scan, last change and error details. Hide raw long URLs until expanded; preserve access to them.
+- Group source records by provider. Three columns desktop, two tablet, one mobile. Show a permitted monochrome mark or neutral fallback, provider name, recorded counts and a health label.
+- `View sources` opens a drawer with official links, mode, last check, last successful check, last change and error details, keeping the card grid stable.
 - Search by provider, domain or error and filter by health. When filtered, clearly distinguish matching counts from full-provider totals so status is not falsely reported as healthy.
-- Keep expanded state across refresh/filter when possible. Status for partially failing providers: `Needs attention`; unrecorded status: `Unchecked`. Avoid implying general service availability from source health.
-- Analytics uses latest snapshot metrics unless measured history exists. Alerts shows actual delivery status only if published, otherwise provides secure GitHub setup guidance.
+- Analytics shows counts from the latest published scan, bars for recorded scans, an error breakdown and sortable provider totals. The scan table supplies exact counts and times.
+- Service Status shows official incident reports with freshness and check errors. Alert Delivery shows published outcomes and authenticated GitHub links. Personal notification preferences and workspace controls live under Preferences.
 
 ## 9. Responsive and accessibility requirements
 

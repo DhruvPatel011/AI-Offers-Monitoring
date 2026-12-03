@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-02T02:00:49+00:00",
+  "checked": "2026-12-02T19:59:32Z",
   "records": [
     {
       "id": "cloudflare-workers-ai",
@@ -9,8 +9,14 @@
       "category": "Hosted inference",
       "summary": "A daily free compute allocation covers eligible models. Usage is measured in Neurons.",
       "access": "Free allocation",
-      "platforms": ["REST", "Workers"],
-      "tags": ["Text", "Vision"],
+      "platforms": [
+        "REST",
+        "Workers"
+      ],
+      "tags": [
+        "Text",
+        "Vision"
+      ],
       "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
       "facts": {
         "Free allowance": "10,000 Neurons per day, resetting at 00:00 UTC.",
@@ -18,9 +24,33 @@
         "Model example": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
         "Billing": "Usage above the free allocation requires Workers Paid. Some models require paid billing access.",
         "Authentication": "Cloudflare API token and account ID for REST.",
-        "India eligibility": "Unknown. The pricing page does not specify an India-only allowance."
+        "India eligibility": "Unknown. The pricing page does not specify an India-only allowance.",
+        "Endpoint": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model}",
+        "OpenAI compatibility": "Documented",
+        "Pricing": "Workers Paid documents USD 0.011 per 1,000 Neurons above the free allocation. The official table also lists model-specific rates."
       },
-      "links": [{"label": "REST setup", "href": "https://developers.cloudflare.com/workers-ai/get-started/rest-api/"}, {"label": "Model details", "href": "https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/"}, {"label": "Model catalog", "href": "https://developers.cloudflare.com/workers-ai/models/"}]
+      "links": [
+        {
+          "label": "REST setup",
+          "href": "https://developers.cloudflare.com/workers-ai/get-started/rest-api/"
+        },
+        {
+          "label": "Model details",
+          "href": "https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/"
+        },
+        {
+          "label": "Model catalog",
+          "href": "https://developers.cloudflare.com/workers-ai/models/"
+        }
+      ],
+      "verified": "2026-12-02T19:59:32Z",
+      "models": [
+        {
+          "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "href": "https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/",
+          "catalogId": "cloudflare-llama-33-70b-fp8"
+        }
+      ]
     },
     {
       "id": "gemini-api",
@@ -29,8 +59,14 @@
       "category": "Hosted inference",
       "summary": "Eligible models offer a free usage tier. Limits depend on the model, project and account tier.",
       "access": "Free tier",
-      "platforms": ["SDK", "REST"],
-      "tags": ["Text", "Vision"],
+      "platforms": [
+        "SDK",
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Vision"
+      ],
       "source": "https://aistudio.google.com/docs/rate-limits",
       "snippet": "curl https://generativelanguage.googleapis.com/v1beta/models -H \"x-goog-api-key: $GEMINI_API_KEY\"",
       "facts": {
@@ -38,9 +74,39 @@
         "Units": "Requests per minute, input tokens per minute, and requests per day. Daily request quotas reset at midnight Pacific time.",
         "Billing": "The free tier uses an eligible active project. Paid tiers require linked billing.",
         "Authentication": "Gemini API key. Keep it in your own server or local environment.",
-        "India eligibility": "Check the supported regions and the conditions for your account."
+        "India eligibility": "India is listed by Google. Model and billing eligibility can still vary.",
+        "Endpoint": "https://generativelanguage.googleapis.com/v1beta",
+        "OpenAI compatibility": "Documented"
       },
-      "links": [{"label": "API keys and setup", "href": "https://aistudio.google.com/docs/api-key"}, {"label": "Models and versions", "href": "https://aistudio.google.com/docs/models"}, {"label": "Pricing and free models", "href": "https://ai.google.dev/gemini-api/docs/pricing"}]
+      "links": [
+        {
+          "label": "API keys and setup",
+          "href": "https://aistudio.google.com/docs/api-key"
+        },
+        {
+          "label": "Models and versions",
+          "href": "https://aistudio.google.com/docs/models"
+        },
+        {
+          "label": "Pricing and free models",
+          "href": "https://ai.google.dev/gemini-api/docs/pricing"
+        },
+        {
+          "label": "Supported regions",
+          "href": "https://ai.google.dev/gemini-api/docs/available-regions"
+        },
+        {
+          "label": "OpenAI library compatibility",
+          "href": "https://ai.google.dev/gemini-api/docs/openai"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z",
+      "example": {
+        "url": "https://generativelanguage.googleapis.com/v1beta/models",
+        "auth": "google",
+        "env": "GEMINI_API_KEY",
+        "source": "https://ai.google.dev/api/models"
+      }
     },
     {
       "id": "openrouter",
@@ -49,8 +115,13 @@
       "category": "Model router",
       "summary": "Call eligible free variants through the model router. Providers and free variants may change.",
       "access": "Free model variants",
-      "platforms": ["REST"],
-      "tags": ["Text", "Model discovery"],
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Model discovery"
+      ],
       "source": "https://openrouter.ai/collections/free-models/",
       "snippet": "curl https://openrouter.ai/api/v1/models",
       "facts": {
@@ -58,9 +129,845 @@
         "Routing alias": "openrouter/free selects an eligible free model at the time of the request.",
         "Billing": "The :free variants do not require a credit purchase. Other zero-priced models can require account funding.",
         "Authentication": "Use an OpenRouter API key in your own environment.",
-        "India eligibility": "Unknown. Check provider access conditions for the model and account."
+        "India eligibility": "Unknown. Check provider access conditions for the model and account.",
+        "Endpoint": "https://openrouter.ai/api/v1",
+        "OpenAI compatibility": "Documented",
+        "RPM": "20",
+        "RPD": "50",
+        "Quota scope": "Baseline for free variants without the higher purchase-based limit. See current OpenRouter policy."
       },
-      "links": [{"label": "Quickstart", "href": "https://openrouter.ai/docs/quickstart"}, {"label": "Manage API keys", "href": "https://openrouter.ai/settings/keys"}, {"label": "Rate-limit documentation", "href": "https://openrouter.ai/docs/api_reference/limits"}]
+      "links": [
+        {
+          "label": "Quickstart",
+          "href": "https://openrouter.ai/docs/quickstart"
+        },
+        {
+          "label": "Manage API keys",
+          "href": "https://openrouter.ai/settings/keys"
+        },
+        {
+          "label": "Rate-limit documentation",
+          "href": "https://openrouter.ai/docs/api_reference/limits"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z",
+      "models": [
+        {
+          "id": "openrouter/free",
+          "href": "https://openrouter.ai/openrouter/free",
+          "alias": true
+        }
+      ],
+      "example": {
+        "url": "https://openrouter.ai/api/v1/models",
+        "auth": "none",
+        "env": null,
+        "source": "https://openrouter.ai/docs/api/api-reference/models/list-all-models-and-their-properties"
+      }
+    },
+    {
+      "id": "groq",
+      "title": "GroqCloud",
+      "provider": "Groq",
+      "category": "Hosted inference",
+      "summary": "Hosted inference with a published free-plan limits table for individual models.",
+      "access": "Free tier",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Audio"
+      ],
+      "source": "https://console.groq.com/docs/rate-limits",
+      "facts": {
+        "Free allowance": "Free-plan access is limited by model and organization.",
+        "Billing": "See console for paid plans and account limits.",
+        "Authentication": "Bearer API key.",
+        "Endpoint": "https://api.groq.com/openai/v1",
+        "OpenAI compatibility": "Documented",
+        "RPM": "30",
+        "RPD": "1K",
+        "TPM": "8K",
+        "TPD": "200K",
+        "Quota scope": "Free plan, openai/gpt-oss-20b. Model and organization limits can differ.",
+        "India eligibility": "Unknown in the reviewed documentation."
+      },
+      "links": [
+        {
+          "label": "API key settings",
+          "href": "https://console.groq.com/keys"
+        },
+        {
+          "label": "Model or setup documentation",
+          "href": "https://console.groq.com/docs/models"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z",
+      "models": [
+        {
+          "id": "openai/gpt-oss-20b",
+          "href": "https://console.groq.com/docs/rate-limits",
+          "catalogId": "groq-gpt-oss-20b"
+        },
+        {
+          "id": "openai/gpt-oss-120b",
+          "href": "https://console.groq.com/docs/rate-limits",
+          "catalogId": "groq-gpt-oss-120b"
+        }
+      ],
+      "example": {
+        "url": "https://api.groq.com/openai/v1/models",
+        "auth": "bearer",
+        "env": "GROQ_API_KEY",
+        "source": "https://console.groq.com/docs/api-reference"
+      }
+    },
+    {
+      "id": "cerebras",
+      "title": "Cerebras Inference",
+      "provider": "Cerebras",
+      "category": "Hosted inference",
+      "summary": "Shared inference with a time-limited trial and separate paid tiers.",
+      "access": "Temporary credits",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text"
+      ],
+      "source": "https://inference-docs.cerebras.ai/support/rate-limits",
+      "facts": {
+        "Free allowance": "The Free Trial supplies $5 in credits that expire after 30 days.",
+        "Billing": "Purchase credits after trial funds expire or run out.",
+        "Authentication": "Bearer API key.",
+        "Endpoint": "https://api.cerebras.ai/v1",
+        "OpenAI compatibility": "Documented",
+        "India eligibility": "Unknown in the reviewed documentation."
+      },
+      "links": [
+        {
+          "label": "API key settings",
+          "href": "https://cloud.cerebras.ai/"
+        },
+        {
+          "label": "Model or setup documentation",
+          "href": "https://inference-docs.cerebras.ai/"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z"
+    },
+    {
+      "id": "hugging-face-inference",
+      "title": "Inference Providers",
+      "provider": "Hugging Face",
+      "category": "Model router",
+      "summary": "Route supported models through Hugging Face and participating inference providers.",
+      "access": "Recurring credits",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Vision",
+        "Audio"
+      ],
+      "source": "https://huggingface.co/docs/inference-providers/en/pricing",
+      "facts": {
+        "Free allowance": "Free accounts include $0.10 in monthly routed credits, subject to change.",
+        "Billing": "Credit purchase is required for additional routed usage. Custom provider keys use separate provider billing.",
+        "Authentication": "Hugging Face access token with inference permissions.",
+        "Endpoint": "https://router.huggingface.co/v1",
+        "OpenAI compatibility": "Documented",
+        "India eligibility": "Unknown in the reviewed documentation."
+      },
+      "links": [
+        {
+          "label": "API key settings",
+          "href": "https://huggingface.co/settings/tokens"
+        },
+        {
+          "label": "Model or setup documentation",
+          "href": "https://huggingface.co/inference/models"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z",
+      "example": {
+        "url": "https://router.huggingface.co/v1/models",
+        "auth": "none",
+        "env": null,
+        "source": "https://huggingface.co/docs/inference-providers/hub-api"
+      }
+    },
+    {
+      "id": "github-models",
+      "title": "GitHub Models",
+      "provider": "GitHub",
+      "category": "Hosted inference",
+      "summary": "Prototype using a curated model catalog and limited GitHub Models inference.",
+      "access": "Free tier",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text"
+      ],
+      "source": "https://docs.github.com/en/github-models",
+      "facts": {
+        "Free allowance": "Free prototyping is subject to model and account limits.",
+        "Billing": "See GitHub’s plans and organization policies for paid inference and usage controls.",
+        "Authentication": "GitHub token with Models permission for the supported inference endpoint.",
+        "Endpoint": "https://models.github.ai/inference",
+        "OpenAI compatibility": "Unknown",
+        "India eligibility": "Unknown in the reviewed documentation."
+      },
+      "links": [
+        {
+          "label": "Model or setup documentation",
+          "href": "https://github.com/marketplace/models"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z"
+    },
+    {
+      "id": "cohere",
+      "title": "Cohere API",
+      "provider": "Cohere",
+      "category": "Hosted inference",
+      "summary": "Cohere exposes generation, embedding and reranking APIs with trial and production keys.",
+      "access": "Trial key",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Embeddings"
+      ],
+      "source": "https://docs.cohere.com/v2/docs/rate-limits",
+      "facts": {
+        "Free allowance": "Trial access has endpoint-specific rate limits and is intended for evaluation.",
+        "Billing": "Production keys have separate billing and usage rules.",
+        "Authentication": "Bearer API key.",
+        "Endpoint": "https://api.cohere.com/v2",
+        "OpenAI compatibility": "Unknown",
+        "India eligibility": "Unknown in the reviewed documentation."
+      },
+      "links": [
+        {
+          "label": "API key settings",
+          "href": "https://dashboard.cohere.com/api-keys"
+        },
+        {
+          "label": "Model or setup documentation",
+          "href": "https://docs.cohere.com/v2/docs/models"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z"
+    },
+    {
+      "id": "voyage",
+      "title": "Voyage AI API",
+      "provider": "Voyage AI",
+      "category": "Embeddings",
+      "summary": "Embedding and reranking APIs with model-specific first-use allowances.",
+      "access": "Initial allowance",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Embeddings",
+        "Reranking"
+      ],
+      "source": "https://docs.voyageai.com/docs/pricing",
+      "facts": {
+        "Free allowance": "The first 200 million tokens for voyage-4 are free per account; different allowances apply to other models.",
+        "Billing": "Usage beyond the documented allowance is priced per unit.",
+        "Authentication": "Bearer API key.",
+        "Endpoint": "https://api.voyageai.com/v1",
+        "OpenAI compatibility": "Unknown",
+        "India eligibility": "Unknown in the reviewed documentation."
+      },
+      "links": [],
+      "verified": "2026-12-02T19:50:37Z",
+      "models": [
+        {
+          "id": "voyage-4",
+          "href": "https://docs.voyageai.com/docs/pricing"
+        },
+        {
+          "id": "voyage-4-lite",
+          "href": "https://docs.voyageai.com/docs/pricing"
+        }
+      ]
+    },
+    {
+      "id": "jina",
+      "title": "Jina Embeddings API",
+      "provider": "Jina AI",
+      "category": "Embeddings",
+      "summary": "Embedding models with API-key-specific limits and model-specific terms.",
+      "access": "Free model variants",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Embeddings"
+      ],
+      "source": "https://jina.ai/embeddings/",
+      "facts": {
+        "Free allowance": "jina-embeddings-v4 is available without inference charges for research and non-commercial use.",
+        "Billing": "Free keys have throughput caps. Other usage can require purchased tokens.",
+        "Authentication": "Bearer API key.",
+        "Endpoint": "https://api.jina.ai/v1",
+        "OpenAI compatibility": "Unknown",
+        "RPM": "100",
+        "TPM": "100K",
+        "Quota scope": "Embeddings API with a free API key.",
+        "India eligibility": "Unknown in the reviewed documentation."
+      },
+      "links": [],
+      "verified": "2026-12-02T19:50:37Z",
+      "models": [
+        {
+          "id": "jina-embeddings-v4",
+          "href": "https://jina.ai/embeddings/"
+        }
+      ]
+    },
+    {
+      "id": "puter",
+      "title": "Puter AI",
+      "provider": "Puter",
+      "category": "Hosted SDK",
+      "summary": "Puter.js provides AI calls under an end-user usage model.",
+      "access": "User-billed access",
+      "platforms": [
+        "SDK"
+      ],
+      "tags": [
+        "Text",
+        "Image"
+      ],
+      "source": "https://developer.puter.com/pricing/",
+      "facts": {
+        "Free allowance": "Each Puter account includes a free allowance. Public pricing does not publish a fixed AI quota.",
+        "Billing": "Usage is metered to the end user’s Puter account.",
+        "Authentication": "Puter user authentication rather than a developer model API key.",
+        "Endpoint": "See official docs for deployment or SDK configuration.",
+        "OpenAI compatibility": "Unknown",
+        "India eligibility": "Unknown in the reviewed documentation."
+      },
+      "links": [
+        {
+          "label": "Model or setup documentation",
+          "href": "https://developer.puter.com/tutorials/serverless-ai-forever-free-for-developers/"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z"
+    },
+    {
+      "id": "deepgram-api",
+      "title": "Deepgram API",
+      "provider": "Deepgram",
+      "category": "Hosted inference",
+      "summary": "Speech recognition, speech synthesis and voice APIs.",
+      "access": "Initial credits",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Audio",
+        "Speech to text",
+        "Text to speech"
+      ],
+      "source": "https://deepgram.com/pricing",
+      "facts": {
+        "Free allowance": "The pay-as-you-go plan starts with $200 in initial credits.",
+        "Billing": "No credit card is required to start. Usage after the initial credit is pay-as-you-go.",
+        "India eligibility": "Unknown in the reviewed documentation.",
+        "OpenAI compatibility": "Unknown"
+      },
+      "links": [
+        {
+          "label": "Console and API keys",
+          "href": "https://console.deepgram.com/"
+        }
+      ],
+      "verified": "2026-12-02T19:58:46Z"
+    },
+    {
+      "id": "assemblyai-api",
+      "title": "AssemblyAI API",
+      "provider": "AssemblyAI",
+      "category": "Hosted inference",
+      "summary": "Pre-recorded and streaming speech recognition.",
+      "access": "Initial credits",
+      "platforms": [
+        "REST",
+        "WebSocket"
+      ],
+      "tags": [
+        "Audio",
+        "Speech to text"
+      ],
+      "source": "https://support.assemblyai.com/articles/5370767329-can-i-sign-up-for-free",
+      "facts": {
+        "Free allowance": "Free accounts receive $50 in initial credits, subject to feature restrictions.",
+        "Billing": "Upgrade the account after using the included credits.",
+        "Authentication": "API key in the Authorization header.",
+        "Endpoint": "https://api.assemblyai.com/v2/transcript",
+        "India eligibility": "Unknown in the reviewed documentation.",
+        "OpenAI compatibility": "Unknown"
+      },
+      "links": [
+        {
+          "label": "API key setup",
+          "href": "https://support.assemblyai.com/articles/7562135267-how-to-get-your-api-key"
+        },
+        {
+          "label": "Official pricing",
+          "href": "https://www.assemblyai.com/pricing"
+        }
+      ],
+      "verified": "2026-12-02T19:58:46Z"
+    },
+    {
+      "id": "ollama-api",
+      "title": "Ollama API",
+      "provider": "Ollama",
+      "category": "Local API",
+      "summary": "Run supported models locally and use the optional OpenAI-compatible endpoints.",
+      "access": "Local API",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Embeddings"
+      ],
+      "source": "https://docs.ollama.com/api/openai-compatibility",
+      "facts": {
+        "Free allowance": "Local requests have no provider inference bill. Hardware and model terms apply.",
+        "Billing": "Local inference is separate from Ollama Cloud and third-party charges.",
+        "Authentication": "The local endpoint does not require credentials by default.",
+        "Endpoint": "http://localhost:11434/v1",
+        "OpenAI compatibility": "Documented",
+        "India eligibility": "Local deployment; verify license terms and any separately used hosted services."
+      },
+      "links": [
+        {
+          "label": "Model or setup documentation",
+          "href": "https://ollama.com/search"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z",
+      "example": {
+        "url": "http://localhost:11434/v1/models",
+        "auth": "none",
+        "env": null,
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      }
+    },
+    {
+      "id": "lm-studio-api",
+      "title": "LM Studio API",
+      "provider": "LM Studio",
+      "category": "Local API",
+      "summary": "Start the LM Studio local server to expose loaded or downloadable models.",
+      "access": "Local API",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Embeddings"
+      ],
+      "source": "https://lmstudio.ai/docs/developer/openai-compat",
+      "facts": {
+        "Free allowance": "Local execution uses your computer rather than a hosted allowance.",
+        "Billing": "Review LM Studio terms and the chosen model license.",
+        "Authentication": "Local server settings govern authentication.",
+        "Endpoint": "http://localhost:1234/v1",
+        "OpenAI compatibility": "Documented",
+        "India eligibility": "Local deployment; verify license terms and any separately used hosted services."
+      },
+      "links": [],
+      "verified": "2026-12-02T19:50:37Z",
+      "example": {
+        "url": "http://localhost:1234/v1/models",
+        "auth": "none",
+        "env": null,
+        "source": "https://lmstudio.ai/docs/developer/openai-compat"
+      }
+    },
+    {
+      "id": "vllm-api",
+      "title": "vLLM API",
+      "provider": "vLLM Project",
+      "category": "Local API",
+      "summary": "Serve a supported model through a self-managed OpenAI-compatible server.",
+      "access": "Local API",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Embeddings"
+      ],
+      "source": "https://docs.vllm.ai/en/latest/serving/openai_compatible_server/",
+      "facts": {
+        "Free allowance": "No hosted allowance. Hardware, hosting and model terms apply.",
+        "Billing": "Self-managed infrastructure and model costs are separate.",
+        "Authentication": "Authentication depends on server configuration.",
+        "Endpoint": "http://localhost:8000/v1",
+        "OpenAI compatibility": "Documented",
+        "India eligibility": "Local deployment; verify license terms and any separately used hosted services."
+      },
+      "links": [],
+      "verified": "2026-12-02T19:50:37Z"
+    },
+    {
+      "id": "sglang-api",
+      "title": "SGLang API",
+      "provider": "SGLang",
+      "category": "Local API",
+      "summary": "Expose supported models through a self-managed inference server.",
+      "access": "Local API",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Vision"
+      ],
+      "source": "https://docs.sglang.io/docs/basic_usage/openai_api_completions",
+      "facts": {
+        "Free allowance": "No hosted quota. Your deployment determines capacity.",
+        "Billing": "Self-managed infrastructure and model costs are separate.",
+        "Authentication": "Authentication depends on server configuration.",
+        "Endpoint": "See official docs for deployment or SDK configuration.",
+        "OpenAI compatibility": "Documented",
+        "India eligibility": "Local deployment; verify license terms and any separately used hosted services."
+      },
+      "links": [],
+      "verified": "2026-12-02T19:50:37Z"
+    },
+    {
+      "id": "litellm-proxy",
+      "title": "LiteLLM Proxy",
+      "provider": "LiteLLM",
+      "category": "Local API",
+      "summary": "Run an OpenAI-compatible gateway to supported upstream model services.",
+      "access": "Local API",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Embeddings"
+      ],
+      "source": "https://docs.litellm.ai/docs/proxy/quick_start",
+      "facts": {
+        "Free allowance": "No model quota is provided by the local proxy.",
+        "Billing": "Upstream providers and hosting may charge for usage.",
+        "Authentication": "Proxy credentials and upstream provider keys depend on your deployment.",
+        "Endpoint": "See official docs for deployment or SDK configuration.",
+        "OpenAI compatibility": "Documented",
+        "India eligibility": "Local deployment; verify license terms and any separately used hosted services."
+      },
+      "links": [],
+      "verified": "2026-12-02T19:50:37Z"
+    },
+    {
+      "id": "openai-api",
+      "title": "OpenAI API",
+      "provider": "OpenAI",
+      "category": "Hosted inference",
+      "summary": "OpenAI’s developer platform with model-specific API pricing.",
+      "access": "Paid API",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Vision",
+        "Audio"
+      ],
+      "source": "https://developers.openai.com/api/docs/pricing",
+      "facts": {
+        "Free allowance": "A recurring hosted inference allowance is not documented here.",
+        "Billing": "API billing is separate from ChatGPT subscriptions.",
+        "Authentication": "Bearer API key.",
+        "Endpoint": "https://api.openai.com/v1",
+        "OpenAI compatibility": "Native API",
+        "India eligibility": "Unknown in the reviewed documentation.",
+        "Pricing": "gpt-5.4-mini (Standard): USD 0.75 input / 4.5 output per million tokens."
+      },
+      "links": [
+        {
+          "label": "API key settings",
+          "href": "https://platform.openai.com/api-keys"
+        },
+        {
+          "label": "Model or setup documentation",
+          "href": "https://developers.openai.com/api/docs/models"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z",
+      "models": [
+        {
+          "id": "gpt-5.4-mini",
+          "href": "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+        }
+      ],
+      "example": {
+        "url": "https://api.openai.com/v1/models",
+        "auth": "bearer",
+        "env": "OPENAI_API_KEY",
+        "source": "https://developers.openai.com/api/reference/resources/models/methods/list/"
+      },
+      "rates": [
+        {
+          "model": "gpt-5.4-mini",
+          "label": "Standard",
+          "input": 0.75,
+          "output": 4.5,
+          "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-api",
+      "title": "Claude API",
+      "provider": "Anthropic",
+      "category": "Hosted inference",
+      "summary": "First-party Claude model API with documented input and output token prices.",
+      "access": "Paid API",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Vision"
+      ],
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "facts": {
+        "Free allowance": "No recurring free API tier is confirmed here.",
+        "Billing": "Claude API usage and Claude subscription access have separate terms.",
+        "Authentication": "x-api-key and an anthropic-version header.",
+        "Endpoint": "https://api.anthropic.com/v1",
+        "OpenAI compatibility": "Unknown",
+        "India eligibility": "Unknown in the reviewed documentation.",
+        "Pricing": "claude-haiku-4-5-20251001 (Standard · legacy model): USD 1 input / 5 output per million tokens."
+      },
+      "links": [
+        {
+          "label": "API key settings",
+          "href": "https://platform.claude.com/settings/keys"
+        },
+        {
+          "label": "Model or setup documentation",
+          "href": "https://platform.claude.com/docs/en/models/overview"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z",
+      "models": [
+        {
+          "id": "claude-haiku-4-5-20251001",
+          "href": "https://platform.claude.com/docs/en/models/haiku-4-5/overview"
+        }
+      ],
+      "example": {
+        "url": "https://api.anthropic.com/v1/models",
+        "auth": "anthropic",
+        "env": "ANTHROPIC_API_KEY",
+        "source": "https://platform.claude.com/docs/en/api/models/list"
+      },
+      "rates": [
+        {
+          "model": "claude-haiku-4-5-20251001",
+          "label": "Standard · legacy model",
+          "input": 1,
+          "output": 5,
+          "source": "https://platform.claude.com/docs/en/models/haiku-4-5/overview"
+        }
+      ]
+    },
+    {
+      "id": "mistral-api",
+      "title": "Mistral API",
+      "provider": "Mistral AI",
+      "category": "Hosted inference",
+      "summary": "Mistral Studio documents model access and per-plan usage limits.",
+      "access": "Paid API",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Embeddings"
+      ],
+      "source": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
+      "facts": {
+        "Free allowance": "Current Free mode includes no API inference.",
+        "Billing": "Enable prepaid pay-as-you-go or an eligible plan that includes API usage.",
+        "Authentication": "Use the Studio API key.",
+        "Endpoint": "See official docs for deployment or SDK configuration.",
+        "OpenAI compatibility": "Unknown",
+        "India eligibility": "Unknown in the reviewed documentation."
+      },
+      "links": [
+        {
+          "label": "API key settings",
+          "href": "https://console.mistral.ai/"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z"
+    },
+    {
+      "id": "deepseek-api",
+      "title": "DeepSeek API",
+      "provider": "DeepSeek",
+      "category": "Hosted inference",
+      "summary": "DeepSeek hosts documented model aliases with peak and off-peak token prices.",
+      "access": "Paid API",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text"
+      ],
+      "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "facts": {
+        "Free allowance": "No recurring free inference allowance is confirmed here.",
+        "Billing": "Price depends on model, time and cache status.",
+        "Authentication": "Bearer API key.",
+        "Endpoint": "https://api.deepseek.com",
+        "OpenAI compatibility": "Documented",
+        "India eligibility": "Unknown in the reviewed documentation.",
+        "Pricing": "deepseek-flash (Peak · cache miss): USD 0.3 input / 1.2 output per million tokens. deepseek-flash (Off-peak · cache miss): USD 0.15 input / 0.6 output per million tokens."
+      },
+      "links": [],
+      "verified": "2026-12-02T19:50:37Z",
+      "models": [
+        {
+          "id": "deepseek-flash",
+          "href": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "alias": true
+        },
+        {
+          "id": "deepseek-v4-pro",
+          "href": "https://api-docs.deepseek.com/quick_start/pricing/"
+        }
+      ],
+      "rates": [
+        {
+          "model": "deepseek-flash",
+          "label": "Peak · cache miss",
+          "input": 0.3,
+          "output": 1.2,
+          "source": "https://api-docs.deepseek.com/quick_start/pricing/"
+        },
+        {
+          "model": "deepseek-flash",
+          "label": "Off-peak · cache miss",
+          "input": 0.15,
+          "output": 0.6,
+          "source": "https://api-docs.deepseek.com/quick_start/pricing/"
+        }
+      ]
+    },
+    {
+      "id": "together-api",
+      "title": "Together AI API",
+      "provider": "Together AI",
+      "category": "Hosted inference",
+      "summary": "Hosted inference for supported models with documented credits and billing requirements.",
+      "access": "Prepaid API",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Vision"
+      ],
+      "source": "https://docs.together.ai/docs/billing-credits",
+      "facts": {
+        "Free allowance": "The billing documentation requires bought credits for platform access.",
+        "Billing": "A minimum $15 credit purchase is documented. Keep a valid credit or debit card on file, even when ACH is the default.",
+        "Authentication": "Bearer API key.",
+        "Endpoint": "https://api.together.xyz/v1",
+        "OpenAI compatibility": "Documented",
+        "India eligibility": "Unknown in the reviewed documentation."
+      },
+      "links": [
+        {
+          "label": "Model or setup documentation",
+          "href": "https://docs.together.ai/docs/inference/openai-compatibility"
+        },
+        {
+          "label": "Card and payment requirements",
+          "href": "https://docs.together.ai/docs/billing-payment-methods"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z"
+    },
+    {
+      "id": "fireworks-api",
+      "title": "Fireworks AI API",
+      "provider": "Fireworks AI",
+      "category": "Hosted inference",
+      "summary": "Serverless inference with published pay-per-token model pricing.",
+      "access": "Paid API",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Vision"
+      ],
+      "source": "https://docs.fireworks.ai/",
+      "facts": {
+        "Free allowance": "No recurring free inference allowance is verified here.",
+        "Billing": "Check serverless rates and billing requirements before using a model.",
+        "Authentication": "Bearer API key.",
+        "Endpoint": "https://api.fireworks.ai/inference/v1",
+        "OpenAI compatibility": "Documented",
+        "India eligibility": "Unknown in the reviewed documentation."
+      },
+      "links": [
+        {
+          "label": "Model or setup documentation",
+          "href": "https://docs.fireworks.ai/api-reference/list-models"
+        }
+      ],
+      "verified": "2026-12-02T19:50:37Z"
+    },
+    {
+      "id": "perplexity-api",
+      "title": "Perplexity API",
+      "provider": "Perplexity",
+      "category": "Hosted inference",
+      "summary": "Search-grounded Sonar model access with usage-based pricing.",
+      "access": "Paid API",
+      "platforms": [
+        "REST"
+      ],
+      "tags": [
+        "Text",
+        "Search"
+      ],
+      "source": "https://docs.perplexity.ai/docs/getting-started/pricing",
+      "facts": {
+        "Free allowance": "No recurring free API allowance is verified here.",
+        "Billing": "Models may combine token pricing with request or search charges.",
+        "Authentication": "Bearer API key.",
+        "Endpoint": "https://api.perplexity.ai",
+        "OpenAI compatibility": "Documented",
+        "India eligibility": "Unknown in the reviewed documentation."
+      },
+      "links": [],
+      "verified": "2026-12-02T19:50:37Z"
     }
   ]
 }

@@ -1,0 +1,86 @@
+.model-explorer .api-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 17px;
+  margin: 0;
+  min-width: 0;
+  border-bottom: 1px solid var(--line);
+}
+.model-explorer .tools-collections { margin: 0; }
+.model-filter-row { grid-template-columns: 76px minmax(0,1fr); }
+.model-tray { display: grid; grid-template-columns: minmax(125px,auto) minmax(0,1fr) auto; }
+.model-tray[hidden], .model-scroll-tip[hidden] { display: none; }
+.model-selection { display: flex; flex-wrap: wrap; gap: 5px; min-width: 0; }
+.model-selected-chip { min-height: 32px; padding-inline: 6px; text-align: left; }
+.model-identity { display: flex; align-items: center; gap: 8px; }
+.model-identity > div { min-width: 0; overflow-wrap: anywhere; }
+.model-identity strong { display: inline-block; font-size: 13px; line-height: 1.35; }
+.model-identity .tools-meta { margin-block-start: 2px; }
+.model-explorer .table-wrap {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--surface);
+}
+.model-explorer .table-wrap:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.model-explorer .table-wrap table { min-width: 1070px; }
+.model-explorer .table-wrap th, .model-explorer .table-wrap td {
+  text-align: left;
+  padding: 9px 10px;
+  vertical-align: middle;
+  white-space: normal;
+}
+.model-explorer .table-wrap td { border-block-start: 1px solid var(--line); }
+.model-explorer .table-wrap tr:hover td { background: var(--soft); }
+.model-explorer .table-wrap td:nth-child(1) { min-width: 195px; }
+.model-explorer .table-wrap td:nth-child(2) { min-width: 130px; }
+.model-explorer .table-wrap td:nth-child(3) { min-width: 90px; }
+.model-explorer .table-wrap td:nth-child(7) { min-width: 124px; }
+.model-explorer .table-wrap td:nth-child(7) .btn:not(.tool-icon-button) { padding-inline: 6px; }
+.model-table-actions { display: grid; gap: 3px; }
+.model-table-actions .actions { flex-wrap: nowrap; gap: 4px; }
+.model-table-actions .tool-icon-button { flex: 0 0 33px; padding: 0; }
+.model-table-actions .tools-compare-check { min-height: 24px; }
+[data-model-bookmark][aria-pressed=true] .icon { fill: currentColor; }
+.model-scroll-tip { display: none; }
+.model-skeleton { display: grid; gap: 6px; }
+.model-skeleton > div { min-height: 49px; border: 1px solid var(--line); border-radius: 7px; background: var(--soft); }
+.model-detail, .model-comparison, .model-secondary, .model-availability, .model-hosts, .model-local {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.model-detail .detail-terms { margin-block: 3px; }
+.model-detail .table-wrap table { min-width: 450px; }
+.model-detail .table-wrap th, .model-comparison th { white-space: normal; }
+.model-secondary { align-content: start; padding: 12px 0; }
+.model-secondary .btn, .model-local > .btn { justify-self: start; }
+.model-secondary .model-availability table { min-width: 390px; }
+.model-secondary .model-availability td:first-child { min-width: 0; overflow-wrap: anywhere; }
+.model-detail .model-identity strong { font-size: 15px; }
+.detail-drawer:has(.model-comparison) { width: min(100%,930px); }
+.model-comparison th { min-width: 125px; }
+.model-comparison .table-wrap { border: 1px solid var(--line); border-radius: 8px; margin: 4px 0; }
+@media (max-width: 1120px) {
+  .model-scroll-tip:not([hidden]) { display: block; }
+  .model-tray { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .model-explorer .api-tabs { order: 0; gap: 8px 14px; }
+  .model-explorer .api-tabs a { min-height: 40px; }
+  .model-filter-row { grid-template-columns: 77px minmax(0,1fr); }
+  .model-explorer .table-wrap td .btn { min-height: 44px; }
+  .model-table-actions .tools-compare-check, .model-selected-chip { min-height: 44px; }
+}
+@media (max-width: 480px) {
+  .model-explorer .api-tabs, .model-explorer .model-categories {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+  .model-explorer .api-tabs a, .model-categories .filter { flex: none; white-space: nowrap; }
+  .model-detail .detail-terms { grid-template-columns: minmax(86px,1fr) minmax(0,1.55fr); }
+}

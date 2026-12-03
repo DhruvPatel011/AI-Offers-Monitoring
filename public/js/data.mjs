@@ -1,3 +1,5 @@
+import { settingsPreferences } from './preferences.mjs';
+
 export function httpsUrl(value) {
   if (typeof value !== 'string' || !/^https:\/\//i.test(value) || /[\x00-\x20\x7f\\]/.test(value)) return null;
   try {
@@ -25,16 +27,45 @@ export async function getJSON(url) {
   }
 }
 
-export async function readPublished(path, config) {
-  if (config && config.repository !== 'OWNER/REPO') {
-    try {
-      return await getJSON(`https://raw.githubusercontent.com/${config.repository}/${config.branch}/public/${path}`);
-    } catch (error) {
-      if (error.message !== 'HTTP 404') throw error;
+export function publishedUrl(path, config) {
+  return config && config.repository !== 'OWNER/REPO'
+    ? `https://raw.githubusercontent.com/${config.repository}/${config.branch}/public/${path}` : null;
+}
+
+export async function freshestSnapshot(path, config, validate, previous, cacheBust = false) {
+  async function read(url) {
+    const data = await getJSON(url);
+    if (!validate(data)) throw Error('Invalid snapshot schema');
+    return data;
+  }
+  const time = data => data?.checked ? Date.parse(data.checked) : 0;
+  const raw = publishedUrl(path, config);
+  if (!raw) {
+    try { return {data: await read(path), origin: 'Bundled snapshot', cached: true}; }
+    catch (error) {
+      if (!previous) throw error;
+      return {data: previous, origin: 'Last loaded snapshot', cached: true, error: error.message};
     }
   }
-  return getJSON(path);
+  let remote;
+  let error;
+  try {
+    remote = await read(cacheBust ? `${raw}?t=${Date.now()}` : raw);
+  } catch (failure) {
+    error = failure.message;
+  }
+  if (remote?.checked && time(remote) >= time(previous) && Date.now() - time(remote) <= snapshotStaleMs) {
+    return {data: remote, origin: 'GitHub snapshot', cached: false};
+  }
+  const bundled = await read(path).catch(() => null);
+  const options = [[remote, 'GitHub snapshot'], [previous, 'Last loaded snapshot'], [bundled, 'Bundled snapshot']]
+    .filter(([data]) => data).sort(([a], [b]) => time(b) - time(a));
+  if (!options.length) throw Error(error || 'No valid snapshot');
+  const [[data, origin]] = options;
+  return {data, origin, cached: origin !== 'GitHub snapshot', error};
 }
+
+export const snapshotStaleMs = 3 * 3600000;
 
 export function calendarDate(value) {
   return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) &&
@@ -58,13 +89,18 @@ export function validSnapshot(snapshot) {
     httpsUrl(source.url) && ['index', 'page'].includes(source.mode) &&
     (source.error == null || text(source.error)) &&
     [source.checked, source.last_success, source.changed].every(value => value == null || scanTimestamp(value)));
-  const offerText = ['id', 'provider', 'title', 'kind', 'eligibility', 'price', 'payment', 'renewal'];
+  const offerText = ['provider', 'title', 'kind', 'eligibility', 'price', 'payment', 'renewal'];
   const offerStatuses = ['Active (reviewed terms)', 'Upcoming', 'Ended', 'Needs recheck', 'Unknown'];
-  const validOffers = snapshot.offers.every(offer => offer && offerText.every(key => text(offer[key])) &&
-    offer.india === 'Confirmed India' && offerStatuses.includes(offer.status) &&
-    httpsUrl(offer.source) && httpsUrl(offer.claim) &&
-    [offer.start, offer.expiry].every(value => value === 'Unknown' || calendarDate(value)) &&
-    (offer.start === 'Unknown' || offer.expiry === 'Unknown' || offer.start <= offer.expiry));
+  const ids = new Set();
+  const validOffers = snapshot.offers.every(offer => {
+    if (!offer || typeof offer.id !== 'string' || !/^[a-z0-9-]{1,80}$/.test(offer.id) || ids.has(offer.id)) return false;
+    ids.add(offer.id);
+    return offerText.every(key => text(offer[key])) &&
+      offer.india === 'Confirmed India' && offerStatuses.includes(offer.status) &&
+      httpsUrl(offer.source) && httpsUrl(offer.claim) &&
+      [offer.start, offer.expiry].every(value => value === 'Unknown' || calendarDate(value)) &&
+      (offer.start === 'Unknown' || offer.expiry === 'Unknown' || offer.start <= offer.expiry);
+  });
   return validSources && validOffers;
 }
 
@@ -73,9 +109,11 @@ export function fmt(x) {
     return 'Not available';
   }
 
-  return new Intl.DateTimeFormat('en-IN', {
-    timeZone: 'Asia/Kolkata',
+  const {locale, timeZone} = settingsPreferences();
+  const zone = timeZone === 'local' ? undefined : timeZone === 'utc' ? 'UTC' : 'Asia/Kolkata';
+  return new Intl.DateTimeFormat(locale, {
+    timeZone: zone,
     dateStyle: 'medium',
     timeStyle: 'short'
-  }).format(new Date(x)) + ' IST';
+  }).format(new Date(x)) + (timeZone === 'local' ? ' (device time)' : timeZone === 'utc' ? ' UTC' : ' IST');
 }

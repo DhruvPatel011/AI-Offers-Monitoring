@@ -1,33 +1,481 @@
 {
   "schema": 1,
-  "checked": "2026-12-02T02:00:49+00:00",
+  "checked": "2026-12-02T20:28:51+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-02T02:00:49+00:00",
-      "lastSuccess": "2026-12-02T02:00:49+00:00",
-      "error": null
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "",
+      "modified": ""
     },
     {
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-02T02:00:49+00:00",
-      "lastSuccess": "2026-12-02T02:00:49+00:00",
-      "error": null
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "",
+      "modified": ""
     },
     {
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-02T02:00:49+00:00",
-      "lastSuccess": "2026-12-02T02:00:49+00:00",
-      "error": null
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "",
+      "modified": ""
+    },
+    {
+      "id": "aws-ml",
+      "provider": "AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "",
+      "modified": "Wed, 02 Dec 2026 17:52:26 GMT"
+    },
+    {
+      "id": "deepmind",
+      "provider": "Google",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "\"128Ulw\"",
+      "modified": ""
+    },
+    {
+      "id": "cloudflare-ai",
+      "provider": "Cloudflare",
+      "url": "https://blog.cloudflare.com/tag/ai/rss/",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "",
+      "modified": ""
+    },
+    {
+      "id": "huggingface",
+      "provider": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"42b36-4GjpqXbfpSsyFTXWnRM3MsDUxrU\"",
+      "modified": ""
+    },
+    {
+      "id": "mistral",
+      "provider": "Mistral AI",
+      "url": "https://mistral.ai/news/rss",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"a0c695c2dc21ea89e5bf9404c915cd0b-ssl\"",
+      "modified": ""
+    },
+    {
+      "id": "elevenlabs",
+      "provider": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/rss.xml",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "",
+      "modified": ""
+    },
+    {
+      "id": "meta-ml",
+      "provider": "Meta",
+      "url": "https://engineering.fb.com/category/ml-applications/feed/",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"111b89c0cd88826161de5c9d6a10d183\"",
+      "modified": "Tue, 01 Dec 2026 23:19:07 GMT"
+    },
+    {
+      "id": "nvidia-dev",
+      "provider": "NVIDIA",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "\"0bc10e91d912881daf0a2e59ad08e3f1\"",
+      "modified": "Wed, 02 Dec 2026 18:30:51 GMT"
+    },
+    {
+      "id": "openai-python",
+      "provider": "OpenAI",
+      "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"fb23f84ef2f380619446f13521c119faa99d26e9aaacc746c133d57fdf447ed2\"",
+      "modified": ""
+    },
+    {
+      "id": "claude-python",
+      "provider": "Anthropic",
+      "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"05585b4b354c7d4b4a3da280ff2ec8334b14911af27447943de1dfb3072df7e5\"",
+      "modified": ""
+    },
+    {
+      "id": "gemini-python",
+      "provider": "Google",
+      "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"12593a93eaff94d5df32a1b9a973613f69eb8aebe5c632e19446a642d27cc056\"",
+      "modified": ""
+    },
+    {
+      "id": "transformers",
+      "provider": "Hugging Face",
+      "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"b80b60688ab087f78570114b81028ff7b7a3ea2a2b83d846409873abdb59cddc\"",
+      "modified": ""
+    },
+    {
+      "id": "diffusers",
+      "provider": "Hugging Face",
+      "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
+      "modified": ""
+    },
+    {
+      "id": "ollama",
+      "provider": "Ollama",
+      "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"f4ce0f0c5a4f74a8eb2d80a6156e8e409d62ed6254ac47087a23c64da2812344\"",
+      "modified": ""
+    },
+    {
+      "id": "pytorch",
+      "provider": "PyTorch",
+      "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"79b499cf58d90cdb09c0099acfac3eb3192b94ad0c2ee584519e43c884c5406e\"",
+      "modified": ""
+    },
+    {
+      "id": "vllm",
+      "provider": "vLLM",
+      "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"7cefda63a764cc5f4ff2cc00b6fcf76cf13fb4d7b2205d50644bdc0ea3eeaf95\"",
+      "modified": ""
+    },
+    {
+      "id": "langchain",
+      "provider": "LangChain",
+      "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"7d00fdc26063dc5ced5064fde3d56b7e0f4d94205e434f3fa66a868330edc98b\"",
+      "modified": ""
+    },
+    {
+      "id": "mcp-python",
+      "provider": "Model Context Protocol",
+      "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
+      "modified": ""
+    },
+    {
+      "id": "mistral-python",
+      "provider": "Mistral AI",
+      "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"ae13004d7b187084a08cd7c2d718e54f1a01d4ee1a915144dfef5982334a7fb4\"",
+      "modified": ""
+    },
+    {
+      "id": "open-webui",
+      "provider": "Open WebUI",
+      "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
+      "checked": "2026-12-02T20:28:51+00:00",
+      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "error": null,
+      "etag": "W/\"40eafb2f0d68ea01acb51abeaf9bfe1cea1b7c2b667b106c56995720473bf89d\"",
+      "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-b29cd02dde08de0185eb",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "The demand for frontier intelligence",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "source": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published": "2026-12-02T20:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "id": "news-49abbdc1c6e300e0ccc2",
+      "provider": "GitHub",
+      "feed": "github-copilot",
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "category": "Improvement",
+      "tags": [
+        "Improvement",
+        "Copilot",
+        "Account Management"
+      ],
+      "source": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "published": "2026-12-02T18:22:05+00:00",
+      "topic": "Developer updates",
+      "excerpt": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit…"
+    },
+    {
+      "id": "news-6507bf4c3c7c82dd01a4",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+      "category": "Agentic AI / Generative AI",
+      "tags": [
+        "Agentic AI / Generative AI",
+        "Data Science",
+        "Simulation / Modeling / Design",
+        "BioNeMo",
+        "Drug Discovery",
+        "GTC DC",
+        "Parabricks"
+      ],
+      "source": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b",
+      "published": "2026-12-02T18:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design. The..."
+    },
+    {
+      "id": "news-df4d582138149c864442",
+      "provider": "Hugging Face",
+      "feed": "transformers",
+      "title": "Transformers · Patch release v5.25.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+      "published": "2026-12-02T17:30:34+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Transformers"
+      ]
+    },
+    {
+      "id": "news-e5e272e7744c80be5ffb",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+      "category": "Agentic AI / Generative AI",
+      "tags": [
+        "Agentic AI / Generative AI",
+        "Developer Tools & Techniques",
+        "Computational Chemistry / Materials Science",
+        "Machine Learning & Artificial Intelligence",
+        "NeMo",
+        "Nemotron",
+        "Reinforcement Learning",
+        "SC26",
+        "Scientific Computing"
+      ],
+      "source": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain",
+      "published": "2026-12-02T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents..."
+    },
+    {
+      "id": "news-b63be8ae138dbd99f726",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published": "2026-12-02T15:59:23+00:00",
+      "topic": "Product updates"
+    },
+    {
+      "id": "news-c304407594bd76da7368",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "category": "Agentic AI / Generative AI",
+      "tags": [
+        "Agentic AI / Generative AI",
+        "Data Center / Cloud",
+        "Developer Tools & Techniques",
+        "Top Stories",
+        "Groq 3 LPU",
+        "Groq 3 LPX",
+        "GTC DC",
+        "HPC / Scientific Computing",
+        "Quantum Computing"
+      ],
+      "source": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
+      "published": "2026-12-02T15:10:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction…"
+    },
+    {
+      "id": "news-8d911eb36001a8ea18e1",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "published": "2026-12-02T15:06:47+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-c5914629b663f4720d05",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "Making AI fluent in Cretan",
+      "category": "Company",
+      "tags": [
+        "Company"
+      ],
+      "source": "https://elevenlabs.io/blog/cretan-language",
+      "published": "2026-12-02T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "ElevenLabs and Athena Research Center recorded 100 hours of Cretan speech so voice AI can work for the dialect as well as it…"
+    },
+    {
+      "id": "news-f428fd236726746dfb2f",
+      "provider": "Mistral AI",
+      "feed": "mistral",
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://mistral.ai/news/keyrings-textorca-watermark",
+      "published": "2026-12-02T10:46:44+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-6ceb81f63199a4b7e8c3",
+      "provider": "Mistral AI",
+      "feed": "mistral",
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://mistral.ai/news/content-authenticity",
+      "published": "2026-12-02T10:43:32+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-aebbfcc22f9e39429d85",
+      "provider": "Mistral AI",
+      "feed": "mistral",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://mistral.ai/news/glm-5-4",
+      "published": "2026-12-02T05:19:19+00:00",
+      "topic": "Product updates",
+      "excerpt": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window."
+    },
+    {
+      "id": "news-0abb83084e8c2bbed409",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.62.2",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
+      "published": "2026-12-02T02:35:18+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
+    },
+    {
+      "id": "news-00b0a3e085df8a1ab37b",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.62.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.62.1",
+      "published": "2026-12-02T01:22:18+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
+    },
+    {
+      "id": "news-02aec8b53abe4b2322f6",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Bringing dots to more people in ChatGPT",
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "source": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published": "2026-12-02T00:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at…"
+    },
+    {
+      "id": "news-ca3a682dd88315fcf916",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.62.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+      "published": "2026-12-01T22:57:00+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
+    },
     {
       "id": "news-03131219414bb0369d3a",
       "provider": "GitHub",
@@ -40,7 +488,149 @@
         "Copilot"
       ],
       "source": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
-      "published": "2026-12-01T22:10:45+00:00"
+      "published": "2026-12-01T22:10:45+00:00",
+      "topic": "Deprecations",
+      "excerpt": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for…"
+    },
+    {
+      "id": "news-068f78636796e5b6ebeb",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "category": "Agentic AI / Generative AI",
+      "tags": [
+        "Agentic AI / Generative AI",
+        "Data Center / Cloud",
+        "Trustworthy AI / Cybersecurity",
+        "Groq 3 LPX",
+        "GTC DC",
+        "OpenShell",
+        "Vera Rubin"
+      ],
+      "source": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+      "published": "2026-12-01T19:58:05+00:00",
+      "topic": "Announcements",
+      "excerpt": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep…"
+    },
+    {
+      "id": "news-d6f9aa998252f104c03f",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "category": "Agentic AI / Generative AI",
+      "tags": [
+        "Agentic AI / Generative AI",
+        "Data Center / Cloud",
+        "Edge Computing",
+        "Top Stories",
+        "AI Agent",
+        "Cosmos",
+        "CUDA-X",
+        "Geospatial",
+        "GTC DC",
+        "Physical AI"
+      ],
+      "source": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+      "published": "2026-12-01T19:40:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space..."
+    },
+    {
+      "id": "news-4d3e067e5b7054c50c15",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "category": "Developer Tools & Techniques",
+      "tags": [
+        "Developer Tools & Techniques",
+        "Networking / Communications",
+        "Simulation / Modeling / Design",
+        "Top Stories",
+        "5G / 6G",
+        "GTC DC"
+      ],
+      "source": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks",
+      "published": "2026-12-01T19:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicles, buildings, and moving objects. Integrated sensing..."
+    },
+    {
+      "id": "news-49f1c76ba4385c2802b6",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "category": "Data Center / Cloud",
+      "tags": [
+        "Data Center / Cloud",
+        "Data Science",
+        "Developer Tools & Techniques",
+        "Top Stories",
+        "AI Agent",
+        "CUDA-X",
+        "Data Analytics / Processing",
+        "GPUDirect",
+        "GTC DC",
+        "Vera CPU"
+      ],
+      "source": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+      "published": "2026-12-01T19:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise…"
+    },
+    {
+      "id": "news-b3a2cbf3b0d4c5f22c5c",
+      "provider": "Hugging Face",
+      "feed": "transformers",
+      "title": "Transformers · Release v5.25.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+      "published": "2026-12-01T18:05:19+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Transformers"
+      ]
+    },
+    {
+      "id": "news-a65a484546ff728e74a1",
+      "provider": "Google",
+      "feed": "deepmind",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "published": "2026-12-01T17:01:46+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-8a3a6b050a30c2ccbf1c",
+      "provider": "Google",
+      "feed": "deepmind",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "published": "2026-12-01T16:58:29+00:00",
+      "topic": "Announcements",
+      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+    },
+    {
+      "id": "news-799422a3ff901175842d",
+      "provider": "Anthropic",
+      "feed": "claude-python",
+      "title": "Claude Python SDK · v2.16.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+      "published": "2026-12-01T16:38:55+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Claude Python SDK"
+      ]
     },
     {
       "id": "news-0578a492dd719d534746",
@@ -52,7 +642,118 @@
         "Company"
       ],
       "source": "https://openai.com/index/openai-aws-reinvent-2026",
-      "published": "2026-12-01T16:30:00+00:00"
+      "published": "2026-12-01T16:30:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    },
+    {
+      "id": "news-167cc122864d48b1c744",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published": "2026-12-01T15:50:26+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-f4a660aad11ca908181d",
+      "provider": "Mistral AI",
+      "feed": "mistral",
+      "title": "Voxtral Transcribe 3: Under the hood.",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+      "published": "2026-12-01T12:00:23+00:00",
+      "topic": "Announcements",
+      "excerpt": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to…"
+    },
+    {
+      "id": "news-e01c027503816dc4ea89",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "How CyberAgent Legit made music for the dance floor with ElevenMusic",
+      "category": "Customer Stories",
+      "tags": [
+        "Customer Stories"
+      ],
+      "source": "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic",
+      "published": "2026-12-01T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Japanese dance team CyberAgent Legit used ElevenMusic to create three original tracks for its solo show at Toyosu PIT in Tokyo."
+    },
+    {
+      "id": "news-a8c41d54811f47c1d561",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "What is a knowledge base?",
+      "category": "Resources",
+      "tags": [
+        "Resources"
+      ],
+      "source": "https://elevenlabs.io/blog/what-is-a-knowledge-base",
+      "published": "2026-12-01T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Learn what is a knowledge base, the types (internal, external, AI-powered), examples, and how ElevenAgents uses knowledge bases with RAG to provide context"
+    },
+    {
+      "id": "news-a219f55e46ebbff61b29",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "Nothing’s new Ear (note) uses ElevenLabs Scribe v3 to transcribe recordings",
+      "category": "Company",
+      "tags": [
+        "Company"
+      ],
+      "source": "https://elevenlabs.io/blog/nothing-ear-note",
+      "published": "2026-12-01T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Nothing's first AI hardware product, Ear (note), records conversations and uses ElevenLabs Scribe v3 to turn them into accurate transcripts."
+    },
+    {
+      "id": "news-48f77c7f1bb0ee4556cc",
+      "provider": "Cloudflare",
+      "feed": "cloudflare-ai",
+      "title": "Post-quantum cryptography is still safe",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Cryptography",
+        "Post-Quantum",
+        "Research"
+      ],
+      "source": "https://blog.cloudflare.com/pq-is-still-safe",
+      "published": "2026-12-01T01:04:14+00:00",
+      "topic": "Announcements",
+      "excerpt": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than…"
+    },
+    {
+      "id": "news-10d2162787d225ebcdd5",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "published": "2026-11-30T22:15:02+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-76006c920dd9966c85c0",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.61.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+      "published": "2026-11-30T21:21:41+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
     },
     {
       "id": "news-bf3a42422129d9e12bfa",
@@ -65,7 +766,9 @@
         "Copilot"
       ],
       "source": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-      "published": "2026-11-30T21:12:27+00:00"
+      "published": "2026-11-30T21:12:27+00:00",
+      "topic": "Deprecations",
+      "excerpt": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits,…"
     },
     {
       "id": "news-8a901234fcd146b9737a",
@@ -78,7 +781,63 @@
         "Copilot"
       ],
       "source": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-      "published": "2026-11-30T19:59:59+00:00"
+      "published": "2026-11-30T19:59:59+00:00",
+      "topic": "Product updates",
+      "excerpt": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate…"
+    },
+    {
+      "id": "news-8bc12d7dba533aedfe60",
+      "provider": "Anthropic",
+      "feed": "claude-python",
+      "title": "Claude Python SDK · v2.15.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "published": "2026-11-30T19:30:21+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Claude Python SDK"
+      ]
+    },
+    {
+      "id": "news-e3b34c50ac1a4b34e15e",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon SageMaker",
+        "Amazon SageMaker AI",
+        "Europe",
+        "Generative AI*",
+        "Industries",
+        "Responsible AI",
+        "Technical How-to",
+        "Fine Tuning",
+        "Generative AI"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+      "published": "2026-11-30T18:55:54+00:00",
+      "topic": "Announcements",
+      "excerpt": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit…"
+    },
+    {
+      "id": "news-ed60d4891512b20520fa",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "category": "Agentic AI / Generative AI",
+      "tags": [
+        "Agentic AI / Generative AI",
+        "Nemotron"
+      ],
+      "source": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
+      "published": "2026-11-30T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents…"
     },
     {
       "id": "news-af6f245f558be2b21504",
@@ -93,7 +852,20 @@
         "AI"
       ],
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "published": "2026-11-30T17:00:00+00:00"
+      "published": "2026-11-30T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+    },
+    {
+      "id": "news-d8ce1ccdf4ac4fcbf88f",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published": "2026-11-30T15:10:01+00:00",
+      "topic": "Announcements"
     },
     {
       "id": "news-2e598992e77a1b9f2b8c",
@@ -106,7 +878,57 @@
         "AI"
       ],
       "source": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "published": "2026-11-30T15:00:00+00:00"
+      "published": "2026-11-30T15:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping…"
+    },
+    {
+      "id": "news-08fba4038b5b168c1126",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/nvidia/autofa",
+      "published": "2026-11-30T13:56:10+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-47bb3376ffa7931ebf73",
+      "provider": "Mistral AI",
+      "feed": "mistral",
+      "title": "Introducing Mistral Multimodal Embed",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://mistral.ai/news/mistral-multimodal-embed",
+      "published": "2026-11-30T12:00:18+00:00",
+      "topic": "Product updates",
+      "excerpt": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment."
+    },
+    {
+      "id": "news-6c829c501c557fd22af1",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "How to connect an AI phone agent to a phone number: Twilio, SIP trunk, or register call",
+      "category": "Resources",
+      "tags": [
+        "Resources"
+      ],
+      "source": "https://elevenlabs.io/blog/connect-an-ai-phone-agent",
+      "published": "2026-11-30T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Connect an AI phone agent to a phone number with Twilio import, a register call endpoint, or SIP trunking. Compare options, transfers, and…"
+    },
+    {
+      "id": "news-6852b0c2f6764cdd54ca",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Edge AI in wonderland",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "published": "2026-11-30T11:16:32+00:00",
+      "topic": "Announcements"
     },
     {
       "id": "news-c342853d324ffd162b14",
@@ -118,7 +940,9 @@
         "Startup"
       ],
       "source": "https://openai.com/business/customer-stories/netomi-2026",
-      "published": "2026-11-30T08:00:00+00:00"
+      "published": "2026-11-30T08:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
     },
     {
       "id": "news-ed36a6f663ddfbb00cf6",
@@ -130,7 +954,9 @@
         "Company"
       ],
       "source": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "published": "2026-11-30T00:00:00+00:00"
+      "published": "2026-11-30T00:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
     },
     {
       "id": "news-a435f3dde9cf1dba2e55",
@@ -140,7 +966,94 @@
       "category": "Announcement",
       "tags": [],
       "source": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "published": "2026-11-30T00:00:00+00:00"
+      "published": "2026-11-30T00:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
+    },
+    {
+      "id": "news-5cba3345482d7fd3b20d",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "Agent-to-agent communication: How AI agents work together",
+      "category": "Resources",
+      "tags": [
+        "Resources"
+      ],
+      "source": "https://elevenlabs.io/blog/what-is-agent-to-agent-communication",
+      "published": "2026-11-27T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Learn how agent-to-agent communication works, how the A2A protocol compares with MCP, and how AI agents delegate tasks and share context across systems."
+    },
+    {
+      "id": "news-3fb5c9c4e6c55b911073",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "Webinar recap: Refresh your Black Friday ads with ElevenCreative",
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "source": "https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative",
+      "published": "2026-11-27T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Ad platforms now use your creative to find buyers. Here's how teams refresh, test, and localize ads every week through January."
+    },
+    {
+      "id": "news-c2bd7953104652e48b06",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/video-trainium3",
+      "published": "2026-11-27T00:00:00+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-5e7004317a04e455b2d7",
+      "provider": "Ollama",
+      "feed": "ollama",
+      "title": "Ollama · v0.40.19",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+      "published": "2026-11-26T17:52:02+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Ollama"
+      ]
+    },
+    {
+      "id": "news-2d5caefa0047dd945990",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "What is AI transcription: The complete guide",
+      "category": "Resources",
+      "tags": [
+        "Resources"
+      ],
+      "source": "https://elevenlabs.io/blog/what-is-ai-transcription",
+      "published": "2026-11-26T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Learn what is AI transcription and how it works, which features to look for, and how teams use it for meetings and support.…"
+    },
+    {
+      "id": "news-9e0d0eeab0a50f4ec7e7",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.60.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
+      "published": "2026-11-26T07:09:55+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
     },
     {
       "id": "news-3bbb672e7b646bafa310",
@@ -153,7 +1066,120 @@
         "Copilot"
       ],
       "source": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-      "published": "2026-11-25T22:18:03+00:00"
+      "published": "2026-11-25T22:18:03+00:00",
+      "topic": "Pricing"
+    },
+    {
+      "id": "news-b05cb6b9da022bcabbbe",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-core==1.8.5",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5",
+      "published": "2026-11-25T21:52:39+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-fbfb87c9825e59f92e18",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-anthropic==1.7.13",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.13",
+      "published": "2026-11-25T21:41:59+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-48919c55052d9c9281a8",
+      "provider": "Cloudflare",
+      "feed": "cloudflare-ai",
+      "title": "Introducing Search for Agents",
+      "category": "Agents",
+      "tags": [
+        "Agents",
+        "AI",
+        "AI Search"
+      ],
+      "source": "https://blog.cloudflare.com/search-for-agents",
+      "published": "2026-11-25T14:00:00+00:00",
+      "topic": "Product updates",
+      "excerpt": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native…"
+    },
+    {
+      "id": "news-5b89c1a6efb3434dde66",
+      "provider": "Open WebUI",
+      "feed": "open-webui",
+      "title": "Open WebUI · v0.13.5",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/open-webui/open-webui/releases/tag/v0.13.5",
+      "published": "2026-11-25T09:37:55+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Open WebUI"
+      ]
+    },
+    {
+      "id": "news-9d073debfa9f6067ff71",
+      "provider": "Anthropic",
+      "feed": "claude-python",
+      "title": "Claude Python SDK · v2.14.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0",
+      "published": "2026-11-24T21:00:57+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Claude Python SDK"
+      ]
+    },
+    {
+      "id": "news-137088c2e6efb531ccf0",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.59.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.59.0",
+      "published": "2026-11-24T19:18:59+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
+    },
+    {
+      "id": "news-417be228cec59f8a2ed9",
+      "provider": "Hugging Face",
+      "feed": "transformers",
+      "title": "Transformers · Patch release v5.24.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/transformers/releases/tag/v5.24.1",
+      "published": "2026-11-24T16:13:08+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Transformers"
+      ]
     },
     {
       "id": "news-a7a0adf7d6c734e350c9",
@@ -167,7 +1193,37 @@
         "AI"
       ],
       "source": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
-      "published": "2026-11-24T16:00:00+00:00"
+      "published": "2026-11-24T16:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
+    },
+    {
+      "id": "news-3dd1b9f8bd706ae35146",
+      "provider": "Mistral AI",
+      "feed": "mistral-python",
+      "title": "Mistral Python SDK · python - v3.9.0 - 2026-11-24 14:51:52",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/mistralai/client-python/releases/tag/v3.9.0",
+      "published": "2026-11-24T15:02:47+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Mistral Python SDK"
+      ]
+    },
+    {
+      "id": "news-616293296550946fa78f",
+      "provider": "Google",
+      "feed": "deepmind",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+      "published": "2026-11-24T13:07:53+00:00",
+      "topic": "Announcements",
+      "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
     },
     {
       "id": "news-ac2f786b30f6d45772c4",
@@ -179,7 +1235,9 @@
         "Science"
       ],
       "source": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "published": "2026-11-24T13:00:00+00:00"
+      "published": "2026-11-24T13:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
     },
     {
       "id": "news-7758c04a629331bf9638",
@@ -191,17 +1249,41 @@
         "Science"
       ],
       "source": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "published": "2026-11-24T11:00:00+00:00"
+      "published": "2026-11-24T11:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
     },
     {
-      "id": "news-7e14b56be67443085907",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "How Intentful uses dots to make more time for growth",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://openai.com/business/customer-stories/intentful-dots",
-      "published": "2026-11-24T00:00:00+00:00"
+      "id": "news-b24333cc89f9425e4c7b",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+      "category": "Amazon Bedrock",
+      "tags": [
+        "Amazon Bedrock",
+        "Announcements",
+        "Intermediate (200)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls",
+      "published": "2026-11-24T05:01:14+00:00",
+      "topic": "Developer updates",
+      "excerpt": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two…"
+    },
+    {
+      "id": "news-dbf3279a2f3448f95b8e",
+      "provider": "Ollama",
+      "feed": "ollama",
+      "title": "Ollama · v0.40.18",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
+      "published": "2026-11-24T04:18:13+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Ollama"
+      ]
     },
     {
       "id": "news-a3c9028eefd69cfd15ff",
@@ -211,7 +1293,9 @@
       "category": "Announcement",
       "tags": [],
       "source": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "published": "2026-11-24T00:00:00+00:00"
+      "published": "2026-11-24T00:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
     },
     {
       "id": "news-89a905d5eae9fa3ef5a8",
@@ -221,7 +1305,20 @@
       "category": "Announcement",
       "tags": [],
       "source": "https://openai.com/business/customer-stories/ifood",
-      "published": "2026-11-24T00:00:00+00:00"
+      "published": "2026-11-24T00:00:00+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-7e14b56be67443085907",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "How Intentful uses dots to make more time for growth",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/business/customer-stories/intentful-dots",
+      "published": "2026-11-24T00:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
     },
     {
       "id": "news-b0689cf87ab570a441c8",
@@ -233,7 +1330,201 @@
         "Security"
       ],
       "source": "https://openai.com/index/introducing-shirudo",
-      "published": "2026-11-23T21:20:00+00:00"
+      "published": "2026-11-23T21:20:00+00:00",
+      "topic": "Product updates",
+      "excerpt": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches."
+    },
+    {
+      "id": "news-c36030c5dc637b1c4cf3",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-huggingface==1.3.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-huggingface%3D%3D1.3.0",
+      "published": "2026-11-23T20:48:58+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-4bdc51d30c7c5af08e38",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.58.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
+      "published": "2026-11-23T19:00:21+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
+    },
+    {
+      "id": "news-eb8d6c92b28dd998d009",
+      "provider": "Anthropic",
+      "feed": "claude-python",
+      "title": "Claude Python SDK · v2.13.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
+      "published": "2026-11-23T18:34:26+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Claude Python SDK"
+      ]
+    },
+    {
+      "id": "news-1b6dc1cf7c6b183060ef",
+      "provider": "Mistral AI",
+      "feed": "mistral-python",
+      "title": "Mistral Python SDK · python - v3.8.0 - 2026-11-18 21:15:53",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/mistralai/client-python/releases/tag/v3.8.0",
+      "published": "2026-11-23T17:39:58+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Mistral Python SDK"
+      ]
+    },
+    {
+      "id": "news-ac571e9147b7e294e591",
+      "provider": "Mistral AI",
+      "feed": "mistral-python",
+      "title": "Mistral Python SDK · python - v3.6.0 - 2026-10-28 09:22:50",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/mistralai/client-python/releases/tag/v3.6.0",
+      "published": "2026-11-23T17:39:56+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Mistral Python SDK"
+      ]
+    },
+    {
+      "id": "news-82bc2cd70887eb5e90cc",
+      "provider": "Mistral AI",
+      "feed": "mistral-python",
+      "title": "Mistral Python SDK · python - v3.5.0 - 2026-10-25 19:52:34",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/mistralai/client-python/releases/tag/v3.5.0",
+      "published": "2026-11-23T17:39:55+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Mistral Python SDK"
+      ]
+    },
+    {
+      "id": "news-c97d78eecd7f2129d4e9",
+      "provider": "Mistral AI",
+      "feed": "mistral-python",
+      "title": "Mistral Python SDK · python - v3.4.0 - 2026-10-23 19:58:27",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/mistralai/client-python/releases/tag/v3.4.0",
+      "published": "2026-11-23T17:39:53+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Mistral Python SDK"
+      ]
+    },
+    {
+      "id": "news-695259937c7d48cfe139",
+      "provider": "Mistral AI",
+      "feed": "mistral-python",
+      "title": "Mistral Python SDK · python - v3.3.0 - 2026-10-20 17:02:07",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/mistralai/client-python/releases/tag/v3.3.0",
+      "published": "2026-11-23T17:39:52+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Mistral Python SDK"
+      ]
+    },
+    {
+      "id": "news-2566fc35e31229f455b8",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-nomic==1.1.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-nomic%3D%3D1.1.0",
+      "published": "2026-11-23T17:21:22+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-f9bd82dcc84144a976df",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-fireworks==1.8.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.0",
+      "published": "2026-11-23T17:13:23+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-c518a03fea920a1bf861",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-exa==1.2.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-exa%3D%3D1.2.0",
+      "published": "2026-11-23T17:09:50+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-c8eaebd134c28ca82bbe",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-qdrant==1.2.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
+      "published": "2026-11-23T17:04:39+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
     },
     {
       "id": "news-4f5fe20de68e9dfdec37",
@@ -248,19 +1539,37 @@
         "AI"
       ],
       "source": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
-      "published": "2026-11-23T17:00:00+00:00"
+      "published": "2026-11-23T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI…"
     },
     {
-      "id": "news-10878202550bbbf922d1",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Connected intelligence for in-house legal",
-      "category": "Webinars",
+      "id": "news-895b540db6a8889e694c",
+      "provider": "Google",
+      "feed": "deepmind",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+      "published": "2026-11-23T16:59:40+00:00",
+      "topic": "Announcements",
+      "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
+    },
+    {
+      "id": "news-8079982904ab531b9cf0",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-perplexity==1.5.0",
+      "category": "Release notes",
       "tags": [
-        "Webinars"
+        "Release notes"
       ],
-      "source": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "published": "2026-11-23T08:00:00+00:00"
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-perplexity%3D%3D1.5.0",
+      "published": "2026-11-23T16:51:03+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
     },
     {
       "id": "news-1259b534687dd8b31711",
@@ -272,7 +1581,69 @@
         "Startup"
       ],
       "source": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "published": "2026-11-23T08:00:00+00:00"
+      "published": "2026-11-23T08:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
+    },
+    {
+      "id": "news-10878202550bbbf922d1",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Connected intelligence for in-house legal",
+      "category": "Webinars",
+      "tags": [
+        "Webinars"
+      ],
+      "source": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "published": "2026-11-23T08:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams…"
+    },
+    {
+      "id": "news-c2c3b48be6d14cf67dc9",
+      "feed": "reviewed",
+      "tags": [],
+      "provider": "Anthropic",
+      "title": "Anthropic deprecates Claude Opus 4.5 on the Claude API",
+      "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "published": "2026-11-23",
+      "category": "Deprecation notice",
+      "topic": "Deprecations",
+      "summary": "Anthropic published a retirement schedule for Claude Opus 4.5 on its API and named Claude Opus 5.5 as the replacement.",
+      "changes": [
+        "The notice covers both the dated Opus 4.5 model ID and its undated alias."
+      ],
+      "audience": "Developers calling Claude Opus 4.5 through Anthropic-operated platforms. Other hosts can have different schedules.",
+      "impact": "Check applications for claude-opus-4-5-20251101 and claude-opus-4-5, then review Anthropic’s migration guidance.",
+      "products": [
+        "Claude API",
+        "Claude Opus 4.5"
+      ],
+      "event": {
+        "date": "2027-01-22",
+        "label": "Scheduled API retirement"
+      },
+      "related": {
+        "apis": [
+          "anthropic-api"
+        ]
+      }
+    },
+    {
+      "id": "news-7cedfd958b6d7a17aac2",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Meta ads is now available in AWS Quick",
+      "category": "Announcements",
+      "tags": [
+        "Announcements",
+        "AWS Quick",
+        "Foundational (100)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick",
+      "published": "2026-11-22T01:59:13+00:00",
+      "topic": "Product updates",
+      "excerpt": "AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns…"
     },
     {
       "id": "news-1a10f1676d46fc01a909",
@@ -284,7 +1655,120 @@
         "Research"
       ],
       "source": "https://openai.com/index/perplexity-and-intelligence",
-      "published": "2026-11-22T00:00:00+00:00"
+      "published": "2026-11-22T00:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
+    },
+    {
+      "id": "news-4bdb6d39f683fd871529",
+      "provider": "Hugging Face",
+      "feed": "transformers",
+      "title": "Transformers · Release v5.24.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+      "published": "2026-11-21T12:28:26+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Transformers"
+      ]
+    },
+    {
+      "id": "news-4867bfdeb843196c6aa5",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
+      "category": "Announcements",
+      "tags": [
+        "Announcements",
+        "AWS Quick",
+        "Foundational (100)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together",
+      "published": "2026-11-21T01:06:42+00:00",
+      "topic": "Product updates",
+      "excerpt": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and…"
+    },
+    {
+      "id": "news-f6e744ab21c05cebfa08",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
+      "category": "Amazon ElastiCache",
+      "tags": [
+        "Amazon ElastiCache",
+        "Expert (400)",
+        "Technical How-to"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill",
+      "published": "2026-11-21T00:14:26+00:00",
+      "topic": "Announcements",
+      "excerpt": "Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference…"
+    },
+    {
+      "id": "news-24a3a35b947b3236755b",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
+      "category": "Amazon SageMaker HyperPod",
+      "tags": [
+        "Amazon SageMaker HyperPod",
+        "Announcements",
+        "Intermediate (200)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm",
+      "published": "2026-11-20T23:07:03+00:00",
+      "topic": "Product updates",
+      "excerpt": "Amazon SageMaker HyperPod now offers managed cluster extensions for observability and user management, bringing declarative, API- and console-driven configuration to the software running…"
+    },
+    {
+      "id": "news-d5bec1fa3b07f6176fa0",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon SageMaker HyperPod",
+        "Technical How-to"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters",
+      "published": "2026-11-20T22:35:24+00:00",
+      "topic": "Product updates",
+      "excerpt": "Amazon SageMaker HyperPod introduces the Global Inference Gateway, one managed endpoint that routes inference requests across your HyperPod clusters in one Region or…"
+    },
+    {
+      "id": "news-fb0117cbcf0e24c7c776",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "How Standard Bank Group automates AI risk assessment for generative AI",
+      "category": "Intermediate (200)",
+      "tags": [
+        "Intermediate (200)",
+        "Thought Leadership"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai",
+      "published": "2026-11-20T20:37:31+00:00",
+      "topic": "Announcements",
+      "excerpt": "Standard Bank Group automated the evidence behind its generative AI approval gates. Working with AWS Professional Services, the bank built an assessment in…"
+    },
+    {
+      "id": "news-8fd5a8e76f0db8219e41",
+      "provider": "Anthropic",
+      "feed": "claude-python",
+      "title": "Claude Python SDK · v2.12.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.12.0",
+      "published": "2026-11-20T15:56:21+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Claude Python SDK"
+      ]
     },
     {
       "id": "news-7ad44f990f0c53ef2e2a",
@@ -294,17 +1778,25 @@
       "category": "Announcement",
       "tags": [],
       "source": "https://openai.com/index/combatting-adversarial-distillation",
-      "published": "2026-11-20T10:00:00+00:00"
+      "published": "2026-11-20T10:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
     },
     {
-      "id": "news-8145fefb47ff1ca9fa55",
+      "id": "news-f808ee90f673e0a7cfbd",
       "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://openai.com/business/customer-stories/hebbia",
-      "published": "2026-11-20T00:00:00+00:00"
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.57.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.57.0",
+      "published": "2026-11-20T01:27:57+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
     },
     {
       "id": "news-c1a2af93db54bfcf7c21",
@@ -316,7 +1808,37 @@
         "Research"
       ],
       "source": "https://openai.com/index/introducing-medchembench",
-      "published": "2026-11-20T00:00:00+00:00"
+      "published": "2026-11-20T00:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
+    },
+    {
+      "id": "news-8145fefb47ff1ca9fa55",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/business/customer-stories/hebbia",
+      "published": "2026-11-20T00:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality."
+    },
+    {
+      "id": "news-483b8aad3f75186ef3a2",
+      "provider": "Anthropic",
+      "feed": "claude-python",
+      "title": "Claude Python SDK · v2.11.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
+      "published": "2026-11-19T19:14:21+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Claude Python SDK"
+      ]
     },
     {
       "id": "news-056cf0b58a3dbace6833",
@@ -329,7 +1851,9 @@
         "AI"
       ],
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
-      "published": "2026-11-19T18:00:00+00:00"
+      "published": "2026-11-19T18:00:00+00:00",
+      "topic": "Developer updates",
+      "excerpt": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API."
     },
     {
       "id": "news-63610b904de29506452a",
@@ -341,31 +1865,91 @@
         "AI"
       ],
       "source": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson",
-      "published": "2026-11-19T17:00:00+00:00"
+      "published": "2026-11-19T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode."
     },
     {
-      "id": "news-9342dbf934e428aa00c1",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "category": "Engineering",
+      "id": "news-daf2b3e0d41882f49981",
+      "provider": "Cloudflare",
+      "feed": "cloudflare-ai",
+      "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
+      "category": "AI",
       "tags": [
-        "Engineering"
+        "AI",
+        "Developers",
+        "Machine Learning",
+        "Open Source",
+        "Workers AI"
       ],
-      "source": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "published": "2026-11-19T08:00:00+00:00"
+      "source": "https://blog.cloudflare.com/open-clairic",
+      "published": "2026-11-18T22:00:00+00:00",
+      "topic": "Product updates",
+      "excerpt": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models."
     },
     {
-      "id": "news-a890a236270cc5e31862",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Deploying Daybreak Red",
-      "category": "Guides",
+      "id": "news-4e2fa6d45da3ff044cb7",
+      "provider": "Google",
+      "feed": "gemini-python",
+      "title": "Google Gen AI Python SDK · v3.6.1",
+      "category": "Release notes",
       "tags": [
-        "Guides"
+        "Release notes"
       ],
-      "source": "https://openai.com/business/learn/deploying-daybreak-red",
-      "published": "2026-11-19T00:00:00+00:00"
+      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.6.1",
+      "published": "2026-11-18T21:48:51+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Google Gen AI Python SDK"
+      ]
+    },
+    {
+      "id": "news-fd9bebbff7e692862dad",
+      "provider": "Google",
+      "feed": "deepmind",
+      "title": "Introducing Gemini 4 Neon",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://deepmind.google/blog/introducing-gemini-4-neon",
+      "published": "2026-11-18T21:35:43+00:00",
+      "topic": "Model releases"
+    },
+    {
+      "id": "news-a946de570e778246012f",
+      "provider": "Google",
+      "feed": "deepmind",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+      "published": "2026-11-18T21:35:43+00:00",
+      "topic": "Model releases"
+    },
+    {
+      "id": "news-ca9ca0837de1673fe715",
+      "provider": "Google",
+      "feed": "deepmind",
+      "title": "Genie 4 is now available",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://deepmind.google/blog/genie-4-is-now-available",
+      "published": "2026-11-18T18:13:42+00:00",
+      "topic": "Product updates"
+    },
+    {
+      "id": "news-3d16b33e276c2c798960",
+      "provider": "Meta",
+      "feed": "meta-ml",
+      "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
+      "category": "DevInfra",
+      "tags": [
+        "DevInfra",
+        "ML Applications"
+      ],
+      "source": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models",
+      "published": "2026-11-18T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Our previous post in this series introduced the Ranking Engineer Agent (REA), an autonomous system that generates hypotheses, designs experiments, and proves new…"
     },
     {
       "id": "news-0191a8cf5007a7e305ee",
@@ -379,7 +1963,72 @@
         "AI"
       ],
       "source": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
-      "published": "2026-11-18T17:00:00+00:00"
+      "published": "2026-11-18T17:00:00+00:00",
+      "topic": "Product updates",
+      "excerpt": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today."
+    },
+    {
+      "id": "news-4b89713f18e26e2b61b9",
+      "provider": "Meta",
+      "feed": "meta-ml",
+      "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
+      "category": "DevInfra",
+      "tags": [
+        "DevInfra",
+        "ML Applications"
+      ],
+      "source": "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem",
+      "published": "2026-11-18T16:59:38+00:00",
+      "topic": "Announcements",
+      "excerpt": "As ML ecosystems grow to a large number of production models, the bottleneck is no longer inventing new techniques to improve these models,…"
+    },
+    {
+      "id": "news-55481b0909ecdb2fa342",
+      "provider": "Google",
+      "feed": "gemini-python",
+      "title": "Google Gen AI Python SDK · v3.6.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.6.0",
+      "published": "2026-11-18T07:09:36+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Google Gen AI Python SDK"
+      ]
+    },
+    {
+      "id": "news-6090d5abd57ae0a1f4da",
+      "provider": "Google",
+      "feed": "gemini-python",
+      "title": "Google Gen AI Python SDK · v3.5.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.5.0",
+      "published": "2026-11-18T02:17:01+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Google Gen AI Python SDK"
+      ]
+    },
+    {
+      "id": "news-8dc839ee9693568f48e5",
+      "provider": "Anthropic",
+      "feed": "claude-python",
+      "title": "Claude Python SDK · v2.10.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.10.0",
+      "published": "2026-11-17T18:28:13+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Claude Python SDK"
+      ]
     },
     {
       "id": "news-830da74434e8505c737e",
@@ -394,7 +2043,73 @@
         "AI"
       ],
       "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
-      "published": "2026-11-17T17:00:00+00:00"
+      "published": "2026-11-17T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration…"
+    },
+    {
+      "id": "news-984b1b256996788c565d",
+      "provider": "Open WebUI",
+      "feed": "open-webui",
+      "title": "Open WebUI · v0.13.4",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/open-webui/open-webui/releases/tag/v0.13.4",
+      "published": "2026-11-17T14:46:26+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Open WebUI"
+      ]
+    },
+    {
+      "id": "news-c876496118766282bf93",
+      "provider": "vLLM",
+      "feed": "vllm",
+      "title": "vLLM · v0.34.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+      "published": "2026-11-16T23:22:00+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "vLLM"
+      ]
+    },
+    {
+      "id": "news-04a6a67971ee18ebe5ca",
+      "provider": "Google",
+      "feed": "gemini-python",
+      "title": "Google Gen AI Python SDK · v3.4.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.4.0",
+      "published": "2026-11-16T21:30:16+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Google Gen AI Python SDK"
+      ]
+    },
+    {
+      "id": "news-7b30e0d510db4989239a",
+      "provider": "Anthropic",
+      "feed": "claude-python",
+      "title": "Claude Python SDK · v2.9.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.9.0",
+      "published": "2026-11-16T16:47:17+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Claude Python SDK"
+      ]
     },
     {
       "id": "news-11608d311d0047796796",
@@ -408,7 +2123,72 @@
         "AI"
       ],
       "source": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026",
-      "published": "2026-11-16T14:00:00+00:00"
+      "published": "2026-11-16T14:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Plan holiday road trips, get route tips, find local appointments, and search your saved lists with new Ask Maps features."
+    },
+    {
+      "id": "news-a443b3b05538516102c1",
+      "provider": "Cloudflare",
+      "feed": "cloudflare-ai",
+      "title": "Kitesurf is now open source",
+      "category": "Agents",
+      "tags": [
+        "Agents",
+        "AI",
+        "Browser Run",
+        "Open Source",
+        "Rust",
+        "WebAssembly",
+        "Workers"
+      ],
+      "source": "https://blog.cloudflare.com/kitesurf-open-source",
+      "published": "2026-11-13T20:20:21+00:00",
+      "topic": "Announcements",
+      "excerpt": "Kitesurf, our experimental browser engine for AI agents, is now open source. Inspect the code, run it locally, or deploy your own instance…"
+    },
+    {
+      "id": "news-a1c4ce12170e4f18f3a7",
+      "provider": "Hugging Face",
+      "feed": "transformers",
+      "title": "Transformers · Release v5.23.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/transformers/releases/tag/v5.23.0",
+      "published": "2026-11-13T14:10:57+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Transformers"
+      ]
+    },
+    {
+      "id": "news-fb75312f56d0fce8426e",
+      "provider": "Google",
+      "feed": "gemini-python",
+      "title": "Google Gen AI Python SDK · v3.3.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.3.0",
+      "published": "2026-11-12T19:37:25+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Google Gen AI Python SDK"
+      ]
+    },
+    {
+      "id": "news-5b69826eead48a963c75",
+      "provider": "Google",
+      "feed": "deepmind",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
+      "published": "2026-11-12T18:00:50+00:00",
+      "topic": "Model releases"
     },
     {
       "id": "news-d6d23163b98ddfa1ea7a",
@@ -422,7 +2202,25 @@
         "AI"
       ],
       "source": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade",
-      "published": "2026-11-12T18:00:00+00:00"
+      "published": "2026-11-12T18:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses."
+    },
+    {
+      "id": "news-16d1d30dcd8fe22bce6b",
+      "provider": "Hugging Face",
+      "feed": "diffusers",
+      "title": "Diffusers · Diffusers 0.43.0: MiniMax-H3-Image, Pika H3 Flex, P-H3-Image, Kandinsky S2V, and PAN 2",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/diffusers/releases/tag/v0.43.0",
+      "published": "2026-11-12T05:22:22+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Diffusers"
+      ]
     },
     {
       "id": "news-02bfed5e7aa817ea9dcb",
@@ -435,7 +2233,39 @@
         "AI"
       ],
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
-      "published": "2026-11-11T18:00:00+00:00"
+      "published": "2026-11-11T18:00:00+00:00",
+      "topic": "Developer updates",
+      "excerpt": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions."
+    },
+    {
+      "id": "news-c933882f1a7e1eeadb11",
+      "provider": "Google",
+      "feed": "gemini-python",
+      "title": "Google Gen AI Python SDK · v3.2.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.2.0",
+      "published": "2026-11-11T17:22:30+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Google Gen AI Python SDK"
+      ]
+    },
+    {
+      "id": "news-a9d455a278e954da5c52",
+      "provider": "Meta",
+      "feed": "meta-ml",
+      "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
+      "category": "ML Applications",
+      "tags": [
+        "ML Applications"
+      ],
+      "source": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads",
+      "published": "2026-11-11T17:00:38+00:00",
+      "topic": "Announcements",
+      "excerpt": "Ads ranking models are growing toward LLM scale faster than the hardware to run them can keep up. An extra unit of compute…"
     },
     {
       "id": "news-3d65ccc2f5cdce6978b3",
@@ -448,7 +2278,9 @@
         "AI"
       ],
       "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop",
-      "published": "2026-11-11T16:00:00+00:00"
+      "published": "2026-11-11T16:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist."
     },
     {
       "id": "news-e09fad6dcc25f1ba697c",
@@ -462,7 +2294,41 @@
         "AI"
       ],
       "source": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu",
-      "published": "2026-11-11T09:00:00+00:00"
+      "published": "2026-11-11T09:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "A new online archive of Esther Mahlangu’s life and art is now on Google Arts & Culture."
+    },
+    {
+      "id": "news-ab2c14a0d266a4c96cc2",
+      "provider": "Ollama",
+      "feed": "ollama",
+      "title": "Ollama · v0.40.17",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.17",
+      "published": "2026-11-10T22:25:00+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Ollama"
+      ]
+    },
+    {
+      "id": "news-2025820d576461218801",
+      "provider": "Google",
+      "feed": "gemini-python",
+      "title": "Google Gen AI Python SDK · v3.1.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.1.0",
+      "published": "2026-11-10T20:13:56+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Google Gen AI Python SDK"
+      ]
     },
     {
       "id": "news-fafff4292c09fd9370c5",
@@ -477,7 +2343,40 @@
         "AI"
       ],
       "source": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices",
-      "published": "2026-11-10T19:00:00+00:00"
+      "published": "2026-11-10T19:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more."
+    },
+    {
+      "id": "news-d45227965598a9a1d43b",
+      "provider": "Meta",
+      "feed": "meta-ml",
+      "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
+      "category": "ML Applications",
+      "tags": [
+        "ML Applications"
+      ],
+      "source": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations",
+      "published": "2026-11-10T17:00:49+00:00",
+      "topic": "Announcements",
+      "excerpt": "Your algorithm is a suite of AI-powered tools that makes Facebook recommendations more transparent and steerable, with a single editable view of the…"
+    },
+    {
+      "id": "news-a76b19b1ad268ee60cd9",
+      "provider": "Meta",
+      "feed": "meta-ml",
+      "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
+      "category": "DevInfra",
+      "tags": [
+        "DevInfra",
+        "ML Applications",
+        "Open Source",
+        "Production Engineering"
+      ],
+      "source": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml",
+      "published": "2026-11-10T16:59:31+00:00",
+      "topic": "Announcements",
+      "excerpt": "Triton Low-Level Extensions (TLX), is an extension to Triton that helps engineers optimize GPU performance while preserving Triton’s productive programming model. TLX introduces…"
     },
     {
       "id": "news-e192e4f92a704298f96f",
@@ -495,7 +2394,9 @@
         "Gemini models"
       ],
       "source": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration",
-      "published": "2026-11-10T14:00:00+00:00"
+      "published": "2026-11-10T14:00:00+00:00",
+      "topic": "Deprecations",
+      "excerpt": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in…"
     },
     {
       "id": "news-c979be8e72cc92b8a0fb",
@@ -508,7 +2409,123 @@
         "AI"
       ],
       "source": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare",
-      "published": "2026-11-10T13:00:00+00:00"
+      "published": "2026-11-10T13:00:00+00:00",
+      "topic": "Product updates",
+      "excerpt": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works."
+    },
+    {
+      "id": "news-9e6aebddb26b309846fc",
+      "provider": "Ollama",
+      "feed": "ollama",
+      "title": "Ollama · v0.40.16",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.16",
+      "published": "2026-11-09T18:21:19+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Ollama"
+      ]
+    },
+    {
+      "id": "news-39ffeccec83e6a89a32c",
+      "provider": "Open WebUI",
+      "feed": "open-webui",
+      "title": "Open WebUI · v0.13.3",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/open-webui/open-webui/releases/tag/v0.13.3",
+      "published": "2026-11-08T23:48:24+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Open WebUI"
+      ]
+    },
+    {
+      "id": "news-1228507ec8203815c931",
+      "provider": "Open WebUI",
+      "feed": "open-webui",
+      "title": "Open WebUI · v0.13.2",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/open-webui/open-webui/releases/tag/v0.13.2",
+      "published": "2026-11-08T11:53:42+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Open WebUI"
+      ]
+    },
+    {
+      "id": "news-8d14df2b9c9c78ee5ccd",
+      "provider": "Open WebUI",
+      "feed": "open-webui",
+      "title": "Open WebUI · v0.13.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/open-webui/open-webui/releases/tag/v0.13.1",
+      "published": "2026-11-08T11:07:53+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Open WebUI"
+      ]
+    },
+    {
+      "id": "news-878fd3793321c4bbb74a",
+      "provider": "Hugging Face",
+      "feed": "transformers",
+      "title": "Transformers · Patch release v5.22.2",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/transformers/releases/tag/v5.22.2",
+      "published": "2026-11-06T15:43:27+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Transformers"
+      ]
+    },
+    {
+      "id": "news-2170df56b76c38758e4a",
+      "provider": "Google",
+      "feed": "gemini-python",
+      "title": "Google Gen AI Python SDK · v3.0.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.0.0",
+      "published": "2026-11-06T02:02:16+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Google Gen AI Python SDK"
+      ]
+    },
+    {
+      "id": "news-7f97ab3d43dc53a44c97",
+      "provider": "Cloudflare",
+      "feed": "cloudflare-ai",
+      "title": "Agents aren’t humans (but they kinda are)",
+      "category": "Agents",
+      "tags": [
+        "Agents",
+        "AI",
+        "Bots",
+        "Privacy",
+        "Security"
+      ],
+      "source": "https://blog.cloudflare.com/trusted-agent-delegation",
+      "published": "2026-11-05T17:03:04+00:00",
+      "topic": "Announcements",
+      "excerpt": "AI agents act for millions, but servers see intermediaries that strip user visibility. This post defines the problem space and introduces a collaborative…"
     },
     {
       "id": "news-485654c1f98a7cdcb606",
@@ -522,7 +2539,102 @@
         "AI"
       ],
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
-      "published": "2026-11-05T17:00:00+00:00"
+      "published": "2026-11-05T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing."
+    },
+    {
+      "id": "news-5bd02a39074589ea287c",
+      "provider": "Mistral AI",
+      "feed": "mistral",
+      "title": "Le Chonk brings the brains. Studio puts it to work.",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://mistral.ai/news/build-with-studio",
+      "published": "2026-11-05T12:00:14+00:00",
+      "topic": "Announcements",
+      "excerpt": "Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure."
+    },
+    {
+      "id": "news-982ed481e075c1fb75dc",
+      "provider": "Cloudflare",
+      "feed": "cloudflare-ai",
+      "title": "See the agents, set the terms: New visibility and control for personal agents",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Analytics",
+        "Bot Management",
+        "Product News",
+        "Security"
+      ],
+      "source": "https://blog.cloudflare.com/personal-agents-visibility-control",
+      "published": "2026-11-04T14:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Personal AI agents have changed how users interact with the web, blurring the lines between automated and human traffic. Learn how Cloudflare gives…"
+    },
+    {
+      "id": "news-53eff4b4e1cfd4521d99",
+      "provider": "Ollama",
+      "feed": "ollama",
+      "title": "Ollama · v0.40.15",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.15",
+      "published": "2026-11-03T22:52:31+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Ollama"
+      ]
+    },
+    {
+      "id": "news-118b730385e3e12aa051",
+      "provider": "Meta",
+      "feed": "meta-ml",
+      "title": "F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale",
+      "category": "ML Applications",
+      "tags": [
+        "ML Applications",
+        "Production Engineering"
+      ],
+      "source": "https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production",
+      "published": "2026-11-03T17:00:35+00:00",
+      "topic": "Announcements",
+      "excerpt": "Facebook Feature Framework (F3) is Meta’s framework for authoring, compiling, and serving the machine learning features underlying ads ranking models, where a single…"
+    },
+    {
+      "id": "news-e0f30097ee56763488a5",
+      "provider": "Open WebUI",
+      "feed": "open-webui",
+      "title": "Open WebUI · v0.13.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/open-webui/open-webui/releases/tag/v0.13.0",
+      "published": "2026-11-03T12:23:16+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Open WebUI"
+      ]
+    },
+    {
+      "id": "news-b53d42e9c538fd7656ef",
+      "provider": "Ollama",
+      "feed": "ollama",
+      "title": "Ollama · v0.40.14",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.14",
+      "published": "2026-11-03T01:40:40+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Ollama"
+      ]
     },
     {
       "id": "news-996c88dfa31d64c0a9d6",
@@ -540,7 +2652,798 @@
         "Google Research"
       ],
       "source": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
-      "published": "2026-11-02T17:45:00+00:00"
+      "published": "2026-11-02T17:45:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Here are Google’s latest AI updates from October 2026"
+    },
+    {
+      "id": "news-109261365670d3352ab7",
+      "provider": "vLLM",
+      "feed": "vllm",
+      "title": "vLLM · v0.33.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+      "published": "2026-11-02T10:10:05+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "vLLM"
+      ]
+    },
+    {
+      "id": "news-81802293805c759b39af",
+      "provider": "Mistral AI",
+      "feed": "mistral-python",
+      "title": "Mistral Python SDK · python - v3.7.0 - 2026-11-01 20:09:31",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/mistralai/client-python/releases/tag/v3.7.0",
+      "published": "2026-11-01T20:09:32+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Mistral Python SDK"
+      ]
+    },
+    {
+      "id": "news-75a20b079e3b9559a8e8",
+      "provider": "Hugging Face",
+      "feed": "transformers",
+      "title": "Transformers · Patch release v5.22.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/transformers/releases/tag/v5.22.1",
+      "published": "2026-10-30T09:36:03+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Transformers"
+      ]
+    },
+    {
+      "id": "news-d3c308689d2183a239cc",
+      "provider": "Meta",
+      "feed": "meta-ml",
+      "title": "Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach at Full Scale",
+      "category": "AI Research",
+      "tags": [
+        "AI Research",
+        "ML Applications",
+        "Security & Privacy"
+      ],
+      "source": "https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale",
+      "published": "2026-10-29T16:00:12+00:00",
+      "topic": "Announcements",
+      "excerpt": "Over the last year we’ve been sharing our work leveraging large language models to catch bugs on the fly — a novel approach…"
+    },
+    {
+      "id": "news-128755116b8b9c05fe32",
+      "provider": "Hugging Face",
+      "feed": "transformers",
+      "title": "Transformers · v5.22.0: Mistral Large 4 (Le Chonk)",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/transformers/releases/tag/v5.22.0",
+      "published": "2026-10-29T14:15:39+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Transformers"
+      ]
+    },
+    {
+      "id": "news-5a25565ab71a8d06b3b9",
+      "provider": "Mistral AI",
+      "feed": "mistral",
+      "title": "Le Chonk: Built for Coders, Trusted by Defenders.",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://mistral.ai/news/mistral-large-4-oss",
+      "published": "2026-10-29T12:00:07+00:00",
+      "topic": "Announcements",
+      "excerpt": "The weights of Mistral Large 4 (Le Chonk) are now open. A 1T parameter multimodal model, and best open-weight model for coding, trained…"
+    },
+    {
+      "id": "news-cd818b7e31c5d44f1028",
+      "provider": "Open WebUI",
+      "feed": "open-webui",
+      "title": "Open WebUI · v0.12.5",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/open-webui/open-webui/releases/tag/v0.12.5",
+      "published": "2026-10-29T09:08:03+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Open WebUI"
+      ]
+    },
+    {
+      "id": "news-255532568ba55074da7d",
+      "provider": "Ollama",
+      "feed": "ollama",
+      "title": "Ollama · v0.40.13",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.13",
+      "published": "2026-10-28T19:55:04+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Ollama"
+      ]
+    },
+    {
+      "id": "news-5b8b12525ad43ea9a68a",
+      "provider": "PyTorch",
+      "feed": "pytorch",
+      "title": "PyTorch · PyTorch 2.15.0 Release",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/pytorch/pytorch/releases/tag/v2.15.0",
+      "published": "2026-10-28T17:09:49+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "PyTorch"
+      ]
+    },
+    {
+      "id": "news-7087cf4134227bcb6937",
+      "provider": "Meta",
+      "feed": "meta-ml",
+      "title": "Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design",
+      "category": "ML Applications",
+      "tags": [
+        "ML Applications",
+        "Production Engineering"
+      ],
+      "source": "https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design",
+      "published": "2026-10-28T16:00:01+00:00",
+      "topic": "Announcements",
+      "excerpt": "This post describes the next generation of Meta Andromeda, Meta’s personalized ads retrieval engine, and how co-designing the model, system, and GPU hardware…"
+    },
+    {
+      "id": "news-7cb522fa07995fb5ac19",
+      "provider": "Hugging Face",
+      "feed": "diffusers",
+      "title": "Diffusers · v0.42.1 — fix component resolution in `from_pretrained` to prevent `trust_remote_code` bypass",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/diffusers/releases/tag/v0.42.1",
+      "published": "2026-10-27T07:41:43+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Diffusers"
+      ]
+    },
+    {
+      "id": "news-740c5733ca5094b5da38",
+      "provider": "Ollama",
+      "feed": "ollama",
+      "title": "Ollama · v0.40.12",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.12",
+      "published": "2026-10-27T00:07:12+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Ollama"
+      ]
+    },
+    {
+      "id": "news-10b8e7d800673a716b11",
+      "provider": "Open WebUI",
+      "feed": "open-webui",
+      "title": "Open WebUI · v0.12.4",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/open-webui/open-webui/releases/tag/v0.12.4",
+      "published": "2026-10-25T08:07:13+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Open WebUI"
+      ]
+    },
+    {
+      "id": "news-4dfb62570818f8132ab4",
+      "provider": "Hugging Face",
+      "feed": "diffusers",
+      "title": "Diffusers · Diffusers 0.42.0: FLUX.3, Fibo 2.0, Kandinsky 6, and more",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/diffusers/releases/tag/v0.42.0",
+      "published": "2026-10-23T15:38:48+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Diffusers"
+      ]
+    },
+    {
+      "id": "news-6ce711ef5d9be5fed82b",
+      "provider": "Cloudflare",
+      "feed": "cloudflare-ai",
+      "title": "How Commerce.com and Cloudflare are getting storefronts ready for AI agents",
+      "category": "Agents",
+      "tags": [
+        "Agents",
+        "AI",
+        "eCommerce",
+        "WebMCP"
+      ],
+      "source": "https://blog.cloudflare.com/webmcp-commerce",
+      "published": "2026-10-21T13:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Almost 100,000 Commerce.com domains now give AI agents real shopping tools through WebMCP on Cloudflare. Here's how we turned it on across every…"
+    },
+    {
+      "id": "news-856c26ca4c2d04bcedc9",
+      "provider": "Mistral AI",
+      "feed": "mistral",
+      "title": "Mistral Advances AI for Engineering with NVIDIA",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering",
+      "published": "2026-10-21T12:00:20+00:00",
+      "topic": "Announcements",
+      "excerpt": "Mistral is collaborating with NVIDIA to develop a new generation of AI-native engineering workflows powered by NVIDIA accelerated computing."
+    },
+    {
+      "id": "news-c6300898f978f64e66ae",
+      "provider": "Cloudflare",
+      "feed": "cloudflare-ai",
+      "title": "Cutting our inference bill by 68% by being obsessive about optimization",
+      "category": "Agents",
+      "tags": [
+        "Agents",
+        "AI",
+        "Durable Objects"
+      ],
+      "source": "https://blog.cloudflare.com/obsessive-inference-optimization",
+      "published": "2026-10-19T19:12:53+00:00",
+      "topic": "Announcements",
+      "excerpt": "When our AI code reviewer's cost per run doubled, we dug into the token usage to find out why. Learn how we used…"
+    },
+    {
+      "id": "news-83a753b4160cba93855a",
+      "provider": "vLLM",
+      "feed": "vllm",
+      "title": "vLLM · v0.32.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+      "published": "2026-10-18T06:50:48+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "vLLM"
+      ]
+    },
+    {
+      "id": "news-ca4bba0bc6ca8a450929",
+      "provider": "Mistral AI",
+      "feed": "mistral-python",
+      "title": "Mistral Python SDK · python - v3.2.0 - 2026-10-09 09:41:13",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/mistralai/client-python/releases/tag/v3.2.0",
+      "published": "2026-10-09T09:41:14+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Mistral Python SDK"
+      ]
+    },
+    {
+      "id": "news-0e656cd0c22ece8396e3",
+      "provider": "Hugging Face",
+      "feed": "diffusers",
+      "title": "Diffusers · Diffusers 0.41.0: QwenImage 2.1 pipeline and more",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/diffusers/releases/tag/v0.41.0",
+      "published": "2026-10-06T06:43:25+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Diffusers"
+      ]
+    },
+    {
+      "id": "news-9668af85ed2e1acf35b7",
+      "provider": "vLLM",
+      "feed": "vllm",
+      "title": "vLLM · v0.31.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+      "published": "2026-10-05T06:44:55+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "vLLM"
+      ]
+    },
+    {
+      "id": "news-987dd82c392616bec538",
+      "provider": "Model Context Protocol",
+      "feed": "mcp-python",
+      "title": "MCP Python SDK · v2.3.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0",
+      "published": "2026-10-02T22:02:27+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "MCP Python SDK"
+      ]
+    },
+    {
+      "id": "news-d29e2fefa09f26e7f29c",
+      "provider": "PyTorch",
+      "feed": "pytorch",
+      "title": "PyTorch · PyTorch 2.14.1 Release",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/pytorch/pytorch/releases/tag/v2.14.1",
+      "published": "2026-09-30T19:14:48+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "PyTorch"
+      ]
+    },
+    {
+      "id": "news-3762ff1d2e3077743459",
+      "provider": "vLLM",
+      "feed": "vllm",
+      "title": "vLLM · v0.30.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
+      "published": "2026-09-22T05:20:54+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "vLLM"
+      ]
+    },
+    {
+      "id": "news-448701fe99745f6407d1",
+      "provider": "vLLM",
+      "feed": "vllm",
+      "title": "vLLM · v0.29.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/vllm-project/vllm/releases/tag/v0.29.0",
+      "published": "2026-09-09T08:54:49+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "vLLM"
+      ]
+    },
+    {
+      "id": "news-dafe5c0295f8273a8c90",
+      "provider": "Model Context Protocol",
+      "feed": "mcp-python",
+      "title": "MCP Python SDK · v2.2.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.2.0",
+      "published": "2026-09-07T15:53:57+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "MCP Python SDK"
+      ]
+    },
+    {
+      "id": "news-155ec56ec5e126ff129b",
+      "provider": "Model Context Protocol",
+      "feed": "mcp-python",
+      "title": "MCP Python SDK · v1.30.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.0",
+      "published": "2026-09-07T14:03:59+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "MCP Python SDK"
+      ]
+    },
+    {
+      "id": "news-5f01f9b067b5d990ca1d",
+      "provider": "PyTorch",
+      "feed": "pytorch",
+      "title": "PyTorch · PyTorch 2.14.0 Release",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/pytorch/pytorch/releases/tag/v2.14.0",
+      "published": "2026-09-02T17:40:10+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "PyTorch"
+      ]
+    },
+    {
+      "id": "news-4750887a5139a9f47309",
+      "provider": "Model Context Protocol",
+      "feed": "mcp-python",
+      "title": "MCP Python SDK · v2.0.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.0.1",
+      "published": "2026-08-26T10:42:44+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "MCP Python SDK"
+      ]
+    },
+    {
+      "id": "news-99ece13e787f34878e1a",
+      "provider": "vLLM",
+      "feed": "vllm",
+      "title": "vLLM · v0.28.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/vllm-project/vllm/releases/tag/v0.28.0",
+      "published": "2026-08-26T09:46:30+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "vLLM"
+      ]
+    },
+    {
+      "id": "news-78687fbdc5258ed3b7fb",
+      "provider": "Model Context Protocol",
+      "feed": "mcp-python",
+      "title": "MCP Python SDK · v2.1.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.1.1",
+      "published": "2026-08-25T15:58:21+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "MCP Python SDK"
+      ]
+    },
+    {
+      "id": "news-1f28b2de0ae2dab45908",
+      "provider": "Model Context Protocol",
+      "feed": "mcp-python",
+      "title": "MCP Python SDK · v2.1.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.1.0",
+      "published": "2026-08-24T19:00:24+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "MCP Python SDK"
+      ]
+    },
+    {
+      "id": "news-0394e2c0693128682223",
+      "provider": "Model Context Protocol",
+      "feed": "mcp-python",
+      "title": "MCP Python SDK · v1.29.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.29.1",
+      "published": "2026-08-24T18:24:41+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "MCP Python SDK"
+      ]
+    },
+    {
+      "id": "news-3c49cae3e27b40df8f4f",
+      "provider": "Hugging Face",
+      "feed": "diffusers",
+      "title": "Diffusers · Diffusers 0.40.0: New pipelines, tensor-parallel support, improved CLI, and more",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/diffusers/releases/tag/v0.40.0",
+      "published": "2026-08-20T14:53:43+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Diffusers"
+      ]
+    },
+    {
+      "id": "news-79fa413a464f8b759667",
+      "provider": "vLLM",
+      "feed": "vllm",
+      "title": "vLLM · v0.27.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/vllm-project/vllm/releases/tag/v0.27.1",
+      "published": "2026-08-11T10:47:49+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "vLLM"
+      ]
+    },
+    {
+      "id": "news-bbda7908f1b85d4ffa8e",
+      "provider": "Model Context Protocol",
+      "feed": "mcp-python",
+      "title": "MCP Python SDK · v2.0.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.0.0",
+      "published": "2026-07-28T13:41:36+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "MCP Python SDK"
+      ]
+    },
+    {
+      "id": "news-f4800ca44ab39bed9d41",
+      "provider": "PyTorch",
+      "feed": "pytorch",
+      "title": "PyTorch · PyTorch 2.13.0 Release",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/pytorch/pytorch/releases/tag/v2.13.0",
+      "published": "2026-07-08T17:39:58+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "PyTorch"
+      ]
+    },
+    {
+      "id": "news-1e508ff768ab30dd082f",
+      "provider": "Hugging Face",
+      "feed": "diffusers",
+      "title": "Diffusers · Diffusers 0.39.0: New image and video pipelines, core library improvements, and more",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/diffusers/releases/tag/v0.39.0",
+      "published": "2026-07-03T08:55:32+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Diffusers"
+      ]
+    },
+    {
+      "id": "news-c458d2df7638777e55a9",
+      "provider": "PyTorch",
+      "feed": "pytorch",
+      "title": "PyTorch · PyTorch 2.12.1 Release, bug fix release",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/pytorch/pytorch/releases/tag/v2.12.1",
+      "published": "2026-06-18T00:41:17+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "PyTorch"
+      ]
+    },
+    {
+      "id": "news-133765ab873b8e3886a9",
+      "provider": "PyTorch",
+      "feed": "pytorch",
+      "title": "PyTorch · PyTorch 2.12.0 Release",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/pytorch/pytorch/releases/tag/v2.12.0",
+      "published": "2026-05-13T17:38:06+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "PyTorch"
+      ]
+    },
+    {
+      "id": "news-f08a6526a5200b8726c5",
+      "provider": "Hugging Face",
+      "feed": "diffusers",
+      "title": "Diffusers · Diffusers 0.38.0: New image and audio pipelines, Core library improvements, and more",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/diffusers/releases/tag/v0.38.0",
+      "published": "2026-05-01T05:52:27+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Diffusers"
+      ]
+    },
+    {
+      "id": "news-b9e8259f26cfb073c111",
+      "provider": "Hugging Face",
+      "feed": "diffusers",
+      "title": "Diffusers · Fixes for AutoModel type hints in Modular Pipelines and Flux Klein LoRA loading",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/diffusers/releases/tag/v0.37.1",
+      "published": "2026-03-25T08:23:43+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Diffusers"
+      ]
+    },
+    {
+      "id": "news-d7a8505d0da6f4995a9b",
+      "provider": "PyTorch",
+      "feed": "pytorch",
+      "title": "PyTorch · PyTorch 2.11.0 Release",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/pytorch/pytorch/releases/tag/v2.11.0",
+      "published": "2026-03-23T18:38:28+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "PyTorch"
+      ]
+    },
+    {
+      "id": "news-8afdb503cc5635992639",
+      "feed": "reviewed",
+      "tags": [],
+      "provider": "OpenAI",
+      "title": "Introducing GPT-5.4 mini and nano",
+      "source": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano",
+      "published": "2026-03-17",
+      "category": "Model release",
+      "topic": "Model releases",
+      "summary": "OpenAI introduced two smaller GPT-5.4 models for high-volume work. Mini targets more complex coding and reasoning tasks, while nano targets simpler tasks such as extraction and ranking.",
+      "changes": [
+        "The Responses API and Chat Completions API list both model IDs.",
+        "OpenAI’s changelog lists tool search and built-in computer use for mini."
+      ],
+      "audience": "Developers choosing a smaller model for automated or interactive workloads.",
+      "products": [
+        "GPT-5.4 mini",
+        "GPT-5.4 nano"
+      ],
+      "event": {
+        "date": "2026-03-17",
+        "label": "Model release"
+      },
+      "links": [
+        {
+          "label": "OpenAI API changelog",
+          "href": "https://developers.openai.com/api/docs/changelog"
+        }
+      ],
+      "related": {
+        "apis": [
+          "openai-api"
+        ],
+        "models": [
+          "gpt-5-4-mini",
+          "gpt-5-4-nano"
+        ],
+        "tools": [
+          "chatgpt"
+        ]
+      }
+    },
+    {
+      "id": "news-5493a6d4da47aa634c7f",
+      "provider": "PyTorch",
+      "feed": "pytorch",
+      "title": "PyTorch · PyTorch 2.10.0 Release",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/pytorch/pytorch/releases/tag/v2.10.0",
+      "published": "2026-01-21T17:05:16+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "PyTorch"
+      ]
+    },
+    {
+      "id": "news-c2e29d373649c03ebcbd",
+      "feed": "reviewed",
+      "tags": [],
+      "provider": "Google",
+      "title": "Google AI Plus launches in India",
+      "source": "https://blog.google/intl/en-in/company-news/technology/do-more-with-ai-for-less-google-ai-plus-now-in-india",
+      "published": "2025-12-10",
+      "category": "India launch",
+      "topic": "Pricing",
+      "india": true,
+      "summary": "Google launched a paid AI Plus subscription in India with expanded access to selected Gemini and NotebookLM features. The launch announcement also described an introductory rate for new subscribers.",
+      "audience": "People in India comparing Google’s AI subscription plans.",
+      "products": [
+        "Google AI Plus",
+        "Gemini",
+        "NotebookLM"
+      ],
+      "related": {
+        "tools": [
+          "gemini",
+          "notebooklm"
+        ]
+      }
+    },
+    {
+      "id": "news-ae935ad2196701ced176",
+      "feed": "reviewed",
+      "tags": [],
+      "provider": "Google",
+      "title": "Google announces its Reliance Jio AI Pro partnership in India",
+      "source": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/reliance-jio-india-partnership",
+      "published": "2025-10-30",
+      "category": "Partner announcement",
+      "topic": "Announcements",
+      "india": true,
+      "offer": true,
+      "summary": "Google announced a partnership offering eligible Jio users in India access to Google AI Pro. The announcement directs users to MyJio for eligibility and activation.",
+      "audience": "Eligible Jio subscribers in India under the terms of the announced partnership.",
+      "products": [
+        "Google AI Pro",
+        "Gemini",
+        "MyJio"
+      ],
+      "related": {
+        "tools": [
+          "gemini"
+        ]
+      }
     }
   ]
 }

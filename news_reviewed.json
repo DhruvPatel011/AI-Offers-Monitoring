@@ -1,0 +1,59 @@
+[
+  {
+    "provider": "Anthropic",
+    "title": "Anthropic deprecates Claude Opus 4.5 on the Claude API",
+    "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "published": "2026-11-23",
+    "category": "Deprecation notice",
+    "topic": "Deprecations",
+    "summary": "Anthropic published a retirement schedule for Claude Opus 4.5 on its API and named Claude Opus 5.5 as the replacement.",
+    "changes": ["The notice covers both the dated Opus 4.5 model ID and its undated alias."],
+    "audience": "Developers calling Claude Opus 4.5 through Anthropic-operated platforms. Other hosts can have different schedules.",
+    "impact": "Check applications for claude-opus-4-5-20251101 and claude-opus-4-5, then review Anthropic’s migration guidance.",
+    "products": ["Claude API", "Claude Opus 4.5"],
+    "event": {"date": "2027-01-22", "label": "Scheduled API retirement"},
+    "related": {"apis": ["anthropic-api"]}
+  },
+  {
+    "provider": "OpenAI",
+    "title": "Introducing GPT-5.4 mini and nano",
+    "source": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
+    "published": "2026-03-17",
+    "category": "Model release",
+    "topic": "Model releases",
+    "summary": "OpenAI introduced two smaller GPT-5.4 models for high-volume work. Mini targets more complex coding and reasoning tasks, while nano targets simpler tasks such as extraction and ranking.",
+    "changes": ["The Responses API and Chat Completions API list both model IDs.", "OpenAI’s changelog lists tool search and built-in computer use for mini."],
+    "audience": "Developers choosing a smaller model for automated or interactive workloads.",
+    "products": ["GPT-5.4 mini", "GPT-5.4 nano"],
+    "event": {"date": "2026-03-17", "label": "Model release"},
+    "links": [{"label": "OpenAI API changelog", "href": "https://developers.openai.com/api/docs/changelog"}],
+    "related": {"apis": ["openai-api"], "models": ["gpt-5-4-mini", "gpt-5-4-nano"], "tools": ["chatgpt"]}
+  },
+  {
+    "provider": "Google",
+    "title": "Google AI Plus launches in India",
+    "source": "https://blog.google/intl/en-in/company-news/technology/do-more-with-ai-for-less-google-ai-plus-now-in-india/",
+    "published": "2025-12-10",
+    "category": "India launch",
+    "topic": "Pricing",
+    "india": true,
+    "summary": "Google launched a paid AI Plus subscription in India with expanded access to selected Gemini and NotebookLM features. The launch announcement also described an introductory rate for new subscribers.",
+    "audience": "People in India comparing Google’s AI subscription plans.",
+    "products": ["Google AI Plus", "Gemini", "NotebookLM"],
+    "related": {"tools": ["gemini", "notebooklm"]}
+  },
+  {
+    "provider": "Google",
+    "title": "Google announces its Reliance Jio AI Pro partnership in India",
+    "source": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/reliance-jio-india-partnership/",
+    "published": "2025-10-30",
+    "category": "Partner announcement",
+    "topic": "Announcements",
+    "india": true,
+    "offer": true,
+    "summary": "Google announced a partnership offering eligible Jio users in India access to Google AI Pro. The announcement directs users to MyJio for eligibility and activation.",
+    "audience": "Eligible Jio subscribers in India under the terms of the announced partnership.",
+    "products": ["Google AI Pro", "Gemini", "MyJio"],
+    "related": {"tools": ["gemini"]}
+  }
+]

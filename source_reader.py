@@ -13,7 +13,7 @@ HOSTS = set('''
     one.google.com gemini.google.com accounts.google.com www.jio.com jio.com
     www.perplexity.ai perplexity.ai www.airtel.in
     docs.github.com education.github.com github.com www.microsoft.com support.microsoft.com
-    x.ai www.x.ai api-docs.deepseek.com cursor.com www.cursor.com windsurf.com www.windsurf.com
+    x.ai www.x.ai grok.com api-docs.deepseek.com cursor.com www.cursor.com windsurf.com www.windsurf.com
     lovable.dev replit.com www.replit.com docs.replit.com elevenlabs.io www.elevenlabs.io
     docs.midjourney.com www.adobe.com
 '''.split())

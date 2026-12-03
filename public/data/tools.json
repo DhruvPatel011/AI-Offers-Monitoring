@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-02T02:00:49+00:00",
+  "checked": "2026-12-02T19:34:47Z",
   "records": [
     {
       "id": "chatgpt",
@@ -9,14 +9,35 @@
       "category": "Research and writing",
       "summary": "Chat, search the web and work with attachments. Free-tier tools have usage limits.",
       "access": "Free tier",
-      "platforms": ["Web", "Mobile", "Desktop"],
-      "tags": ["Research", "Writing", "File analysis"],
+      "platforms": [
+        "Web",
+        "Mobile",
+        "Desktop"
+      ],
+      "tags": [
+        "Research",
+        "Writing",
+        "File analysis"
+      ],
       "source": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
       "facts": {
-        "Free access": "Chat and selected tools with usage limits. Check the service for your current allowance.",
-        "Local alternative": "Ollama runs downloadable models locally. It requires compatible hardware and does not include ChatGPT's web tools."
+        "Pricing": "The Free plan is available; paid plans offer higher limits.",
+        "Free access": "The Free tier limits model usage and some tools. Check the official FAQ for current limits.",
+        "Local alternative": "Ollama can run downloadable models locally and requires suitable hardware."
       },
-      "links": [{"label": "Open ChatGPT", "href": "https://chatgpt.com/"}, {"label": "Ollama downloads", "href": "https://ollama.com/download"}]
+      "links": [
+        {
+          "label": "Open ChatGPT",
+          "href": "https://chatgpt.com/"
+        },
+        {
+          "label": "Ollama downloads",
+          "href": "https://ollama.com/download"
+        }
+      ],
+      "openUrl": "https://chatgpt.com/",
+      "added": "2026-12-02",
+      "verified": "2026-12-02T19:34:47Z"
     },
     {
       "id": "github-copilot",
@@ -25,14 +46,29 @@
       "category": "Coding",
       "summary": "Editor assistance for writing, reviewing and explaining code.",
       "access": "Free tier",
-      "platforms": ["Web", "IDE"],
-      "tags": ["Development", "Code completion"],
+      "platforms": [
+        "Web",
+        "IDE"
+      ],
+      "tags": [
+        "Development",
+        "Code completion"
+      ],
       "source": "https://docs.github.com/en/copilot/get-started/plans",
       "facts": {
         "Free access": "GitHub documents a Free plan with usage limits. Check the plan and your account for current allowances.",
         "Editor setup": "Use a supported editor and sign in to GitHub."
       },
-      "links": [{"label": "Copilot documentation", "href": "https://docs.github.com/en/copilot"}]
+      "links": [
+        {
+          "label": "Copilot documentation",
+          "href": "https://docs.github.com/en/copilot"
+        }
+      ],
+      "openUrl": "https://github.com/features/copilot",
+      "pricingUrl": "https://docs.github.com/en/copilot/get-started/plans",
+      "added": "2026-12-02",
+      "verified": "2026-12-02T19:34:47Z"
     },
     {
       "id": "ollama",
@@ -41,15 +77,1443 @@
       "category": "Local AI",
       "summary": "Run a supported downloadable model on your own computer or use the optional hosted service.",
       "access": "Open source",
-      "platforms": ["Linux", "macOS", "Windows"],
-      "tags": ["Research", "Writing", "Development", "Offline after download"],
-      "source": "https://ollama.com/download",
+      "platforms": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "tags": [
+        "Research",
+        "Writing",
+        "Development",
+        "Offline after download"
+      ],
+      "source": "https://github.com/ollama/ollama",
       "facts": {
-        "License": "MIT license for the client. Check the chosen model's license separately.",
+        "License": "MIT for the client",
         "Requirements": "Local speed and available models depend on your hardware and memory.",
         "Hosted access": "Cloud model plans and billing are separate from local inference."
       },
-      "links": [{"label": "Client license", "href": "https://github.com/ollama/ollama/blob/main/LICENSE"}, {"label": "Model library", "href": "https://ollama.com/search"}]
+      "links": [
+        {
+          "label": "Client license",
+          "href": "https://github.com/ollama/ollama/blob/main/LICENSE"
+        },
+        {
+          "label": "Model library",
+          "href": "https://ollama.com/search"
+        }
+      ],
+      "openUrl": "https://ollama.com/download",
+      "added": "2026-12-02",
+      "verified": "2026-12-02T19:34:47Z"
+    },
+    {
+      "id": "claude",
+      "title": "Claude",
+      "provider": "Anthropic",
+      "category": "Research and writing",
+      "summary": "Chat with Claude for drafting, analysis and working with documents.",
+      "access": "Free tier",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Chat",
+        "Document analysis",
+        "Writing"
+      ],
+      "source": "https://claude.com/pricing",
+      "openUrl": "https://claude.ai/",
+      "pricingUrl": "https://claude.com/pricing",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "Free plan listed at $0; paid subscriptions are optional.",
+        "Free access": "The Free plan has usage limits. Paid plans include additional usage."
+      },
+      "links": []
+    },
+    {
+      "id": "elevenlabs",
+      "title": "ElevenLabs",
+      "provider": "ElevenLabs",
+      "category": "Audio",
+      "summary": "Generate speech or dub audio using the available voice tools.",
+      "access": "Free tier",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Text to speech",
+        "Dubbing",
+        "Voice"
+      ],
+      "source": "https://elevenlabs.io/pricing",
+      "openUrl": "https://elevenlabs.io/",
+      "pricingUrl": "https://elevenlabs.io/pricing",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "Free plan listed at $0/month.",
+        "Free access": "10,000 credits per month on the Free plan. Review commercial-use terms separately."
+      },
+      "links": []
+    },
+    {
+      "id": "runway",
+      "title": "Runway",
+      "provider": "Runway",
+      "category": "Video",
+      "summary": "Generate and edit visual media with Runway's supported video and image models.",
+      "access": "Free credits",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Video generation",
+        "Image generation",
+        "Editing"
+      ],
+      "source": "https://runway.com/pricing",
+      "openUrl": "https://app.runwayml.com/",
+      "pricingUrl": "https://runway.com/pricing",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "Free plan listed at $0/month. Paid plans offer recurring credits.",
+        "Free access": "125 one-time credits on the Free plan, with a limited selection of models."
+      },
+      "links": []
+    },
+    {
+      "id": "midjourney",
+      "title": "Midjourney",
+      "provider": "Midjourney",
+      "category": "Image",
+      "summary": "Generate and refine images using prompts and Midjourney's supported editing tools.",
+      "access": "Paid plans",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Image generation",
+        "Prompting"
+      ],
+      "source": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "openUrl": "https://www.midjourney.com/",
+      "pricingUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "See the published plans for current rates and billing terms.",
+        "Free access": "The plan comparison lists paid subscriptions and different generation allowances."
+      },
+      "links": []
+    },
+    {
+      "id": "notion-ai",
+      "title": "Notion AI",
+      "provider": "Notion",
+      "category": "Productivity",
+      "summary": "Use AI in a Notion workspace for writing, search and supported meeting notes.",
+      "access": "Paid plans",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Workspace search",
+        "Writing",
+        "Meeting notes"
+      ],
+      "source": "https://www.notion.com/pricing",
+      "openUrl": "https://www.notion.com/product/ai",
+      "pricingUrl": "https://www.notion.com/pricing",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "See the published plans for current rates and billing terms.",
+        "Free access": "The official plan table identifies AI access by plan. Lower plans may have limited trial access."
+      },
+      "links": []
+    },
+    {
+      "id": "magicschool",
+      "title": "MagicSchool",
+      "provider": "MagicSchool",
+      "category": "Education",
+      "summary": "Use AI tools for lesson planning, instructional materials and classroom workflows.",
+      "access": "Free tier",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Teaching",
+        "Lesson planning",
+        "Education"
+      ],
+      "source": "https://www.magicschool.ai/pricing",
+      "openUrl": "https://www.magicschool.ai/",
+      "pricingUrl": "https://www.magicschool.ai/pricing",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "Free plan listed at $0.",
+        "Free access": "Free access does not include every Plus or institutional feature."
+      },
+      "links": []
+    },
+    {
+      "id": "langflow",
+      "title": "Langflow",
+      "provider": "Langflow",
+      "category": "Automation",
+      "summary": "Connect language models and workflow components in a visual builder.",
+      "access": "Open source",
+      "platforms": [
+        "Self-hosted web"
+      ],
+      "tags": [
+        "Workflow builder",
+        "Agents",
+        "Node graph"
+      ],
+      "source": "https://github.com/langflow-ai/langflow",
+      "openUrl": "https://github.com/langflow-ai/langflow",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "diffusers",
+      "title": "Diffusers",
+      "provider": "Hugging Face",
+      "category": "Image",
+      "summary": "Run diffusion pipelines for supported image, video and audio models in Python.",
+      "access": "Open source",
+      "platforms": [
+        "Python"
+      ],
+      "tags": [
+        "Diffusion",
+        "Image generation",
+        "Python"
+      ],
+      "source": "https://github.com/huggingface/diffusers",
+      "openUrl": "https://github.com/huggingface/diffusers",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "Apache 2.0"
+      },
+      "links": []
+    },
+    {
+      "id": "perplexity",
+      "title": "Perplexity",
+      "provider": "Perplexity",
+      "category": "Research and writing",
+      "summary": "Search the web with answers that link back to sources.",
+      "access": "Free tier",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Web search",
+        "Citations",
+        "Research"
+      ],
+      "source": "https://www.perplexity.ai/pro",
+      "openUrl": "https://www.perplexity.ai/",
+      "pricingUrl": "https://www.perplexity.ai/pro",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "See the published plans for current rates and billing terms.",
+        "Free access": "Standard access and Pro search have different allowances. Check the plan for current limits."
+      },
+      "links": [
+        {
+          "label": "Subscription guide",
+          "href": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you"
+        }
+      ]
+    },
+    {
+      "id": "gemini",
+      "title": "Gemini",
+      "provider": "Google",
+      "category": "Research and writing",
+      "summary": "Use Google's AI assistant for questions, drafting and supported multimodal tasks.",
+      "access": "Free tier",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Chat",
+        "Writing",
+        "Multimodal"
+      ],
+      "source": "https://one.google.com/about/google-ai-plans/",
+      "openUrl": "https://gemini.google.com/",
+      "pricingUrl": "https://one.google.com/about/google-ai-plans/",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "See the published plans for current rates and billing terms.",
+        "Free access": "Google AI subscriptions give higher limits or additional features. Availability and limits vary."
+      },
+      "links": []
+    },
+    {
+      "id": "notebooklm",
+      "title": "Gemini Notebook (NotebookLM)",
+      "provider": "Google",
+      "category": "Research and writing",
+      "summary": "Ask questions about imported sources and generate study material and audio overviews.",
+      "access": "Free tier",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Source-grounded chat",
+        "Study",
+        "Audio overviews"
+      ],
+      "source": "https://notebook.google/",
+      "openUrl": "https://notebook.google/",
+      "pricingUrl": "https://notebook.google/",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "See the published plans for current rates and billing terms.",
+        "Free access": "The official product page distinguishes standard use from paid upgrades with higher limits."
+      },
+      "links": [
+        {
+          "label": "Usage limits",
+          "href": "https://support.google.com/gemininotebook/answer/17670842"
+        }
+      ]
+    },
+    {
+      "id": "deepl-write",
+      "title": "DeepL Write",
+      "provider": "DeepL",
+      "category": "Research and writing",
+      "summary": "Rewrite text for clarity, grammar, tone and style.",
+      "access": "Free tier",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Writing",
+        "Editing",
+        "Tone"
+      ],
+      "source": "https://www.deepl.com/en/write",
+      "openUrl": "https://www.deepl.com/en/write",
+      "pricingUrl": "https://www.deepl.com/en/write",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "See the published plans for current rates and billing terms.",
+        "Free access": "The web tool and Write Pro have different usage terms. Check the product page for current limits."
+      },
+      "links": [
+        {
+          "label": "Write help and limits",
+          "href": "https://support.deepl.com/hc/en-us/articles/6318834492700-About-DeepL-Write"
+        }
+      ]
+    },
+    {
+      "id": "grammarly",
+      "title": "Grammarly",
+      "provider": "Grammarly",
+      "category": "Research and writing",
+      "summary": "Check writing and use supported AI suggestions to rewrite or draft text.",
+      "access": "Free tier",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Writing",
+        "Proofreading",
+        "Rewriting"
+      ],
+      "source": "https://www.grammarly.com/plans",
+      "openUrl": "https://www.grammarly.com/",
+      "pricingUrl": "https://www.grammarly.com/plans",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "See the published plans for current rates and billing terms.",
+        "Free access": "The Free plan includes a limited number of AI prompts. Pro features and allowances differ."
+      },
+      "links": []
+    },
+    {
+      "id": "humata",
+      "title": "Humata",
+      "provider": "Humata",
+      "category": "Research and writing",
+      "summary": "Ask questions about documents and trace answers to source material.",
+      "access": "Free tier",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "PDF",
+        "Document analysis",
+        "Research"
+      ],
+      "source": "https://www.humata.ai/pricing",
+      "openUrl": "https://www.humata.ai/",
+      "pricingUrl": "https://www.humata.ai/pricing",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "Free plan listed at $0.",
+        "Free access": "The Free plan lists 60 pages per month."
+      },
+      "links": []
+    },
+    {
+      "id": "replit",
+      "title": "Replit",
+      "provider": "Replit",
+      "category": "Coding",
+      "summary": "Build and edit apps in a browser workspace with Replit Agent-assisted workflows.",
+      "access": "Free tier",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "App building",
+        "IDE",
+        "Coding agent"
+      ],
+      "source": "https://replit.com/pricing",
+      "openUrl": "https://replit.com/",
+      "pricingUrl": "https://replit.com/pricing",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "See the published plans for current rates and billing terms.",
+        "Free access": "Starter and paid plans have different Agent, publishing and credit conditions."
+      },
+      "links": []
+    },
+    {
+      "id": "descript",
+      "title": "Descript",
+      "provider": "Descript",
+      "category": "Audio",
+      "summary": "Edit audio or video by working with its transcript, with AI-assisted editing tools.",
+      "access": "Free tier",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Transcript editing",
+        "Audio editing",
+        "Video editing"
+      ],
+      "source": "https://www.descript.com/pricing",
+      "openUrl": "https://www.descript.com/",
+      "pricingUrl": "https://www.descript.com/pricing",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "Free plan available; paid editing plans offer additional allowances.",
+        "Free access": "The Free plan limits media processing, AI usage and exports. See the plan comparison."
+      },
+      "links": []
+    },
+    {
+      "id": "heygen",
+      "title": "HeyGen",
+      "provider": "HeyGen",
+      "category": "Video",
+      "summary": "Create presenter-style videos with AI avatars and supported translation tools.",
+      "access": "Free tier",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Avatars",
+        "Video generation",
+        "Translation"
+      ],
+      "source": "https://www.heygen.com/pricing",
+      "openUrl": "https://www.heygen.com/",
+      "pricingUrl": "https://www.heygen.com/pricing",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "Free plan listed at $0/month.",
+        "Free access": "The Free plan lists up to three watermarked videos per month."
+      },
+      "links": []
+    },
+    {
+      "id": "adobe-firefly",
+      "title": "Adobe Firefly",
+      "provider": "Adobe",
+      "category": "Image",
+      "summary": "Generate and modify media with Adobe's Firefly creative tools.",
+      "access": "Limited access",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Image generation",
+        "Editing",
+        "Video generation"
+      ],
+      "source": "https://firefly.adobe.com/",
+      "openUrl": "https://firefly.adobe.com/",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "See the official product page for access terms.",
+        "Free access": "Check available generative credits and model access in your Adobe account."
+      },
+      "links": []
+    },
+    {
+      "id": "brisk-teaching",
+      "title": "Brisk Teaching",
+      "provider": "Brisk Teaching",
+      "category": "Education",
+      "summary": "Use an educator-focused browser extension to draft instructional materials and feedback.",
+      "access": "Free tier",
+      "platforms": [
+        "Browser extension"
+      ],
+      "tags": [
+        "Teaching",
+        "Feedback",
+        "Browser extension"
+      ],
+      "source": "https://www.briskteaching.com/",
+      "openUrl": "https://www.briskteaching.com/",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "See the official product page for access terms.",
+        "Free access": "The provider documents free educator tools. Check its site for school and district features."
+      },
+      "links": []
+    },
+    {
+      "id": "khanmigo",
+      "title": "Khanmigo",
+      "provider": "Khan Academy",
+      "category": "Education",
+      "summary": "Use Khan Academy's AI tutoring and teaching tools.",
+      "access": "Availability varies",
+      "platforms": [
+        "Web"
+      ],
+      "tags": [
+        "Tutoring",
+        "Lesson planning",
+        "Education"
+      ],
+      "source": "https://khanmigo.ai/",
+      "openUrl": "https://khanmigo.ai/",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Pricing": "See the official product page for access terms.",
+        "Free access": "Teacher and learner access have different eligibility and regional conditions. Check the official site."
+      },
+      "links": []
+    },
+    {
+      "id": "llama-cpp",
+      "title": "llama.cpp",
+      "provider": "ggml-org",
+      "category": "Local AI",
+      "summary": "Run language model inference through a C/C++ engine and its command-line tools.",
+      "access": "Open source",
+      "platforms": [
+        "CLI"
+      ],
+      "tags": [
+        "Local inference",
+        "GGUF",
+        "LLM"
+      ],
+      "source": "https://github.com/ggml-org/llama.cpp",
+      "openUrl": "https://github.com/ggml-org/llama.cpp",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "gpt4all",
+      "title": "GPT4All",
+      "provider": "Nomic",
+      "category": "Local AI",
+      "summary": "Run downloadable language models in a desktop chat application.",
+      "access": "Open source",
+      "platforms": [
+        "Desktop"
+      ],
+      "tags": [
+        "Local inference",
+        "Chat",
+        "Desktop"
+      ],
+      "source": "https://github.com/nomic-ai/gpt4all",
+      "openUrl": "https://github.com/nomic-ai/gpt4all",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "open-webui",
+      "title": "Open WebUI",
+      "provider": "Open WebUI",
+      "category": "Local AI",
+      "summary": "Use a self-managed chat interface with local or remote model backends.",
+      "access": "Self-hosted",
+      "platforms": [
+        "Self-hosted web"
+      ],
+      "tags": [
+        "Local chat",
+        "LLM",
+        "Self-hosting"
+      ],
+      "source": "https://github.com/open-webui/open-webui",
+      "openUrl": "https://github.com/open-webui/open-webui",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "Self-hosted use is subject to the project’s license and infrastructure requirements. Cloud billing is separate."
+      },
+      "links": []
+    },
+    {
+      "id": "localai",
+      "title": "LocalAI",
+      "provider": "LocalAI",
+      "category": "Local AI",
+      "summary": "Host inference for supported text, audio and image models behind compatible endpoints.",
+      "access": "Open source",
+      "platforms": [
+        "Self-hosted web"
+      ],
+      "tags": [
+        "Local inference",
+        "Inference API",
+        "Multimodal"
+      ],
+      "source": "https://github.com/mudler/LocalAI",
+      "openUrl": "https://github.com/mudler/LocalAI",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "vllm",
+      "title": "vLLM",
+      "provider": "vLLM Project",
+      "category": "Local AI",
+      "summary": "Serve language models using a Python inference engine designed for throughput.",
+      "access": "Open source",
+      "platforms": [
+        "CLI"
+      ],
+      "tags": [
+        "Model serving",
+        "Inference API",
+        "LLM"
+      ],
+      "source": "https://github.com/vllm-project/vllm",
+      "openUrl": "https://github.com/vllm-project/vllm",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "Apache 2.0"
+      },
+      "links": []
+    },
+    {
+      "id": "anythingllm",
+      "title": "AnythingLLM",
+      "provider": "Mintplex Labs",
+      "category": "Local AI",
+      "summary": "Run a local-first AI workspace with document chat and configurable model backends.",
+      "access": "Open source",
+      "platforms": [
+        "Desktop",
+        "Self-hosted web"
+      ],
+      "tags": [
+        "Document chat",
+        "Self-hosting",
+        "Agents"
+      ],
+      "source": "https://github.com/Mintplex-Labs/anything-llm",
+      "openUrl": "https://github.com/Mintplex-Labs/anything-llm",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "comfyui",
+      "title": "ComfyUI",
+      "provider": "Comfy Org",
+      "category": "Image",
+      "summary": "Build node-based workflows for image and other diffusion-supported media generation.",
+      "access": "Open source",
+      "platforms": [
+        "Self-hosted web"
+      ],
+      "tags": [
+        "Image generation",
+        "Node graph",
+        "Diffusion"
+      ],
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "openUrl": "https://github.com/Comfy-Org/ComfyUI",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "GPL-3.0"
+      },
+      "links": []
+    },
+    {
+      "id": "stable-diffusion-webui",
+      "title": "Stable Diffusion WebUI",
+      "provider": "AUTOMATIC1111",
+      "category": "Image",
+      "summary": "Use a browser interface for Stable Diffusion inference and image editing workflows.",
+      "access": "Open source",
+      "platforms": [
+        "Self-hosted web"
+      ],
+      "tags": [
+        "Image generation",
+        "Image editing",
+        "Diffusion"
+      ],
+      "source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "openUrl": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "AGPL-3.0"
+      },
+      "links": []
+    },
+    {
+      "id": "invoke",
+      "title": "Invoke",
+      "provider": "Invoke AI",
+      "category": "Image",
+      "summary": "Generate and edit visual media with Invoke's canvas and image workflows.",
+      "access": "Open source",
+      "platforms": [
+        "Self-hosted web"
+      ],
+      "tags": [
+        "Image generation",
+        "Canvas",
+        "Image editing"
+      ],
+      "source": "https://github.com/invoke-ai/InvokeAI",
+      "openUrl": "https://github.com/invoke-ai/InvokeAI",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "Apache 2.0"
+      },
+      "links": []
+    },
+    {
+      "id": "fooocus",
+      "title": "Fooocus",
+      "provider": "Fooocus contributors",
+      "category": "Image",
+      "summary": "Generate and refine images through a prompt-focused Stable Diffusion interface.",
+      "access": "Open source",
+      "platforms": [
+        "Self-hosted web"
+      ],
+      "tags": [
+        "Image generation",
+        "Prompting"
+      ],
+      "source": "https://github.com/lllyasviel/Fooocus",
+      "openUrl": "https://github.com/lllyasviel/Fooocus",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "GPL-3.0"
+      },
+      "links": []
+    },
+    {
+      "id": "hunyuanvideo",
+      "title": "HunyuanVideo",
+      "provider": "Tencent Hunyuan",
+      "category": "Video",
+      "summary": "Run a Tencent Hunyuan video-generation pipeline on compatible hardware.",
+      "access": "Downloadable models",
+      "platforms": [
+        "Python"
+      ],
+      "tags": [
+        "Video generation",
+        "Local inference"
+      ],
+      "source": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+      "openUrl": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "Check the model license and hardware requirements before using the downloadable release."
+      },
+      "links": []
+    },
+    {
+      "id": "wan-2-1",
+      "title": "Wan 2.1",
+      "provider": "Wan Team",
+      "category": "Video",
+      "summary": "Use the Wan 2.1 release's supported video-generation pipelines.",
+      "access": "Downloadable models",
+      "platforms": [
+        "Python"
+      ],
+      "tags": [
+        "Video generation",
+        "Image to video",
+        "Text to video"
+      ],
+      "source": "https://github.com/Wan-Video/Wan2.1",
+      "openUrl": "https://github.com/Wan-Video/Wan2.1",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "Check the model license and hardware requirements before using the downloadable release."
+      },
+      "links": []
+    },
+    {
+      "id": "sadtalker",
+      "title": "SadTalker",
+      "provider": "OpenTalker",
+      "category": "Video",
+      "summary": "Animate a portrait using audio-driven facial motion.",
+      "access": "Open source",
+      "platforms": [
+        "Python"
+      ],
+      "tags": [
+        "Portrait animation",
+        "Audio to video"
+      ],
+      "source": "https://github.com/OpenTalker/SadTalker",
+      "openUrl": "https://github.com/OpenTalker/SadTalker",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "Apache 2.0, with separate terms for listed third-party components"
+      },
+      "links": []
+    },
+    {
+      "id": "whisper",
+      "title": "Whisper",
+      "provider": "OpenAI",
+      "category": "Audio",
+      "summary": "Transcribe or translate speech with OpenAI's downloadable recognition models.",
+      "access": "Open source",
+      "platforms": [
+        "CLI",
+        "Python"
+      ],
+      "tags": [
+        "Speech recognition",
+        "Transcription",
+        "Translation"
+      ],
+      "source": "https://github.com/openai/whisper",
+      "openUrl": "https://github.com/openai/whisper",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "faster-whisper",
+      "title": "faster-whisper",
+      "provider": "SYSTRAN",
+      "category": "Audio",
+      "summary": "Transcribe speech through a Whisper implementation built on CTranslate2.",
+      "access": "Open source",
+      "platforms": [
+        "Python"
+      ],
+      "tags": [
+        "Transcription",
+        "Speech recognition",
+        "Python"
+      ],
+      "source": "https://github.com/SYSTRAN/faster-whisper",
+      "openUrl": "https://github.com/SYSTRAN/faster-whisper",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "whisper-cpp",
+      "title": "whisper.cpp",
+      "provider": "ggml-org",
+      "category": "Audio",
+      "summary": "Run Whisper speech recognition via a C/C++ implementation.",
+      "access": "Open source",
+      "platforms": [
+        "CLI"
+      ],
+      "tags": [
+        "Transcription",
+        "Local inference",
+        "Speech recognition"
+      ],
+      "source": "https://github.com/ggml-org/whisper.cpp",
+      "openUrl": "https://github.com/ggml-org/whisper.cpp",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "silero-vad",
+      "title": "Silero VAD",
+      "provider": "Silero",
+      "category": "Audio",
+      "summary": "Detect speech segments in audio before transcription or other processing.",
+      "access": "Open source",
+      "platforms": [
+        "Python"
+      ],
+      "tags": [
+        "Voice activity detection",
+        "Audio processing"
+      ],
+      "source": "https://github.com/snakers4/silero-vad",
+      "openUrl": "https://github.com/snakers4/silero-vad",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "openvoice",
+      "title": "OpenVoice",
+      "provider": "MyShell and MIT collaborators",
+      "category": "Audio",
+      "summary": "Generate speech using the timbre of a supplied reference voice.",
+      "access": "Open source",
+      "platforms": [
+        "Python"
+      ],
+      "tags": [
+        "Text to speech",
+        "Voice conversion",
+        "Local inference"
+      ],
+      "source": "https://github.com/myshell-ai/OpenVoice",
+      "openUrl": "https://github.com/myshell-ai/OpenVoice",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "coqui-tts",
+      "title": "Coqui TTS (Idiap fork)",
+      "provider": "Idiap",
+      "category": "Audio",
+      "summary": "Use a toolkit for running and training text-to-speech models.",
+      "access": "Open source",
+      "platforms": [
+        "CLI",
+        "Python"
+      ],
+      "tags": [
+        "Text to speech",
+        "Speech synthesis",
+        "Training"
+      ],
+      "source": "https://github.com/idiap/coqui-ai-TTS",
+      "openUrl": "https://github.com/idiap/coqui-ai-TTS",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MPL 2.0"
+      },
+      "links": [
+        {
+          "label": "Tool documentation",
+          "href": "https://coqui-tts.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "aider",
+      "title": "Aider",
+      "provider": "Aider",
+      "category": "Coding",
+      "summary": "Pair-program in a terminal and work on files in an existing code repository.",
+      "access": "Open source",
+      "platforms": [
+        "CLI"
+      ],
+      "tags": [
+        "Code editing",
+        "Git",
+        "Coding assistant"
+      ],
+      "source": "https://github.com/Aider-AI/aider",
+      "openUrl": "https://github.com/Aider-AI/aider",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "Apache 2.0"
+      },
+      "links": []
+    },
+    {
+      "id": "cline",
+      "title": "Cline",
+      "provider": "Cline",
+      "category": "Coding",
+      "summary": "Use a coding assistant from its supported editor, command-line tool or SDK.",
+      "access": "Open source",
+      "platforms": [
+        "IDE",
+        "CLI"
+      ],
+      "tags": [
+        "Code editing",
+        "Coding agent",
+        "IDE"
+      ],
+      "source": "https://github.com/cline/cline",
+      "openUrl": "https://github.com/cline/cline",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "Apache 2.0"
+      },
+      "links": []
+    },
+    {
+      "id": "continue",
+      "title": "Continue",
+      "provider": "Continue",
+      "category": "Coding",
+      "summary": "Use configurable coding assistants in an editor or from the command line.",
+      "access": "Open source",
+      "platforms": [
+        "IDE",
+        "CLI"
+      ],
+      "tags": [
+        "Code editing",
+        "Model configuration",
+        "IDE"
+      ],
+      "source": "https://github.com/continuedev/continue",
+      "openUrl": "https://github.com/continuedev/continue",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "Apache 2.0"
+      },
+      "links": []
+    },
+    {
+      "id": "gemini-cli",
+      "title": "Gemini CLI",
+      "provider": "Google",
+      "category": "Coding",
+      "summary": "Use Gemini from a terminal for coding and tool-assisted tasks.",
+      "access": "Open source",
+      "platforms": [
+        "CLI"
+      ],
+      "tags": [
+        "Coding agent",
+        "Terminal",
+        "Gemini"
+      ],
+      "source": "https://github.com/google-gemini/gemini-cli",
+      "openUrl": "https://github.com/google-gemini/gemini-cli",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "Apache 2.0"
+      },
+      "links": []
+    },
+    {
+      "id": "goose",
+      "title": "goose",
+      "provider": "Agentic AI Foundation",
+      "category": "Coding",
+      "summary": "Run a configurable coding agent backed by a supported language model.",
+      "access": "Open source",
+      "platforms": [
+        "CLI"
+      ],
+      "tags": [
+        "Coding agent",
+        "Extensions",
+        "Terminal"
+      ],
+      "source": "https://github.com/aaif-goose/goose",
+      "openUrl": "https://github.com/aaif-goose/goose",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "Apache 2.0"
+      },
+      "links": []
+    },
+    {
+      "id": "openhands",
+      "title": "OpenHands",
+      "provider": "OpenHands",
+      "category": "Coding",
+      "summary": "Run a development agent through supported local or hosted interfaces.",
+      "access": "Open source",
+      "platforms": [
+        "CLI",
+        "Self-hosted web"
+      ],
+      "tags": [
+        "Coding agent",
+        "Software development"
+      ],
+      "source": "https://github.com/OpenHands/OpenHands",
+      "openUrl": "https://github.com/OpenHands/OpenHands",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT for the core repository"
+      },
+      "links": []
+    },
+    {
+      "id": "codex",
+      "title": "Codex CLI",
+      "provider": "OpenAI",
+      "category": "Coding",
+      "summary": "Use OpenAI's terminal coding client to work with a local project.",
+      "access": "Open source",
+      "platforms": [
+        "CLI"
+      ],
+      "tags": [
+        "Coding agent",
+        "Terminal",
+        "Code editing"
+      ],
+      "source": "https://github.com/openai/codex",
+      "openUrl": "https://github.com/openai/codex",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "Apache 2.0"
+      },
+      "links": []
+    },
+    {
+      "id": "lightrag",
+      "title": "LightRAG",
+      "provider": "HKUDS",
+      "category": "Productivity",
+      "summary": "Build graph-based retrieval and question-answering workflows over document collections.",
+      "access": "Open source",
+      "platforms": [
+        "Python"
+      ],
+      "tags": [
+        "RAG",
+        "Document search",
+        "Knowledge graph"
+      ],
+      "source": "https://github.com/HKUDS/LightRAG",
+      "openUrl": "https://github.com/HKUDS/LightRAG",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "Run the published code on your own infrastructure. Model providers and hosting can have separate costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "dify",
+      "title": "Dify",
+      "provider": "LangGenius",
+      "category": "Automation",
+      "summary": "Build applications with agent workflows and document retrieval in a web workspace.",
+      "access": "Self-hosted",
+      "platforms": [
+        "Self-hosted web"
+      ],
+      "tags": [
+        "Workflow builder",
+        "Agents",
+        "RAG"
+      ],
+      "source": "https://github.com/langgenius/dify",
+      "openUrl": "https://github.com/langgenius/dify",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "Self-hosted use is subject to the project’s license and infrastructure requirements. Cloud billing is separate."
+      },
+      "links": []
+    },
+    {
+      "id": "n8n",
+      "title": "n8n",
+      "provider": "n8n",
+      "category": "Automation",
+      "summary": "Build event-driven workflows with service integrations and supported AI nodes.",
+      "access": "Self-hosted",
+      "platforms": [
+        "Self-hosted web"
+      ],
+      "tags": [
+        "Workflow builder",
+        "Integrations",
+        "Automation"
+      ],
+      "source": "https://github.com/n8n-io/n8n",
+      "openUrl": "https://github.com/n8n-io/n8n",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "Self-hosted use is subject to the project’s license and infrastructure requirements. Cloud billing is separate."
+      },
+      "links": []
+    },
+    {
+      "id": "smolagents",
+      "title": "smolagents",
+      "provider": "Hugging Face",
+      "category": "Automation",
+      "summary": "Build model-backed agents with a small Python library.",
+      "access": "Open source",
+      "platforms": [
+        "Python"
+      ],
+      "tags": [
+        "Agents",
+        "Python",
+        "Tool calling"
+      ],
+      "source": "https://github.com/huggingface/smolagents",
+      "openUrl": "https://github.com/huggingface/smolagents",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "Apache 2.0"
+      },
+      "links": []
+    },
+    {
+      "id": "crewai",
+      "title": "CrewAI",
+      "provider": "CrewAI",
+      "category": "Automation",
+      "summary": "Define agents and coordinate them through structured tasks and flows.",
+      "access": "Open source",
+      "platforms": [
+        "Python"
+      ],
+      "tags": [
+        "Agents",
+        "Orchestration",
+        "Workflow builder"
+      ],
+      "source": "https://github.com/crewAIInc/crewAI",
+      "openUrl": "https://github.com/crewAIInc/crewAI",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "ragflow",
+      "title": "RAGFlow",
+      "provider": "InfiniFlow",
+      "category": "Productivity",
+      "summary": "Build a document retrieval and question-answering workspace.",
+      "access": "Open source",
+      "platforms": [
+        "Self-hosted web"
+      ],
+      "tags": [
+        "RAG",
+        "Document search",
+        "Document parsing"
+      ],
+      "source": "https://github.com/infiniflow/ragflow",
+      "openUrl": "https://github.com/infiniflow/ragflow",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "Apache 2.0"
+      },
+      "links": []
+    },
+    {
+      "id": "docling",
+      "title": "Docling",
+      "provider": "Docling Project",
+      "category": "Productivity",
+      "summary": "Parse documents into structured formats for downstream AI workflows.",
+      "access": "Open source",
+      "platforms": [
+        "CLI",
+        "Python"
+      ],
+      "tags": [
+        "PDF",
+        "Document parsing",
+        "Structured data"
+      ],
+      "source": "https://github.com/docling-project/docling",
+      "openUrl": "https://github.com/docling-project/docling",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "MIT"
+      },
+      "links": []
+    },
+    {
+      "id": "mineru",
+      "title": "MinerU",
+      "provider": "OpenDataLab",
+      "category": "Productivity",
+      "summary": "Convert complex documents into Markdown or other structured representations.",
+      "access": "Source available",
+      "platforms": [
+        "CLI",
+        "Python"
+      ],
+      "tags": [
+        "PDF",
+        "Document parsing",
+        "OCR"
+      ],
+      "source": "https://github.com/opendatalab/MinerU",
+      "openUrl": "https://github.com/opendatalab/MinerU",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "Review the custom license conditions, model terms and compute requirements for your use.",
+        "License": "MinerU Open Source License, based on Apache 2.0 with additional conditions."
+      },
+      "links": []
+    },
+    {
+      "id": "khoj",
+      "title": "Khoj",
+      "provider": "Khoj",
+      "category": "Research and writing",
+      "summary": "Search documents and ask questions with configurable model backends.",
+      "access": "Open source",
+      "platforms": [
+        "Self-hosted web"
+      ],
+      "tags": [
+        "Document search",
+        "Chat",
+        "Research"
+      ],
+      "source": "https://github.com/khoj-ai/khoj",
+      "openUrl": "https://github.com/khoj-ai/khoj",
+      "added": "2026-12-03",
+      "verified": "2026-12-02T19:34:47Z",
+      "facts": {
+        "Free access": "The published code is open source. Compute, hosted services and separately licensed models can have their own costs.",
+        "License": "AGPL-3.0"
+      },
+      "links": []
     }
   ]
 }

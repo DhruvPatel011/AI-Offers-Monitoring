@@ -43,7 +43,7 @@ Keep the shell modular. Released main modules may include Dashboard, Offers, Too
 
 - **Dashboard:** daily overview and useful real-data summaries, not a duplicate of every page.
 - **Offers:** consolidate browsing, details, upcoming/expiring/expired records and history into filters, tabs and drawers.
-- **Settings:** consolidate appearance, grouped Sources, monitoring Analytics, Alerts and About. Preserve legacy links/routes through tested redirects or compatible routing when reorganizing.
+- **Settings:** use the grouped Preferences and System navigation. Keep personal notifications and workspace data separate from global monitoring and delivery. Preserve legacy links through tested routing.
 - **Future modules:** follow the blueprint for tools, API limits, model comparisons, news, coding resources and local personal utilities. Do not create placeholder pages or inactive controls.
 - Every visible control must do what its label promises. Public refresh reloads published data; it does not trigger a scan. Privileged operations remain in authorized GitHub workflows or an explicitly approved authenticated admin system.
 
@@ -97,6 +97,8 @@ node --check public/app.js
 ```
 
 Use an isolated environment for dependencies. Run frontend browser checks with an available local/static test server; avoid live webhooks, live state mutation and paid services. Use fixtures/mocks for network and notification tests; never publish fixtures as production data.
+
+When reviewing shared changes or a release candidate, test navigation between modules, exact record links, keyboard interaction in open overlays and a narrow touch viewport. Check cross-catalog references and distinguish locally verified behavior from observed hosted runs.
 
 For every relevant change, verify:
 

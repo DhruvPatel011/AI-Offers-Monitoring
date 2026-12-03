@@ -1,264 +1,224 @@
-import { readCatalog, validCatalog } from './catalog.mjs';
+﻿import { catalogState } from './catalog.mjs';
 import { downloadText } from './download.mjs';
-import { openDrawer } from './drawer.mjs';
-import { blankHub, bookmarkGroups, calendarText, currencies, cycles, dayNumber, loadHub,
-  nextRenewal, parseCalendar, storeHub, toggleBookmark, toggleWatch, validateHub } from './hub-state.mjs';
+import { compactResource, savedRecords, bookmarksView, watchlistView } from './hub-library.mjs';
+import { financeView, paymentEditor, planEditor, spendRows } from './hub-finance.mjs';
+import { compactEmpty, confirmDrawer, dateField, dayISO, editDrawer, field, fileChooser, firstOf, formatDay,
+  internal, monthView, shiftMonth } from './hub-controls.mjs';
+import { bookmarkGroups, calendarText, dayNumber, eventKey, inspectHubStorage, loadHub,
+  parseCalendar, storeHub, workspaceEvents } from './hub-state.mjs';
 import { hubSections, routeHref } from './routes.mjs';
-import { box, button, empty, link, node, search, select } from './ui.mjs';
+import { box, button, icon, node } from './ui.mjs';
 
-const labels = {provider: 'Providers', offers: 'Offers', tools: 'Tools', apis: 'APIs', models: 'Models', news: 'News', developer: 'Developer'};
-const importLimit = 256 * 1024;
-const money = (amount, currency) => new Intl.NumberFormat('en-IN', {style: 'currency', currency}).format(amount);
+const sectionIcons={overview:'dashboard',watchlist:'users',bookmarks:'bookmark',subscriptions:'tag',reminders:'calendar',data:'settings'};
+const filters=()=>({watchQuery:'',watchMode:'All providers',savedQuery:'',savedGroup:'All resources',
+  savedSort:'Recently saved',collection:'__all',bookmarkManage:false});
+const countSaved=state=>bookmarkGroups.reduce((total, group)=>total+state.saved[group].length,0);
+const path=section=>routeHref('my-hub',section === 'overview' ? null : section);
 
-export function hubView(section, {header, latest, config, today}) {
-  let state = loadHub();
-  let editing = null;
-  let query = '';
-  let group = 'All kinds';
-  const publicData = {offers: latest?.offers || []};
-  const tabs = box('section-links');
-  tabs.setAttribute('role', 'navigation');
-  tabs.setAttribute('aria-label', 'My Hub sections');
-  for (const [name, title] of Object.entries(hubSections)) {
-    const anchor = node('a', 'filter', title);
-    anchor.href = routeHref('my-hub', name);
-    if (section === name) {
-      anchor.classList.add('active');
-      anchor.setAttribute('aria-current', 'page');
-    }
-    tabs.append(anchor);
+function panel(title, content, action) {
+  const pane=node('section','hub-pane');
+  pane.append(box('hub-section-head',node('h2','',title),...(action?[action]:[])),content);
+  return pane;
+}
+
+export function hubView(section, {getLatest,getConfig,getToday}) {
+  let today=getToday();
+  let state=loadHub();
+  let loading=false;
+  let request=0;
+  const catalog={offers:getLatest()?.offers||[]};
+  const options=filters();
+  let selectedDate=today;
+  const tabs=node('nav','api-tabs hub-tabs');
+  tabs.setAttribute('aria-label','My Hub sections');
+  for (const [key,title] of Object.entries(hubSections)) {
+    const tab=internal(title,path(key),key===section?'active':'',sectionIcons[key]);
+    if (key===section) tab.setAttribute('aria-current','page');
+    tabs.append(tab);
   }
-  const notice = node('p', 'catalog-status');
-  notice.setAttribute('role', 'status');
-  const results = box('hub-content');
-  const context = box('', header('My Hub', 'Your saved items and reminders stay in this browser.'), tabs, notice, results);
+  const notice=node('p','tools-meta hub-status');
+  notice.setAttribute('role','status');
+  const results=box('hub-content');
+  const workspace=box('tools-module hub-workspace',box('tools-heading hub-heading',
+    box('',node('h1','','My Hub'),node('p','sub','Your personal AI workspace')),
+    box('hub-privacy',icon('shield'),node('span','','Stored in this browser'))),tabs,notice,results);
 
-  function replace(data, message) {
-    if (!storeHub(data)) {
-      notice.textContent = 'Could not save. Check browser storage or the size of your data.';
-      return false;
-    }
-    state = loadHub();
-    notice.textContent = message;
-    render();
-    return true;
-  }
-
-  function route(label, module) {
-    const a = node('a', 'btn', label);
-    a.href = routeHref(module);
-    return a;
+  function onState(message) {
+    notice.textContent=message;
+    refresh();
   }
 
-  function record(kind, id) {
-    return publicData[kind]?.find(item => item.id === id);
+  function commit(change, message, replaceInvalid=false) {
+    const next=change(loadHub());
+    const error=typeof next==='string'?next:storeHub(next,{replaceInvalid})?'':'Could not save. Check browser storage or the workspace size.';
+    if (error) {notice.textContent=error;return error;}
+    onState(message);
+    return '';
   }
 
-  function listRow(title, note, ...actions) {
-    return box('list-row', box('', node('strong', '', title), node('p', 'muted', note)), box('actions', ...actions));
+  function context() {
+    return {state,catalog,today,commit,loading,display:panel,onState,
+      sourceProviders:(getLatest()?.sources||[]).map(row=>row.provider)};
   }
 
-  function watchlist() {
-    const providers = [...new Set((latest?.sources || []).map(item => item.provider))].sort();
-    const choice = select('Provider to follow', ['Select a provider', ...providers], 'Select a provider', value => {
-      follow.disabled = value === 'Select a provider' || state.watches.some(watch => watch.group === 'provider' && watch.id === value);
+  function reminderEditor(trigger, existing, date=selectedDate) {
+    const name=field('Reminder name','name',existing?.name);
+    const dateInput=dateField('Reminder date','date',existing?.date||date,today);
+    const note=field('Note','note',existing?.note,{required:false,multiline:true,maxLength:600});
+    editDrawer(existing?'Edit reminder':'Add reminder',existing?'Save reminder':'Add reminder',trigger,[name,dateInput,note],values=>{
+      const row={id:existing?.id||crypto.randomUUID(),name:values.name.trim(),date:values.date,note:values.note.trim()};
+      if (!row.name || dayNumber(row.date)===null) return 'Enter a name and a valid date in YYYY-MM-DD format.';
+      return commit(current=>{
+        if(existing && !current.calendar.some(item=>item.id===existing.id)) return 'This reminder is no longer available.';
+        if(current.calendar.some(item=>item.id!==row.id && eventKey(item)===eventKey(row))) return 'This reminder already exists on that date.';
+        if(section==='reminders') selectedDate=row.date;
+        return {...current,calendar:existing?current.calendar.map(item=>item.id===row.id?row:item):[...current.calendar,row]};
+      },existing?'Reminder updated.':'Reminder added.');
     });
-    const follow = button('Follow provider', () => {
-      if (toggleWatch('provider', choice.value, choice.value)) {
-        state = loadHub();
-        notice.textContent = 'Provider followed.';
-        render();
-      } else notice.textContent = 'Could not save the watch.';
-    });
-    follow.disabled = true;
-    const rows = box('rows');
-    for (const watch of state.watches) {
-      const provider = watch.group === 'provider' ? watch.id : record(watch.group, watch.id)?.provider;
-      const providerKey = provider?.split(' ')[0].toLowerCase();
-      const updates = providerKey ? (publicData.news || []).filter(item => item.provider.toLowerCase().startsWith(providerKey)).slice(0, 2) : [];
-      const sourceChanges = providerKey ? (latest?.sources || []).filter(item => item.changed &&
-        item.provider.toLowerCase().startsWith(providerKey)).sort((a, b) => b.changed.localeCompare(a.changed)).slice(0, 1) : [];
-      rows.append(listRow(watch.name, labels[watch.group],
-        button('Unfollow', () => replace({...state, watches: state.watches.filter(item => item !== watch)}, 'Watch removed.'))));
-      if (updates.length || sourceChanges.length) {
-        const entries = node('ul', 'watch-updates');
-        for (const item of updates) {
-          const entry = node('li');
-          entry.append(link(item.title, item.source));
-          entries.append(entry);
-        }
-        for (const source of sourceChanges) {
-          const entry = node('li');
-          entry.append(link(`Monitored page changed · ${source.changed.slice(0, 10)}`, source.url));
-          entries.append(entry);
-        }
-        rows.append(entries);
-      }
+  }
+
+  function quick(label, action, glyph, key, primary=false) {
+    const result=button(label,()=>action(result),glyph,primary);
+    result.dataset.focusKey=key;
+    return result;
+  }
+
+  function agendaRow(event, editable=false) {
+    const copy=box('hub-line-copy',node('strong','',event.title||event.name),node('p','tools-meta',formatDay(event.date)+' · '+event.kind));
+    if(event.note) copy.append(node('p','hub-note',event.note));
+    const row=box('hub-line',icon(event.kind==='Reminder'?'bell':'calendar'),copy);
+    if(event.subscriptionId) row.append(internal('Subscriptions',path('subscriptions')));
+    if(editable && event.kind==='Reminder') {
+      const edit=quick('Edit',trigger=>reminderEditor(trigger,event),'pencil','hub-reminder:'+event.id);
+      edit.setAttribute('aria-label','Edit reminder '+event.name);
+      const remove=button('Delete',()=>confirmDrawer('Delete this reminder?',event.name+' · '+formatDay(event.date),'Delete reminder',
+        remove,()=>commit(current=>({...current,calendar:current.calendar.filter(item=>item.id!==event.id)}),'Reminder deleted.')));
+      remove.setAttribute('aria-label','Delete reminder '+event.name);
+      row.append(box('actions',edit,remove));
     }
-    return box('', node('h2', '', 'Watchlist'), providers.length ? box('toolbar', choice, follow) :
-      node('p', 'muted', 'Provider choices appear when the source snapshot loads.'),
-    state.watches.length ? box('panel panel-body', rows) : box('panel', empty('Nothing followed yet', 'Follow a provider here or open a tool, API or model to follow it.')));
+    return row;
   }
 
-  function bookmarks() {
-    const rows = box('rows');
-    function update() {
-      rows.replaceChildren();
-      let shown = 0;
-      for (const kind of bookmarkGroups) for (const id of state.saved[kind]) {
-        const item = record(kind, id);
-        const title = item?.title || id;
-        if ((group !== 'All kinds' && group !== labels[kind]) || !title.toLowerCase().includes(query.trim().toLowerCase())) continue;
-        shown++;
-        rows.append(listRow(title, item ? labels[kind] : `${labels[kind]} · unavailable in this snapshot`,
-          item ? link('Official source', item.source, 'btn', 'arrow') : route(labels[kind], kind),
-          button('Remove bookmark', () => {
-            if (toggleBookmark(kind, id) === false) {state = loadHub(); notice.textContent = 'Bookmark removed.'; update();}
-            else notice.textContent = 'Could not remove the bookmark.';
-          })));
-      }
-      if (!shown) rows.append(empty('No matching bookmarks', 'Save items from Offers or the discovery catalogs.'));
+  function overview() {
+    const events=workspaceEvents(state,today).filter(event=>event.date>=today&&dayNumber(event.date)-dayNumber(today)<=30);
+    const renewing=events.filter(event=>event.subscriptionId);
+    const reminders=events.filter(event=>!event.subscriptionId);
+    const stats=[
+      ['Following',state.watches.length,'watchlist'],
+      ['Saved resources',countSaved(state),'bookmarks'],
+      ['Renewals and trials · 30 days',renewing.length,'subscriptions'],
+      ['Reminders · 30 days',reminders.length,'reminders']
+    ];
+    const summaries=box('hub-stats',...stats.map(([label,count,target])=>{
+      const anchor=internal('',path(target),'hub-stat');
+      anchor.append(icon(sectionIcons[target]),node('span','',label),node('strong','',count));
+      return anchor;
+    }));
+    const actions=box('actions',quick('Add subscription',trigger=>planEditor(context(),trigger),'plus','hub-add-plan',true),
+      quick('Record payment',trigger=>paymentEditor(context(),trigger),'pencil','hub-add-payment'),
+      quick('Add reminder',trigger=>reminderEditor(trigger),'calendar','hub-add-reminder'));
+    const saved=savedRecords(state,catalog).sort((a,b)=>(b.meta?.savedAt||'').localeCompare(a.meta?.savedAt||'')).slice(0,4);
+    const followNames=state.watches.slice(0,6).map(watch=>internal(watch.name,path('watchlist'),'tool-chip'));
+    return box('hub-stack',summaries,box('hub-section-head',node('h2','','Overview'),actions),
+      box('hub-overview-grid',
+        panel('Upcoming · 30 days',events.length?box('hub-lines',...events.slice(0,5).map(event=>agendaRow(event))):
+          compactEmpty('No upcoming deadlines','Add a renewal, trial end, or reminder.'),internal('Calendar',path('reminders'))),
+        panel('Recorded spending · this month',spendRows(state,today.slice(0,7),true),internal('Subscriptions',path('subscriptions'))),
+        panel('Saved resources',saved.length?box('hub-lines',...saved.map(compactResource)):
+          compactEmpty('Nothing saved yet','Bookmark an item from any discovery module.'),internal('Bookmarks',path('bookmarks'))),
+        panel('Following',followNames.length?box('hub-follow-pills',...followNames):
+          compactEmpty('No follows yet','Follow a provider, tool, API, or model for relevant updates.'),internal('Watchlist',path('watchlist')))));
+  }
+
+  function calendarPage() {
+    const add=quick('Add reminder',trigger=>reminderEditor(trigger),'plus','hub-add-reminder',true);
+    const upcoming=workspaceEvents(state,today).filter(event=>event.date>=today);
+    const agenda=box('hub-lines');
+    const dayHeading=node('span','','');
+    function inMonth(month) {
+      const last=dayISO(Date.parse(shiftMonth(month,1)) / 86400000 - 1);
+      return workspaceEvents(state,month,last).filter(row=>row.date>=month&&row.date<=last);
     }
-    update();
-    return box('', node('h2', '', 'Bookmarks'), box('toolbar',
-      search(query, 'Search bookmarks…', value => {query = value; update();}, 'hub-search'),
-      select('Bookmark kind', ['All kinds', ...bookmarkGroups.map(kind => labels[kind])], group, value => {group = value; update();})),
-    box('panel panel-body', rows));
-  }
-
-  function subscriptions() {
-    const form = node('form', 'panel panel-body hub-form');
-    const existing = state.subscriptions.find(item => item.id === editing);
-    function field(label, fieldName, type, value = '') {
-      const input = node('input');
-      input.name = fieldName;
-      input.type = type;
-      input.value = value;
-      input.required = true;
-      input.maxLength = 120;
-      if (type === 'number') {input.min = 0; input.max = 1e9; input.step = '0.01';}
-      if (type === 'date') {input.min = '1900-01-01'; input.max = '2199-12-31';}
-      const wrapper = node('label');
-      wrapper.append(node('span', '', label), input);
-      form.append(wrapper);
+    function updateAgenda() {
+      dayHeading.textContent=formatDay(selectedDate);
+      const items=inMonth(firstOf(selectedDate)).filter(item=>item.date===selectedDate);
+      agenda.replaceChildren(...(items.length?items.map(item=>agendaRow(item,true)):[
+        compactEmpty('No events on this date','Choose another day or add a reminder.')
+      ]));
     }
-    function chooser(label, name, values, value) {
-      const input = select(label, values, value, () => {});
-      input.name = name;
-      const wrapper = node('label');
-      wrapper.append(node('span', '', label), input);
-      form.append(wrapper);
-    }
-    field('Plan name', 'name', 'text', existing?.name);
-    field('Cost per period', 'amount', 'number', existing?.amount);
-    chooser('Currency', 'currency', currencies, existing?.currency || 'INR');
-    chooser('Billing cycle', 'cycle', cycles, existing?.cycle || 'Monthly');
-    field('Renewal date', 'date', 'date', existing?.date);
-    const submit = node('button', 'btn primary', existing ? 'Save changes' : 'Add subscription');
-    submit.type = 'submit';
-    const controls = box('actions', submit);
-    if (editing) controls.append(button('Cancel edit', () => {editing = null; render();}));
-    form.append(controls);
-    form.addEventListener('submit', event => {
-      event.preventDefault();
-      const values = new FormData(form);
-      const entry = {id: existing?.id || crypto.randomUUID(), name: values.get('name').trim(), amount: Number(values.get('amount')),
-        currency: values.get('currency'), cycle: values.get('cycle'), date: values.get('date')};
-      const next = {...state, subscriptions: [...state.subscriptions.filter(item => item.id !== entry.id), entry]};
-      const beforeEdit = editing;
-      editing = null;
-      if (!replace(next, existing ? 'Subscription updated.' : 'Subscription added.')) editing = beforeEdit;
-    });
-
-    const totals = new Map();
-    const rows = box('rows');
-    for (const item of state.subscriptions) {
-      const factor = {Weekly: 52 / 12, Monthly: 1, Yearly: 1 / 12}[item.cycle];
-      if (factor) totals.set(item.currency, (totals.get(item.currency) || 0) + factor * item.amount);
-      const next = nextRenewal(item, today);
-      const remove = button('Remove', () => confirmAction(`Remove ${item.name}?`, 'Remove subscription', remove, () => {
-        editing = null;
-        replace({...state, subscriptions: state.subscriptions.filter(row => row.id !== item.id)}, 'Subscription removed.');
-      }));
-      rows.append(listRow(item.name, `${money(item.amount, item.currency)} · ${item.cycle} · ${next ? `Next ${next}` : 'No future renewal'}`,
-        button('Edit', () => {editing = item.id; render(); results.querySelector('form input')?.focus();}), remove));
-    }
-    const amounts = [...totals].map(([currency, value]) => `${money(value, currency)} ${currency}`);
-    if (!state.subscriptions.length) rows.append(empty('No subscriptions added', 'Add a plan and its next confirmed renewal date.'));
-    return box('', node('h2', '', 'Subscriptions'), form,
-      box('panel panel-body', node('p', 'muted', amounts.length ? `Estimated monthly totals · ${amounts.join(' · ')}` : 'Recurring totals appear when you add a plan.'), rows));
+    const month=monthView({today,value:selectedDate,events:inMonth,onPick(date){selectedDate=date;updateAgenda();}});
+    updateAgenda();
+    const exportDates=button('Export upcoming dates',()=>{
+      const unique=new Map(upcoming.map(row=>[eventKey(row),row]));
+      downloadText('ai-hub-reminders.ics',calendarText([...unique.values()]),'text/calendar');
+    },'download');
+    exportDates.disabled=!upcoming.length;
+    const importDates=fileChooser('Import calendar (.ics)','.ics,text/calendar',text=>{
+      const dates=parseCalendar(text);
+      if (!dates?.length) {notice.textContent='No supported all-day calendar events found.';return;}
+      commit(current=>{
+        const existing=new Set(workspaceEvents(current,today).map(eventKey));
+        const additions=dates.filter(row=>!existing.has(eventKey(row))).map(row=>({note:'',...row,id:crypto.randomUUID()}));
+        if(!additions.length) return 'All imported dates are already in My Hub.';
+        if(additions.length+current.calendar.length>100) return 'The workspace supports up to 100 custom reminders.';
+        return {...current,calendar:[...current.calendar,...additions]};
+      },'Calendar dates imported.');
+    },message=>{notice.textContent=message;});
+    const near=upcoming.filter(event=>dayNumber(event.date)-dayNumber(today)<=30);
+    return box('hub-stack',box('hub-section-head',node('h2','','Calendar'),box('actions',add,importDates,exportDates)),
+      box('hub-calendar-layout', box('hub-pane hub-calendar-pane',month.element),
+        panel('Selected day',box('hub-stack',dayHeading,agenda))),
+      panel('Upcoming deadlines',near.length?box('hub-lines',...near.map(event=>agendaRow(event,true))):
+        compactEmpty('No deadlines in the next 30 days','Scheduled renewals, trials and reminders appear here.')),
+      node('p','tools-meta','My Hub shows reminders while open. Calendar files contain all-day dates.'));
   }
 
-  function confirmAction(title, label, trigger, action) {
-    const confirm = button(label, () => {
-      document.querySelector('dialog[open]')?.close();
-      action();
-    }, 'alert', true);
-    openDrawer(title, confirm, trigger);
-  }
-
-  function fileInput(label, extension, callback) {
-    const wrap = node('label', 'hub-upload');
-    const input = node('input');
-    input.type = 'file';
-    input.accept = extension;
-    input.addEventListener('change', async () => {
-      const file = input.files[0];
-      input.value = '';
-      if (!file) return;
-      if (file.size > importLimit) {notice.textContent = 'File exceeds the 256 KB limit.'; return;}
-      try {callback(await file.text(), input);} catch {notice.textContent = 'The file could not be read or validated.';}
-    });
-    wrap.append(node('span', '', label), input);
-    return wrap;
-  }
-
-  function reminders() {
-    const upcoming = state.subscriptions.flatMap(item => {
-      const date = nextRenewal(item, today);
-      return date ? [{id: `${item.id}-${date}`, name: `${item.name.slice(0, 110)} renewal`, date}] : [];
-    });
-    const imported = state.calendar.filter(item => item.date >= today).map((item, i) => ({...item, id: `calendar-${i}-${item.date}`}));
-    const events = [...upcoming, ...imported].sort((a, b) => a.date.localeCompare(b.date));
-    const near = events.filter(item => dayNumber(item.date) - dayNumber(today) <= 30);
-    const exportButton = button('Export calendar', () => downloadText('ai-hub-reminders.ics', calendarText(events), 'text/calendar'), 'download');
-    exportButton.disabled = !events.length;
-    const calendarImport = fileInput('Import all-day dates (.ics)', '.ics,text/calendar', text => {
-      const dates = parseCalendar(text);
-      if (!dates?.length) {notice.textContent = 'No valid all-day event dates were found.'; return;}
-      const merged = new Map([...state.calendar, ...dates].map(item => [`${item.date}/${item.name}`, item]));
-      replace({...state, calendar: [...merged.values()]}, 'Calendar dates imported.');
-    });
-    const rows = box('rows', ...near.map(item => listRow(item.name, item.date)));
-    if (!near.length) rows.append(empty('No reminders in the next 30 days', 'Add a subscription or import all-day dates.'));
-    return box('', node('h2', '', 'Reminders'), node('p', 'muted', 'Reminders appear during visits. Export dates to use your calendar alerts.'),
-      box('toolbar', exportButton, calendarImport), box('panel panel-body', rows));
-  }
-
-  function dataControls() {
-    const clear = button('Clear personal data', () => confirmAction('Clear all local My Hub data?', 'Clear data', clear,
-      () => replace(blankHub(), 'Personal data cleared.')), 'alert');
-    return box('', node('h2', '', 'Data controls'), node('p', 'muted', 'Backups contain your saved IDs, watches, subscriptions and calendar dates.'),
-      box('toolbar', button('Export JSON backup', () => downloadText('ai-hub-backup.json', JSON.stringify(state, null, 2), 'application/json'), 'download'),
-        fileInput('Import JSON backup', '.json,application/json', (text, input) => {
-          const data = validateHub(JSON.parse(text));
-          if (!data) {notice.textContent = 'Invalid My Hub backup.'; return;}
-          confirmAction('Replace local My Hub data with this backup?', 'Replace local data', input,
-            () => replace(data, 'Backup restored.'));
-        }), clear));
-  }
-
-  const views = {watchlist, bookmarks, subscriptions, reminders, data: dataControls};
   function render() {
+    const focus=document.activeElement;
+    const focusKey=focus?.dataset.focusKey;
+    const focusId=focus?.id;
+    const focused=results.contains(focus);
+    const views={overview,watchlist:()=>watchlistView(context(),options),bookmarks:()=>bookmarksView(context(),options),
+      subscriptions:()=>financeView(context()),reminders:calendarPage};
     results.replaceChildren(views[section]());
+    if(focused) {
+      const next=focusKey?[...results.querySelectorAll('[data-focus-key]')].find(el=>el.dataset.focusKey===focusKey):
+        focusId?document.getElementById(focusId):null;
+      (next||results.querySelector('input[type=search]'))?.focus({preventScroll:true});
+    }
   }
-  render();
-  if (section === 'watchlist' || section === 'bookmarks') {
-    const keys = section === 'watchlist' ? ['news', 'tools', 'apis', 'models'] : bookmarkGroups.filter(kind => kind !== 'offers' && state.saved[kind].length);
-    Promise.allSettled(keys.map(async key => {
-      const data = await readCatalog(key, config);
-      if (validCatalog(data, key)) publicData[key] = data.records;
-    })).then(() => {if (results.isConnected) render();});
+
+  function refresh() {
+    const generation=++request;
+    today=getToday();
+    state=loadHub();
+    const storage=inspectHubStorage().status;
+    if (!notice.textContent && (storage==='invalid'||storage==='blocked'))
+      notice.textContent=storage==='invalid'?'Workspace data needs recovery. Open Privacy & Data in Settings.':'Browser storage is unavailable.';
+    catalog.offers=getLatest()?.offers||[];
+    const groups=section==='watchlist'?['news','models','apis','tools','developer']:
+      ['overview','bookmarks'].includes(section)?bookmarkGroups.filter(group=>group!=='offers'&&state.saved[group].length):[];
+    const sources = groups.map(group=>[group,catalogState(group,getConfig())]);
+    loading=sources.some(([,source])=>source.pending);
+    const collect=()=>{for(const [group,source] of sources) if(source.data) catalog[group]=source.data.records;};
+    collect();
+    if(!state.collections.some(row=>row.id===options.collection)&&!['__all','__none'].includes(options.collection)) options.collection='__all';
+    render();
+    if(loading) Promise.all(sources.map(([,source])=>source.pending)).then(()=>{
+      if(!workspace.isConnected||request!==generation) return;
+      loading=false;
+      collect();
+      render();
+    });
   }
-  return context;
+
+  workspace.addEventListener('hub-refresh',refresh);
+  refresh();
+  requestAnimationFrame(()=>{
+    if(!tabs.isConnected||tabs.scrollWidth<=tabs.clientWidth) return;
+    const current=tabs.querySelector('[aria-current="page"]').getBoundingClientRect();
+    const limit=tabs.getBoundingClientRect();
+    if (current.right>limit.right) tabs.scrollLeft+=current.right-limit.right;
+  });
+  return workspace;
 }

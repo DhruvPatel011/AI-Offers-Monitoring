@@ -3,6 +3,7 @@
 from datetime import datetime, timezone
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 from unicodedata import normalize
@@ -19,7 +20,10 @@ STATUS = (
     ('Cloudflare', 'https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json'),
 )
 OFFER_TERMS = ('provider', 'title', 'kind', 'india', 'eligibility', 'price', 'payment', 'renewal', 'start', 'expiry', 'claim', 'source')
-PRICE_FIELDS = ('Free allowance', 'Billing', 'Hosted pricing')
+PRICE_FIELDS = ('Free allowance', 'Billing', 'Hosted pricing', 'Pricing', 'Rate limits', 'Quota scope',
+                'RPM', 'RPD', 'TPM', 'TPD', 'Lifecycle', 'Context')
+OPENROUTER_MODELS = 'https://openrouter.ai/api/v1/models'
+FREE_MODEL_ID = re.compile(r'[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+:free')
 
 
 def utc_timestamp(text):
@@ -135,6 +139,58 @@ def service_status(previous, checked):
     return states
 
 
+def openrouter_free_metadata(body):
+    try:
+        document = json.loads(body)
+    except (TypeError, ValueError, UnicodeError) as error:
+        raise SourceReadError('Unreadable model response') from error
+    rows = document.get('data') if isinstance(document, dict) else None
+    if not isinstance(rows, list) or not 1 <= len(rows) <= 2000:
+        raise SourceReadError('Invalid model list')
+    models = {}
+    for row in rows:
+        model = row.get('id') if isinstance(row, dict) else None
+        if not isinstance(model, str) or not model or len(model) > 200:
+            raise SourceReadError('Invalid model ID')
+        if not FREE_MODEL_ID.fullmatch(model):
+            continue
+        prices = row.get('pricing')
+        if not isinstance(prices, dict):
+            raise SourceReadError('Invalid free model pricing')
+        amounts = [prices.get('prompt'), prices.get('completion'), prices.get('request', '0')]
+        if any(not isinstance(value, str) or not re.fullmatch(r'[0-9]+(?:\.[0-9]+)?', value)
+               for value in amounts):
+            raise SourceReadError('Invalid free model pricing')
+        if all(re.fullmatch(r'0(?:\.0+)?', value) for value in amounts):
+            context = row.get('context_length')
+            # This is the router's advertised limit and belongs only to its routing ID.
+            models[model] = context if type(context) is int and 1 <= context <= 100_000_000 else None
+    return {model: models[model] for model in sorted(models)[:12]}
+
+
+def openrouter_free_models(body):
+    return list(openrouter_free_metadata(body))
+
+
+def api_models(previous, checked):
+    last_check = utc_timestamp(previous.get('checked'))
+    if last_check:
+        age = datetime.fromisoformat(checked) - datetime.fromisoformat(last_check)
+        if 0 <= age.total_seconds() < 86400:
+            return previous
+    current = {'source': OPENROUTER_MODELS, 'checked': checked, 'lastSuccess': previous.get('lastSuccess'),
+               'records': previous.get('records', []), 'contexts': previous.get('contexts', {}), 'error': None}
+    try:
+        body, _, _, _ = fetch(OPENROUTER_MODELS, hosts={'openrouter.ai'}, content_types=('application/json',))
+        models = openrouter_free_metadata(body)
+        current['records'] = list(models)
+        current['contexts'] = {model: size for model, size in models.items() if size is not None}
+        current['lastSuccess'] = checked
+    except SourceReadError as error:
+        current['error'] = str(error)
+    return current
+
+
 def run(duration=None, started=None):
     baseline = json.loads(subprocess.check_output(['git', 'show', 'HEAD:public/data.json'], cwd=ROOT))
     current = read(ROOT / 'public/data.json', {})
@@ -143,7 +199,8 @@ def run(duration=None, started=None):
     data = history(previous, baseline, current, price_catalog(ROOT), duration, started)
     states = service_status(previous.get('services', []), checked)
     DESTINATION.parent.mkdir(parents=True, exist_ok=True)
-    write(DESTINATION, {'schema': 1, 'checked': checked, **data, 'services': states})
+    write(DESTINATION, {'schema': 1, 'checked': checked, **data, 'services': states,
+                        'apiModels': api_models(previous.get('apiModels') or {}, checked)})
 
 
 if __name__ == '__main__':

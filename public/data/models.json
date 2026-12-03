@@ -1,16 +1,24 @@
 {
   "schema": 1,
-  "checked": "2026-12-02T02:00:49+00:00",
+  "checked": "2026-12-02T20:11:57Z",
   "records": [
     {
       "id": "llama-32-1b-instruct",
       "title": "Llama 3.2 1B Instruct",
       "provider": "Meta",
-      "category": "Text generation",
+      "category": "Coding",
       "summary": "Instruction-tuned text model for multilingual dialogue and local inference on suitable hardware.",
       "access": "Downloadable weights",
-      "platforms": ["Local inference"],
-      "tags": ["Text input", "Text output", "Hindi"],
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Text output",
+        "Hindi",
+        "Coding",
+        "Local inference"
+      ],
       "source": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct",
       "facts": {
         "Model ID": "meta-llama/Llama-3.2-1B-Instruct",
@@ -21,20 +29,50 @@
         "Context": "128k tokens for the unquantized model, 8k for Meta's listed quantized versions",
         "Output ceiling": "Unknown",
         "License": "Llama 3.2 Community License",
-        "Hosted pricing": "Depends on the hosting provider. Self-hosting uses your own compute."
+        "Hosted pricing": "Depends on the hosting provider. Self-hosting uses your own compute.",
+        "Parameters": "1.23B"
       },
-      "benchmarks": [{"name": "MMLU", "method": "5-shot, macro_avg/acc, bf16 Instruct", "score": "49.3", "evaluator": "Meta", "source": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct#instruction-tuned-models"}],
-      "links": [{"label": "License and access", "href": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct"}]
+      "benchmarks": [
+        {
+          "name": "MMLU",
+          "method": "5-shot, macro_avg/acc, bf16 Instruct",
+          "score": "49.3",
+          "evaluator": "Meta",
+          "source": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct#instruction-tuned-models"
+        }
+      ],
+      "links": [
+        {
+          "label": "License and access",
+          "href": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct"
+        }
+      ],
+      "family": "Llama",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://github.com/meta-llama/llama-models"
     },
     {
       "id": "llama-32-3b-instruct",
       "title": "Llama 3.2 3B Instruct",
       "provider": "Meta",
-      "category": "Text generation",
+      "category": "Coding",
       "summary": "Larger instruction-tuned text model in Meta's Llama 3.2 text family.",
       "access": "Downloadable weights",
-      "platforms": ["Local inference"],
-      "tags": ["Text input", "Text output", "Hindi"],
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Text output",
+        "Hindi",
+        "Coding",
+        "Local inference"
+      ],
       "source": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct",
       "facts": {
         "Model ID": "meta-llama/Llama-3.2-3B-Instruct",
@@ -45,10 +83,32 @@
         "Context": "128k tokens for the unquantized model, 8k for Meta's listed quantized versions",
         "Output ceiling": "Unknown",
         "License": "Llama 3.2 Community License",
-        "Hosted pricing": "Depends on the hosting provider. Self-hosting uses your own compute."
+        "Hosted pricing": "Depends on the hosting provider. Self-hosting uses your own compute.",
+        "Parameters": "3.21B"
       },
-      "benchmarks": [{"name": "MMLU", "method": "5-shot, macro_avg/acc, bf16 Instruct", "score": "63.4", "evaluator": "Meta", "source": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct#instruction-tuned-models"}],
-      "links": [{"label": "License and access", "href": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct"}]
+      "benchmarks": [
+        {
+          "name": "MMLU",
+          "method": "5-shot, macro_avg/acc, bf16 Instruct",
+          "score": "63.4",
+          "evaluator": "Meta",
+          "source": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct#instruction-tuned-models"
+        }
+      ],
+      "links": [
+        {
+          "label": "License and access",
+          "href": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct"
+        }
+      ],
+      "family": "Llama",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://github.com/meta-llama/llama-models"
     },
     {
       "id": "cloudflare-llama-33-70b-fp8",
@@ -57,8 +117,15 @@
       "category": "Text generation",
       "summary": "Cloudflare's hosted FP8 variant supports function calling and batch inference.",
       "access": "Hosted API",
-      "platforms": ["Cloudflare Workers AI"],
-      "tags": ["Text input", "Text output", "Function calling"],
+      "platforms": [
+        "Cloudflare Workers AI"
+      ],
+      "tags": [
+        "Text input",
+        "Text output",
+        "Function calling",
+        "Tool calling"
+      ],
       "source": "https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/",
       "facts": {
         "Model ID": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
@@ -69,10 +136,2457 @@
         "Context": "24,000 tokens on Workers AI",
         "Output ceiling": "Unknown",
         "License": "See the model documentation's terms and license link",
-        "Hosted pricing": "USD 0.293 input and USD 2.253 output per million tokens on Workers AI. Free allocation and billing rules apply."
+        "Hosted pricing": "USD 0.293 input and USD 2.253 output per million tokens on Workers AI. Free allocation and billing rules apply.",
+        "Parameters": "70B class"
       },
       "benchmarks": [],
-      "links": [{"label": "Workers AI pricing", "href": "https://developers.cloudflare.com/workers-ai/platform/pricing/"}]
+      "links": [
+        {
+          "label": "Workers AI pricing",
+          "href": "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+        }
+      ],
+      "family": "Llama",
+      "variant": "Hosted quantized version",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 24000,
+      "hosting": [
+        {
+          "apiId": "cloudflare-workers-ai",
+          "label": "Cloudflare Workers AI · hosted FP8",
+          "url": "https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/"
+        }
+      ]
+    },
+    {
+      "id": "gpt-5-4-mini",
+      "title": "GPT-5.4 mini",
+      "provider": "OpenAI",
+      "category": "Multimodal",
+      "summary": "A hosted model version documented by its API provider.",
+      "access": "Hosted API",
+      "platforms": [
+        "OpenAI API"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Coding",
+        "Reasoning",
+        "Tool calling"
+      ],
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+      "facts": {
+        "Model ID": "gpt-5.4-mini",
+        "Variant": "Hosted version",
+        "Context": "400,000 tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Documented hosted version",
+        "Release": "2026-03-17",
+        "Output ceiling": "128,000 tokens",
+        "Hosted pricing": "USD 0.75 input / USD 4.50 output per million tokens (standard)."
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "GPT-5.4",
+      "variant": "Hosted version",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 400000,
+      "announcement": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
+      "hosting": [
+        {
+          "apiId": "openai-api",
+          "label": "OpenAI API",
+          "url": "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+        }
+      ]
+    },
+    {
+      "id": "qwen3-4b-thinking-2507",
+      "title": "Qwen3-4B-Thinking-2507",
+      "provider": "Qwen",
+      "category": "Reasoning",
+      "summary": "Downloadable reasoning weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507",
+      "facts": {
+        "Model ID": "Qwen/Qwen3-4B-Thinking-2507",
+        "Variant": "Reasoning weights",
+        "Parameters": "4.0B",
+        "Context": "262,144 tokens natively",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen3",
+      "variant": "Reasoning weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 262144
+    },
+    {
+      "id": "gemini-4-carbon",
+      "title": "Gemini 4 Carbon",
+      "provider": "Google",
+      "category": "Multimodal",
+      "summary": "A hosted model version documented by its API provider.",
+      "access": "Hosted API",
+      "platforms": [
+        "Google Gemini API"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Audio input",
+        "Video input",
+        "PDF input",
+        "Reasoning"
+      ],
+      "source": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+      "facts": {
+        "Model ID": "gemini-4-carbon",
+        "Variant": "Hosted version",
+        "Context": "1,048,576 tokens (unified input and output)",
+        "Modalities": "Text, Image, Audio, Video, PDF input; text output",
+        "Lifecycle": "Documented hosted version"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Gemini 4",
+      "variant": "Hosted version",
+      "modalities": [
+        "Text",
+        "Image",
+        "Audio",
+        "Video",
+        "PDF"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 1048576,
+      "hosting": [
+        {
+          "apiId": "gemini-api",
+          "label": "Google Gemini API",
+          "url": "https://aistudio.google.com/docs/models/gemini-4-carbon"
+        }
+      ]
+    },
+    {
+      "id": "gemma-3-4b-it",
+      "title": "Gemma 3 4B Instruct",
+      "provider": "Google",
+      "category": "Multimodal",
+      "summary": "Downloadable instruct weights from Google’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Tool calling",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/google/gemma-3-4b-it",
+      "facts": {
+        "Model ID": "google/gemma-3-4b-it",
+        "Variant": "Instruct weights",
+        "Parameters": "4B class",
+        "Context": "128K input tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Gemma Terms of Use",
+        "Release": "2025-03-12"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Gemma 3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3/"
+    },
+    {
+      "id": "claude-sonnet-4-6",
+      "title": "Claude Sonnet 4.6",
+      "provider": "Anthropic",
+      "category": "Multimodal",
+      "summary": "A hosted model version documented by its API provider.",
+      "access": "Hosted API",
+      "platforms": [
+        "Anthropic API"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Reasoning"
+      ],
+      "source": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview",
+      "facts": {
+        "Model ID": "claude-sonnet-4-6",
+        "Variant": "Hosted version",
+        "Context": "1M tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Legacy API",
+        "Hosted pricing": "USD 3 input / USD 15 output per million tokens (standard)."
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Claude 4",
+      "variant": "Hosted version",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 1000000,
+      "hosting": [
+        {
+          "apiId": "anthropic-api",
+          "label": "Anthropic API",
+          "url": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview"
+        }
+      ]
+    },
+    {
+      "id": "ministral-3-8b-instruct-2512",
+      "title": "Ministral-3-8B-Instruct-2512",
+      "provider": "Mistral AI",
+      "category": "Multimodal",
+      "summary": "Downloadable quantized weights from Mistral AI’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Tool calling",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+      "facts": {
+        "Model ID": "mistralai/Ministral-3-8B-Instruct-2512",
+        "Variant": "Quantized weights",
+        "Parameters": "8B class",
+        "Context": "256K tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-12-02"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Ministral 3",
+      "variant": "Quantized weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 256000,
+      "announcement": "https://mistral.ai/news/mistral-3/"
+    },
+    {
+      "id": "phi-4-mini-instruct",
+      "title": "Phi-4-mini-instruct",
+      "provider": "Microsoft",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Microsoft’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+      "facts": {
+        "Model ID": "microsoft/Phi-4-mini-instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "3.8B",
+        "Context": "128K tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "See model license"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Phi-4",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000
+    },
+    {
+      "id": "groq-gpt-oss-20b",
+      "title": "gpt-oss-20b on Groq",
+      "provider": "OpenAI",
+      "category": "Reasoning",
+      "summary": "Groq-hosted variant. Limits and configuration are specific to GroqCloud.",
+      "access": "Hosted API",
+      "platforms": [
+        "GroqCloud free plan"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Tool calling",
+        "Free API"
+      ],
+      "source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+      "facts": {
+        "Model ID": "openai/gpt-oss-20b",
+        "Variant": "Hosted version",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Production on GroqCloud",
+        "Context": "131,072 tokens on GroqCloud",
+        "Output ceiling": "65,536 tokens on GroqCloud",
+        "Deployment": "Groq-hosted variant. Limits and configuration are specific to GroqCloud.",
+        "Hosted pricing": "A model-specific Groq free plan is documented. Groq's public pages list different paid rates for this model."
+      },
+      "benchmarks": [],
+      "links": [{"label": "Groq supported models and pricing", "href": "https://console.groq.com/docs/models"}],
+      "family": "gpt-oss",
+      "variant": "Hosted version",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 131072,
+      "hosting": [
+        {
+          "apiId": "groq",
+          "label": "GroqCloud free plan",
+          "url": "https://console.groq.com/docs/rate-limits",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "llama-3-1-8b",
+      "title": "Llama 3.1-8B",
+      "provider": "Meta",
+      "category": "Coding",
+      "summary": "Downloadable base weights from Meta’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/meta-llama/Llama-3.1-8B",
+      "facts": {
+        "Model ID": "meta-llama/Llama-3.1-8B",
+        "Variant": "Base weights",
+        "Parameters": "8B class",
+        "Context": "128K tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Llama 3.1 Community License",
+        "Release": "2024-07-23"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Llama",
+      "variant": "Base weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://github.com/meta-llama/llama-models"
+    },
+    {
+      "id": "llama-3-1-8b-instruct",
+      "title": "Llama 3.1-8B Instruct",
+      "provider": "Meta",
+      "category": "Coding",
+      "summary": "Downloadable instruct weights from Meta’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+      "facts": {
+        "Model ID": "meta-llama/Llama-3.1-8B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "8B class",
+        "Context": "128K tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Llama 3.1 Community License",
+        "Release": "2024-07-23"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Llama",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://github.com/meta-llama/llama-models"
+    },
+    {
+      "id": "llama-3-1-70b-instruct",
+      "title": "Llama 3.1-70B Instruct",
+      "provider": "Meta",
+      "category": "Coding",
+      "summary": "Downloadable instruct weights from Meta’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct",
+      "facts": {
+        "Model ID": "meta-llama/Llama-3.1-70B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "70B class",
+        "Context": "128K tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Llama 3.1 Community License",
+        "Release": "2024-07-23"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Llama",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://github.com/meta-llama/llama-models"
+    },
+    {
+      "id": "llama-3-3-70b-instruct",
+      "title": "Llama 3.3-70B Instruct",
+      "provider": "Meta",
+      "category": "Coding",
+      "summary": "Downloadable instruct weights from Meta’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+      "facts": {
+        "Model ID": "meta-llama/Llama-3.3-70B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "70B class",
+        "Context": "128K tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Llama 3.3 Community License",
+        "Release": "2024-12-04"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Llama",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://github.com/meta-llama/llama-models"
+    },
+    {
+      "id": "llama-3-2-11b-vision-instruct",
+      "title": "Llama 3.2-11B-Vision Instruct",
+      "provider": "Meta",
+      "category": "Multimodal",
+      "summary": "Downloadable instruct weights from Meta’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "facts": {
+        "Model ID": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "11B class",
+        "Context": "128K tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Llama 3.2 Community License",
+        "Release": "2024-09-25"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Llama",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://github.com/meta-llama/llama-models"
+    },
+    {
+      "id": "llama-3-2-90b-vision-instruct",
+      "title": "Llama 3.2-90B-Vision Instruct",
+      "provider": "Meta",
+      "category": "Multimodal",
+      "summary": "Downloadable instruct weights from Meta’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/meta-llama/Llama-3.2-90B-Vision-Instruct",
+      "facts": {
+        "Model ID": "meta-llama/Llama-3.2-90B-Vision-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "90B class",
+        "Context": "128K tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Llama 3.2 Community License",
+        "Release": "2024-09-25"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Llama",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://github.com/meta-llama/llama-models"
+    },
+    {
+      "id": "llama-4-scout-17b-16e-instruct",
+      "title": "Llama 4-Scout-17B-16E Instruct",
+      "provider": "Meta",
+      "category": "Multimodal",
+      "summary": "Downloadable instruct weights from Meta’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "facts": {
+        "Model ID": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "109B total · 17B active",
+        "Context": "10M tokens (model card)",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Llama 4 Community License",
+        "Release": "2025-04-05"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Llama",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 10000000,
+      "announcement": "https://github.com/meta-llama/llama-models"
+    },
+    {
+      "id": "llama-4-maverick-17b-128e-instruct-fp8",
+      "title": "Llama 4-Maverick-17B-128E-Instruct-FP8",
+      "provider": "Meta",
+      "category": "Multimodal",
+      "summary": "Downloadable quantized weights from Meta’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+      "facts": {
+        "Model ID": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+        "Variant": "Quantized weights",
+        "Parameters": "17B active class (official label)",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Llama 4 Community License"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Llama",
+      "variant": "Quantized weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "announcement": "https://github.com/meta-llama/llama-models"
+    },
+    {
+      "id": "gemma-3-270m-it",
+      "title": "Gemma 3 270M Instruct",
+      "provider": "Google",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Google’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/google/gemma-3-270m-it",
+      "facts": {
+        "Model ID": "google/gemma-3-270m-it",
+        "Variant": "Instruct weights",
+        "Parameters": "270M class",
+        "Context": "32K input tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Gemma Terms of Use"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Gemma 3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32000
+    },
+    {
+      "id": "gemma-3-1b-it",
+      "title": "Gemma 3 1B Instruct",
+      "provider": "Google",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Google’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/google/gemma-3-1b-it",
+      "facts": {
+        "Model ID": "google/gemma-3-1b-it",
+        "Variant": "Instruct weights",
+        "Parameters": "1B class",
+        "Context": "32K input tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Gemma Terms of Use",
+        "Release": "2025-03-12"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Gemma 3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32000,
+      "announcement": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3/"
+    },
+    {
+      "id": "gemma-3-12b-it",
+      "title": "Gemma 3 12B Instruct",
+      "provider": "Google",
+      "category": "Multimodal",
+      "summary": "Downloadable instruct weights from Google’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Tool calling",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/google/gemma-3-12b-it",
+      "facts": {
+        "Model ID": "google/gemma-3-12b-it",
+        "Variant": "Instruct weights",
+        "Parameters": "12B class",
+        "Context": "128K input tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Gemma Terms of Use",
+        "Release": "2025-03-12"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Gemma 3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3/"
+    },
+    {
+      "id": "gemma-3-27b-it",
+      "title": "Gemma 3 27B Instruct",
+      "provider": "Google",
+      "category": "Multimodal",
+      "summary": "Downloadable instruct weights from Google’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Tool calling",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/google/gemma-3-27b-it",
+      "facts": {
+        "Model ID": "google/gemma-3-27b-it",
+        "Variant": "Instruct weights",
+        "Parameters": "27B class",
+        "Context": "128K input tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Gemma Terms of Use",
+        "Release": "2025-03-12"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Gemma 3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3/"
+    },
+    {
+      "id": "gemma-3-4b-pt",
+      "title": "Gemma 3 4B Base",
+      "provider": "Google",
+      "category": "Multimodal",
+      "summary": "Downloadable base weights from Google’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/google/gemma-3-4b-pt",
+      "facts": {
+        "Model ID": "google/gemma-3-4b-pt",
+        "Variant": "Base weights",
+        "Parameters": "4B class",
+        "Context": "128K input tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Gemma Terms of Use",
+        "Release": "2025-03-12"
+      },
+      "benchmarks": [
+        {
+          "name": "MMLU",
+          "method": "5-shot · Gemma 3 pretrained text evaluation",
+          "evaluator": "Google",
+          "score": "59.6",
+          "source": "https://huggingface.co/google/gemma-3-4b-pt"
+        }
+      ],
+      "links": [],
+      "family": "Gemma 3",
+      "variant": "Base weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3/"
+    },
+    {
+      "id": "gemma-3-12b-pt",
+      "title": "Gemma 3 12B Base",
+      "provider": "Google",
+      "category": "Multimodal",
+      "summary": "Downloadable base weights from Google’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/google/gemma-3-12b-pt",
+      "facts": {
+        "Model ID": "google/gemma-3-12b-pt",
+        "Variant": "Base weights",
+        "Parameters": "12B class",
+        "Context": "128K input tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Gemma Terms of Use",
+        "Release": "2025-03-12"
+      },
+      "benchmarks": [
+        {
+          "name": "MMLU",
+          "method": "5-shot · Gemma 3 pretrained text evaluation",
+          "evaluator": "Google",
+          "score": "74.5",
+          "source": "https://huggingface.co/google/gemma-3-4b-pt"
+        }
+      ],
+      "links": [],
+      "family": "Gemma 3",
+      "variant": "Base weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3/"
+    },
+    {
+      "id": "gemma-3-27b-pt",
+      "title": "Gemma 3 27B Base",
+      "provider": "Google",
+      "category": "Multimodal",
+      "summary": "Downloadable base weights from Google’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/google/gemma-3-27b-pt",
+      "facts": {
+        "Model ID": "google/gemma-3-27b-pt",
+        "Variant": "Base weights",
+        "Parameters": "27B class",
+        "Context": "128K input tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Gemma Terms of Use",
+        "Release": "2025-03-12"
+      },
+      "benchmarks": [
+        {
+          "name": "MMLU",
+          "method": "5-shot · Gemma 3 pretrained text evaluation",
+          "evaluator": "Google",
+          "score": "78.6",
+          "source": "https://huggingface.co/google/gemma-3-4b-pt"
+        }
+      ],
+      "links": [],
+      "family": "Gemma 3",
+      "variant": "Base weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3/"
+    },
+    {
+      "id": "qwen2-5-0-5b-instruct",
+      "title": "Qwen2.5-0.5B Instruct",
+      "provider": "Qwen",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
+      "facts": {
+        "Model ID": "Qwen/Qwen2.5-0.5B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "0.49B",
+        "Context": "32,768 tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen2.5",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen2.5/"
+    },
+    {
+      "id": "qwen2-5-1-5b-instruct",
+      "title": "Qwen2.5-1.5B Instruct",
+      "provider": "Qwen",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct",
+      "facts": {
+        "Model ID": "Qwen/Qwen2.5-1.5B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "1.5B class",
+        "Context": "32,768 tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen2.5",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen2.5/"
+    },
+    {
+      "id": "qwen2-5-3b-instruct",
+      "title": "Qwen2.5-3B Instruct",
+      "provider": "Qwen",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct",
+      "facts": {
+        "Model ID": "Qwen/Qwen2.5-3B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "3.09B",
+        "Context": "32,768 tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "See the model card’s Qwen license terms"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen2.5",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen2.5/"
+    },
+    {
+      "id": "qwen2-5-7b-instruct",
+      "title": "Qwen2.5-7B Instruct",
+      "provider": "Qwen",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+      "facts": {
+        "Model ID": "Qwen/Qwen2.5-7B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "7.61B",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen2.5",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen2.5/"
+    },
+    {
+      "id": "qwen2-5-14b-instruct",
+      "title": "Qwen2.5-14B Instruct",
+      "provider": "Qwen",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct",
+      "facts": {
+        "Model ID": "Qwen/Qwen2.5-14B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "14B class",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen2.5",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen2.5/"
+    },
+    {
+      "id": "qwen2-5-32b-instruct",
+      "title": "Qwen2.5-32B Instruct",
+      "provider": "Qwen",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct",
+      "facts": {
+        "Model ID": "Qwen/Qwen2.5-32B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "32B class",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen2.5",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen2.5/"
+    },
+    {
+      "id": "qwen2-5-72b-instruct",
+      "title": "Qwen2.5-72B Instruct",
+      "provider": "Qwen",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen2.5-72B-Instruct",
+      "facts": {
+        "Model ID": "Qwen/Qwen2.5-72B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "72B class",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "See the model card’s Qwen license terms"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen2.5",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen2.5/"
+    },
+    {
+      "id": "qwen2-5-coder-7b-instruct",
+      "title": "Qwen2.5-Coder-7B Instruct",
+      "provider": "Qwen",
+      "category": "Coding",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct",
+      "facts": {
+        "Model ID": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "7.61B",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen2.5 Coder",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen2.5-coder-family/"
+    },
+    {
+      "id": "qwen2-5-coder-14b-instruct",
+      "title": "Qwen2.5-Coder-14B Instruct",
+      "provider": "Qwen",
+      "category": "Coding",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct",
+      "facts": {
+        "Model ID": "Qwen/Qwen2.5-Coder-14B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "14B class",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen2.5 Coder",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen2.5-coder-family/"
+    },
+    {
+      "id": "qwen2-5-coder-32b-instruct",
+      "title": "Qwen2.5-Coder-32B Instruct",
+      "provider": "Qwen",
+      "category": "Coding",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct",
+      "facts": {
+        "Model ID": "Qwen/Qwen2.5-Coder-32B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "32B class",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen2.5 Coder",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen2.5-coder-family/"
+    },
+    {
+      "id": "qwen3-0-6b",
+      "title": "Qwen3-0.6B",
+      "provider": "Qwen",
+      "category": "Reasoning",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "facts": {
+        "Model ID": "Qwen/Qwen3-0.6B",
+        "Variant": "Instruct weights",
+        "Parameters": "0.6B class",
+        "Context": "32,768 tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-04-29"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen3/"
+    },
+    {
+      "id": "qwen3-1-7b",
+      "title": "Qwen3-1.7B",
+      "provider": "Qwen",
+      "category": "Reasoning",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3-1.7B",
+      "facts": {
+        "Model ID": "Qwen/Qwen3-1.7B",
+        "Variant": "Instruct weights",
+        "Parameters": "1.7B class",
+        "Context": "32,768 tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-04-29"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen3/"
+    },
+    {
+      "id": "qwen3-4b",
+      "title": "Qwen3-4B",
+      "provider": "Qwen",
+      "category": "Reasoning",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3-4B",
+      "facts": {
+        "Model ID": "Qwen/Qwen3-4B",
+        "Variant": "Instruct weights",
+        "Parameters": "4B class",
+        "Context": "32,768 natively; longer contexts require documented YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-04-29"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen3/"
+    },
+    {
+      "id": "qwen3-8b",
+      "title": "Qwen3-8B",
+      "provider": "Qwen",
+      "category": "Reasoning",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3-8B",
+      "facts": {
+        "Model ID": "Qwen/Qwen3-8B",
+        "Variant": "Instruct weights",
+        "Parameters": "8B class",
+        "Context": "32,768 natively; longer contexts require documented YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-04-29"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen3/"
+    },
+    {
+      "id": "qwen3-14b",
+      "title": "Qwen3-14B",
+      "provider": "Qwen",
+      "category": "Reasoning",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3-14B",
+      "facts": {
+        "Model ID": "Qwen/Qwen3-14B",
+        "Variant": "Instruct weights",
+        "Parameters": "14B class",
+        "Context": "32,768 natively; longer contexts require documented YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-04-29"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen3/"
+    },
+    {
+      "id": "qwen3-32b",
+      "title": "Qwen3-32B",
+      "provider": "Qwen",
+      "category": "Reasoning",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3-32B",
+      "facts": {
+        "Model ID": "Qwen/Qwen3-32B",
+        "Variant": "Instruct weights",
+        "Parameters": "32B class",
+        "Context": "32,768 natively; longer contexts require documented YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-04-29"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen3/"
+    },
+    {
+      "id": "qwen3-30b-a3b",
+      "title": "Qwen3-30B-A3B",
+      "provider": "Qwen",
+      "category": "Reasoning",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3-30B-A3B",
+      "facts": {
+        "Model ID": "Qwen/Qwen3-30B-A3B",
+        "Variant": "Instruct weights",
+        "Parameters": "30.5B total · 3.3B active",
+        "Context": "32,768 natively; longer contexts require documented YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-04-29"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen3/"
+    },
+    {
+      "id": "qwen3-235b-a22b",
+      "title": "Qwen3-235B-A22B",
+      "provider": "Qwen",
+      "category": "Reasoning",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3-235B-A22B",
+      "facts": {
+        "Model ID": "Qwen/Qwen3-235B-A22B",
+        "Variant": "Instruct weights",
+        "Parameters": "235B total class · 22B active class",
+        "Context": "32,768 natively; longer contexts require documented YaRN configuration",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-04-29"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 32768,
+      "announcement": "https://qwenlm.github.io/blog/qwen3/"
+    },
+    {
+      "id": "qwen3-4b-instruct-2507",
+      "title": "Qwen3-4B-Instruct-2507",
+      "provider": "Qwen",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Qwen’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
+      "facts": {
+        "Model ID": "Qwen/Qwen3-4B-Instruct-2507",
+        "Variant": "Instruct weights",
+        "Parameters": "4.0B",
+        "Context": "262,144 tokens natively",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Qwen3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 262144
+    },
+    {
+      "id": "phi-4",
+      "title": "phi-4",
+      "provider": "Microsoft",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Microsoft’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/microsoft/phi-4",
+      "facts": {
+        "Model ID": "microsoft/phi-4",
+        "Variant": "Instruct weights",
+        "Parameters": "14B",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "See model license",
+        "Context": "16K tokens"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Phi-4",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:11:57Z",
+      "contextTokens": 16000
+    },
+    {
+      "id": "phi-4-reasoning",
+      "title": "Phi-4-reasoning",
+      "provider": "Microsoft",
+      "category": "Reasoning",
+      "summary": "Downloadable reasoning weights from Microsoft’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/microsoft/Phi-4-reasoning",
+      "facts": {
+        "Model ID": "microsoft/Phi-4-reasoning",
+        "Variant": "Reasoning weights",
+        "Parameters": "14B class",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "See model license"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Phi-4",
+      "variant": "Reasoning weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z"
+    },
+    {
+      "id": "phi-4-reasoning-plus",
+      "title": "Phi-4-reasoning-plus",
+      "provider": "Microsoft",
+      "category": "Reasoning",
+      "summary": "Downloadable reasoning weights from Microsoft’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/microsoft/Phi-4-reasoning-plus",
+      "facts": {
+        "Model ID": "microsoft/Phi-4-reasoning-plus",
+        "Variant": "Reasoning weights",
+        "Parameters": "14B class",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "See model license"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Phi-4",
+      "variant": "Reasoning weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z"
+    },
+    {
+      "id": "phi-4-multimodal-instruct",
+      "title": "Phi-4-multimodal-instruct",
+      "provider": "Microsoft",
+      "category": "Multimodal",
+      "summary": "Downloadable instruct weights from Microsoft’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Audio input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/microsoft/Phi-4-multimodal-instruct",
+      "facts": {
+        "Model ID": "microsoft/Phi-4-multimodal-instruct",
+        "Variant": "Instruct weights",
+        "Modalities": "Text, Image, Audio input; text output",
+        "Lifecycle": "Released weights",
+        "License": "See model license",
+        "Context": "128K tokens",
+        "Parameters": "5.6B"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Phi-4",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text",
+        "Image",
+        "Audio"
+      ],
+      "verified": "2026-12-02T20:11:57Z",
+      "contextTokens": 128000
+    },
+    {
+      "id": "mistral-7b-instruct-v0-3",
+      "title": "Mistral-7B-Instruct-v0.3",
+      "provider": "Mistral AI",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Mistral AI’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Tool calling",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3",
+      "facts": {
+        "Model ID": "mistralai/Mistral-7B-Instruct-v0.3",
+        "Variant": "Instruct weights",
+        "Parameters": "7B class",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Mistral 7B",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z"
+    },
+    {
+      "id": "ministral-3-3b-instruct-2512",
+      "title": "Ministral-3-3B-Instruct-2512",
+      "provider": "Mistral AI",
+      "category": "Multimodal",
+      "summary": "Downloadable quantized weights from Mistral AI’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Tool calling",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
+      "facts": {
+        "Model ID": "mistralai/Ministral-3-3B-Instruct-2512",
+        "Variant": "Quantized weights",
+        "Parameters": "3B class",
+        "Context": "256K tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-12-02"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Ministral 3",
+      "variant": "Quantized weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 256000,
+      "announcement": "https://mistral.ai/news/mistral-3/"
+    },
+    {
+      "id": "ministral-3-14b-instruct-2512",
+      "title": "Ministral-3-14B-Instruct-2512",
+      "provider": "Mistral AI",
+      "category": "Multimodal",
+      "summary": "Downloadable quantized weights from Mistral AI’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Tool calling",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512",
+      "facts": {
+        "Model ID": "mistralai/Ministral-3-14B-Instruct-2512",
+        "Variant": "Quantized weights",
+        "Parameters": "14B class",
+        "Context": "256K tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-12-02"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Ministral 3",
+      "variant": "Quantized weights",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 256000,
+      "announcement": "https://mistral.ai/news/mistral-3/"
+    },
+    {
+      "id": "devstral-small-2-24b-instruct-2512",
+      "title": "Devstral-Small-2-24B-Instruct-2512",
+      "provider": "Mistral AI",
+      "category": "Coding",
+      "summary": "Downloadable instruct weights from Mistral AI’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512",
+      "facts": {
+        "Model ID": "mistralai/Devstral-Small-2-24B-Instruct-2512",
+        "Variant": "Instruct weights",
+        "Parameters": "24B class",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "See model license"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Devstral",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z"
+    },
+    {
+      "id": "deepseek-r1",
+      "title": "DeepSeek-R1",
+      "provider": "DeepSeek",
+      "category": "Reasoning",
+      "summary": "Downloadable reasoning weights from DeepSeek’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+      "facts": {
+        "Model ID": "deepseek-ai/DeepSeek-R1",
+        "Variant": "Reasoning weights",
+        "Parameters": "671B total · 37B active",
+        "Context": "128K tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "See model license"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "DeepSeek R1",
+      "variant": "Reasoning weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000
+    },
+    {
+      "id": "deepseek-v3",
+      "title": "DeepSeek-V3",
+      "provider": "DeepSeek",
+      "category": "Coding",
+      "summary": "Downloadable instruct weights from DeepSeek’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Coding",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V3",
+      "facts": {
+        "Model ID": "deepseek-ai/DeepSeek-V3",
+        "Variant": "Instruct weights",
+        "Parameters": "671B total · 37B active",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "See model license"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "DeepSeek V3",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z"
+    },
+    {
+      "id": "olmo-3-1-32b-instruct",
+      "title": "Olmo-3.1-32B Instruct",
+      "provider": "Ai2",
+      "category": "Text generation",
+      "summary": "Downloadable instruct weights from Ai2’s official model card.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Instruct",
+      "facts": {
+        "Model ID": "allenai/Olmo-3.1-32B-Instruct",
+        "Variant": "Instruct weights",
+        "Parameters": "32B class",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "See model license"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Olmo 3.1",
+      "variant": "Instruct weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z"
+    },
+    {
+      "id": "gpt-oss-20b",
+      "title": "gpt-oss-20b",
+      "provider": "OpenAI",
+      "category": "Reasoning",
+      "summary": "Published MXFP4 quantized weights; review official runtime and hardware requirements.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Tool calling",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/openai/gpt-oss-20b",
+      "facts": {
+        "Model ID": "openai/gpt-oss-20b",
+        "Variant": "Quantized weights",
+        "Parameters": "21B total · 3.6B active",
+        "Context": "128K tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-08-05",
+        "Deployment": "Published MXFP4 quantized weights; review official runtime and hardware requirements."
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "gpt-oss",
+      "variant": "Quantized weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://openai.com/index/introducing-gpt-oss/",
+      "setup": {
+        "url": "https://ollama.com/library/gpt-oss",
+        "command": "ollama run gpt-oss:20b"
+      }
+    },
+    {
+      "id": "gpt-oss-120b",
+      "title": "gpt-oss-120b",
+      "provider": "OpenAI",
+      "category": "Reasoning",
+      "summary": "Published MXFP4 quantized weights; review official runtime and hardware requirements.",
+      "access": "Downloadable weights",
+      "platforms": [
+        "Local inference"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Tool calling",
+        "Local inference"
+      ],
+      "source": "https://huggingface.co/openai/gpt-oss-120b",
+      "facts": {
+        "Model ID": "openai/gpt-oss-120b",
+        "Variant": "Quantized weights",
+        "Parameters": "117B total · 5.1B active",
+        "Context": "128K tokens",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Released weights",
+        "License": "Apache 2.0",
+        "Release": "2025-08-05",
+        "Deployment": "Published MXFP4 quantized weights; review official runtime and hardware requirements."
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "gpt-oss",
+      "variant": "Quantized weights",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 128000,
+      "announcement": "https://openai.com/index/introducing-gpt-oss/",
+      "setup": {
+        "url": "https://ollama.com/library/gpt-oss",
+        "command": "ollama run gpt-oss:120b"
+      }
+    },
+    {
+      "id": "groq-gpt-oss-120b",
+      "title": "gpt-oss-120b on Groq",
+      "provider": "OpenAI",
+      "category": "Reasoning",
+      "summary": "Groq-hosted variant. Limits and configuration are specific to GroqCloud.",
+      "access": "Hosted API",
+      "platforms": [
+        "GroqCloud free plan"
+      ],
+      "tags": [
+        "Text input",
+        "Reasoning",
+        "Tool calling",
+        "Free API"
+      ],
+      "source": "https://console.groq.com/docs/model/openai/gpt-oss-120b",
+      "facts": {
+        "Model ID": "openai/gpt-oss-120b",
+        "Variant": "Hosted version",
+        "Modalities": "Text input; text output",
+        "Lifecycle": "Production on GroqCloud",
+        "Context": "131,072 tokens on GroqCloud",
+        "Output ceiling": "65,536 tokens on GroqCloud",
+        "Deployment": "Groq-hosted variant. Limits and configuration are specific to GroqCloud.",
+        "Hosted pricing": "Groq free plan documented. Published paid rates per million tokens: USD 0.33 input, USD 0.17 cached input, USD 0.71 output."
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "gpt-oss",
+      "variant": "Hosted version",
+      "modalities": [
+        "Text"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 131072,
+      "hosting": [
+        {
+          "apiId": "groq",
+          "label": "GroqCloud free plan",
+          "url": "https://console.groq.com/docs/rate-limits",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "gpt-5-4",
+      "title": "GPT-5.4",
+      "provider": "OpenAI",
+      "category": "Multimodal",
+      "summary": "A hosted model version documented by its API provider.",
+      "access": "Hosted API",
+      "platforms": [
+        "OpenAI API"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Coding",
+        "Reasoning",
+        "Tool calling"
+      ],
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.4",
+      "facts": {
+        "Model ID": "gpt-5.4",
+        "Variant": "Hosted version",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Documented hosted version",
+        "Context": "1,050,000 tokens",
+        "Output ceiling": "128,000 tokens"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "GPT-5.4",
+      "variant": "Hosted version",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:11:57Z",
+      "hosting": [
+        {
+          "apiId": "openai-api",
+          "label": "OpenAI API",
+          "url": "https://developers.openai.com/api/docs/models/gpt-5.4"
+        }
+      ],
+      "contextTokens": 1050000
+    },
+    {
+      "id": "gpt-5-4-nano",
+      "title": "GPT-5.4 nano",
+      "provider": "OpenAI",
+      "category": "Multimodal",
+      "summary": "A hosted model version documented by its API provider.",
+      "access": "Hosted API",
+      "platforms": [
+        "OpenAI API"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Coding",
+        "Reasoning",
+        "Tool calling"
+      ],
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+      "facts": {
+        "Model ID": "gpt-5.4-nano",
+        "Variant": "Hosted version",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Documented hosted version",
+        "Release": "2026-03-17",
+        "Context": "400,000 tokens",
+        "Output ceiling": "128,000 tokens"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "GPT-5.4",
+      "variant": "Hosted version",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:11:57Z",
+      "announcement": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
+      "hosting": [
+        {
+          "apiId": "openai-api",
+          "label": "OpenAI API",
+          "url": "https://developers.openai.com/api/docs/models/gpt-5.4-nano"
+        }
+      ],
+      "contextTokens": 400000
+    },
+    {
+      "id": "gpt-4-1",
+      "title": "GPT-4.1",
+      "provider": "OpenAI",
+      "category": "Multimodal",
+      "summary": "A hosted model version documented by its API provider.",
+      "access": "Hosted API",
+      "platforms": [
+        "OpenAI API"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Coding",
+        "Tool calling"
+      ],
+      "source": "https://developers.openai.com/api/docs/models/gpt-4.1",
+      "facts": {
+        "Model ID": "gpt-4.1",
+        "Variant": "Hosted version",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Documented hosted version",
+        "Context": "1,047,576 tokens",
+        "Output ceiling": "32,768 tokens"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "GPT-4.1",
+      "variant": "Hosted version",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:11:57Z",
+      "hosting": [
+        {
+          "apiId": "openai-api",
+          "label": "OpenAI API",
+          "url": "https://developers.openai.com/api/docs/models/gpt-4.1"
+        }
+      ],
+      "contextTokens": 1047576
+    },
+    {
+      "id": "gpt-4-1-mini",
+      "title": "GPT-4.1 mini",
+      "provider": "OpenAI",
+      "category": "Multimodal",
+      "summary": "A hosted model version documented by its API provider.",
+      "access": "Hosted API",
+      "platforms": [
+        "OpenAI API"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Coding",
+        "Tool calling"
+      ],
+      "source": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+      "facts": {
+        "Model ID": "gpt-4.1-mini",
+        "Variant": "Hosted version",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Documented hosted version",
+        "Context": "1,047,576 tokens",
+        "Output ceiling": "32,768 tokens"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "GPT-4.1",
+      "variant": "Hosted version",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:11:57Z",
+      "hosting": [
+        {
+          "apiId": "openai-api",
+          "label": "OpenAI API",
+          "url": "https://developers.openai.com/api/docs/models/gpt-4.1-mini"
+        }
+      ],
+      "contextTokens": 1047576
+    },
+    {
+      "id": "gpt-4-1-nano",
+      "title": "GPT-4.1 nano",
+      "provider": "OpenAI",
+      "category": "Multimodal",
+      "summary": "A hosted model version documented by its API provider.",
+      "access": "Hosted API",
+      "platforms": [
+        "OpenAI API"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Coding",
+        "Tool calling"
+      ],
+      "source": "https://developers.openai.com/api/docs/models/gpt-4.1-nano",
+      "facts": {
+        "Model ID": "gpt-4.1-nano",
+        "Variant": "Hosted version",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Documented hosted version",
+        "Context": "1,047,576 tokens",
+        "Output ceiling": "32,768 tokens"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "GPT-4.1",
+      "variant": "Hosted version",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:11:57Z",
+      "hosting": [
+        {
+          "apiId": "openai-api",
+          "label": "OpenAI API",
+          "url": "https://developers.openai.com/api/docs/models/gpt-4.1-nano"
+        }
+      ],
+      "contextTokens": 1047576
+    },
+    {
+      "id": "claude-haiku-4-5-20251001",
+      "title": "Claude Haiku 4.5",
+      "provider": "Anthropic",
+      "category": "Multimodal",
+      "summary": "A hosted model version documented by its API provider.",
+      "access": "Hosted API",
+      "platforms": [
+        "Anthropic API"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Reasoning"
+      ],
+      "source": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
+      "facts": {
+        "Model ID": "claude-haiku-4-5-20251001",
+        "Variant": "Hosted version",
+        "Context": "200K tokens",
+        "Modalities": "Text, Image input; text output",
+        "Lifecycle": "Legacy API",
+        "Hosted pricing": "USD 1 input / USD 5 output per million tokens (standard)."
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Claude 4",
+      "variant": "Hosted version",
+      "modalities": [
+        "Text",
+        "Image"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 200000,
+      "hosting": [
+        {
+          "apiId": "anthropic-api",
+          "label": "Anthropic API",
+          "url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-neon",
+      "title": "Gemini 4 Neon",
+      "provider": "Google",
+      "category": "Multimodal",
+      "summary": "A hosted model version documented by its API provider.",
+      "access": "Hosted API",
+      "platforms": [
+        "Google Gemini API"
+      ],
+      "tags": [
+        "Text input",
+        "Image input",
+        "Audio input",
+        "Video input",
+        "PDF input"
+      ],
+      "source": "https://aistudio.google.com/docs/models/gemini-4-neon",
+      "facts": {
+        "Model ID": "gemini-4-neon",
+        "Variant": "Hosted version",
+        "Context": "1,048,576 tokens (unified input and output)",
+        "Modalities": "Text, Image, Audio, Video, PDF input; text output",
+        "Lifecycle": "Documented hosted version"
+      },
+      "benchmarks": [],
+      "links": [],
+      "family": "Gemini 4",
+      "variant": "Hosted version",
+      "modalities": [
+        "Text",
+        "Image",
+        "Audio",
+        "Video",
+        "PDF"
+      ],
+      "verified": "2026-12-02T20:07:11Z",
+      "contextTokens": 1048576,
+      "hosting": [
+        {
+          "apiId": "gemini-api",
+          "label": "Google Gemini API",
+          "url": "https://aistudio.google.com/docs/models/gemini-4-neon"
+        }
+      ]
     }
   ]
 }

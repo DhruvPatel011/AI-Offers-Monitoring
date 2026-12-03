@@ -21,7 +21,7 @@ RECEIPTS = 'delivery-receipts.json'
 PENDING = 'pending-alerts.json'
 SCAN_INPUTS = (
     'scanner.py', 'source_reader.py', 'news_collector.py', 'monitor_collector.py', 'publish_scan.py', 'sources.json',
-    'offers.json', 'requirements.txt', 'tests', '.github/workflows/scan.yml', 'public/data/apis.json',
+    'offers.json', 'news_reviewed.json', 'requirements.txt', 'tests', '.github/workflows/scan.yml', 'public/data/apis.json',
     'public/data/models.json',
 )
 MAX_ATTEMPTS = 3

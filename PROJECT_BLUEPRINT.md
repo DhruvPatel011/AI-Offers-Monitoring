@@ -58,8 +58,8 @@ Keep the top navigation compact. Secondary pages and operational views belong in
 | Models | `/#/models` | Understand and compare AI models | Catalog, Compare, Benchmarks, Pricing, Releases |
 | News | `/#/news` | Follow meaningful AI developments | Latest, Model releases, Product updates, Official announcements, Calendar |
 | Developer | `/#/developer` | Coding tools and reusable resources | Coding agents, IDE extensions, CLI tools, Prompts, Skills & templates |
-| My Hub | `/#/my-hub` | Personal utilities | Watchlist, Bookmarks, Subscriptions, Reminders; accessed from utility menu |
-| Settings | `/#/settings` | Preferences and monitoring operations | Appearance, Sources, Analytics, Alerts, About; accessed from utility menu |
+| My Hub | `/#/my-hub` | Personal utilities | Overview, Watchlist, Bookmarks, Subscriptions, Calendar, and a link to Privacy & Data |
+| Settings | `/#/settings` | Preferences and monitoring operations | Grouped Preferences and System sections, accessed from the utility menu |
 
 **Not separate top-level navigation items:** offer details, offer history, source details, service status, model detail, model comparison, student benefits, release calendar, pricing history, notification history, prompt detail or subscription detail. These are nested sections, tabs, drawers or shareable internal views.
 
@@ -106,11 +106,9 @@ AI Hub
 │   ├── Subscriptions
 │   └── Reminders
 └── Settings (utility menu)
-    ├── Appearance & preferences
-    ├── Monitoring sources
-    ├── Monitoring analytics
-    ├── Notification configuration
-    └── About / data policy
+    ├── Preferences: General, Appearance, Notifications, Privacy & Data
+    ├── System: Sources, Analytics, Automation, Service Status, Alert Delivery
+    └── About
 ```
 
 ### 2.2 Global interface
@@ -119,11 +117,11 @@ AI Hub
 | --- | --- |
 | Brand / logo | Return to Dashboard; retain current brand until a new name is approved |
 | Main navigation | Show only released modules; highlight active route; support browser back/forward |
-| Global search (`Ctrl+K` / `Cmd+K`) | Search loaded published catalogs across offers, tools, APIs, models, news and resources; group results by module |
+| Global search (`Ctrl+K` / `Cmd+K`) | Search published catalogs, group results by module and open the selected record through its stable ID |
 | Theme toggle | Light, dark or system theme; persist in browser storage |
 | Country preference | India by default; global view optional; never imply unknown regional eligibility is confirmed |
 | Watchlist shortcut | Open locally saved items |
-| Freshness indicator | Show actual last successful scan or publication timestamp and stale state; do not invent an exact next execution time |
+| Freshness indicator | Show the recorded scan or publication time and label a stale or fallback snapshot. A starter snapshot without a scan leaves totals unknown. |
 | External links | Open official HTTPS destinations safely; display source attribution |
 | Common feedback | Accessible loading, no-result, offline/stale and error states, with actionable messages |
 
@@ -138,15 +136,14 @@ AI Hub
 | Section | What it displays | How it works |
 | --- | --- | --- |
 | Daily briefing | New official updates and offer changes | Aggregate recent published records; sort by timestamp and India relevance; use deterministic summaries unless an optional verified summarizer is configured |
-| Key metrics | Active reviewed offers, recent updates, tracked platforms, source health | Calculate from real available data; show unavailable rather than misleading zero if loading failed |
+| News summary | Recent official headlines and the published feed's seven-day count | Use recorded publication dates. Label older or cached snapshots and keep reachability metrics under Settings. |
 | Free opportunities | Best available free premium offers, credits and relevant student benefits | Filter by active status and confirmed availability; show price, eligibility and expiry where known |
 | What's new | New models, APIs, releases and notable changes | Merge published feeds and deduplicate by canonical ID |
 | Quick access | Frequently used modules and resources | Link directly to the relevant internal view; no fake controls |
 | Watchlist preview | Updates on saved items | Match public data against local IDs; show a useful empty state if none saved |
-| Service status | Current incidents from monitored official status feeds | Show service, incident, timestamp and official status link; unknown when unavailable |
-| Monitoring footer | Last scan, stale data warning, source reachability | Read scanner metadata; distinguish a successful fetch from verified offer accuracy |
+| Data freshness | Freshness of the published content in each section | Show stale or cached snapshots with their timestamp. Settings → Automation holds workflow links and Settings → Service Status holds incident reports. |
 
-**Primary actions:** Open an offer, explore a tool, compare models, open an official update, refresh displayed data.
+**Primary actions:** Browse reviewed offers, explore tools and APIs, compare models, open official updates, search across catalogs and refresh published data.
 
 ### 3.2 Offers — All AI promotions in one module
 
@@ -158,9 +155,9 @@ AI Hub
 | --- | --- | --- |
 | Overview / summary | Active, free, upcoming, expiring and expired counts | Compute from offer status and verified dates; categories may overlap |
 | Search & filters | Find offers by platform, plan, category, country, eligibility, payment, status and expiry | Apply filters together; clear filters; preserve URL state where practical |
-| Offer browser | Cards or compact table view | Show provider logo, title, value, price, status, eligibility and expiry; default to free and India-eligible offers first |
+| Offer browser | Default card grid or compact list | Show provider, title, price, payment, status, eligibility and expiry. Keep free reviewed offers first by default. |
 | Offer details | Drawer or internal deep link | Display official evidence, full terms, claim steps, renewal and cancellation information |
-| Offer history | Tab / drawer | Show actual recorded field-level changes only, such as extended deadline or changed price |
+| Offer history | History tab and per-offer drawer timeline | Show only recorded field-level changes, with source links and publication timestamps. |
 | Expired archive | Filtered view | Retain historical records; do not show expired claims as active |
 | Save / export | Bookmark and export filtered offers | Local watchlist; JSON or CSV export with safe escaping |
 
@@ -199,9 +196,10 @@ AI Hub
 | Categories | Coding, research, writing, image, video, audio, productivity, education and automation | Use multi-category tags; avoid duplicate tool records |
 | Filters | Free tier, open source, platform, region, capability, pricing model | Filter confirmed metadata; unknown fields are explicitly labeled |
 | Tool cards | Logo, name, description, supported use cases, access type | Show concise factual summaries and official website links |
-| Tool details | Features, pricing, limits, platforms, requirements and alternatives | Drawer with source links; related offers linked by provider/product ID |
+| Tool details | Features, pricing, limits, platforms, requirements and alternatives | Shareable drawer with source links. Related offers require an active reviewed record and a matching provider and product. |
 | Alternatives | Discover free or open-source substitutes | Match use case and capabilities; distinguish open weights, open-source software and free hosted access |
 | Saved tools | Personal shortlist | Store canonical tool IDs in browser storage |
+| Collections and comparison | Recently added, recently visited, and compare two or three tools | Use catalog dates, local Open Tool history and published facts. |
 
 **Behavior:** Directory entries can be curated manually and refreshed from provider documentation. Avoid unverifiable popularity rankings or subjective scores presented as facts.
 
@@ -216,6 +214,8 @@ AI Hub
 | Setup guides | Get started with official APIs | Copy minimal safe code examples with placeholder keys, official endpoint and docs |
 | Pricing / quota history | Track meaningful changes | Compare normalized snapshots only after historical storage exists |
 | Provider details | Billing requirements, auth, region, official pricing, usage limits | Show documentation and account-specific caveats |
+| Compare and estimate | Compare up to three providers and estimate token costs for documented USD model rates | Use published fields and local arithmetic. Link each calculator rate to evidence. |
+| Public model metadata | Collect a bounded sample of OpenRouter free variants | Use the existing scheduled monitoring job and an unauthenticated GET. Retain the last valid sample after a failed check. |
 
 **Security:** Never request or expose provider API keys on the public dashboard. The first release is an information hub, not a proxy, API router or quota monitor. Live account quota tracking would require authorized integrations and secure server-side credential storage. Optional playground is deferred and must never leak user keys or use paid models silently.
 
@@ -229,6 +229,8 @@ AI Hub
 | Benchmarks | Evidence-backed performance measurements | Record benchmark name, version, score, evaluator, test conditions and date; compare only compatible results |
 | Pricing | Input/output/cache prices and free access | Preserve currency, units and conditions; distinguish API pricing from subscription pricing |
 | Release history | New models and lifecycle changes | Link official release notes and dated history; route major announcements to News |
+
+**Current implementation:** Models defaults to a responsive table with ranked search, quick categories, advanced filters and a grid option. Comparisons export the selected specifications and compatible benchmarks as JSON. Model details link to exact reviewed API entries, official announcements and matching News coverage when available. Saves and follows use My Hub. The existing collector adds context from OpenRouter's public listing for sampled free routing IDs and tracks published edits to curated pricing, lifecycle and context. Catalog specifications and release dates are reviewed separately.
 
 **Behavior:** Use factual comparison, not a fabricated intelligence score. A recommendation may be rule-based (e.g., filter by free API + vision + context needs) and must explain why a model matches.
 
@@ -244,6 +246,8 @@ AI Hub
 
 **Behavior:** Deduplicate syndication and URL variants; separate original publication date, last updated date and discovery date. No invented release calendar entries or speculative launches labeled as confirmed.
 
+**Current implementation:** The feed combines first-party RSS, Atom and stable GitHub releases. Featured updates use explicit topics, recency and distinct providers. A short source excerpt is shown as such. Reviewed dated notices can add confirmed events and exact resource links. Read state is browser-local. Provider follows and article bookmarks appear in My Hub.
+
 ### 3.7 Developer — Coding productivity resources
 
 | Section | Function | How it works |
@@ -256,6 +260,8 @@ AI Hub
 
 **Behavior:** Build on curated versioned content. Clearly distinguish instructions that require paid services or a local install. Copy buttons and downloads must work, not merely resemble controls.
 
+**Current implementation:** Overview, Coding Agents, Prompt Library, Agent Skills, Templates, Setup Guides and Student Benefits share a searchable catalog with access and compatibility filters. Compare two to three coding agents. Skills and OS guides show upstream documentation and copyable commands. My Hub stores bookmarks and opens exact resource links. Seven reusable Markdown files and two dependency-free starter ZIPs ship with the static site.
+
 ### 3.8 My Hub — Local personal workspace
 
 | Section | Function | How it works |
@@ -266,17 +272,24 @@ AI Hub
 | Reminders | Show upcoming trials and renewal dates | In-app reminders when website is opened; optional calendar `.ics` export for external reminders |
 | Data controls | Backup and erase personal data | Export/import validated local data; explicit confirmation before clearing |
 
+**Current implementation:** My Hub starts on Overview. Workspace schema 2 accepts prior schema 1 backups and legacy bookmark IDs. Saved resources share their stable IDs with the discovery modules. Collections and notes stay local. Manually recorded payments drive monthly spending and budgets per currency. Plans power a separate monthly/yearly estimate. The calendar combines personal all-day reminders, trial ends and calculated renewal dates. ICS export contains upcoming dates, and imported supported events are deduplicated.
+
 **Boundary:** No account login, cross-device sync, reliable background browser notifications or cloud storage promised in the initial free static implementation. Do not store payment card details or secrets. A closed browser cannot reliably deliver local reminders; use calendar export or an explicitly configured later notification service.
 
 ### 3.9 Settings — Monitoring and preferences
 
-| Tab | Sections | How it works |
+| Section | Contents | How it works |
 | --- | --- | --- |
-| Appearance | Light/dark/system, density, region | Browser-local preferences; accessible contrast |
-| Sources | Provider cards, expandable source URLs, scan mode, status, last checked, last change, errors | Group all monitored sources by provider; counts reflect actual source states; official links; filters by health |
-| Analytics | Latest source reachability, errors by provider, scan history if collected | Use real snapshots, measured durations and history; no invented time series; clearly label metric denominators |
-| Alerts | Discord setup, rules, delivery information | Explain repository-secret setup; link to authorized GitHub settings; show actual delivery data only if backend publishes safe metadata |
-| About | Version, data methodology, limitations, privacy | Display project identity, public sources, and data freshness policies |
+| General | Default view, regional format and time zone | Browser-local preferences. Explicit page links and offer eligibility dates retain their meaning. |
+| Appearance | Theme previews, density, reduced motion | Browser-local appearance settings with keyboard controls. |
+| Notifications | Upcoming reminders and followed-provider updates | Personal in-app activity uses local workspace state and published data. |
+| Privacy & Data | Inspect, back up, restore and clear My Hub data | Existing local workspace schema, legacy backup validation and confirmation for destructive actions. |
+| Sources | Provider cards, search, status filter and source drawers | Show actual check counts, official URLs, modes, timestamps and errors. |
+| Analytics | Reachability trends, provider sorting, error breakdown, pricing changes and scan history | Use recorded measurements and display freshness. |
+| Automation | Schedule, workflow, verification rules and deduplication | Link to GitHub Actions and Vercel. A public refresh only reloads published data. |
+| Service Status | Incidents and status-feed checks | Show actual provider reports with stale and failure states. |
+| Alert Delivery | Discord attempt outcomes and authenticated setup links | Display published safe metadata and describe what an empty delivery log means. |
+| About | Project and methodology links | Display the existing project identity. |
 
 **Public vs admin:** Public Settings may change local preferences only. Source registry, schedule, verification rules and webhook configuration remain controlled through GitHub or an authenticated admin system if built later. No public button may change repository secrets or dispatch privileged workflows. A link to GitHub Actions is acceptable for an authorized owner.
 

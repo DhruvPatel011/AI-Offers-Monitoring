@@ -1,73 +1,1229 @@
 {
   "schema": 1,
-  "checked": "2026-12-02T02:00:49+00:00",
+  "checked": "2026-12-03T01:29:11.717Z",
   "records": [
+    {
+      "id": "codex-cli",
+      "title": "OpenAI Codex CLI",
+      "provider": "OpenAI",
+      "section": "agents",
+      "category": "Terminal agent",
+      "summary": "Work in a repository from a terminal. Use the upstream README for installation and sign-in.",
+      "access": "Account or API access",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Terminal"
+      ],
+      "source": "https://github.com/openai/codex",
+      "facts": {
+        "Requirements": "An official build or npm and a compatible terminal.",
+        "License": "Apache 2.0 for the CLI repository.",
+        "Account": "Use an eligible OpenAI account or a supported API key. Check applicable terms."
+      },
+      "links": [
+        {
+          "label": "CLI license",
+          "href": "https://github.com/openai/codex/blob/main/LICENSE"
+        },
+        {
+          "label": "Release downloads",
+          "href": "https://github.com/openai/codex/releases"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "commands": [
+        {
+          "label": "Install with npm",
+          "text": "npm install -g @openai/codex"
+        },
+        {
+          "label": "Start Codex",
+          "text": "codex"
+        }
+      ],
+      "related": {
+        "apis": [
+          "openai-api"
+        ],
+        "models": [
+          "gpt-5-4-mini"
+        ]
+      }
+    },
+    {
+      "id": "claude-code",
+      "title": "Claude Code",
+      "provider": "Anthropic",
+      "section": "agents",
+      "category": "Terminal agent",
+      "summary": "Anthropic’s agent for software development in a terminal or supported editor.",
+      "access": "Account or API access",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Terminal"
+      ],
+      "source": "https://code.claude.com/docs/en/setup",
+      "facts": {
+        "Requirements": "Use the supported OS and sign-in method in the setup documentation.",
+        "Account": "Access depends on your Claude plan or configured provider. Review billing and organization terms."
+      },
+      "links": [
+        {
+          "label": "Authentication options",
+          "href": "https://code.claude.com/docs/en/authentication"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "commands": [
+        {
+          "label": "Start Claude Code",
+          "text": "claude"
+        }
+      ],
+      "related": {
+        "apis": [
+          "anthropic-api"
+        ],
+        "tools": [
+          "claude"
+        ]
+      }
+    },
+    {
+      "id": "gemini-cli-agent",
+      "title": "Gemini CLI",
+      "provider": "Google",
+      "section": "agents",
+      "category": "Terminal agent",
+      "summary": "The open-source terminal agent maintained for enterprise Gemini Code Assist workflows.",
+      "access": "Account or API access",
+      "platforms": [
+        "Terminal",
+        "npm"
+      ],
+      "source": "https://github.com/google-gemini/gemini-cli",
+      "facts": {
+        "Requirements": "See supported runtime versions and authentication in the repository.",
+        "License": "Apache 2.0 for the CLI.",
+        "Account": "The current repository guides organizations to enterprise Code Assist workflows. API terms depend on credentials."
+      },
+      "links": [
+        {
+          "label": "Repository license",
+          "href": "https://github.com/google-gemini/gemini-cli/blob/main/LICENSE"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "commands": [
+        {
+          "label": "Install with npm",
+          "text": "npm install -g @google/gemini-cli"
+        },
+        {
+          "label": "Start Gemini CLI",
+          "text": "gemini"
+        }
+      ],
+      "related": {
+        "apis": [
+          "gemini-api"
+        ],
+        "tools": [
+          "gemini-cli"
+        ]
+      }
+    },
+    {
+      "id": "copilot-cli",
+      "title": "GitHub Copilot CLI",
+      "provider": "GitHub Copilot",
+      "section": "agents",
+      "category": "Terminal agent",
+      "summary": "GitHub’s terminal coding assistant with documented sign-in and organization settings.",
+      "access": "Account or API access",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Terminal"
+      ],
+      "source": "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli",
+      "facts": {
+        "Requirements": "Node.js 22 or later for npm. Windows installation requires a PowerShell environment.",
+        "Account": "GitHub documents plan, model-provider and organization requirements for each sign-in method."
+      },
+      "links": [
+        {
+          "label": "Copilot plans",
+          "href": "https://docs.github.com/en/copilot/get-started/plans"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "commands": [
+        {
+          "label": "Install with npm",
+          "text": "npm install -g @github/copilot"
+        },
+        {
+          "label": "Start Copilot CLI",
+          "text": "copilot"
+        }
+      ],
+      "related": {
+        "tools": [
+          "github-copilot"
+        ]
+      }
+    },
     {
       "id": "vscode-copilot-setup",
       "title": "GitHub Copilot in VS Code",
       "provider": "GitHub Copilot",
-      "category": "Coding agents and editors",
-      "summary": "Set up the coding assistant in VS Code and check the features in your GitHub plan.",
-      "access": "Free tier",
-      "platforms": ["VS Code"],
+      "section": "agents",
+      "category": "IDE extension",
+      "summary": "Set up GitHub Copilot in VS Code and check the features available to your account.",
+      "access": "Free tier documented",
+      "platforms": [
+        "VS Code"
+      ],
       "source": "https://code.visualstudio.com/docs/copilot/setup",
-      "facts": {"Requirements": "VS Code and a GitHub account.", "Usage terms": "GitHub Copilot service terms and plan allowances apply."},
-      "links": [{"label": "GitHub plans", "href": "https://docs.github.com/en/copilot/get-started/plans"}]
+      "facts": {
+        "Requirements": "VS Code and a GitHub account.",
+        "Account": "Plan allowances and organization settings apply."
+      },
+      "links": [
+        {
+          "label": "GitHub plans",
+          "href": "https://docs.github.com/en/copilot/get-started/plans"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "related": {
+        "tools": [
+          "github-copilot"
+        ]
+      }
+    },
+    {
+      "id": "aider",
+      "title": "Aider",
+      "provider": "Aider",
+      "section": "agents",
+      "category": "Terminal agent",
+      "summary": "An open-source terminal pair programmer with documented provider configuration.",
+      "access": "Open source",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Terminal"
+      ],
+      "source": "https://aider.chat/docs/install.html",
+      "facts": {
+        "Requirements": "Follow the installer requirements for your system and configure a supported model.",
+        "License": "Apache 2.0 for the project.",
+        "Billing": "Model/API charges depend on the provider you configure."
+      },
+      "links": [
+        {
+          "label": "Repository and license",
+          "href": "https://github.com/Aider-AI/aider"
+        },
+        {
+          "label": "Model configuration",
+          "href": "https://aider.chat/docs/llms.html"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z"
+    },
+    {
+      "id": "opencode",
+      "title": "OpenCode",
+      "provider": "OpenCode",
+      "section": "agents",
+      "category": "Terminal agent",
+      "summary": "Terminal coding agent with official client setup and provider configuration guides.",
+      "access": "Open source",
+      "platforms": [
+        "Terminal",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "source": "https://opencode.ai/docs/",
+      "facts": {
+        "Requirements": "Follow the documented package method and provider authentication.",
+        "Billing": "Service terms depend on the configured model provider."
+      },
+      "links": [
+        {
+          "label": "Official repository",
+          "href": "https://github.com/anomalyco/opencode"
+        },
+        {
+          "label": "Provider documentation",
+          "href": "https://opencode.ai/docs/providers/"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z"
+    },
+    {
+      "id": "cline",
+      "title": "Cline",
+      "provider": "Cline",
+      "section": "agents",
+      "category": "IDE extension",
+      "summary": "Install Cline from its official editor setup instructions and choose a documented inference provider.",
+      "access": "Open source",
+      "platforms": [
+        "VS Code"
+      ],
+      "source": "https://docs.cline.bot/getting-started/installing-cline",
+      "facts": {
+        "Requirements": "Compatible editor and a supported provider configuration.",
+        "Billing": "Local or hosted access depends on the chosen provider."
+      },
+      "links": [
+        {
+          "label": "Repository and license",
+          "href": "https://github.com/cline/cline"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z"
+    },
+    {
+      "id": "continue-dev",
+      "title": "Continue",
+      "provider": "Continue",
+      "section": "agents",
+      "category": "IDE extension",
+      "summary": "Configure Continue in a supported editor using the official documentation.",
+      "access": "Open source",
+      "platforms": [
+        "VS Code",
+        "JetBrains"
+      ],
+      "source": "https://docs.continue.dev/",
+      "facts": {
+        "Requirements": "An official extension and the provider configuration documented for your workflow.",
+        "Billing": "Provider rates and service terms can apply."
+      },
+      "links": [
+        {
+          "label": "Repository and license",
+          "href": "https://github.com/continuedev/continue"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z"
     },
     {
       "id": "ollama-cli",
       "title": "Ollama CLI",
       "provider": "Ollama",
-      "category": "Terminal tools",
-      "summary": "List installed models and test local inference from the terminal.",
+      "section": "setup",
+      "category": "Local inference",
+      "summary": "List installed models and find the installation guide for your OS.",
       "access": "Open source",
-      "platforms": ["macOS", "Linux", "Windows"],
+      "platforms": [
+        "macOS",
+        "Linux",
+        "Windows",
+        "Terminal"
+      ],
       "source": "https://docs.ollama.com/quickstart",
-      "facts": {"Requirements": "Install Ollama before running the command.", "License": "MIT for the client. Model weights have separate terms."},
-      "links": [{"label": "Client license", "href": "https://github.com/ollama/ollama/blob/main/LICENSE"}],
-      "snippet": "ollama list"
+      "facts": {
+        "Requirements": "Install Ollama for your operating system first.",
+        "License": "MIT for the client. Model weights have separate terms."
+      },
+      "links": [
+        {
+          "label": "Client license",
+          "href": "https://github.com/ollama/ollama/blob/main/LICENSE"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "commands": [
+        {
+          "label": "List installed models",
+          "text": "ollama list"
+        }
+      ],
+      "guides": [
+        {
+          "os": "Windows",
+          "url": "https://docs.ollama.com/windows"
+        },
+        {
+          "os": "macOS",
+          "url": "https://docs.ollama.com/macos"
+        },
+        {
+          "os": "Linux",
+          "url": "https://docs.ollama.com/linux"
+        }
+      ],
+      "related": {
+        "models": [
+          "gpt-oss-20b"
+        ],
+        "tools": [
+          "ollama"
+        ],
+        "apis": [
+          "ollama-api"
+        ]
+      }
     },
     {
-      "id": "review-test-failure",
-      "title": "Diagnose a test failure",
-      "provider": "AI Offers Monitoring",
-      "category": "Prompts",
-      "summary": "Narrow a failure to the changed behavior before proposing a fix.",
-      "access": "Copy and adapt",
-      "platforms": ["Markdown"],
-      "source": "https://docs.python.org/3/library/unittest.html",
-      "sourceLabel": "Python test reference",
-      "facts": {"Provenance": "Original example for this project. You may copy and adapt the example."},
+      "id": "copilot-os-setup",
+      "title": "Install Copilot CLI by OS",
+      "provider": "GitHub Copilot",
+      "section": "setup",
+      "category": "OS setup",
+      "summary": "Choose the official package-manager method for Windows, macOS or Linux.",
+      "access": "Account or API access",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Terminal"
+      ],
+      "source": "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli",
+      "facts": {
+        "Requirements": "Use PowerShell on Windows, Homebrew for the Homebrew method or Node.js 22+ for npm.",
+        "Configuration": "Launch Copilot CLI and follow the official sign-in instructions. Organization policy may apply."
+      },
       "links": [],
-      "download": "diagnose-test-failure.md",
-      "snippet": "# Diagnose a test failure\n\nUse the failing command and the smallest relevant diff. Identify the failing assertion and what behavior it protects. Trace the input through the normal entry point. Reproduce the failure with local fixtures. Make the smallest coherent fix and run the focused test and affected regression tests. Report actual results and remaining uncertainty.\n"
+      "verified": "2026-12-03T01:29:11.717Z",
+      "commands": [
+        {
+          "label": "Install with WinGet",
+          "text": "winget install GitHub.Copilot",
+          "os": [
+            "Windows"
+          ]
+        },
+        {
+          "label": "Install with Homebrew",
+          "text": "brew install --cask copilot-cli",
+          "os": [
+            "macOS",
+            "Linux"
+          ]
+        },
+        {
+          "label": "Install with npm",
+          "text": "npm install -g @github/copilot",
+          "os": [
+            "Windows",
+            "macOS",
+            "Linux"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claude-os-setup",
+      "title": "Install Claude Code by OS",
+      "provider": "Anthropic",
+      "section": "setup",
+      "category": "OS setup",
+      "summary": "Choose the upstream package-manager method and read OS-specific requirements.",
+      "access": "Account or API access",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Terminal"
+      ],
+      "source": "https://code.claude.com/docs/en/setup",
+      "facts": {
+        "Requirements": "Read Anthropic’s OS-specific prerequisites before installing.",
+        "Configuration": "Use the official guide for account or provider setup after installation."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "commands": [
+        {
+          "label": "Install with WinGet",
+          "text": "winget install Anthropic.ClaudeCode",
+          "os": [
+            "Windows"
+          ]
+        },
+        {
+          "label": "Install with Homebrew",
+          "text": "brew install --cask claude-code",
+          "os": [
+            "macOS"
+          ]
+        }
+      ],
+      "guides": [
+        {
+          "os": "Linux",
+          "url": "https://code.claude.com/docs/en/setup"
+        }
+      ]
+    },
+    {
+      "id": "playwright-mcp",
+      "title": "Playwright MCP",
+      "provider": "Microsoft",
+      "section": "setup",
+      "category": "MCP server",
+      "summary": "Official browser automation server for compatible MCP clients.",
+      "access": "Open source",
+      "platforms": [
+        "MCP",
+        "Node.js"
+      ],
+      "source": "https://github.com/microsoft/playwright-mcp",
+      "facts": {
+        "Requirements": "A supported Node.js runtime, browser and compatible MCP client.",
+        "Configuration": "Review the client-specific MCP example upstream. Use a separate browser profile for local testing."
+      },
+      "links": [
+        {
+          "label": "Playwright MCP setup",
+          "href": "https://github.com/microsoft/playwright-mcp#getting-started"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "commands": [
+        {
+          "label": "MCP client configuration",
+          "text": "{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"@playwright/mcp@latest\"\n      ]\n    }\n  }\n}"
+        }
+      ]
+    },
+    {
+      "id": "github-mcp",
+      "title": "GitHub MCP Server",
+      "provider": "GitHub",
+      "section": "setup",
+      "category": "MCP server",
+      "summary": "Official remote and self-hosted GitHub integrations for compatible MCP clients.",
+      "access": "Open source",
+      "platforms": [
+        "MCP"
+      ],
+      "source": "https://github.com/github/github-mcp-server",
+      "facts": {
+        "Requirements": "Compatible MCP client and approved authentication for the GitHub tools you enable.",
+        "Configuration": "Review toolsets and use the narrowest permissions needed for your repository."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z"
+    },
+    {
+      "id": "filesystem-mcp",
+      "title": "Filesystem MCP",
+      "provider": "Model Context Protocol",
+      "section": "setup",
+      "category": "MCP server",
+      "summary": "Reference MCP server for scoped file operations.",
+      "access": "Open source",
+      "platforms": [
+        "MCP",
+        "Node.js"
+      ],
+      "source": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+      "facts": {
+        "Requirements": "Compatible MCP client and the documented Node.js package.",
+        "Configuration": "Configure an explicit approved directory and review the server capabilities before enabling it."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z"
+    },
+    {
+      "id": "shadcn-ui",
+      "title": "shadcn/ui",
+      "provider": "shadcn",
+      "section": "setup",
+      "category": "UI components",
+      "summary": "Open-source components installed into your own project using a framework-specific guide.",
+      "access": "Open source",
+      "platforms": [
+        "React",
+        "Next.js",
+        "Vite"
+      ],
+      "source": "https://ui.shadcn.com/docs/installation",
+      "facts": {
+        "Requirements": "Use the official guide for your framework and dependencies.",
+        "Usage": "Start with an upstream component and check its keyboard behavior after adapting styles."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z"
+    },
+    {
+      "id": "radix-primitives",
+      "title": "Radix Primitives",
+      "provider": "Radix UI",
+      "section": "setup",
+      "category": "UI components",
+      "summary": "Unstyled React primitives for dialogs, popovers and other accessible controls.",
+      "access": "Open source",
+      "platforms": [
+        "React"
+      ],
+      "source": "https://www.radix-ui.com/primitives/docs/overview/introduction",
+      "facts": {
+        "Usage": "Read each primitive’s keyboard and accessibility guidance before composing it."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z"
+    },
+    {
+      "id": "lucide-icons",
+      "title": "Lucide icons",
+      "provider": "Lucide",
+      "section": "setup",
+      "category": "UI components",
+      "summary": "Reusable SVG outline icons and framework-specific packages.",
+      "access": "Open source",
+      "platforms": [
+        "SVG",
+        "Web"
+      ],
+      "source": "https://lucide.dev/guide/",
+      "facts": {
+        "Usage": "Import only the icons used and provide accessible names on icon-only controls."
+      },
+      "links": [
+        {
+          "label": "Lucide license",
+          "href": "https://lucide.dev/license"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z"
+    },
+    {
+      "id": "vercel-static-setup",
+      "title": "Static hosting on Vercel",
+      "provider": "Vercel",
+      "section": "setup",
+      "category": "Deployment guide",
+      "summary": "Publish static HTML, CSS and JavaScript using Vercel’s build configuration.",
+      "access": "Hosting terms apply",
+      "platforms": [
+        "Web"
+      ],
+      "source": "https://vercel.com/docs/builds/configure-a-build",
+      "facts": {
+        "Requirements": "A Vercel project and the correct static output directory.",
+        "Configuration": "For plain static output, set the framework preset and output directory according to your repository layout. Review Hobby limits separately."
+      },
+      "links": [
+        {
+          "label": "Hobby plan terms",
+          "href": "https://vercel.com/docs/plans/hobby"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z"
+    },
+    {
+      "id": "vercel-react-practices",
+      "title": "Vercel React Best Practices",
+      "provider": "Vercel",
+      "section": "skills",
+      "category": "Performance",
+      "summary": "Skill for reviewing and improving React and Next.js performance.",
+      "access": "Open source",
+      "platforms": [
+        "Agent Skills",
+        "Skills CLI"
+      ],
+      "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+      "facts": {
+        "Requirements": "Use the upstream Skills CLI with npm and an agent supported by that CLI.",
+        "License": "MIT, per the repository license.",
+        "Configuration": "Project scope is the default. Run from the repository directory. Global scope writes to the user’s agent skill location.",
+        "Usage": "Ask the agent to review an actual component or route and explain which rules apply."
+      },
+      "links": [
+        {
+          "label": "Official repository",
+          "href": "https://github.com/vercel-labs/agent-skills"
+        },
+        {
+          "label": "Installation scope and agents",
+          "href": "https://github.com/vercel-labs/skills/blob/main/docs/commands.md"
+        },
+        {
+          "label": "Repository license",
+          "href": "https://github.com/vercel-labs/agent-skills#license"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "commands": [
+        {
+          "label": "Install in this project",
+          "text": "npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices"
+        },
+        {
+          "label": "Install globally",
+          "text": "npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices --global"
+        }
+      ]
+    },
+    {
+      "id": "vercel-web-guidelines",
+      "title": "Web Interface Guidelines",
+      "provider": "Vercel",
+      "section": "skills",
+      "category": "UI/UX",
+      "summary": "Vercel’s skill for checking user interfaces against its published web interface guidelines.",
+      "access": "Open source",
+      "platforms": [
+        "Agent Skills",
+        "Skills CLI"
+      ],
+      "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+      "facts": {
+        "Requirements": "Use the upstream Skills CLI with npm and an agent supported by that CLI.",
+        "License": "MIT, per the repository license.",
+        "Configuration": "Project scope is the default. Run from the repository directory. Global scope writes to the user’s agent skill location.",
+        "Usage": "Point the agent to the UI files to review. Ask for findings with file references."
+      },
+      "links": [
+        {
+          "label": "Official repository",
+          "href": "https://github.com/vercel-labs/agent-skills"
+        },
+        {
+          "label": "Installation scope and agents",
+          "href": "https://github.com/vercel-labs/skills/blob/main/docs/commands.md"
+        },
+        {
+          "label": "Repository license",
+          "href": "https://github.com/vercel-labs/agent-skills#license"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "commands": [
+        {
+          "label": "Install in this project",
+          "text": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines"
+        },
+        {
+          "label": "Install globally",
+          "text": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines --global"
+        }
+      ]
+    },
+    {
+      "id": "vercel-composition",
+      "title": "Vercel Composition Patterns",
+      "provider": "Vercel",
+      "section": "skills",
+      "category": "Refactoring",
+      "summary": "Agent skill for reviewing component composition in React.",
+      "access": "Open source",
+      "platforms": [
+        "Agent Skills",
+        "Skills CLI"
+      ],
+      "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns",
+      "facts": {
+        "Requirements": "Use the upstream Skills CLI with npm and an agent supported by that CLI.",
+        "License": "MIT, per the repository license.",
+        "Configuration": "Project scope is the default. Run from the repository directory. Global scope writes to the user’s agent skill location.",
+        "Usage": "Use while simplifying a component API or repeated React patterns."
+      },
+      "links": [
+        {
+          "label": "Official repository",
+          "href": "https://github.com/vercel-labs/agent-skills"
+        },
+        {
+          "label": "Installation scope and agents",
+          "href": "https://github.com/vercel-labs/skills/blob/main/docs/commands.md"
+        },
+        {
+          "label": "Repository license",
+          "href": "https://github.com/vercel-labs/agent-skills#license"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "commands": [
+        {
+          "label": "Install in this project",
+          "text": "npx skills add vercel-labs/agent-skills --skill vercel-composition-patterns"
+        },
+        {
+          "label": "Install globally",
+          "text": "npx skills add vercel-labs/agent-skills --skill vercel-composition-patterns --global"
+        }
+      ]
     },
     {
       "id": "static-site-regression-skill",
       "title": "Static site regression skill",
       "provider": "AI Offers Monitoring",
-      "category": "Skills and templates",
-      "summary": "A reusable SKILL.md for checking routes, keyboard access and stale data in a static site.",
+      "section": "skills",
+      "category": "Testing",
+      "summary": "A copyable local skill for verifying navigation, keyboard access and stale-data states.",
       "access": "Copy and adapt",
-      "platforms": ["Markdown"],
-      "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog",
-      "sourceLabel": "Dialog reference",
-      "facts": {"Provenance": "Original example for this project. You may copy and adapt the example."},
+      "platforms": [
+        "Agent Skills",
+        "Markdown"
+      ],
+      "source": "https://agentskills.io/specification",
+      "facts": {
+        "Requirements": "An agent that supports the documented Agent Skills format.",
+        "Configuration": "Place the file in a static-site-regression folder at the project or user location documented by your agent.",
+        "Usage": "Ask the coding agent to verify changed static routes and record actual browser outcomes.",
+        "License": "Original project example, provided for copying and adapting."
+      },
       "links": [],
-      "download": "SKILL.md",
-      "snippet": "---\nname: static-site-regression\ndescription: Verify changed static routes and interactive controls in a local browser.\n---\n\n# Static site regression\n\nRead the repository instructions and identify the changed routes. Serve the existing static output locally. Test desktop and phone widths, keyboard navigation, visible focus, return focus after dialogs, and valid and invalid data fixtures. Preserve production data. Record exact checks and any failures.\n"
+      "verified": "2026-12-03T01:29:11.717Z",
+      "asset": "SKILL.md"
+    },
+    {
+      "id": "agent-skills-spec",
+      "title": "Agent Skills specification",
+      "provider": "Agent Skills",
+      "section": "skills",
+      "category": "Specification",
+      "summary": "Read the official skill file format, optional directories and frontmatter constraints.",
+      "access": "Public documentation",
+      "platforms": [
+        "Agent Skills",
+        "Web"
+      ],
+      "source": "https://agentskills.io/specification",
+      "facts": {
+        "Usage": "Validate the skill name, description, prerequisites and references before adding it to an agent."
+      },
+      "links": [
+        {
+          "label": "Specification repository",
+          "href": "https://github.com/agentskills/agentskills"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z"
+    },
+    {
+      "id": "project-initialization",
+      "title": "Initialize a project",
+      "provider": "AI Offers Monitoring",
+      "section": "prompts",
+      "category": "Project initialization",
+      "summary": "Turn a short brief into a scoped project backlog.",
+      "access": "Copy and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original project prompt, version 1."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "sourceLabel": "Project repository",
+      "snippet": "# Initialize a project\n\nRead existing repository instructions first. Capture the intended user, outcome, constraints and existing stack. Write a short specification with acceptance checks. Confirm assumptions that materially change the scope. Start with the smallest runnable slice.\n",
+      "download": "project-initialization.md"
+    },
+    {
+      "id": "implement-feature",
+      "title": "Implement a scoped feature",
+      "provider": "AI Offers Monitoring",
+      "section": "prompts",
+      "category": "Coding",
+      "summary": "Preserve established behavior while implementing a user request.",
+      "access": "Copy and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original project prompt, version 1."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "sourceLabel": "Project repository",
+      "snippet": "# Implement a scoped feature\n\nFind the feature’s public entry point and current data contract. Reuse existing helpers where they fit. Implement the smallest complete change. Verify success, validation and error paths with local inputs. Report exact files and checks.\n",
+      "download": "implement-feature.md"
+    },
+    {
+      "id": "review-test-failure",
+      "title": "Diagnose a test failure",
+      "provider": "AI Offers Monitoring",
+      "section": "prompts",
+      "category": "Debugging",
+      "summary": "Trace a failure from the visible assertion to the changed behavior.",
+      "access": "Copy and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://docs.python.org/3/library/unittest.html",
+      "facts": {
+        "Provenance": "Original project prompt, version 1."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "sourceLabel": "Reference for focused Python tests",
+      "snippet": "# Diagnose a test failure\n\nRead the exact failing command and assertion. Trace its input through the normal entry point. Use a local test fixture with the minimum required data and fix the root cause. Rerun the failing test and relevant regressions.\n",
+      "download": "diagnose-test-failure.md"
+    },
+    {
+      "id": "ui-accessibility-review",
+      "title": "Review a responsive UI",
+      "provider": "AI Offers Monitoring",
+      "section": "prompts",
+      "category": "UI/UX",
+      "summary": "Check hierarchy, keyboard access and small-screen behavior.",
+      "access": "Copy and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original project prompt, version 1."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "sourceLabel": "Project repository",
+      "snippet": "# Review a responsive UI\n\nInspect real content at a phone and a desktop width. Verify headings, labels, focus order, keyboard use, contrast, overflow and empty states. Recommend specific changes grounded in what you observe.\n",
+      "download": "ui-accessibility-review.md"
+    },
+    {
+      "id": "design-regression-tests",
+      "title": "Design regression checks",
+      "provider": "AI Offers Monitoring",
+      "section": "prompts",
+      "category": "Testing",
+      "summary": "Choose targeted tests for observed regressions.",
+      "access": "Copy and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original project prompt, version 1."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "sourceLabel": "Project repository",
+      "snippet": "# Design regression checks\n\nIdentify the behavior at risk and the smallest stable boundary where a test can detect it. Include invalid input and error recovery when relevant. Run the focused and affected suites and report actual results.\n",
+      "download": "design-regression-tests.md"
+    },
+    {
+      "id": "review-security-defensively",
+      "title": "Review code for security",
+      "provider": "AI Offers Monitoring",
+      "section": "prompts",
+      "category": "Security",
+      "summary": "Review local code for exposed secrets, risky inputs and overly broad permissions.",
+      "access": "Copy and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original project prompt, version 1."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "sourceLabel": "Project repository",
+      "snippet": "# Review code for security\n\nReview repository code and configuration for sensitive data exposure, unsafe input handling and unnecessary privileges. Explain affected areas and propose repairs or defensive regression checks. Use local fixtures and redact any sensitive values.\n",
+      "download": "review-security-defensively.md"
+    },
+    {
+      "id": "safe-refactor",
+      "title": "Refactor without changing behavior",
+      "provider": "AI Offers Monitoring",
+      "section": "prompts",
+      "category": "Refactoring",
+      "summary": "Reduce duplication while preserving caller-visible behavior.",
+      "access": "Copy and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original project prompt, version 1."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "sourceLabel": "Project repository",
+      "snippet": "# Refactor without changing behavior\n\nList the existing inputs, side effects and output contract. Find duplicate logic that can share one existing representation. Refactor in a small boundary and rerun existing workflows with representative inputs.\n",
+      "download": "safe-refactor.md"
+    },
+    {
+      "id": "trim-agent-context",
+      "title": "Reduce project context overhead",
+      "provider": "AI Offers Monitoring",
+      "section": "prompts",
+      "category": "Token optimization",
+      "summary": "Keep source reading and reporting focused on the active task.",
+      "access": "Copy and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original project prompt, version 1."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "sourceLabel": "Project repository",
+      "snippet": "# Reduce project context overhead\n\nUse file and symbol searches to find the relevant data contracts and tests. Read targeted sections and preserve durable decisions in the existing project notes. Keep tool output short while retaining failures and test counts.\n",
+      "download": "trim-agent-context.md"
+    },
+    {
+      "id": "agents-template",
+      "title": "AGENTS.md",
+      "provider": "AI Offers Monitoring",
+      "section": "templates",
+      "category": "Markdown template",
+      "summary": "Repository instructions and approval boundaries.",
+      "access": "Download and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://agents.md/",
+      "facts": {
+        "Provenance": "Original reusable project starter, version 1.",
+        "Usage": "Download this file and fill in the facts for your project."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "asset": "AGENTS.md",
+      "sourceLabel": "AGENTS.md format reference"
+    },
+    {
+      "id": "design-template",
+      "title": "Design.md",
+      "provider": "AI Offers Monitoring",
+      "section": "templates",
+      "category": "Markdown template",
+      "summary": "Reusable typography, layout and accessibility rules.",
+      "access": "Download and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original reusable project starter, version 1.",
+        "Usage": "Download this file and fill in the facts for your project."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "asset": "Design.md",
+      "sourceLabel": "Project repository"
+    },
+    {
+      "id": "blueprint-template",
+      "title": "PROJECT_BLUEPRINT.md",
+      "provider": "AI Offers Monitoring",
+      "section": "templates",
+      "category": "Markdown template",
+      "summary": "Project scope, architecture, data and acceptance criteria.",
+      "access": "Download and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original reusable project starter, version 1.",
+        "Usage": "Download this file and fill in the facts for your project."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "asset": "PROJECT_BLUEPRINT.md",
+      "sourceLabel": "Project repository"
+    },
+    {
+      "id": "memory-template",
+      "title": "MEMORY.md",
+      "provider": "AI Offers Monitoring",
+      "section": "templates",
+      "category": "Markdown template",
+      "summary": "Preserve decisions, evidence and the next action.",
+      "access": "Download and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original reusable project starter, version 1.",
+        "Usage": "Download this file and fill in the facts for your project."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "asset": "MEMORY.md",
+      "sourceLabel": "Project repository"
+    },
+    {
+      "id": "tasks-template",
+      "title": "TASKS.md",
+      "provider": "AI Offers Monitoring",
+      "section": "templates",
+      "category": "Markdown template",
+      "summary": "Track scoped work, status, blockers and verification.",
+      "access": "Download and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original reusable project starter, version 1.",
+        "Usage": "Download this file and fill in the facts for your project."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "asset": "TASKS.md",
+      "sourceLabel": "Project repository"
+    },
+    {
+      "id": "changelog-template",
+      "title": "CHANGELOG.md",
+      "provider": "AI Offers Monitoring",
+      "section": "templates",
+      "category": "Markdown template",
+      "summary": "Separate reviewed changes, tests and real releases.",
+      "access": "Download and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original reusable project starter, version 1.",
+        "Usage": "Download this file and fill in the facts for your project."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "asset": "CHANGELOG.md",
+      "sourceLabel": "Project repository"
+    },
+    {
+      "id": "skill-template",
+      "title": "SKILL.md",
+      "provider": "AI Offers Monitoring",
+      "section": "templates",
+      "category": "Markdown template",
+      "summary": "Agent Skills frontmatter and a static-site verification workflow.",
+      "access": "Download and adapt",
+      "platforms": [
+        "Markdown"
+      ],
+      "source": "https://agentskills.io/specification",
+      "facts": {
+        "Provenance": "Original reusable project starter, version 1.",
+        "Usage": "Download this file and fill in the facts for your project."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "asset": "SKILL.md",
+      "sourceLabel": "Agent Skills specification"
+    },
+    {
+      "id": "static-starter",
+      "title": "static-web-starter.zip",
+      "provider": "AI Offers Monitoring",
+      "section": "templates",
+      "category": "Starter pack",
+      "summary": "Project instructions, an accessible static page and Vercel configuration.",
+      "access": "Download and adapt",
+      "platforms": [
+        "ZIP"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original reusable project starter, version 1.",
+        "Usage": "Extract into a new folder and read the bundled README before adapting it."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "asset": "static-web-starter.zip",
+      "sourceLabel": "Project repository"
+    },
+    {
+      "id": "python-starter",
+      "title": "python-cli-starter.zip",
+      "provider": "AI Offers Monitoring",
+      "section": "templates",
+      "category": "Starter pack",
+      "summary": "Project instructions, a small Python CLI and a runnable unit test.",
+      "access": "Download and adapt",
+      "platforms": [
+        "ZIP"
+      ],
+      "source": "https://github.com/DhruvPatel011/AI-Offers-Monitoring",
+      "facts": {
+        "Provenance": "Original reusable project starter, version 1.",
+        "Usage": "Extract into a new folder and read the bundled README before adapting it."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z",
+      "asset": "python-cli-starter.zip",
+      "sourceLabel": "Project repository"
     },
     {
       "id": "github-student-developer-pack",
       "title": "GitHub Student Developer Pack",
       "provider": "GitHub Education",
-      "category": "Student resources",
-      "summary": "Browse benefits for verified students and check the conditions of each partner offer.",
+      "section": "students",
+      "category": "Student benefits",
+      "summary": "Official collection of partner benefits for verified students.",
       "access": "Student eligibility",
-      "platforms": ["Web"],
+      "platforms": [
+        "Web"
+      ],
       "source": "https://education.github.com/pack",
-      "facts": {"Requirements": "Student verification and each partner's current eligibility rules.", "Terms": "Partners provide their own conditions, limits and renewal terms."},
-      "links": [{"label": "GitHub Education documentation", "href": "https://docs.github.com/en/education"}]
+      "facts": {
+        "Requirements": "GitHub student verification. Individual partners set their own eligibility and renewal terms."
+      },
+      "links": [
+        {
+          "label": "GitHub Education documentation",
+          "href": "https://docs.github.com/en/education"
+        }
+      ],
+      "verified": "2026-12-03T01:29:11.717Z"
+    },
+    {
+      "id": "jetbrains-students",
+      "title": "JetBrains student licenses",
+      "provider": "JetBrains",
+      "section": "students",
+      "category": "Student benefits",
+      "summary": "Check academic licensing for eligible students and teachers.",
+      "access": "Student eligibility",
+      "platforms": [
+        "Web"
+      ],
+      "source": "https://www.jetbrains.com/community/education/#students",
+      "facts": {
+        "Requirements": "Verify eligibility and review the educational license conditions and usage restrictions."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z"
+    },
+    {
+      "id": "azure-students",
+      "title": "Azure for Students",
+      "provider": "Microsoft",
+      "section": "students",
+      "category": "Student benefits",
+      "summary": "Review Microsoft’s student cloud program and its current eligibility and usage terms.",
+      "access": "Student eligibility",
+      "platforms": [
+        "Web"
+      ],
+      "source": "https://azure.microsoft.com/en-us/free/students/",
+      "facts": {
+        "Requirements": "Follow Microsoft’s student verification requirements. Check product, regional and spending conditions before provisioning services."
+      },
+      "links": [],
+      "verified": "2026-12-03T01:29:11.717Z"
     }
   ]
 }

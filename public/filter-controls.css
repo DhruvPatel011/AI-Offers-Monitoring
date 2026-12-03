@@ -1,0 +1,61 @@
+.filter-popover {
+  position: fixed;
+  inset: auto 12px 12px auto;
+  margin: 0;
+  width: max-content;
+  min-width: min(175px, calc(100vw - 24px));
+  max-width: calc(100vw - 24px);
+  max-height: min(390px, 65dvh);
+  overflow: auto;
+  padding: 5px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 9px 24px #0002;
+}
+@supports (position-area: bottom span-left) {
+  .filter-popover {
+    inset: auto;
+    position-area: bottom span-left;
+    justify-self: end;
+    align-self: start;
+    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+    margin-block: 5px;
+  }
+}
+.filter-popover-wrap { min-width: 0; }
+.filter-popover-wrap > .btn { max-width: 100%; text-align: left; }
+.filter-popover-wrap > .btn[aria-expanded=true] { background: var(--soft); }
+.filter-choices { display: grid; min-width: 0; border: 0; padding: 0; margin: 0; }
+.filter-choice {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  min-height: 35px;
+  padding: 7px 9px;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.filter-choice input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.filter-choice > .icon { visibility: hidden; }
+.filter-choice:hover, .filter-choice:has(:checked) { background: var(--soft); }
+.filter-choice:has(:checked) > .icon { visibility: visible; }
+.filter-choice:has(:focus-visible) { outline: 2px solid var(--green); outline-offset: -2px; }
+@media (max-width: 760px) {
+  .filter-popover {
+    inset: auto 12px 12px auto;
+    position-area: none;
+    position-try-fallbacks: none;
+    justify-self: auto;
+    align-self: auto;
+    width: min(294px, calc(100% - 24px));
+    max-width: calc(100% - 24px);
+    margin: 0;
+  }
+  .filter-choice { min-height: 44px; }
+}

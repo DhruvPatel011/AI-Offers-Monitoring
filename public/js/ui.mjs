@@ -1,30 +1,18 @@
 import { httpsUrl } from './data.mjs';
+import { lucide } from './lucide.mjs';
 
 const paths = {
-  search: 'M21 21l-4-4M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0',
-  sun: 'M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6 7 7m10 10 1.4 1.4m0-12.8L17 7M7 17l-1.4 1.4M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0',
-  moon: 'M20 15a8 8 0 0 1-11-11A8 8 0 1 0 20 15',
   layers: 'M12 3 3 8l9 5 9-5-9-5ZM3 12l9 5 9-5M3 16l9 5 9-5',
-  check: 'm5 12 4 4L19 6',
   clock: 'M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0',
   alert: 'M12 3 2.5 20h19L12 3Zm0 6v4m0 3v.1',
-  refresh: 'M20 11a8 8 0 1 0-2 6m2-12v6h-6',
-  arrow: 'M7 17 17 7M7 7h10v10',
-  inbox: 'M4 4h16v16H4V4Zm0 10h5l1 3h4l1-3h5',
   download: 'M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4',
-  globe: 'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM3 12h18M12 3c4 4 4 14 0 18-4-4-4-14 0-18',
   bell: 'M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4',
   shield: 'M12 3 4 6v6c0 5 4 8 8 10 4-2 8-5 8-10V6l-8-3Zm-4 9 3 3 5-6',
   chart: 'M4 3v17h17M8 15l4-5 4 3 5-7',
   play: 'm8 5 12 7-12 7V5Z',
-  git: 'M6 6v12m12-12v5c0 3-3 4-6 4H6M8 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0m0 16a2 2 0 1 1-4 0 2 2 0 0 1 4 0M20 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0',
-  dashboard: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
-  gift: 'M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8H8a3 3 0 1 1 3-3l1 3zm0 0h4a3 3 0 1 0-3-3l-1 3z',
-  settings: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2',
   bot: 'M5 8h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zM12 4v4M9 13h.1m6 0h.1M8 17h8',
   student: 'm2 9 10-5 10 5-10 5L2 9zm4 2v6c4 3 8 3 12 0v-6m4-2v7',
   flask: 'M9 3h6m-5 0v7L4 19a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3M7 15h10',
-  key: 'M15 3a6 6 0 0 0-5 9L3 19v2h4l2-2v-2h2l3-3a6 6 0 1 0 1-11zM17 7h.1',
   tag: 'M3 3h8l10 10-8 8L3 11V3zm5 5h.1',
   users: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm8-7a4 4 0 0 1 0 7m5 10v-2a4 4 0 0 0-4-4',
   map: 'M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0zM12 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6z',
@@ -66,11 +54,11 @@ export function icon(name) {
     'aria-hidden': 'true'
   });
 
-  s.append(
-    svg('path', {
-      d: paths[name] || paths.layers
-    })
-  );
+  if (Object.hasOwn(lucide, name)) {
+    for (const [tag, attributes] of lucide[name]) s.append(svg(tag, attributes));
+  } else {
+    s.append(svg('path', { d: paths[name] || paths.layers }));
+  }
 
   return s;
 }
@@ -95,6 +83,14 @@ export function button(label, action, i, primary = false) {
   b.addEventListener('click', action);
 
   return b;
+}
+
+export function iconButton(label, action, glyph, className = 'tool-icon-button') {
+  const control = button('', action, glyph);
+  control.classList.add(className);
+  control.title = label;
+  control.setAttribute('aria-label', label);
+  return control;
 }
 
 export function link(label, url, cls = '', i) {

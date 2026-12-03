@@ -1,5 +1,7 @@
 import { openDrawer } from './drawer.mjs';
-import { box, link, node } from './ui.mjs';
+import { downloadText } from './download.mjs';
+import { box, button, link, node } from './ui.mjs';
+import { modelMark } from './brand.mjs';
 
 export function comparableBenchmarks(records) {
   if (records.length < 2) return [];
@@ -9,13 +11,28 @@ export function comparableBenchmarks(records) {
     .filter(matches => matches.every(Boolean));
 }
 
+export function modelComparisonExport(records) {
+  return {
+    schema: 1,
+    models: records.map(({id,title,provider,access,source,facts}) => ({id,title,provider,access,source,facts})),
+    comparableBenchmarks: comparableBenchmarks(records).map(matches => ({
+      name: matches[0].name, method: matches[0].method, evaluator: matches[0].evaluator,
+      results: matches.map(({score,source}, index) => ({id:records[index].id,score,source}))
+    }))
+  };
+}
+
 export function openModelComparison(records, trigger) {
   const table = node('table');
   const head = node('thead');
   const row = node('tr');
-  for (const label of ['Specification', ...records.map(item => item.title)]) {
-    const th = node('th', '', label);
+  const specification = node('th', '', 'Specification');
+  specification.scope = 'col';
+  row.append(specification);
+  for (const item of records) {
+    const th = node('th');
     th.scope = 'col';
+    th.append(box('provider', modelMark(item), node('span', '', item.title)));
     row.append(th);
   }
   head.append(row);
@@ -32,6 +49,8 @@ export function openModelComparison(records, trigger) {
     }
     body.append(tr);
   }
+  add('Provider', records.map(item => item.provider));
+  add('Access', records.map(item => item.access));
   for (const label of new Set(records.flatMap(item => Object.keys(item.facts)))) {
     add(label, records.map(item => item.facts[label] || 'Unknown'));
   }
@@ -48,5 +67,7 @@ export function openModelComparison(records, trigger) {
   scroll.setAttribute('aria-label', 'Model specifications');
   const note = comparable.length ? 'Benchmark scores link to the published evaluation.'
     : 'The selected models have no documented benchmark with matching methodology.';
-  openDrawer('Compare models', box('', scroll, node('p', 'muted result-count', note)), trigger);
+  const exportButton = button('Export comparison JSON', () =>
+    downloadText('model-comparison.json',JSON.stringify(modelComparisonExport(records),null,2),'application/json'), 'download');
+  openDrawer('Compare models', box('model-comparison', box('actions',exportButton), scroll, node('p', 'muted result-count', note)), trigger);
 }
