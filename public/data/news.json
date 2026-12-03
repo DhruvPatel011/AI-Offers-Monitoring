@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-02T20:28:51+00:00",
+  "checked": "2026-12-03T05:22:09+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,28 +36,28 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "",
-      "modified": "Wed, 02 Dec 2026 17:52:26 GMT"
+      "modified": "Thu, 03 Dec 2026 00:06:42 GMT"
     },
     {
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
-      "etag": "\"128Ulw\"",
+      "etag": "\"tQc9LQ\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,18 +66,18 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
-      "etag": "W/\"42b36-4GjpqXbfpSsyFTXWnRM3MsDUxrU\"",
+      "etag": "W/\"42d76-E+MxesfA62iejp7yK7KYwBX2x/4\"",
       "modified": ""
     },
     {
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "W/\"a0c695c2dc21ea89e5bf9404c915cd0b-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "W/\"111b89c0cd88826161de5c9d6a10d183\"",
       "modified": "Tue, 01 Dec 2026 23:19:07 GMT"
@@ -106,18 +106,18 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
-      "etag": "\"0bc10e91d912881daf0a2e59ad08e3f1\"",
-      "modified": "Wed, 02 Dec 2026 18:30:51 GMT"
+      "etag": "\"162c7fef16d644d8c0f74673cea33e34\"",
+      "modified": "Wed, 02 Dec 2026 23:13:20 GMT"
     },
     {
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "W/\"fb23f84ef2f380619446f13521c119faa99d26e9aaacc746c133d57fdf447ed2\"",
       "modified": ""
@@ -126,8 +126,8 @@
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "W/\"05585b4b354c7d4b4a3da280ff2ec8334b14911af27447943de1dfb3072df7e5\"",
       "modified": ""
@@ -136,18 +136,18 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
-      "etag": "W/\"12593a93eaff94d5df32a1b9a973613f69eb8aebe5c632e19446a642d27cc056\"",
+      "etag": "W/\"5c698d6bf5c28bffb14f3b94d36f192978dbb9355f22e6692dbf05971e1042bc\"",
       "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "W/\"b80b60688ab087f78570114b81028ff7b7a3ea2a2b83d846409873abdb59cddc\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
-      "etag": "W/\"f4ce0f0c5a4f74a8eb2d80a6156e8e409d62ed6254ac47087a23c64da2812344\"",
+      "etag": "W/\"f343e069cdbc76e4b380a36b49cadbda3daca03a5fb49f13a839d981df7c2c5b\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
-      "etag": "W/\"79b499cf58d90cdb09c0099acfac3eb3192b94ad0c2ee584519e43c884c5406e\"",
+      "etag": "W/\"25f3fccc98f526cbe26c8866958a312c81066dea7def9661c475dbaaa52e32cc\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
-      "etag": "W/\"7cefda63a764cc5f4ff2cc00b6fcf76cf13fb4d7b2205d50644bdc0ea3eeaf95\"",
+      "etag": "W/\"5ce79c0c0848cec20b89656a3f95692f7f64ac9404dfc6586e42f928bdd179ca\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
-      "etag": "W/\"7d00fdc26063dc5ced5064fde3d56b7e0f4d94205e434f3fa66a868330edc98b\"",
+      "etag": "W/\"0b79ae01aa30ec29fed9bc70d6eab93339a36efac45a74d7e9612808d942ed9a\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "W/\"ae13004d7b187084a08cd7c2d718e54f1a01d4ee1a915144dfef5982334a7fb4\"",
       "modified": ""
@@ -226,14 +226,53 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-02T20:28:51+00:00",
-      "lastSuccess": "2026-12-02T20:28:51+00:00",
+      "checked": "2026-12-03T05:22:09+00:00",
+      "lastSuccess": "2026-12-03T05:22:09+00:00",
       "error": null,
       "etag": "W/\"40eafb2f0d68ea01acb51abeaf9bfe1cea1b7c2b667b106c56995720473bf89d\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-cbe7fe7c43bf2c4248c7",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "published": "2026-12-03T05:01:31+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-ab8f5b7f6de6f6b901bc",
+      "provider": "Google",
+      "feed": "gemini-python",
+      "title": "Google Gen AI Python SDK · v3.7.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.7.0",
+      "published": "2026-12-02T23:40:36+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Google Gen AI Python SDK"
+      ]
+    },
+    {
+      "id": "news-cb268dfcb2ffdabc133d",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published": "2026-12-02T20:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also…"
+    },
     {
       "id": "news-b29cd02dde08de0185eb",
       "provider": "OpenAI",
@@ -381,6 +420,20 @@
       "excerpt": "ElevenLabs and Athena Research Center recorded 100 hours of Cretan speech so voice AI can work for the dialect as well as it…"
     },
     {
+      "id": "news-6b67955eeff40baef448",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "What is a grapheme? Definition, examples, and how they work",
+      "category": "Resources",
+      "tags": [
+        "Resources"
+      ],
+      "source": "https://elevenlabs.io/blog/what-is-a-grapheme",
+      "published": "2026-12-02T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Learn what is a grapheme, with examples of digraphs and trigraphs, the grapheme vs phoneme difference, and how text to speech uses them."
+    },
+    {
       "id": "news-f428fd236726746dfb2f",
       "provider": "Mistral AI",
       "feed": "mistral",
@@ -401,6 +454,20 @@
       "source": "https://mistral.ai/news/content-authenticity",
       "published": "2026-12-02T10:43:32+00:00",
       "topic": "Announcements"
+    },
+    {
+      "id": "news-5bd1befd09e03063d77c",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "category": "Security",
+      "tags": [
+        "Security"
+      ],
+      "source": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published": "2026-12-02T08:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
     },
     {
       "id": "news-aebbfcc22f9e39429d85",
@@ -445,6 +512,57 @@
       "products": [
         "OpenAI Python SDK"
       ]
+    },
+    {
+      "id": "news-1e64b36b869d8d72f4a2",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "category": "Company",
+      "tags": [
+        "Company"
+      ],
+      "source": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published": "2026-12-02T01:05:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+    },
+    {
+      "id": "news-b0b0d8a03e09294cc39e",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Momentic builds software tests that adapt as products change",
+      "category": "Startup",
+      "tags": [
+        "Startup"
+      ],
+      "source": "https://openai.com/business/customer-stories/momentic",
+      "published": "2026-12-02T00:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+    },
+    {
+      "id": "news-8fe571ad384ef01f083e",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/voice-code-bench",
+      "published": "2026-12-02T00:00:00+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-29451cfad35c65c6713a",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/business/customer-stories/godaddy",
+      "published": "2026-12-02T00:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
     },
     {
       "id": "news-02aec8b53abe4b2322f6",
@@ -844,11 +962,11 @@
       "provider": "Google",
       "feed": "google",
       "title": "How agents are reshaping software engineering",
-      "category": "Gemini models",
+      "category": "Developer tools",
       "tags": [
+        "Developer tools",
         "Gemini models",
         "Google DeepMind",
-        "Developer tools",
         "AI"
       ],
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
@@ -920,17 +1038,6 @@
       "excerpt": "Connect an AI phone agent to a phone number with Twilio import, a register call endpoint, or SIP trunking. Compare options, transfers, and…"
     },
     {
-      "id": "news-6852b0c2f6764cdd54ca",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "Edge AI in wonderland",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "published": "2026-11-30T11:16:32+00:00",
-      "topic": "Announcements"
-    },
-    {
       "id": "news-c342853d324ffd162b14",
       "provider": "OpenAI",
       "feed": "openai",
@@ -999,17 +1106,6 @@
       "excerpt": "Ad platforms now use your creative to find buyers. Here's how teams refresh, test, and localize ads every week through January."
     },
     {
-      "id": "news-c2bd7953104652e48b06",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/video-trainium3",
-      "published": "2026-11-27T00:00:00+00:00",
-      "topic": "Announcements"
-    },
-    {
       "id": "news-5e7004317a04e455b2d7",
       "provider": "Ollama",
       "feed": "ollama",
@@ -1024,20 +1120,6 @@
       "products": [
         "Ollama"
       ]
-    },
-    {
-      "id": "news-2d5caefa0047dd945990",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "What is AI transcription: The complete guide",
-      "category": "Resources",
-      "tags": [
-        "Resources"
-      ],
-      "source": "https://elevenlabs.io/blog/what-is-ai-transcription",
-      "published": "2026-11-26T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Learn what is AI transcription and how it works, which features to look for, and how teams use it for meetings and support.…"
     },
     {
       "id": "news-9e0d0eeab0a50f4ec7e7",
@@ -1186,11 +1268,11 @@
       "provider": "Google",
       "feed": "google",
       "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "category": "Gemini App",
+      "category": "Gemini",
       "tags": [
-        "Gemini App",
         "Gemini",
-        "AI"
+        "AI",
+        "Gemini App"
       ],
       "source": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
       "published": "2026-11-24T16:00:00+00:00",
@@ -1535,8 +1617,8 @@
       "tags": [
         "Search",
         "Gemini",
-        "Google Play",
-        "AI"
+        "AI",
+        "Google Play"
       ],
       "source": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
       "published": "2026-11-23T17:00:00+00:00",
@@ -1586,20 +1668,6 @@
       "excerpt": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
     },
     {
-      "id": "news-10878202550bbbf922d1",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Connected intelligence for in-house legal",
-      "category": "Webinars",
-      "tags": [
-        "Webinars"
-      ],
-      "source": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "published": "2026-11-23T08:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams…"
-    },
-    {
       "id": "news-c2c3b48be6d14cf67dc9",
       "feed": "reviewed",
       "tags": [],
@@ -1644,20 +1712,6 @@
       "published": "2026-11-22T01:59:13+00:00",
       "topic": "Product updates",
       "excerpt": "AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns…"
-    },
-    {
-      "id": "news-1a10f1676d46fc01a909",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Perplexity and Intelligence",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "source": "https://openai.com/index/perplexity-and-intelligence",
-      "published": "2026-11-22T00:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
     },
     {
       "id": "news-4bdb6d39f683fd871529",
@@ -1771,18 +1825,6 @@
       ]
     },
     {
-      "id": "news-7ad44f990f0c53ef2e2a",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Combatting adversarial distillation",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://openai.com/index/combatting-adversarial-distillation",
-      "published": "2026-11-20T10:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
-    },
-    {
       "id": "news-f808ee90f673e0a7cfbd",
       "provider": "OpenAI",
       "feed": "openai-python",
@@ -1797,32 +1839,6 @@
       "products": [
         "OpenAI Python SDK"
       ]
-    },
-    {
-      "id": "news-c1a2af93db54bfcf7c21",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "source": "https://openai.com/index/introducing-medchembench",
-      "published": "2026-11-20T00:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
-    },
-    {
-      "id": "news-8145fefb47ff1ca9fa55",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://openai.com/business/customer-stories/hebbia",
-      "published": "2026-11-20T00:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality."
     },
     {
       "id": "news-483b8aad3f75186ef3a2",
@@ -2038,9 +2054,9 @@
       "category": "Gemini App",
       "tags": [
         "Gemini App",
+        "AI",
         "Google Labs",
-        "Google Pay",
-        "AI"
+        "Google Pay"
       ],
       "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
       "published": "2026-11-17T17:00:00+00:00",
@@ -2116,10 +2132,10 @@
       "provider": "Google",
       "feed": "google",
       "title": "New Ask Maps features to help with holiday travel and prep",
-      "category": "Travel",
+      "category": "Maps",
       "tags": [
-        "Travel",
         "Maps",
+        "Travel",
         "AI"
       ],
       "source": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026",
@@ -2198,8 +2214,8 @@
       "category": "Search",
       "tags": [
         "Search",
-        "Gemini models",
-        "AI"
+        "AI",
+        "Gemini models"
       ],
       "source": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade",
       "published": "2026-11-12T18:00:00+00:00",
@@ -2335,12 +2351,12 @@
       "provider": "Google",
       "feed": "google",
       "title": "Gemini Intelligence: New features, on more devices",
-      "category": "Gemini App",
+      "category": "Android",
       "tags": [
-        "Gemini App",
         "Android",
-        "Gemini Notebook",
-        "AI"
+        "AI",
+        "Gemini App",
+        "Gemini Notebook"
       ],
       "source": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices",
       "published": "2026-11-10T19:00:00+00:00",
@@ -2383,15 +2399,15 @@
       "provider": "Google",
       "feed": "google",
       "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "category": "Google DeepMind",
+      "category": "Company announcements (DEPRECATED)",
       "tags": [
-        "Google DeepMind",
         "Company announcements (DEPRECATED)",
-        "Google Workspace",
-        "Google Cloud",
         "AI",
         "Gemini App",
-        "Gemini models"
+        "Gemini models",
+        "Google Cloud",
+        "Google DeepMind",
+        "Google Workspace"
       ],
       "source": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration",
       "published": "2026-11-10T14:00:00+00:00",
@@ -2494,22 +2510,6 @@
       ]
     },
     {
-      "id": "news-2170df56b76c38758e4a",
-      "provider": "Google",
-      "feed": "gemini-python",
-      "title": "Google Gen AI Python SDK · v3.0.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.0.0",
-      "published": "2026-11-06T02:02:16+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Google Gen AI Python SDK"
-      ]
-    },
-    {
       "id": "news-7f97ab3d43dc53a44c97",
       "provider": "Cloudflare",
       "feed": "cloudflare-ai",
@@ -2532,10 +2532,10 @@
       "provider": "Google",
       "feed": "google",
       "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "category": "Gemini models",
+      "category": "Developer tools",
       "tags": [
-        "Gemini models",
         "Developer tools",
+        "Gemini models",
         "AI"
       ],
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
@@ -2641,15 +2641,15 @@
       "provider": "Google",
       "feed": "google",
       "title": "The latest AI news we announced in October 2026",
-      "category": "Google DeepMind",
+      "category": "AI",
       "tags": [
-        "Google DeepMind",
-        "Quantum computing",
         "AI",
-        "Gemini App",
+        "Google DeepMind",
         "Gemini models",
-        "Fitbit",
-        "Google Research"
+        "Gemini App",
+        "Google Research",
+        "Quantum computing",
+        "Fitbit"
       ],
       "source": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
       "published": "2026-11-02T17:45:00+00:00",

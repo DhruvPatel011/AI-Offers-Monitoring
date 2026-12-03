@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-02T04:46:53+00:00",
+  "checked": "2026-12-03T05:22:11+00:00",
   "runs": [
+    {
+      "checked": "2026-12-03T05:22:08+00:00",
+      "started": "2026-12-03T05:22:01+00:00",
+      "successful": 29,
+      "failed": 9,
+      "durationSeconds": 7.34
+    },
     {
       "checked": "2026-12-02T04:46:53+00:00",
       "started": "2026-12-02T04:46:47+00:00",
@@ -24,14 +31,122 @@
       "durationSeconds": null
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "580589c091889f608b02b1a57e77b2d7dbd5b2faf5ae0b37d60f059a18aab1d2",
+      "kind": "pricing",
+      "record": "apis:cloudflare-workers-ai",
+      "title": "Workers AI",
+      "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "observed": "2026-12-03T05:22:08+00:00",
+      "fields": [
+        {
+          "field": "Pricing",
+          "before": null,
+          "after": "Workers Paid documents USD 0.011 per 1,000 Neurons above the free allocation. The official table also lists model-specific rates."
+        },
+        {
+          "field": "Rate limits",
+          "before": null,
+          "after": "Model-specific limits apply. Check the platform limits for the chosen model."
+        }
+      ]
+    },
+    {
+      "id": "252f03d1a975fc2684c3ec924c4bc95e0c1c501c5904344fcbe42380952e2aa3",
+      "kind": "pricing",
+      "record": "apis:openrouter",
+      "title": "OpenRouter",
+      "source": "https://openrouter.ai/collections/free-models/",
+      "observed": "2026-12-03T05:22:08+00:00",
+      "fields": [
+        {
+          "field": "Quota scope",
+          "before": null,
+          "after": "Baseline for free variants without the higher purchase-based limit. See current OpenRouter policy."
+        },
+        {
+          "field": "RPM",
+          "before": null,
+          "after": "20"
+        },
+        {
+          "field": "RPD",
+          "before": null,
+          "after": "50"
+        }
+      ]
+    },
+    {
+      "id": "3e95f1f0c7c15e763130a25a688d13e6d98e5c45cf7149ac76045c1bb5290cff",
+      "kind": "pricing",
+      "record": "models:llama-32-1b-instruct",
+      "title": "Llama 3.2 1B Instruct",
+      "source": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct",
+      "observed": "2026-12-03T05:22:08+00:00",
+      "fields": [
+        {
+          "field": "Lifecycle",
+          "before": null,
+          "after": "Released weights"
+        },
+        {
+          "field": "Context",
+          "before": null,
+          "after": "128k tokens for the unquantized model, 8k for Meta's listed quantized versions"
+        }
+      ]
+    },
+    {
+      "id": "94be29fc09ecfeeecc62d24b8e1e15715119d58d2a53501bc27f2d1e076d66cd",
+      "kind": "pricing",
+      "record": "models:llama-32-3b-instruct",
+      "title": "Llama 3.2 3B Instruct",
+      "source": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct",
+      "observed": "2026-12-03T05:22:08+00:00",
+      "fields": [
+        {
+          "field": "Lifecycle",
+          "before": null,
+          "after": "Released weights"
+        },
+        {
+          "field": "Context",
+          "before": null,
+          "after": "128k tokens for the unquantized model, 8k for Meta's listed quantized versions"
+        }
+      ]
+    },
+    {
+      "id": "1a62ba1c5c8f524633b54276b13ca3af204ef8adcfdf76ee2077c18d18058d7a",
+      "kind": "pricing",
+      "record": "models:cloudflare-llama-33-70b-fp8",
+      "title": "Llama 3.3 70B Instruct FP8",
+      "source": "https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/",
+      "observed": "2026-12-03T05:22:08+00:00",
+      "fields": [
+        {
+          "field": "Lifecycle",
+          "before": null,
+          "after": "Listed in Workers AI documentation"
+        },
+        {
+          "field": "Context",
+          "before": null,
+          "after": "24,000 tokens on Workers AI"
+        }
+      ]
+    }
+  ],
   "prices": {
     "apis:cloudflare-workers-ai": {
       "title": "Workers AI",
       "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
       "fields": {
         "Free allowance": "10,000 Neurons per day, resetting at 00:00 UTC.",
-        "Billing": "Usage above the free allocation requires Workers Paid. Some models require paid billing access."
+        "Billing": "Usage above the free allocation requires Workers Paid. Some models require paid billing access.",
+        "Pricing": "Workers Paid documents USD 0.011 per 1,000 Neurons above the free allocation. The official table also lists model-specific rates.",
+        "Rate limits": "Model-specific limits apply. Check the platform limits for the chosen model."
       }
     },
     "apis:gemini-api": {
@@ -47,28 +162,726 @@
       "source": "https://openrouter.ai/collections/free-models/",
       "fields": {
         "Free allowance": "Documented baseline for :free variants is 20 requests per minute and 50 requests per day.",
-        "Billing": "The :free variants do not require a credit purchase. Other zero-priced models can require account funding."
+        "Billing": "The :free variants do not require a credit purchase. Other zero-priced models can require account funding.",
+        "Quota scope": "Baseline for free variants without the higher purchase-based limit. See current OpenRouter policy.",
+        "RPM": "20",
+        "RPD": "50"
+      }
+    },
+    "apis:groq": {
+      "title": "GroqCloud",
+      "source": "https://console.groq.com/docs/rate-limits",
+      "fields": {
+        "Free allowance": "Free-plan access is limited by model and organization.",
+        "Billing": "See console for paid plans and account limits.",
+        "Quota scope": "Free plan, openai/gpt-oss-20b. Model and organization limits can differ.",
+        "RPM": "30",
+        "RPD": "1K",
+        "TPM": "8K",
+        "TPD": "200K"
+      }
+    },
+    "apis:cerebras": {
+      "title": "Cerebras Inference",
+      "source": "https://inference-docs.cerebras.ai/support/rate-limits",
+      "fields": {
+        "Free allowance": "The Free Trial supplies $5 in credits that expire after 30 days.",
+        "Billing": "Purchase credits after trial funds expire or run out."
+      }
+    },
+    "apis:hugging-face-inference": {
+      "title": "Inference Providers",
+      "source": "https://huggingface.co/docs/inference-providers/en/pricing",
+      "fields": {
+        "Free allowance": "Free accounts include $0.10 in monthly routed credits, subject to change.",
+        "Billing": "Credit purchase is required for additional routed usage. Custom provider keys use separate provider billing."
+      }
+    },
+    "apis:github-models": {
+      "title": "GitHub Models",
+      "source": "https://docs.github.com/en/github-models",
+      "fields": {
+        "Free allowance": "Free prototyping is subject to model and account limits.",
+        "Billing": "See GitHub’s plans and organization policies for paid inference and usage controls."
+      }
+    },
+    "apis:cohere": {
+      "title": "Cohere API",
+      "source": "https://docs.cohere.com/v2/docs/rate-limits",
+      "fields": {
+        "Free allowance": "Trial access has endpoint-specific rate limits and is intended for evaluation.",
+        "Billing": "Production keys have separate billing and usage rules."
+      }
+    },
+    "apis:voyage": {
+      "title": "Voyage AI API",
+      "source": "https://docs.voyageai.com/docs/pricing",
+      "fields": {
+        "Free allowance": "The first 200 million tokens for voyage-4 are free per account; different allowances apply to other models.",
+        "Billing": "Usage beyond the documented allowance is priced per unit."
+      }
+    },
+    "apis:jina": {
+      "title": "Jina Embeddings API",
+      "source": "https://jina.ai/embeddings/",
+      "fields": {
+        "Free allowance": "jina-embeddings-v4 is available without inference charges for research and non-commercial use.",
+        "Billing": "Free keys have throughput caps. Other usage can require purchased tokens.",
+        "Quota scope": "Embeddings API with a free API key.",
+        "RPM": "100",
+        "TPM": "100K"
+      }
+    },
+    "apis:puter": {
+      "title": "Puter AI",
+      "source": "https://developer.puter.com/pricing/",
+      "fields": {
+        "Free allowance": "Each Puter account includes a free allowance. Public pricing does not publish a fixed AI quota.",
+        "Billing": "Usage is metered to the end user’s Puter account."
+      }
+    },
+    "apis:deepgram-api": {
+      "title": "Deepgram API",
+      "source": "https://deepgram.com/pricing",
+      "fields": {
+        "Free allowance": "The pay-as-you-go plan starts with $200 in initial credits.",
+        "Billing": "No credit card is required to start. Usage after the initial credit is pay-as-you-go."
+      }
+    },
+    "apis:assemblyai-api": {
+      "title": "AssemblyAI API",
+      "source": "https://support.assemblyai.com/articles/5370767329-can-i-sign-up-for-free",
+      "fields": {
+        "Free allowance": "Free accounts receive $50 in initial credits, subject to feature restrictions.",
+        "Billing": "Upgrade the account after using the included credits."
+      }
+    },
+    "apis:ollama-api": {
+      "title": "Ollama API",
+      "source": "https://docs.ollama.com/api/openai-compatibility",
+      "fields": {
+        "Free allowance": "Local requests have no provider inference bill. Hardware and model terms apply.",
+        "Billing": "Local inference is separate from Ollama Cloud and third-party charges."
+      }
+    },
+    "apis:lm-studio-api": {
+      "title": "LM Studio API",
+      "source": "https://lmstudio.ai/docs/developer/openai-compat",
+      "fields": {
+        "Free allowance": "Local execution uses your computer rather than a hosted allowance.",
+        "Billing": "Review LM Studio terms and the chosen model license."
+      }
+    },
+    "apis:vllm-api": {
+      "title": "vLLM API",
+      "source": "https://docs.vllm.ai/en/latest/serving/openai_compatible_server/",
+      "fields": {
+        "Free allowance": "No hosted allowance. Hardware, hosting and model terms apply.",
+        "Billing": "Self-managed infrastructure and model costs are separate."
+      }
+    },
+    "apis:sglang-api": {
+      "title": "SGLang API",
+      "source": "https://docs.sglang.io/docs/basic_usage/openai_api_completions",
+      "fields": {
+        "Free allowance": "No hosted quota. Your deployment determines capacity.",
+        "Billing": "Self-managed infrastructure and model costs are separate."
+      }
+    },
+    "apis:litellm-proxy": {
+      "title": "LiteLLM Proxy",
+      "source": "https://docs.litellm.ai/docs/proxy/quick_start",
+      "fields": {
+        "Free allowance": "No model quota is provided by the local proxy.",
+        "Billing": "Upstream providers and hosting may charge for usage."
+      }
+    },
+    "apis:openai-api": {
+      "title": "OpenAI API",
+      "source": "https://developers.openai.com/api/docs/pricing",
+      "fields": {
+        "Free allowance": "A recurring hosted inference allowance is not documented here.",
+        "Billing": "API billing is separate from ChatGPT subscriptions.",
+        "Pricing": "gpt-5.4-mini (Standard): USD 0.75 input / 4.5 output per million tokens."
+      }
+    },
+    "apis:anthropic-api": {
+      "title": "Claude API",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "fields": {
+        "Free allowance": "No recurring free API tier is confirmed here.",
+        "Billing": "Claude API usage and Claude subscription access have separate terms.",
+        "Pricing": "claude-haiku-4-5-20251001 (Standard · legacy model): USD 1 input / 5 output per million tokens."
+      }
+    },
+    "apis:mistral-api": {
+      "title": "Mistral API",
+      "source": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
+      "fields": {
+        "Free allowance": "Current Free mode includes no API inference.",
+        "Billing": "Enable prepaid pay-as-you-go or an eligible plan that includes API usage."
+      }
+    },
+    "apis:deepseek-api": {
+      "title": "DeepSeek API",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "fields": {
+        "Free allowance": "No recurring free inference allowance is confirmed here.",
+        "Billing": "Price depends on model, time and cache status.",
+        "Pricing": "deepseek-flash (Peak · cache miss): USD 0.3 input / 1.2 output per million tokens. deepseek-flash (Off-peak · cache miss): USD 0.15 input / 0.6 output per million tokens."
+      }
+    },
+    "apis:together-api": {
+      "title": "Together AI API",
+      "source": "https://docs.together.ai/docs/billing-credits",
+      "fields": {
+        "Free allowance": "The billing documentation requires bought credits for platform access.",
+        "Billing": "A minimum $15 credit purchase is documented. Keep a valid credit or debit card on file, even when ACH is the default."
+      }
+    },
+    "apis:fireworks-api": {
+      "title": "Fireworks AI API",
+      "source": "https://docs.fireworks.ai/",
+      "fields": {
+        "Free allowance": "No recurring free inference allowance is verified here.",
+        "Billing": "Check serverless rates and billing requirements before using a model."
+      }
+    },
+    "apis:perplexity-api": {
+      "title": "Perplexity API",
+      "source": "https://docs.perplexity.ai/docs/getting-started/pricing",
+      "fields": {
+        "Free allowance": "No recurring free API allowance is verified here.",
+        "Billing": "Models may combine token pricing with request or search charges."
       }
     },
     "models:llama-32-1b-instruct": {
       "title": "Llama 3.2 1B Instruct",
       "source": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct",
       "fields": {
-        "Hosted pricing": "Depends on the hosting provider. Self-hosting uses your own compute."
+        "Hosted pricing": "Depends on the hosting provider. Self-hosting uses your own compute.",
+        "Lifecycle": "Released weights",
+        "Context": "128k tokens for the unquantized model, 8k for Meta's listed quantized versions"
       }
     },
     "models:llama-32-3b-instruct": {
       "title": "Llama 3.2 3B Instruct",
       "source": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct",
       "fields": {
-        "Hosted pricing": "Depends on the hosting provider. Self-hosting uses your own compute."
+        "Hosted pricing": "Depends on the hosting provider. Self-hosting uses your own compute.",
+        "Lifecycle": "Released weights",
+        "Context": "128k tokens for the unquantized model, 8k for Meta's listed quantized versions"
       }
     },
     "models:cloudflare-llama-33-70b-fp8": {
       "title": "Llama 3.3 70B Instruct FP8",
       "source": "https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/",
       "fields": {
-        "Hosted pricing": "USD 0.293 input and USD 2.253 output per million tokens on Workers AI. Free allocation and billing rules apply."
+        "Hosted pricing": "USD 0.293 input and USD 2.253 output per million tokens on Workers AI. Free allocation and billing rules apply.",
+        "Lifecycle": "Listed in Workers AI documentation",
+        "Context": "24,000 tokens on Workers AI"
+      }
+    },
+    "models:gpt-5-4-mini": {
+      "title": "GPT-5.4 mini",
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+      "fields": {
+        "Hosted pricing": "USD 0.75 input / USD 4.50 output per million tokens (standard).",
+        "Lifecycle": "Documented hosted version",
+        "Context": "400,000 tokens"
+      }
+    },
+    "models:qwen3-4b-thinking-2507": {
+      "title": "Qwen3-4B-Thinking-2507",
+      "source": "https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "262,144 tokens natively"
+      }
+    },
+    "models:gemini-4-carbon": {
+      "title": "Gemini 4 Carbon",
+      "source": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+      "fields": {
+        "Lifecycle": "Documented hosted version",
+        "Context": "1,048,576 tokens (unified input and output)"
+      }
+    },
+    "models:gemma-3-4b-it": {
+      "title": "Gemma 3 4B Instruct",
+      "source": "https://huggingface.co/google/gemma-3-4b-it",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K input tokens"
+      }
+    },
+    "models:claude-sonnet-4-6": {
+      "title": "Claude Sonnet 4.6",
+      "source": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview",
+      "fields": {
+        "Hosted pricing": "USD 3 input / USD 15 output per million tokens (standard).",
+        "Lifecycle": "Legacy API",
+        "Context": "1M tokens"
+      }
+    },
+    "models:ministral-3-8b-instruct-2512": {
+      "title": "Ministral-3-8B-Instruct-2512",
+      "source": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "256K tokens"
+      }
+    },
+    "models:phi-4-mini-instruct": {
+      "title": "Phi-4-mini-instruct",
+      "source": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K tokens"
+      }
+    },
+    "models:groq-gpt-oss-20b": {
+      "title": "gpt-oss-20b on Groq",
+      "source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+      "fields": {
+        "Hosted pricing": "A model-specific Groq free plan is documented. Groq's public pages list different paid rates for this model.",
+        "Lifecycle": "Production on GroqCloud",
+        "Context": "131,072 tokens on GroqCloud"
+      }
+    },
+    "models:llama-3-1-8b": {
+      "title": "Llama 3.1-8B",
+      "source": "https://huggingface.co/meta-llama/Llama-3.1-8B",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K tokens"
+      }
+    },
+    "models:llama-3-1-8b-instruct": {
+      "title": "Llama 3.1-8B Instruct",
+      "source": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K tokens"
+      }
+    },
+    "models:llama-3-1-70b-instruct": {
+      "title": "Llama 3.1-70B Instruct",
+      "source": "https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K tokens"
+      }
+    },
+    "models:llama-3-3-70b-instruct": {
+      "title": "Llama 3.3-70B Instruct",
+      "source": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K tokens"
+      }
+    },
+    "models:llama-3-2-11b-vision-instruct": {
+      "title": "Llama 3.2-11B-Vision Instruct",
+      "source": "https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K tokens"
+      }
+    },
+    "models:llama-3-2-90b-vision-instruct": {
+      "title": "Llama 3.2-90B-Vision Instruct",
+      "source": "https://huggingface.co/meta-llama/Llama-3.2-90B-Vision-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K tokens"
+      }
+    },
+    "models:llama-4-scout-17b-16e-instruct": {
+      "title": "Llama 4-Scout-17B-16E Instruct",
+      "source": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "10M tokens (model card)"
+      }
+    },
+    "models:llama-4-maverick-17b-128e-instruct-fp8": {
+      "title": "Llama 4-Maverick-17B-128E-Instruct-FP8",
+      "source": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+      "fields": {
+        "Lifecycle": "Released weights"
+      }
+    },
+    "models:gemma-3-270m-it": {
+      "title": "Gemma 3 270M Instruct",
+      "source": "https://huggingface.co/google/gemma-3-270m-it",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32K input tokens"
+      }
+    },
+    "models:gemma-3-1b-it": {
+      "title": "Gemma 3 1B Instruct",
+      "source": "https://huggingface.co/google/gemma-3-1b-it",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32K input tokens"
+      }
+    },
+    "models:gemma-3-12b-it": {
+      "title": "Gemma 3 12B Instruct",
+      "source": "https://huggingface.co/google/gemma-3-12b-it",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K input tokens"
+      }
+    },
+    "models:gemma-3-27b-it": {
+      "title": "Gemma 3 27B Instruct",
+      "source": "https://huggingface.co/google/gemma-3-27b-it",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K input tokens"
+      }
+    },
+    "models:gemma-3-4b-pt": {
+      "title": "Gemma 3 4B Base",
+      "source": "https://huggingface.co/google/gemma-3-4b-pt",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K input tokens"
+      }
+    },
+    "models:gemma-3-12b-pt": {
+      "title": "Gemma 3 12B Base",
+      "source": "https://huggingface.co/google/gemma-3-12b-pt",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K input tokens"
+      }
+    },
+    "models:gemma-3-27b-pt": {
+      "title": "Gemma 3 27B Base",
+      "source": "https://huggingface.co/google/gemma-3-27b-pt",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K input tokens"
+      }
+    },
+    "models:qwen2-5-0-5b-instruct": {
+      "title": "Qwen2.5-0.5B Instruct",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 tokens"
+      }
+    },
+    "models:qwen2-5-1-5b-instruct": {
+      "title": "Qwen2.5-1.5B Instruct",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 tokens"
+      }
+    },
+    "models:qwen2-5-3b-instruct": {
+      "title": "Qwen2.5-3B Instruct",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 tokens"
+      }
+    },
+    "models:qwen2-5-7b-instruct": {
+      "title": "Qwen2.5-7B Instruct",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration"
+      }
+    },
+    "models:qwen2-5-14b-instruct": {
+      "title": "Qwen2.5-14B Instruct",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration"
+      }
+    },
+    "models:qwen2-5-32b-instruct": {
+      "title": "Qwen2.5-32B Instruct",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration"
+      }
+    },
+    "models:qwen2-5-72b-instruct": {
+      "title": "Qwen2.5-72B Instruct",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-72B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration"
+      }
+    },
+    "models:qwen2-5-coder-7b-instruct": {
+      "title": "Qwen2.5-Coder-7B Instruct",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration"
+      }
+    },
+    "models:qwen2-5-coder-14b-instruct": {
+      "title": "Qwen2.5-Coder-14B Instruct",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration"
+      }
+    },
+    "models:qwen2-5-coder-32b-instruct": {
+      "title": "Qwen2.5-Coder-32B Instruct",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; up to 131,072 with YaRN configuration"
+      }
+    },
+    "models:qwen3-0-6b": {
+      "title": "Qwen3-0.6B",
+      "source": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 tokens"
+      }
+    },
+    "models:qwen3-1-7b": {
+      "title": "Qwen3-1.7B",
+      "source": "https://huggingface.co/Qwen/Qwen3-1.7B",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 tokens"
+      }
+    },
+    "models:qwen3-4b": {
+      "title": "Qwen3-4B",
+      "source": "https://huggingface.co/Qwen/Qwen3-4B",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; longer contexts require documented YaRN configuration"
+      }
+    },
+    "models:qwen3-8b": {
+      "title": "Qwen3-8B",
+      "source": "https://huggingface.co/Qwen/Qwen3-8B",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; longer contexts require documented YaRN configuration"
+      }
+    },
+    "models:qwen3-14b": {
+      "title": "Qwen3-14B",
+      "source": "https://huggingface.co/Qwen/Qwen3-14B",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; longer contexts require documented YaRN configuration"
+      }
+    },
+    "models:qwen3-32b": {
+      "title": "Qwen3-32B",
+      "source": "https://huggingface.co/Qwen/Qwen3-32B",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; longer contexts require documented YaRN configuration"
+      }
+    },
+    "models:qwen3-30b-a3b": {
+      "title": "Qwen3-30B-A3B",
+      "source": "https://huggingface.co/Qwen/Qwen3-30B-A3B",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; longer contexts require documented YaRN configuration"
+      }
+    },
+    "models:qwen3-235b-a22b": {
+      "title": "Qwen3-235B-A22B",
+      "source": "https://huggingface.co/Qwen/Qwen3-235B-A22B",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "32,768 natively; longer contexts require documented YaRN configuration"
+      }
+    },
+    "models:qwen3-4b-instruct-2507": {
+      "title": "Qwen3-4B-Instruct-2507",
+      "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "262,144 tokens natively"
+      }
+    },
+    "models:phi-4": {
+      "title": "phi-4",
+      "source": "https://huggingface.co/microsoft/phi-4",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "16K tokens"
+      }
+    },
+    "models:phi-4-reasoning": {
+      "title": "Phi-4-reasoning",
+      "source": "https://huggingface.co/microsoft/Phi-4-reasoning",
+      "fields": {
+        "Lifecycle": "Released weights"
+      }
+    },
+    "models:phi-4-reasoning-plus": {
+      "title": "Phi-4-reasoning-plus",
+      "source": "https://huggingface.co/microsoft/Phi-4-reasoning-plus",
+      "fields": {
+        "Lifecycle": "Released weights"
+      }
+    },
+    "models:phi-4-multimodal-instruct": {
+      "title": "Phi-4-multimodal-instruct",
+      "source": "https://huggingface.co/microsoft/Phi-4-multimodal-instruct",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K tokens"
+      }
+    },
+    "models:mistral-7b-instruct-v0-3": {
+      "title": "Mistral-7B-Instruct-v0.3",
+      "source": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3",
+      "fields": {
+        "Lifecycle": "Released weights"
+      }
+    },
+    "models:ministral-3-3b-instruct-2512": {
+      "title": "Ministral-3-3B-Instruct-2512",
+      "source": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "256K tokens"
+      }
+    },
+    "models:ministral-3-14b-instruct-2512": {
+      "title": "Ministral-3-14B-Instruct-2512",
+      "source": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "256K tokens"
+      }
+    },
+    "models:devstral-small-2-24b-instruct-2512": {
+      "title": "Devstral-Small-2-24B-Instruct-2512",
+      "source": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512",
+      "fields": {
+        "Lifecycle": "Released weights"
+      }
+    },
+    "models:deepseek-r1": {
+      "title": "DeepSeek-R1",
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K tokens"
+      }
+    },
+    "models:deepseek-v3": {
+      "title": "DeepSeek-V3",
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V3",
+      "fields": {
+        "Lifecycle": "Released weights"
+      }
+    },
+    "models:olmo-3-1-32b-instruct": {
+      "title": "Olmo-3.1-32B Instruct",
+      "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Instruct",
+      "fields": {
+        "Lifecycle": "Released weights"
+      }
+    },
+    "models:gpt-oss-20b": {
+      "title": "gpt-oss-20b",
+      "source": "https://huggingface.co/openai/gpt-oss-20b",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K tokens"
+      }
+    },
+    "models:gpt-oss-120b": {
+      "title": "gpt-oss-120b",
+      "source": "https://huggingface.co/openai/gpt-oss-120b",
+      "fields": {
+        "Lifecycle": "Released weights",
+        "Context": "128K tokens"
+      }
+    },
+    "models:groq-gpt-oss-120b": {
+      "title": "gpt-oss-120b on Groq",
+      "source": "https://console.groq.com/docs/model/openai/gpt-oss-120b",
+      "fields": {
+        "Hosted pricing": "Groq free plan documented. Published paid rates per million tokens: USD 0.33 input, USD 0.17 cached input, USD 0.71 output.",
+        "Lifecycle": "Production on GroqCloud",
+        "Context": "131,072 tokens on GroqCloud"
+      }
+    },
+    "models:gpt-5-4": {
+      "title": "GPT-5.4",
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.4",
+      "fields": {
+        "Lifecycle": "Documented hosted version",
+        "Context": "1,050,000 tokens"
+      }
+    },
+    "models:gpt-5-4-nano": {
+      "title": "GPT-5.4 nano",
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+      "fields": {
+        "Lifecycle": "Documented hosted version",
+        "Context": "400,000 tokens"
+      }
+    },
+    "models:gpt-4-1": {
+      "title": "GPT-4.1",
+      "source": "https://developers.openai.com/api/docs/models/gpt-4.1",
+      "fields": {
+        "Lifecycle": "Documented hosted version",
+        "Context": "1,047,576 tokens"
+      }
+    },
+    "models:gpt-4-1-mini": {
+      "title": "GPT-4.1 mini",
+      "source": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+      "fields": {
+        "Lifecycle": "Documented hosted version",
+        "Context": "1,047,576 tokens"
+      }
+    },
+    "models:gpt-4-1-nano": {
+      "title": "GPT-4.1 nano",
+      "source": "https://developers.openai.com/api/docs/models/gpt-4.1-nano",
+      "fields": {
+        "Lifecycle": "Documented hosted version",
+        "Context": "1,047,576 tokens"
+      }
+    },
+    "models:claude-haiku-4-5-20251001": {
+      "title": "Claude Haiku 4.5",
+      "source": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
+      "fields": {
+        "Hosted pricing": "USD 1 input / USD 5 output per million tokens (standard).",
+        "Lifecycle": "Legacy API",
+        "Context": "200K tokens"
+      }
+    },
+    "models:gemini-4-neon": {
+      "title": "Gemini 4 Neon",
+      "source": "https://aistudio.google.com/docs/models/gemini-4-neon",
+      "fields": {
+        "Lifecycle": "Documented hosted version",
+        "Context": "1,048,576 tokens (unified input and output)"
       }
     }
   },
@@ -76,17 +889,24 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-02T04:46:53+00:00",
-      "lastSuccess": "2026-12-02T04:46:53+00:00",
+      "checked": "2026-12-03T05:22:11+00:00",
+      "lastSuccess": "2026-12-03T05:22:11+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-02T04:46:53+00:00",
-      "lastSuccess": "2026-12-02T04:46:53+00:00",
+      "checked": "2026-12-03T05:22:11+00:00",
+      "lastSuccess": "2026-12-03T05:22:11+00:00",
       "incidents": [
+        {
+          "id": "90i6uc320kvj",
+          "title": "Network Performance Issues in Dallas–Fort Worth",
+          "state": "monitoring",
+          "updated": "2026-12-02T19:48:04+00:00",
+          "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj"
+        },
         {
           "id": "0ocqieaifg7h",
           "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -97,5 +917,37 @@
       ],
       "error": null
     }
-  ]
+  ],
+  "apiModels": {
+    "source": "https://openrouter.ai/api/v1/models",
+    "checked": "2026-12-03T05:22:11+00:00",
+    "lastSuccess": "2026-12-03T05:22:11+00:00",
+    "records": [
+      "baidu/ernie-5.5-flash-preview:free",
+      "google/gemma-4-26b-a4b-it:free",
+      "google/gemma-4-31b-it:free",
+      "liquid/lfm-3-1.7b:free",
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "nvidia/nemotron-3.5-lightning:free",
+      "nvidia/nemotron-3.5-super-vl:free",
+      "particle-ai/particle-1:free",
+      "recursive/flint-v1.1:free",
+      "scaledown/toolcall:free"
+    ],
+    "contexts": {
+      "baidu/ernie-5.5-flash-preview:free": 1024000,
+      "google/gemma-4-26b-a4b-it:free": 262144,
+      "google/gemma-4-31b-it:free": 262144,
+      "liquid/lfm-3-1.7b:free": 262144,
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": 256000,
+      "nvidia/nemotron-3-ultra-550b-a55b:free": 1000000,
+      "nvidia/nemotron-3.5-lightning:free": 1000000,
+      "nvidia/nemotron-3.5-super-vl:free": 1000000,
+      "particle-ai/particle-1:free": 1048576,
+      "recursive/flint-v1.1:free": 262144,
+      "scaledown/toolcall:free": 1000000
+    },
+    "error": null
+  }
 }
