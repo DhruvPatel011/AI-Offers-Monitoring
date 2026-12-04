@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-04T19:29:27+00:00",
+  "checked": "2026-12-04T22:38:54+00:00",
   "runs": [
+    {
+      "checked": "2026-12-04T22:38:51+00:00",
+      "started": "2026-12-04T22:38:34+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 17.35
+    },
     {
       "checked": "2026-12-04T19:29:24+00:00",
       "started": "2026-12-04T19:29:04+00:00",
@@ -1200,24 +1207,17 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-04T19:29:27+00:00",
-      "lastSuccess": "2026-12-04T19:29:27+00:00",
+      "checked": "2026-12-04T22:38:54+00:00",
+      "lastSuccess": "2026-12-04T22:38:54+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-04T19:29:27+00:00",
-      "lastSuccess": "2026-12-04T19:29:27+00:00",
+      "checked": "2026-12-04T22:38:54+00:00",
+      "lastSuccess": "2026-12-04T22:38:54+00:00",
       "incidents": [
-        {
-          "id": "9g6zesv79jq6",
-          "title": "Elevated R2 latency for North America region",
-          "state": "monitoring",
-          "updated": "2026-12-04T19:15:19+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6"
-        },
         {
           "id": "0ocqieaifg7h",
           "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
