@@ -1,8 +1,10 @@
 # Provider and product marks
 
-The catalog uses these marks to identify providers and products. Trademarks remain the property of their respective owners. The shared renderer prefers permitted original artwork from official sites, press kits, project repositories or publisher listings. PNG exports retain the original artwork, colors and proportions. Theme variants are used when supplied. Names remain visible alongside the 36 × 36 px tiles.
+The catalog uses these marks to identify providers and products. Trademarks remain the property of their respective owners. The shared renderer prefers artwork from official sites, press kits, project repositories, publisher listings and files provided by the site owner. PNG exports retain the artwork, colors and proportions. Theme variants are used when supplied. Names remain visible alongside the 36 × 36 px tiles.
 
-The locally drawn `illustration-*.png` pictograms identify entries whose original artwork is unavailable, requires authorization, or fails to load. This includes Adobe Express alongside Airtel, Adobe Firefly, Anthropic, Claude, Claude Code, Microsoft, Microsoft Copilot, Cloudflare, AUTOMATIC1111, Fooocus, and Whisper.cpp. These graphics belong to the site's icon set. Initials appear only if the illustration itself cannot load. Google and Gemini are trademarks of Google LLC. OpenAI marks belong to OpenAI. The site is independently maintained. [Adobe](https://www.adobe.com/legal/permissions/icons-web-logos.html) · [Anthropic](https://assets.claude.com/f7874b435aabdaee5f836e888b4439b9b56a934b.pdf) · [Microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) · [Cloudflare](https://www.cloudflare.com/trademark/)
+The owner provided the Adobe Express, Adobe Firefly, Anthropic, Claude, Microsoft and Cloudflare PNGs. The site uses the Adobe Express product icon alongside Airtel, with Firefly artwork assigned separately. Claude Code shares the supplied Claude mark. [Adobe](https://www.adobe.com/legal/permissions/icons-web-logos.html) · [Anthropic](https://assets.claude.com/f7874b435aabdaee5f836e888b4439b9b56a934b.pdf) · [Microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) · [Cloudflare](https://www.cloudflare.com/trademark/)
+
+The locally drawn `illustration-*.png` pictograms identify entries whose artwork is unavailable or fails to load. Examples include Microsoft Copilot, AUTOMATIC1111, Fooocus and Whisper.cpp. Google and Gemini are trademarks of Google LLC. OpenAI marks belong to OpenAI. The site is independently maintained.
 
 Jio artwork is from [Jio Platforms’ MyJio listing](https://apps.apple.com/in/app/myjio-for-everything-jio/id1074964262). GitHub Copilot artwork is the official [Primer Octicon](https://primer.style/octicons/icon/copilot-24/) under the included [MIT license](LICENSE-octicons.txt). The upstream licenses for [InvokeAI](LICENSE-invokeai.txt) and [Goose](LICENSE-goose.txt) are included.
 
@@ -15,6 +17,12 @@ Midjourney is a trademark of Midjourney, Inc. AI Offers Monitoring operates inde
 | File | Provenance | Format |
 | --- | --- | --- |
 | aaif.png | [Official source](https://cdn.sanity.io/images/4o10fa7h/production/cc9de238d88dab9eebd13cb1e1cfd858ba39509e-32x32.png?w=64&h=64) | Original PNG |
+| adobe.png | Owner-supplied Adobe Express artwork | PNG |
+| adobe-firefly.png | Owner-supplied Adobe Firefly artwork | PNG |
+| anthropic.png | Owner-supplied Anthropic artwork | PNG |
+| claude.png | Owner-supplied Claude artwork | PNG |
+| cloudflare.png | Owner-supplied Cloudflare artwork | PNG |
+| microsoft.png | Owner-supplied Microsoft artwork | PNG |
 | agent-skills.png | [Official source](https://agentskills.io/mintlify-assets/_mintlify/favicons/agent-skills/YI_e806pMNwgtBx4/_generated/favicon/android-chrome-192x192.png) | Original PNG |
 | ai2.png | [Official source](https://allenai.org/icon.png?56c26b049606f4e5) | Original PNG |
 | aider.png | [Aider’s official website wordmark](https://github.com/Aider-AI/aider/blob/main/aider/website/assets/logo.svg) | PNG export from original SVG, [upstream license](LICENSE-aider.txt) |

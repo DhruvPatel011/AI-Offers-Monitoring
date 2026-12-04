@@ -16,6 +16,7 @@
 
 | ID | Status | Task / acceptance evidence |
 | --- | --- | --- |
+| T79 | DONE | Mapped the six owner-supplied logo PNGs and retained local fallbacks. All 57 Node tests passed. Chrome decoded 118 assets and verified 486 records, all nine modules, and the updated details drawers in both themes. |
 | T77 | DONE | Audited 486 bundled records. Chrome loaded and decoded all 100 local logos and checked all nine modules in both themes. Added official LightRAG, SadTalker and Playwright artwork, updated llama.cpp, and fixed resolver and partner identities. All 55 Node tests passed. See the logo provenance file for documented exceptions. |
 | T78 | DONE | Replaced initials in 46 audited slots with 12 local PNG pictograms. The shared renderer still prefers authorized original artwork. All 56 Node tests and Chrome checks of 112 local image files, 486 records, both themes and failed-image recovery passed. |
 | T76 | DONE | Offers verification, status views, combined filtering and publication passed 67 Python tests, 53 Node tests, Actionlint and Chrome at 320, 390, 768 and 1440 px. The isolated and hosted scans independently verified all 16 campaigns. The hosted run published the same snapshot on GitHub and Vercel. Scheduled continuity remains tracked in T68. [Hosted run](https://github.com/DhruvPatel011/AI-Offers-Monitoring/actions/runs/47356229079) |

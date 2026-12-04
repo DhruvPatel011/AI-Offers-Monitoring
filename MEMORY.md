@@ -28,6 +28,8 @@
 
 ## 3. Latest handoff — 2026-12-04 IST
 
+- T79 wires the six owner-supplied PNGs for Adobe Express, Firefly, Anthropic, Claude, Microsoft and Cloudflare. Claude Code shares the Claude mark. Firefly and Cloudflare filenames were standardized with image bytes preserved. The illustration fallbacks remain available. All 57 Node tests and the 118-asset Chrome audit passed.
+
 - T78 uses locally drawn images when a logo is unavailable. The Airtel offer pairs the original Airtel mark with a design pictogram for Adobe Express. Claude, Anthropic, Microsoft, Cloudflare and the other documented identity gaps also show images. All 56 Node tests passed. Chrome decoded all 112 local images, covered 486 records and all nine modules, and verified recovery when an official image fails. [Artwork provenance](public/assets/logos/README.md)
 
 - T77 audited 486 bundled records and 100 local logo files. Added official LightRAG, SadTalker and Playwright marks, updated llama.cpp light and dark artwork, and stopped attributing Whisper.cpp to llama.cpp. Shared mappings now resolve provider aliases, model families and offer partners consistently. All 55 Node tests passed. Chrome verified all nine modules and the Airtel offer drawer in light and dark themes at 390, 768 and 1440 px. T78 still needs authorized Adobe Express artwork. [Logo provenance and exceptions](public/assets/logos/README.md)

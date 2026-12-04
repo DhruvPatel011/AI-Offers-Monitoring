@@ -6,6 +6,8 @@
 
 ### Changed — 2026-12-04
 
+- T79 uses the owner-supplied logo PNGs for Adobe Express, Firefly, Anthropic, Claude, Microsoft and Cloudflare across the shared renderer. Claude Code uses the Claude mark. All 57 Node tests and the 118-asset Chrome audit passed.
+
 - T78 replaces 46 initials-only slots with locally drawn PNG pictograms, keeps permitted original logos first, and uses an illustration if an official image fails to load. All 56 Node tests passed, and Chrome verified 112 local images across both themes and all nine modules.
 
 - T77 audits logo rendering across the site and standardizes provider, model-family and offer-partner resolution. Bundles LightRAG, SadTalker and Playwright logos plus the current llama.cpp light and dark variants. The Airtel offer’s second tile now identifies Adobe Express specifically. All 100 bundled logo files decoded in Chrome and all 55 Node tests passed. Adobe Express artwork remains subject to Adobe authorization. [Logo sources and licenses](public/assets/logos/README.md)

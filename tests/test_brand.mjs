@@ -71,21 +71,36 @@ test('project artwork is shared across surfaces and missing art keeps a quiet fa
   assert.ok(whisper.children.find(child => child.tag === 'img').src.endsWith('/illustration-audio.png'));
 });
 
-test('known gaps and failed official images use local pictograms', t => {
+test('owner-supplied artwork takes precedence over the local pictograms', t => {
   mockDocument(t);
-  for (const [provider, file] of [
-    ['Adobe Express', 'design'], ['Claude', 'chat'], ['Anthropic', 'research'], ['Microsoft', 'compute'],
-    ['Cloudflare', 'network'], ['Unknown provider', 'general']
+  for (const [mark, file] of [
+    [recordMark('offers', {provider: 'Airtel / Adobe', title: 'Airtel Adobe Express Premium'}), 'adobe.png'],
+    [providerMark('Adobe Firefly'), 'adobe-firefly.png'],
+    [providerMark('Claude'), 'claude.png'],
+    [providerMark('Claude Code'), 'claude.png'],
+    [providerMark('Anthropic'), 'anthropic.png'],
+    [providerMark('Microsoft'), 'microsoft.png'],
+    [providerMark('Cloudflare'), 'cloudflare.png']
   ]) {
-    const image = providerMark(provider).children[0].children.find(child => child.tag === 'img');
-    assert.ok(image.classList.has('brand-logo-illustration'));
-    assert.ok(image.src.endsWith('/illustration-' + file + '.png'));
+    const image = mark.children.at(-1).children.find(child => child.tag === 'img');
+    assert.ok(!image.classList.has('brand-logo-illustration'));
+    assert.ok(image.src.endsWith('/' + file), file);
   }
+});
+
+test('missing and failed brand images use local pictograms', t => {
+  mockDocument(t);
+  const unknown = providerMark('Unknown provider').children[0].children.find(child => child.tag === 'img');
+  assert.ok(unknown.classList.has('brand-logo-illustration'));
+  assert.ok(unknown.src.endsWith('/illustration-general.png'));
   const airtel = providerMark('Airtel').children[0];
   const image = airtel.children.find(child => child.tag === 'img');
   assert.ok(image.src.endsWith('/airtel.png'));
   image.dispatchEvent(new Event('error'));
   assert.ok(airtel.children.find(child => child.tag === 'img').src.endsWith('/illustration-general.png'));
+  const claude = providerMark('Claude').children[0];
+  claude.children.find(child => child.tag === 'img').dispatchEvent(new Event('error'));
+  assert.ok(claude.children.find(child => child.tag === 'img').src.endsWith('/illustration-chat.png'));
 });
 
 test('Windsurf and Devin use distinct artwork in the shared provider tile', () => {
