@@ -3,24 +3,33 @@ import { node } from './ui.mjs';
 
 const providerAliases = new Map([
   ['ai offers monitoring', 'ai-offers-monitoring'],
+  ['adobe express', 'adobe-express'],
+  ['adobe express premium', 'adobe-express'],
   ['adobe firefly', 'firefly'],
   ['agent skills', 'agent-skills'],
   ['agentic ai foundation', 'aaif'],
   ['automatic1111', 'automatic'],
   ['brisk teaching', 'brisk'],
+  ['chatgpt', 'openai'],
+  ['claude code', 'claudecode'],
+  ['codex', 'openai'],
   ['comfy org', 'comfyui'],
   ['docling project', 'dokk'],
   ['fireworks ai', 'fireworks'],
-  ['ggml-org', 'llamacpp'],
+  ['gemini api', 'gemini'],
+  ['gemini cli', 'geminicli'],
   ['github copilot', 'github-copilot'],
+  ['github copilot cli', 'github-copilot'],
   ['github education', 'github'],
   ['google ai', 'google'],
+  ['google ai studio', 'google'],
   ['google gemini', 'gemini'],
   ['hugging face', 'hugging-face'],
   ['infiniflow', 'ragflow'],
   ['invoke ai', 'invokeai'],
   ['jina ai', 'jina'],
   ['khan academy', 'khan'],
+  ['llama.cpp', 'llamacpp'],
   ['langgenius', 'dify'],
   ['lm studio', 'lmstudio'],
   ['microsoft azure', 'microsoft'],
@@ -28,6 +37,7 @@ const providerAliases = new Map([
   ['model context protocol', 'mcp'],
   ['myshell and mit collaborators', 'myshell'],
   ['open webui', 'openwebui'],
+  ['openai api', 'openai'],
   ['radix ui', 'radixui'],
   ['shadcn', 'shadcnui'],
   ['shadcn/ui', 'shadcnui'],
@@ -35,6 +45,7 @@ const providerAliases = new Map([
   ['together ai', 'together'],
   ['vllm project', 'vllm'],
   ['voyage ai', 'voyage'],
+  ['whisper.cpp', 'whispercpp'],
 ]);
 
 const productAssets = new Map([
@@ -49,13 +60,23 @@ const productAssets = new Map([
   ['gemini-cli', 'geminicli'],
   ['gemini-cli-agent', 'geminicli'],
   ['goose', 'goose'],
+  ['lightrag', 'lightrag'],
+  ['llama-cpp', 'llamacpp'],
   ['mineru', 'mineru'],
   ['notebooklm', 'notebooklm'],
   ['openvoice', 'myshell'],
+  ['playwright-mcp', 'playwright'],
+  ['sadtalker', 'sadtalker'],
   ['wan-2-1', 'wan'],
+  ['whisper-cpp', 'whispercpp'],
 ]);
 
-const normalize = name => name.trim().toLowerCase().replace(/\s+/g, ' ');
+const normalize = name => String(name ?? '').trim().toLowerCase().replace(/\s+/g, ' ').replace(/\s*\/\s*/g, '/');
+function brandKey(name) {
+  const key = normalize(name);
+  return providerAliases.get(key) ?? key;
+}
+const logoDirectory = new URL('../assets/logos/', import.meta.url);
 
 function providerNames(provider) {
   const name = String(provider ?? '').trim();
@@ -76,7 +97,7 @@ function addLogo(slot, file, dark = false) {
   img.addEventListener('load', () => img.classList.add('loaded'), {once: true});
   img.addEventListener('error', () => img.remove(), {once: true});
   slot.append(img);
-  img.src = 'assets/logos/' + file;
+  img.src = new URL(file, logoDirectory).href;
 }
 
 function brandMark(names, productAsset) {
@@ -84,10 +105,11 @@ function brandMark(names, productAsset) {
   mark.setAttribute('aria-hidden', 'true');
   const seen = new Set();
   for (const name of names.length ? names : ['']) {
-    const asset = productAsset || providerAliases.get(normalize(name)) || normalize(name);
+    const asset = productAsset ?? brandKey(name);
     if (seen.has(asset)) continue;
     seen.add(asset);
     const slot = node('span', 'brand-slot');
+    slot.dataset.brand = asset;
     slot.append(node('span', 'brand-initials', initials(name)));
     mark.append(slot);
     if (!Object.hasOwn(brandArtwork, asset)) continue;
@@ -104,10 +126,14 @@ export function providerMark(provider) {
 }
 
 export function offerMark(item) {
-  const names = providerNames(item.provider);
   const terms = [item.title, item.plan].join(' ');
+  const express = /\bAdobe Express\b/i.test(terms);
+  const names = providerNames(item.provider).map(name => express && brandKey(name) === 'adobe' ? 'Adobe Express' : name);
+  if (express) names.push('Adobe Express');
+  const copilot = /\bGitHub Copilot\b/i.test(terms);
+  if (copilot && names.length === 1 && brandKey(names[0]) === 'github') return providerMark('GitHub Copilot');
   for (const [brand, pattern] of [
-    ['Adobe', /\bAdobe Express\b/i], ['Canva', /\bCanva\b/i],
+    ['Canva', /\bCanva\b/i],
     ['Gemini', /\b(?:Google AI (?:Plus|Pro)|Gemini)\b/i],
     ['Perplexity', /\bPerplexity\b/i], ['Xiaomi', /\bXiaomi\b/i]
   ]) {
@@ -117,10 +143,10 @@ export function offerMark(item) {
 }
 
 export function modelMark(item) {
-  const provider = normalize(item.provider);
-  const title = item.title.trim();
-  if (provider === 'anthropic' && /^claude\b/i.test(title)) return providerMark('Claude');
-  if (provider === 'google' && /^gemini\b/i.test(title)) return providerMark('Gemini');
+  const provider = brandKey(item.provider);
+  const family = normalize(item.family || item.title);
+  if (provider === 'anthropic' && /^claude\b/.test(family)) return providerMark('Claude');
+  if (provider === 'google' && /^gemini\b/.test(family)) return providerMark('Gemini');
   return providerMark(item.provider);
 }
 
@@ -130,8 +156,10 @@ export function productMark(item) {
 }
 
 export function newsMark(item) {
-  if (item.provider === 'GitHub' && item.tags?.includes('Copilot')) return providerMark('GitHub Copilot');
-  if (item.provider === 'Google' && (/\bGemini\b/i.test(item.title) || item.products?.includes('Google Gen AI Python SDK'))) {
+  const provider = brandKey(item.provider);
+  const subjects = [item.title, ...(item.tags || []), ...(item.products || [])].join(' ');
+  if (provider === 'github' && /\bcopilot\b/i.test(subjects)) return providerMark('GitHub Copilot');
+  if (provider === 'google' && /\b(?:gemini|google gen ai python sdk)\b/i.test(subjects)) {
     return providerMark('Gemini');
   }
   return providerMark(item.provider);

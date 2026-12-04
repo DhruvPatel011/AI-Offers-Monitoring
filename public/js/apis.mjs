@@ -1,4 +1,4 @@
-import { providerMark } from './brand.mjs';
+import { recordMark } from './brand.mjs';
 import { catalogSearchText, catalogState } from './catalog.mjs';
 import { fmt } from './data.mjs';
 import { openDrawer } from './drawer.mjs';
@@ -277,7 +277,7 @@ export function apisView({config, hash, routeChanged, query}) {
     const cap = quotaKeys.filter(key => item.facts[key]).map(key => box('api-quota',
       node('span','',key),node('strong','',item.facts[key])));
     const tile = node('article','tools-card api-card');
-    tile.append(box('tools-card-top',providerMark(item.provider),
+    tile.append(box('tools-card-top',recordMark('apis', item),
       node('p','tools-meta',item.provider),bookmark(item)),
       box('tools-card-copy',node('h2','',item.title),
         box('tools-card-tags',accessChip(item.access),
@@ -385,7 +385,7 @@ export function apisView({config, hash, routeChanged, query}) {
       if (history.open && history.children.length === 1) history.append(monitoringView('apis',config,undefined,'apis:' + item.id));
     });
     openDrawer(item.title,box('api-detail',
-      box('tools-detail-brand',providerMark(item.provider),node('strong','',item.provider),accessChip(item.access)),
+      box('tools-detail-brand',recordMark('apis', item),node('strong','',item.provider),accessChip(item.access)),
       node('p','tools-meta',item.verified ? 'Sources reviewed ' + fmt(item.verified) : 'Individual review date unavailable'),
       node('p','',item.summary),factsList(terms),box('tools-detail-section',node('h3','','Official links'),docs),
       box('actions',bookmark(item,true,message),follow,shareButton),manual,message,models(item),

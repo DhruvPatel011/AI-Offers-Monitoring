@@ -2,9 +2,11 @@
 
 The catalog uses these marks to identify providers and products. Trademarks remain the property of their respective owners. Each image is sourced from an official site, press kit, project repository or publisher listing. PNG exports retain the original artwork, colors and proportions. Theme variants are used when supplied. Original artwork appears in 36 × 36 px tiles. Names remain visible alongside the marks.
 
-Initials appear when an asset could not be verified, a file is unavailable, or use requires permission. That includes [Adobe and Firefly](https://www.adobe.com/legal/permissions/trademarks.html), [Anthropic and Claude](https://assets.claude.com/f7874b435aabdaee5f836e888b4439b9b56a934b.pdf), [Microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks), and [Cloudflare](https://www.cloudflare.com/trademark/). Google and Gemini are trademarks of Google LLC. OpenAI marks belong to OpenAI. The site is independently maintained.
+Initials appear when artwork is unavailable, fails to load, or requires authorization. Adobe Express has its own identity alongside Airtel. Adobe requires third-party authorization for product icons. Other permission gaps include Adobe Firefly, Anthropic and Claude, the Microsoft and Microsoft Copilot marks, and Cloudflare. Project artwork for AUTOMATIC1111, Fooocus, and Whisper.cpp was unavailable under verified usage terms. Google and Gemini are trademarks of Google LLC. OpenAI marks belong to OpenAI. The site is independently maintained. [Adobe](https://www.adobe.com/legal/permissions/icons-web-logos.html) · [Anthropic](https://assets.claude.com/f7874b435aabdaee5f836e888b4439b9b56a934b.pdf) · [Microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) · [Cloudflare](https://www.cloudflare.com/trademark/)
 
-Jio artwork is from [Jio Platforms’ MyJio listing](https://apps.apple.com/in/app/myjio-for-everything-jio/id1074964262). GitHub Copilot artwork is the official [Primer Octicon](https://primer.style/octicons/icon/copilot-24/) under the included [MIT license](LICENSE-octicons.txt). The upstream licenses for [InvokeAI](LICENSE-invokeai.txt), [Goose](LICENSE-goose.txt), and [llama.cpp](LICENSE-llamacpp.txt) are included.
+Jio artwork is from [Jio Platforms’ MyJio listing](https://apps.apple.com/in/app/myjio-for-everything-jio/id1074964262). GitHub Copilot artwork is the official [Primer Octicon](https://primer.style/octicons/icon/copilot-24/) under the included [MIT license](LICENSE-octicons.txt). The upstream licenses for [InvokeAI](LICENSE-invokeai.txt) and [Goose](LICENSE-goose.txt) are included.
+
+The llama.cpp symbol and theme variants come from ggml-org’s `llama.brand` repository, which grants referential use. Playwright’s project mark identifies the open-source Playwright MCP resource. The artwork comes from the Apache-licensed project and its notices are included. [llama.cpp usage terms](https://github.com/ggml-org/llama.brand/blob/master/BRAND-USAGE.md) · [CC BY-NC 4.0](LICENSE-llama-brand.txt) · [Playwright license](LICENSE-playwright.txt) · [Playwright notice](NOTICE-playwright.txt)
 
 Windsurf uses the two small-space symbols from its [official brand guide](https://windsurf.com/brand). Devin retains the publisher mark from its first-party site.
 
@@ -62,8 +64,10 @@ Midjourney is a trademark of Midjourney, Inc. AI Offers Monitoring operates inde
 | khoj.png | [Official source](https://khoj.dev/favicon.png) | Original PNG |
 | langchain.png | [Official source](https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/69a17e4f0c916c644f4de1cd_webclip%20lg.png) | Original PNG |
 | langflow.png | [Official source](https://www.langflow.org/favicon.ico) | PNG export from original ICO |
+| lightrag.png | [Official LightRAG web app favicon](https://github.com/HKUDS/LightRAG/blob/main/lightrag_webui/public/favicon.png) | Original PNG, [MIT](LICENSE-lightrag.txt) |
 | litellm.png | [Official source](https://cdn.prod.website-files.com/69eb241da3f923869c226875/6abea4e1763c91ca292a3427_litellm_webclip_256_1.png) | Original PNG |
-| llamacpp.png | [Official source](https://raw.githubusercontent.com/ggml-org/llama.cpp/2d4f84836c8c1d1722496b9eb3d5d99dd1ed1ba5/ui/lib/ui/static/favicon.svg) | PNG export from original SVG |
+| llamacpp.webp | [Official light-theme symbol](https://github.com/ggml-org/llama.brand/blob/master/logo/webp/icon/icon-light.webp) | Original WebP |
+| llamacpp-dark.webp | [Official dark-theme symbol](https://github.com/ggml-org/llama.brand/blob/master/logo/webp/icon/icon-dark.webp) | Original WebP |
 | lmstudio.png | [Official source](https://lmstudio.ai/assets/marketing/logo-192x192.png) | Original PNG |
 | localai.png | [Official source](https://localai.io/img/brand/android-chrome-192x192.png) | Original PNG |
 | lovable.png | [Official source](https://lovable.dev/favicon.ico) | Original PNG |
@@ -88,6 +92,7 @@ Midjourney is a trademark of Midjourney, Inc. AI Offers Monitoring operates inde
 | openrouter.png | [Official source](https://openrouter.ai/icon-pwa-192.png) | Original PNG |
 | openwebui.png | [Official source](https://openwebui.com/favicon.png) | PNG export from original PNG |
 | perplexity.png | [Official source](https://www.perplexity.ai/favicon.ico) | PNG export from original ICO |
+| playwright.png | [Official Playwright WebKit icon](https://github.com/microsoft/playwright/blob/main/browser_patches/webkit/embedder/Playwright/Images.xcassets/AppIcon.appiconset/logo-128.png) | Original PNG, [Apache 2.0](LICENSE-playwright.txt) |
 | puter.png | [Official source](https://puter.com/dist/favicons/apple-icon-144x144.png) | Original PNG |
 | pytorch.webp | [Official source](https://pytorch.org/wp-content/uploads/2024/10/cropped-favicon-192x192.webp) | Original WEBP |
 | qwen.png | [Official source](https://qwen.ai/favicon.ico) | PNG export from original ICO |
@@ -95,6 +100,7 @@ Midjourney is a trademark of Midjourney, Inc. AI Offers Monitoring operates inde
 | ragflow.png | [Official source](https://ragflow.io/img/logo.svg) | PNG export from original SVG |
 | replit.png | [Official source](https://replit.com/public/icons/favicon-prompt-192-rebrand.png) | Original PNG |
 | runway.png | [Official source](https://runway.com/icon.png?icon.35ps9bmugbe1e.png) | PNG export from original PNG |
+| sadtalker.png | [Official SadTalker project mark](https://github.com/OpenTalker/SadTalker/blob/main/docs/sadtalker_logo.png) | Original PNG, [Apache 2.0](LICENSE-sadtalker.txt) |
 | sglang.png | [Official source](https://docs.sglang.io/mintlify-assets/_mintlify/favicons/lmsysorg/HxNR9zohmNorO5Pc/_generated/favicon/android-chrome-192x192.png) | Original PNG |
 | shadcnui.png | [Official source](https://ui.shadcn.com/android-chrome-192x192.png) | Original PNG |
 | silero.png | [Silero site logo](https://silero.ai/content/images/size/w256h256/2023/01/White-on-black-logo-silero.png) | Original PNG |
