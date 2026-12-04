@@ -6,6 +6,8 @@
 
 ### Changed — 2026-12-04
 
+- T73 adds official raster artwork for AnythingLLM, Idiap, Midjourney, MinerU, Silero and Wan. Windsurf now uses its official light and dark symbols alongside Devin's publisher mark. Local Chrome decoded all 94 logo files and checked all 484 bundled catalog and source records. All 49 Node tests passed.
+
 - T72 restores the compact four-column Offers grid and right-side details drawer while keeping the redesigned cards and detail sections. Scrollbars are hidden on Offers with keyboard, pointer and touch scrolling retained. A shared registry uses locally bundled official PNG/WebP marks, side-by-side partner tiles and an initials fallback. Chrome checked 87 image files, both themes at 320–1920 px, global search and drawer accessibility. The 48 Node and 65 Python tests passed.
 
 - T71 redesigns Offers cards with aligned footer actions and groups offer details into five sections with collapsible change history. The details panel uses one scroll area with two columns on desktop and one on narrow screens. Displayed dates use DD/MM/YYYY and manual date entry in My Hub accepts that format. Verified all 16 bundled offer links, countdown rollover, bookmarks, share fallback and history locally in Chrome at 320–1440 px across both themes. Sampled panels passed axe. All 47 Node and 65 Python tests passed.

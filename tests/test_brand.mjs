@@ -18,3 +18,10 @@ test('the brand registry references only bundled raster images', () => {
     }
   }
 });
+
+test('Windsurf and Devin use distinct artwork in the shared provider tile', () => {
+  const directory = new URL('../public/assets/logos/', import.meta.url);
+  const logo = file => readFileSync(new URL(file, directory));
+  assert.notDeepEqual(logo(brandArtwork.windsurf.file), logo(brandArtwork.devin.file));
+  assert.notDeepEqual(logo(brandArtwork.windsurf.file), logo(brandArtwork.windsurf.dark));
+});

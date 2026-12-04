@@ -6,6 +6,10 @@ Initials appear when an asset could not be verified, a file is unavailable, or u
 
 Jio artwork is from [Jio Platforms’ MyJio listing](https://apps.apple.com/in/app/myjio-for-everything-jio/id1074964262). GitHub Copilot artwork is the official [Primer Octicon](https://primer.style/octicons/icon/copilot-24/) under the included [MIT license](LICENSE-octicons.txt). The upstream licenses for [InvokeAI](LICENSE-invokeai.txt), [Goose](LICENSE-goose.txt), and [llama.cpp](LICENSE-llamacpp.txt) are included.
 
+Windsurf uses the two small-space symbols from its [official brand guide](https://windsurf.com/brand). Devin retains the publisher mark from its first-party site.
+
+Midjourney is a trademark of Midjourney, Inc. AI Offers Monitoring operates independently of Midjourney. [Midjourney trademark policy](https://docs.midjourney.com/hc/en-us/articles/32084281102349-Midjourney-Trademark-Policy)
+
 | File | Provenance | Format |
 | --- | --- | --- |
 | aaif.png | [Official source](https://cdn.sanity.io/images/4o10fa7h/production/cc9de238d88dab9eebd13cb1e1cfd858ba39509e-32x32.png?w=64&h=64) | Original PNG |
@@ -13,6 +17,7 @@ Jio artwork is from [Jio Platforms’ MyJio listing](https://apps.apple.com/in/a
 | ai2.png | [Official source](https://allenai.org/icon.png?56c26b049606f4e5) | Original PNG |
 | airtel.png | [Official source](https://s3-ap-southeast-1.amazonaws.com/bsy/iportal/images/airtel-logo1.png) | PNG export from original PNG |
 | amazon.png | [Official source](https://www.aboutamazon.in/_next/static/media/apple-touch-icon.706b1b87.png) | Original PNG |
+| anythingllm.webp | [AnythingLLM documentation icon](https://docs.anythingllm.com/favicon.png) | Original WebP |
 | assemblyai.png | [Official source](https://www.assemblyai.com/favicon.ico) | PNG export from original ICO |
 | aws.png | [Official source](https://a0.awsstatic.com/libra-css/images/site/touch-icon-ipad-144-smile.png) | Original PNG |
 | brisk.png | [Official source](https://cdn.prod.website-files.com/6a60ebc76629ecced39e180e/6a60eca187d35216116a88ca_Brisk%20Logo.png) | Original PNG |
@@ -47,6 +52,7 @@ Jio artwork is from [Jio Platforms’ MyJio listing](https://apps.apple.com/in/a
 | hugging-face.png | [Official source](https://huggingface.co/favicon.ico) | PNG export from original ICO |
 | humata.png | [Official source](https://www.humata.ai/favicon.ico) | PNG export from original ICO |
 | hunyuan.png | [Official source](https://cdn-front.hy.tencent.com/favicon.png) | Original PNG |
+| idiap.png | [Idiap site icon](https://www.idiap.ch/favicon.ico) | PNG export from original ICO |
 | invokeai.png | [Official source](https://raw.githubusercontent.com/invoke-ai/InvokeAI/98a0b5f7324727970000cd85f5c28647022da80d/docs/public/favicon.svg) | PNG export from original SVG |
 | jetbrains.png | [Official source](https://www.jetbrains.com/icon-512.png?r=1234) | PNG export from original PNG |
 | jina.png | [Official source](https://jina.ai/icons/favicon-128x128.png) | Original PNG |
@@ -64,6 +70,8 @@ Jio artwork is from [Jio Platforms’ MyJio listing](https://apps.apple.com/in/a
 | magicschool.webp | [Official source](https://cdn.prod.website-files.com/645187265d5e5e386be40629/69446a3bf302af048b1b6297_Webclip_256x256.webp) | Original WEBP |
 | mcp.png | [Official source](https://modelcontextprotocol.io/mintlify-assets/_mintlify/favicons/mcp/ebiVJzri-bsiCfVZ/_generated/favicon/android-chrome-192x192.png) | Original PNG |
 | meta.webp | [Official source](https://static.xx.fbcdn.net/rsrc.php/yQ/r/0eWKxz9kEoF.webp) | Original WEBP |
+| midjourney.png | [Midjourney Updates site icon](https://updates.midjourney.com/favicon.ico) | PNG export from original ICO |
+| mineru.png | [MinerU site icon](https://mineru.net/apple-touch-icon.png) | Original PNG |
 | mistral.png | [Official source](https://mistral.ai/favicon.ico) | PNG export from original ICO |
 | myshell.png | [Official source](https://cdn.prod.website-files.com/67b6e9e9cc3bf11efbceec75/67ee6bf3e606c24d4d203cb9_Myshell%20Icon%20-%20Dustin.ico) | PNG export from original ICO |
 | n8n.png | [Official source](https://n8n.io/favicon.ico) | PNG export from original ICO |
@@ -88,10 +96,13 @@ Jio artwork is from [Jio Platforms’ MyJio listing](https://apps.apple.com/in/a
 | runway.png | [Official source](https://runway.com/icon.png?icon.35ps9bmugbe1e.png) | PNG export from original PNG |
 | sglang.png | [Official source](https://docs.sglang.io/mintlify-assets/_mintlify/favicons/lmsysorg/HxNR9zohmNorO5Pc/_generated/favicon/android-chrome-192x192.png) | Original PNG |
 | shadcnui.png | [Official source](https://ui.shadcn.com/android-chrome-192x192.png) | Original PNG |
+| silero.png | [Silero site logo](https://silero.ai/content/images/size/w256h256/2023/01/White-on-black-logo-silero.png) | Original PNG |
 | systran.png | [Official source](https://www.systransoft.com/wp-content/uploads/2025/12/favicon.png) | Original PNG |
 | together.png | [Official source](https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/69a59cff65ed0f267dd2fbe8_touchicon.png) | Original PNG |
 | vercel.png | [Official source](https://py8fhxnkzwtsqdo9.public.blob.vercel-storage.com/front/favicon/vercel/android-chrome-192x192.png) | Original PNG |
 | vllm.png | [Official source](https://docs.vllm.ai/en/latest/assets/logos/vllm-logo-only-light.ico) | PNG export from original ICO |
 | voyage.png | [Official source](https://www.voyageai.com/icon.svg) | PNG export from original SVG |
-| windsurf.png | [Official source](https://devin.ai/apple-icon.png) | Original PNG |
+| wan.png | [Wan site icon](https://g.alicdn.com/sail-web/wan-static-resources/0.0.30/images/favicon.ico) | Original PNG |
+| windsurf.png | [Windsurf black symbol](https://exafunction.github.io/public/brand/windsurf-black-symbol.svg) | PNG export from original SVG |
+| windsurf-dark.png | [Windsurf white symbol](https://exafunction.github.io/public/brand/windsurf-white-symbol.svg) | PNG export from original SVG |
 | xiaomi.png | [Official source](https://i02.appmifile.com/i18n/scm/favicon.png) | Original PNG |

@@ -38,6 +38,7 @@ const providerAliases = new Map([
 
 const productAssets = new Map([
   ['adobe-firefly', 'firefly'],
+  ['anythingllm', 'anythingllm'],
   ['claude', 'claude'],
   ['claude-code', 'claudecode'],
   ['codex', 'openai'],
@@ -47,8 +48,10 @@ const productAssets = new Map([
   ['gemini-cli', 'geminicli'],
   ['gemini-cli-agent', 'geminicli'],
   ['goose', 'goose'],
+  ['mineru', 'mineru'],
   ['notebooklm', 'notebooklm'],
   ['openvoice', 'myshell'],
+  ['wan-2-1', 'wan'],
 ]);
 
 const normalize = name => name.trim().toLowerCase().replace(/\s+/g, ' ');
