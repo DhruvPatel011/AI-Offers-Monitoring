@@ -103,7 +103,11 @@ test('partial and unavailable data distinguish known counts from uncertainty', (
 
 test('publication and offer verification timestamps have independent meanings', () => {
   const data = JSON.parse(readFileSync(new URL('../public/data.json', import.meta.url)));
-  assert.equal(lastOfferVerification(data), data.offers[0].verifiedAt);
+  const latest = '2026-12-04T10:00:00Z';
+  assert.equal(lastOfferVerification({offers: [
+    {verifiedAt: '2026-12-04T09:00:00Z', verification: 'needs-recheck'},
+    {verifiedAt: latest, verification: 'verified'}
+  ]}), latest);
   assert.equal(lastOfferVerification({...data, offers: []}), null);
   assert.ok(validSnapshot({...data, publishedAt: data.checked}));
   assert.ok(!validSnapshot({...data, publishedAt: '2026-11-01T00:00:00Z'}));

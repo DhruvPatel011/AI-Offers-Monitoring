@@ -6,7 +6,7 @@
 
 ### Changed — 2026-12-04
 
-- T76 separates Offers scan attempt, offer verification and publication times. Discover shows verified current and upcoming terms, Needs Recheck retains uncertain availability, and History includes expired records. Summary counts, combined filters and bookmarks use the same results state. The collector uses a shared request budget and defers blocked sources, and the publisher keeps the offer snapshot moving when an optional collector times out.
+- T76 separates Offers scan attempt, offer verification and publication times. Discover shows verified current and upcoming terms, Needs Recheck retains uncertain availability, and History includes expired records. Summary counts update with the search and filters, and bookmarks use the same results state. The collector uses a shared request budget and defers blocked sources, and the publisher keeps the offer snapshot moving when an optional collector times out. The hosted workflow verified all 16 records and published matching GitHub and Vercel snapshots. [Hosted run](https://github.com/DhruvPatel011/AI-Offers-Monitoring/actions/runs/47356229079)
 
 - T75 replaces the global navbar with a persistent collapsible sidebar and mobile navigation drawer. The shared content header carries the date, search, refresh and theme controls. News shows a lead story beside stacked highlights and uses separate date-grouped feed cards with IST timestamps. The supplied original logo is bundled with smaller assets for navigation, the footer and favicons. Chrome tested all nine routes in both themes at 320–1920 px. All 50 Node and 65 Python tests passed.
 

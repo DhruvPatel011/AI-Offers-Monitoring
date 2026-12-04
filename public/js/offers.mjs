@@ -206,12 +206,11 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
       update();
     }, glyph);
     control.className = 'offers-summary-item';
-    const count = offerSummary(records, name, status, expiring, scanned && (records.length > 0 || latest.successful > 0));
-    control.setAttribute('aria-label', name + ', ' + (count == null ? 'count unknown' : count + ' reviewed offers'));
-    control.append(node('strong', '', count ?? '—'), icon('arrow-right'));
+    const value = node('strong');
+    control.append(value, icon('arrow-right'));
     control.disabled = !scanned;
     summary.append(control);
-    return [name, control];
+    return {name, control, value};
   });
 
   let saved = new Set(loadHub().saved.offers);
@@ -459,7 +458,14 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
   }
 
   function update() {
-    summaryItems.forEach(([name, control]) => control.setAttribute('aria-pressed', String(selectedStatus(state) === name)));
+    const matching = selectOffers(records, {...state, lifecycle: 'All statuses'}, saved, status, expiring);
+    const available = scanned && (records.length > 0 || latest.successful > 0);
+    for (const {name, control, value} of summaryItems) {
+      const total = offerSummary(matching, name, status, expiring, available);
+      control.setAttribute('aria-pressed', String(selectedStatus(state) === name));
+      control.setAttribute('aria-label', name + ', ' + (total == null ? 'count unknown' : total + ' reviewed offers'));
+      value.textContent = total ?? '—';
+    }
     categoryItems.forEach(([name, control]) => {
       const selected = name === 'Saved' ? state.savedOnly : state.category === name && (name !== all || !state.savedOnly);
       control.setAttribute('aria-pressed', String(selected));
@@ -482,7 +488,7 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
         emptyState('Waiting for the first published offer scan', 'Reviewed offers appear after a scan has been published.'));
       return;
     }
-    const items = results();
+    const items = matching.filter(item => matchesLifecycle(item, selectedStatus(state), status, expiring));
     count.textContent = items.length + ' of ' + records.length + ' reviewed offers';
     if (items.length) output.replaceChildren(box('offers-results ' + (state.layout === 'List' ? 'offers-list' : 'offers-grid'), ...items.map(card)));
     else if (state.savedOnly && !saved.size) output.replaceChildren(emptyState('No saved offers', 'Bookmark an offer to find it here later.',
