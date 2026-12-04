@@ -127,7 +127,7 @@ function general() {
     titledSection('Start page', box('settings-rows',
       choice('Default view', 'Used when opening the site without a page link.', 'start', startOptions, message))),
     titledSection('Regional format', box('settings-rows',
-      choice('Date and number format', 'Formatting for monitoring times and statistics.', 'locale', localeOptions, message),
+      choice('Time and number format', 'Dates display as DD/MM/YYYY. This setting formats times and statistics.', 'locale', localeOptions, message),
       choice('Display time zone', 'Applies to recorded timestamps. Offer dates and personal calendar days keep their original dates.', 'timeZone', timeOptions, message))),
     message);
 }

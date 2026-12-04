@@ -1,15 +1,14 @@
-import { modelMark, productMark, providerMark } from './brand.mjs';
+import { modelMark, newsMark, productMark } from './brand.mjs';
 import { catalogState } from './catalog.mjs';
 import { moduleIcons } from './command.mjs';
-import { calendarDate, fmt, offerSnapshotStale } from './data.mjs';
+import { calendarDate, fmt, formatDate, offerSnapshotStale } from './data.mjs';
 import { loadHub } from './hub-state.mjs';
 import { loadMonitoring } from './monitoring.mjs';
 import { recordHref, routeHref } from './routes.mjs';
 import { box, icon, link, node } from './ui.mjs';
 
-const date = new Intl.DateTimeFormat('en-IN', {dateStyle: 'medium', timeZone: 'Asia/Kolkata'});
 const dayLabel = new Intl.DateTimeFormat('en-IN', {
-  weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata'
+  weekday: 'long', timeZone: 'Asia/Kolkata'
 });
 const week = 7 * 86400000;
 
@@ -55,7 +54,7 @@ function catalogContent(container, state, key, render, emptyMessage) {
 function recordRow(item, group, description, external = false) {
   const a = external ? link('', item.source, 'dash-row') : node('a', 'dash-row');
   if (!external) a.href = recordHref(group, item.id);
-  const mark = group === 'models' ? modelMark(item) : productMark(item, moduleIcons[group]);
+  const mark = group === 'models' ? modelMark(item) : group === 'news' ? newsMark(item) : productMark(item, moduleIcons[group]);
   a.append(mark, box('dash-row-copy', node('span', 'dash-row-title', item.title),
     node('span', 'dash-row-meta', description)), icon(external ? 'arrow' : 'arrow-right'));
   return a;
@@ -67,7 +66,7 @@ export function dashboardView({config, latest, busy, loadError, active, expiry, 
   const states = Object.fromEntries(groups.map(key => [key, catalogState(key, config)]));
   const dashboard = box('daily-dashboard');
   const refresh = refreshButton();
-  const dateStamp = node('time', '', dayLabel.format(Date.now()));
+  const dateStamp = node('time', '', dayLabel.format(Date.now()) + ', ' + formatDate(Date.now()));
   dateStamp.dateTime = today;
   const intro = box('dash-intro',
     box('dash-intro-copy', node('h1', '', 'Your AI briefing'),
@@ -80,10 +79,10 @@ export function dashboardView({config, latest, busy, loadError, active, expiry, 
     if (!lead) return null;
     const count = records.filter(item => Date.parse(item.published) >= Date.now() - week && Date.parse(item.published) <= Date.now()).length;
     const leadLink = link('', lead.source, 'dash-lead');
-    leadLink.append(box('dash-lead-meta', providerMark(lead.provider, 'globe'), node('span', '', lead.provider),
-      node('span', '', date.format(new Date(lead.published)))), node('h3', '', lead.title), icon('arrow'));
+    leadLink.append(box('dash-lead-meta', newsMark(lead), node('span', '', lead.provider),
+      node('span', '', formatDate(lead.published))), node('h3', '', lead.title), icon('arrow'));
     return box('', node('p', 'dash-news-count', `${count} official ${count === 1 ? 'update' : 'updates'} from the past 7 days in this feed`),
-      leadLink, ...updates.map(item => recordRow(item, 'news', `${item.provider} · ${date.format(new Date(item.published))}`, true)));
+      leadLink, ...updates.map(item => recordRow(item, 'news', `${item.provider} · ${formatDate(item.published)}`, true)));
   }, 'There are no official updates in the published feed.');
 
   const shortcuts = box('dash-shortcuts');
@@ -107,7 +106,7 @@ export function dashboardView({config, latest, busy, loadError, active, expiry, 
     const recent = data.changes.filter(row => row.kind === 'offer' &&
       Date.parse(row.observed) >= Date.now() - week && Date.parse(row.observed) <= Date.now())
       .sort((a, b) => Date.parse(b.observed) - Date.parse(a.observed))[0];
-    if (recent) offerUpdate.append(node('p', 'dash-row-meta', `Offer terms updated · ${date.format(new Date(recent.observed))}`),
+    if (recent) offerUpdate.append(node('p', 'dash-row-meta', `Offer terms updated · ${formatDate(recent.observed)}`),
       link(recent.title, recent.source, 'dash-link', 'arrow'));
   }).catch(() => {});
 
@@ -119,7 +118,7 @@ export function dashboardView({config, latest, busy, loadError, active, expiry, 
       const items = key === 'models' ? [...records].sort((a, b) => release(b).localeCompare(release(a))) :
         key === 'apis' ? records.filter(item => /^free\b/i.test(item.access) && item.facts['Free allowance']) : records;
       return items.length ? box('', ...items.slice(0, 3).map(item => recordRow(item, key,
-        key === 'models' ? `${item.provider} · ${release(item) ? date.format(new Date(release(item))) : 'Release date unavailable'}` :
+        key === 'models' ? `${item.provider} · ${release(item) ? formatDate(release(item)) : 'Release date unavailable'}` :
         key === 'apis' ? item.facts['Free allowance'] : `${item.provider} · ${item.access}`))) : null;
     }, 'No matching records are published.');
     discovery.append(section(title, routeLink('Browse', key), list));

@@ -24,7 +24,7 @@ function identified(current, target, entry) {
 
 function formError(entry, today, allowFuture, type) {
   if (!entry.name || !entry.provider || entry.amount === null) return 'Enter a name, provider and a valid amount.';
-  if (dayNumber(entry.date) === null) return 'Enter a valid date in YYYY-MM-DD format.';
+  if (dayNumber(entry.date) === null) return 'Enter a valid date in DD/MM/YYYY format.';
   if (!allowFuture && entry.date > today) return type + ' must be dated today or earlier.';
   return '';
 }

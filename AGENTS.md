@@ -27,7 +27,7 @@
 - **Implement:** make the smallest coherent change. Preserve user edits, working behavior, modularity and newer scanner state. Reuse components and use authentic permitted assets, real data and functional interactions. Keep Vercel, GitHub Actions and free-first compatibility.
 - **Validate:** run targeted tests, inspect the diff, then run relevant regression and browser checks. Fix regressions and record pass, fail and checks not run with reasons. Distinguish local verification from deployed behavior.
 - **Document and hand off:** after each meaningful task, update `TASKS.md` with status and evidence, `MEMORY.md` with verified state and the next action, and `CHANGELOG.md` with actual changes and validation. Update affected documentation and data contracts when behavior changes. Report remaining issues and the next task.
-- Ask for approval before destructive actions, paid services, credential changes, public exposure, major architecture migrations or scope expansion. Never commit, push, deploy, merge or trigger external notifications without authorization.
+- The owner authorizes committing and pushing verified, in-scope repository changes directly to GitHub `origin/main` after each task. Check the remote first and preserve any newer scanner commits. Ask for approval before destructive actions, paid services, credential changes, new public exposure, major architecture migrations, scope expansion, manual deployments, merges outside routine branch synchronization or external notifications.
 
 ### Continuous execution
 
@@ -35,7 +35,7 @@
 - Apply installed skills only where they help with the active batch. Preserve working behavior, the existing architecture, design and security. Use the smallest coherent changes and keep the project free-first.
 - Test each batch, fix regressions, and update `MEMORY.md`, `TASKS.md`, and `CHANGELOG.md` before continuing. Record the evidence for each task and keep work and verification status accurate.
 - Record blockers and affected dependencies in `TASKS.md`. Continue with independent approved tasks while any blocker remains. Tasks marked `DEFERRED` still require the listed prerequisites or authorization.
-- Stop only when the approved queue is verified complete, every remaining path depends on a critical blocker requiring user input, or execution limits are reached. Leave a verified handoff with the next actionable task. Keep the existing approval boundaries for pushing, deploying, and other privileged actions.
+- Stop only when the approved queue is verified complete, every remaining path depends on a critical blocker requiring user input, or execution limits are reached. Leave a verified handoff with the next actionable task. Follow the owner's standing authorization for routine Git pushes and the approval boundaries for manual deployments and other privileged actions.
 
 ## 4. Product and navigation rules
 

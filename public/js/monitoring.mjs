@@ -1,4 +1,4 @@
-import { calendarDate, fmt, freshestSnapshot, getJSON, httpsUrl, scanTimestamp, snapshotStaleMs } from './data.mjs';
+import { calendarDate, fmt, formatDate, freshestSnapshot, getJSON, httpsUrl, scanTimestamp, snapshotStaleMs } from './data.mjs';
 import { activeOffer, claimDeadline, offerStatus } from './offer-lifecycle.mjs';
 import { openDrawer } from './drawer.mjs';
 import { box, empty, link, node, svg, table } from './ui.mjs';
@@ -43,6 +43,10 @@ export function validMonitoring(data, key) {
           count(size) && size > 0 && size <= 100000000)))));
 }
 
+function changeValue(value) {
+  return calendarDate(value) || scanTimestamp(value) ? fmt(value) : value ?? '—';
+}
+
 function changes(data, kind, record, prefix = '') {
   const records = data.changes.filter(row => row.kind === kind && row.record.startsWith(prefix) &&
     (record === undefined || row.record === record));
@@ -56,8 +60,8 @@ function changes(data, kind, record, prefix = '') {
       date.dateTime = row.observed;
       const terms = node('dl');
       for (const field of row.fields) {
-        terms.append(node('dt', '', field.field), node('dd', '', `Previous: ${field.before ?? '—'}`),
-          node('dd', '', `Updated: ${field.after ?? '—'}`));
+        terms.append(node('dt', '', field.field), node('dd', '', `Previous: ${changeValue(field.before)}`),
+          node('dd', '', `Updated: ${changeValue(field.after)}`));
       }
       item.append(date, terms, link('Official evidence for ' + row.title, row.source, 'offers-official', 'arrow'));
       timeline.append(item);
@@ -65,7 +69,7 @@ function changes(data, kind, record, prefix = '') {
     return timeline;
   }
   return table(['Observed', 'Record', 'Field', 'Previous', 'Updated'], records.flatMap(row => row.fields.map(field => [
-    fmt(row.observed), link(row.title, row.source), field.field, field.before ?? '—', field.after ?? '—'
+    fmt(row.observed), link(row.title, row.source), field.field, changeValue(field.before), changeValue(field.after)
   ])), kind === 'offer' ? 'Offer changes' : 'Pricing changes');
 }
 
@@ -233,7 +237,7 @@ export async function openReleaseCalendar(trigger, snapshot, today, loadModels, 
   const upcoming = [...entries.filter(row => row.date >= today), ...eventDates, ...newsDates].sort((a, b) => a.date.localeCompare(b.date));
   const historical = entries.filter(row => row.date < today).reverse();
   const eventTable = (rows, label) => table(['Date', 'Event', 'Official record'], rows.map(row =>
-    [row.end && row.end !== row.date ? `${row.date} – ${row.end}` : row.date, row.end ? `Conference · ${row.event}` : row.event,
+    [row.end && row.end !== row.date ? `${formatDate(row.date)} – ${formatDate(row.end)}` : formatDate(row.date), row.end ? `Conference · ${row.event}` : row.event,
       link(row.title, row.source)]), label);
   const offerDatesStale = snapshot?.checked && Date.now() - Date.parse(snapshot.checked) > snapshotStaleMs;
   const eventsStale = events && Date.now() - Date.parse(events.checked) > 30 * 24 * hour;

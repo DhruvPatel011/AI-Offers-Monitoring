@@ -52,5 +52,5 @@ export function claimDays(item, today) {
 }
 
 export function offerDate(value) {
-  return scanTimestamp(value) ? fmt(value) : value || 'Unknown';
+  return calendarDate(value) || scanTimestamp(value) ? fmt(value) : value || 'Unknown';
 }

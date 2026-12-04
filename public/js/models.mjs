@@ -1,6 +1,6 @@
 import { modelMark } from './brand.mjs';
 import { catalogSearchText, catalogState } from './catalog.mjs';
-import { fmt } from './data.mjs';
+import { calendarDate, fmt, formatDate } from './data.mjs';
 import { openDrawer } from './drawer.mjs';
 import { dropdown, popup } from './filter-controls.mjs';
 import { loadHub, toggleBookmark, toggleWatch } from './hub-state.mjs';
@@ -293,7 +293,7 @@ export function modelsView({config,query,hash,routeChanged,today}) {
         node('p','tools-meta',capabilities(item).join(' · '))),
       box('',accessChip(item.access),...(freeAPI(item)?[node('p','tools-meta','Free plan documented')]:[])),
       item.facts['Hosted pricing']|| (item.access==='Downloadable weights'?'Deployment costs vary':'Check official rates'),
-      box('',node('p','',item.facts.Lifecycle||'Unknown'),node('p','tools-meta',recentDate(item))),
+      box('',node('p','',item.facts.Lifecycle||'Unknown'),node('p','tools-meta',recentDate(item) ? formatDate(recentDate(item)) : '')),
       box('model-table-actions',check(item),box('actions',detailsButton(item),bookmark(item)))
     ]),'Model directory');
   }
@@ -343,7 +343,7 @@ export function modelsView({config,query,hash,routeChanged,today}) {
     const facts=node('dl','detail-terms');
     const terms=[['Access',item.access],...Object.entries(item.facts),
       ...['Parameters','Context','License','Hosted pricing'].filter(key=>!item.facts[key]).map(key=>[key,'Unknown in this record'])];
-    for (const [name,value] of terms) facts.append(node('dt','',name),node('dd','',value));
+    for (const [name,value] of terms) facts.append(node('dt','',name),node('dd','',calendarDate(value) ? formatDate(value) : value));
     const benchmarks=item.benchmarks.length ? table(['Evaluation','Method','Evaluator','Score'],item.benchmarks.map(row=>
       [row.name,row.method,row.evaluator,link(row.score,row.source)]),'Published benchmarks') :
       node('p','muted','No benchmark with recorded methodology for this variant.');

@@ -1,3 +1,4 @@
+import { calendarDate, formatDate } from './data.mjs';
 import { openDrawer } from './drawer.mjs';
 import { downloadText } from './download.mjs';
 import { box, button, link, node } from './ui.mjs';
@@ -52,7 +53,10 @@ export function openModelComparison(records, trigger) {
   add('Provider', records.map(item => item.provider));
   add('Access', records.map(item => item.access));
   for (const label of new Set(records.flatMap(item => Object.keys(item.facts)))) {
-    add(label, records.map(item => item.facts[label] || 'Unknown'));
+    add(label, records.map(item => {
+      const value = item.facts[label];
+      return calendarDate(value) ? formatDate(value) : value || 'Unknown';
+    }));
   }
   const comparable = comparableBenchmarks(records);
   for (const values of comparable) {

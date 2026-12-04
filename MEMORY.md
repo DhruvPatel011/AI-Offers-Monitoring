@@ -24,10 +24,13 @@
 | Data safety | Keep `public/data.json` compatibility, stable IDs, meaningful change fingerprints, last-known valid data and truthful freshness/error states. No screenshot sample data in production. |
 | Security | No secrets in public assets, logs or Git. Respect source access restrictions; preserve CSP and least privilege. Public refresh is not a privileged scan trigger. |
 | Personal data | Local-first bookmarks, preferences and subscriptions; cloud sync, login and BYOK playground deferred pending approval. |
-| Git | Preserve user edits and scanner-generated commits. No force push, destructive cleanup, deployment or external notifications without authorization. |
+| Git | The owner authorizes direct pushes of verified, in-scope changes to GitHub `origin/main` after each task. Preserve user edits and scanner-generated commits. Separate approval applies to force pushes, destructive cleanup, manual deployments and external notifications. |
 
 ## 3. Latest handoff — 2026-12-04 IST
 
+- T71 redesigned Offers cards and the single-scroll details panel using the two supplied references. Dates display as DD/MM/YYYY and offers retain the existing IST calendar-day calculation. Chrome passed both themes across 320–1440 px, including all 16 bundled offer links, the countdown rollover, history and DD/MM/YYYY reminder entry. Axe passed sampled panels. All 47 Node and 65 Python tests passed. Next action after release authorization is a hosted Offers smoke test against the latest published snapshot.
+
+- T69 improves shared provider and product marks. Preserved the bundled SVGs and measured their rendered artwork in Chrome. Verified eight logo-bearing routes in both themes at 320, 390 and 1440 px and all 46 Node tests. Local changes await release authorization.
 - T67 shipped in `fecf9fb`. Hosted push run `47261139505` published `140d627` at 09:12 IST with 16 verified offers, six active (five confirmed in India), 64 of 67 sources reached and 208 News records. Discord was skipped. Chrome on production passed all nine routes at 390 and 1440 px and reproduced no Permissions-Policy warnings. Vercel and GitHub returned identical snapshots.
 - Perplexity enterprise pricing, Adobe Firefly India plans and Midjourney trial documentation returned HTTP 403 from the runner. Keep these coverage gaps visible. Confirm timestamps from future scheduled runs. The prior observed scheduled gaps were roughly 22–25 hours. See [AUDIT.md](AUDIT.md) for campaign evidence.
 

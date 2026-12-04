@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { fmt, freshestSnapshot, validSnapshot } from '../public/js/data.mjs';
+import { fmt, formatDate, freshestSnapshot, validSnapshot } from '../public/js/data.mjs';
 import { settingsPreferenceKey, settingsPreferences } from '../public/js/preferences.mjs';
 import { errorBreakdown, summarizeSources } from '../public/js/settings-monitoring.mjs';
 
@@ -55,9 +55,16 @@ test('stored settings use safe defaults and can change the displayed time zone',
   try {
     assert.deepEqual(settingsPreferences(),
       {locale:'en-IN', timeZone:'utc', start:'dashboard', density:'compact', reduceMotion:true, reminders:true, followed:true});
-    assert.match(fmt(archive), /UTC$/);
+    assert.match(fmt('2026-12-04T21:30:00Z'), /^04\/12\/2026, .+ UTC$/);
   } finally {
     if (prior) Object.defineProperty(globalThis, 'localStorage', prior);
     else Reflect.deleteProperty(globalThis, 'localStorage');
   }
+});
+
+test('dates use day-first padding and date-only values keep their calendar day', () => {
+  assert.equal(formatDate('2026-01-02'), '02/01/2026');
+  assert.equal(formatDate('2026-12-04T21:30:00Z'), '05/12/2026');
+  assert.equal(fmt('2026-01-02'), '02/01/2026');
+  assert.equal(formatDate(null), 'Not available');
 });

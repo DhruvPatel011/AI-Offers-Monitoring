@@ -16,6 +16,8 @@
 
 | ID | Status | Task / acceptance evidence |
 | --- | --- | --- |
+| T71 | DONE | Matched the card and detail layouts to the supplied references and unified displayed dates. Local Chrome verified both themes at 320–1440 px, all 16 bundled offer detail links, countdown rollover, narrow scrolling, bookmarks, share fallback, history and My Hub date entry. Sampled detail views passed axe. All 47 Node and 65 Python tests passed. |
+| T69 | DONE | Normalized logo size, partner spacing and product identity. All 46 Node tests passed. Verified eight logo-bearing routes at 320, 390 and 1440 px in light and dark Chrome, including fallback on blocked asset requests. |
 | T67 | DONE | Released in `fecf9fb`. Hosted run `47261139505` published `140d627` with 16 verified offers, six active, and 208 News records. Vercel endpoints matched GitHub. Verified 65 Python tests, 46 Node tests, Actionlint and desktop/mobile Chrome. [Audit](AUDIT.md) |
 | T68 | BLOCKED | Hourly continuity depends on GitHub delivering consecutive scheduled events. The last observed scheduled gaps were roughly 22–25 hours. Keep the two existing cron slots and compare future scan timestamps. |
 | T64 | DONE | Local official scan produced 11 verified offers, including one automatic registration, with 39 successful checks, three failures and zero alerts. 64 Python tests, 44 Node tests, Actionlint and desktop/mobile Chrome passed. [Audit](AUDIT.md) |

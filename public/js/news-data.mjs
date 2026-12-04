@@ -1,4 +1,4 @@
-import { calendarDate, httpsUrl, scanTimestamp } from './data.mjs';
+import { calendarDate, formatDate, httpsUrl, scanTimestamp } from './data.mjs';
 import { recordHref } from './routes.mjs';
 
 export const newsTopics = ['Model releases', 'Product updates', 'Developer updates', 'Pricing', 'Deprecations', 'Announcements'];
@@ -11,7 +11,6 @@ const explicitTopics = [
   ['Product updates', /\b(?:introduc\w*|launch\w*|releas\w*|update\w*|now available|new feature)\b/i]
 ];
 const dayFormat = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Asia/Kolkata', dateStyle: 'short'});
-const dayLabel = new Intl.DateTimeFormat('en-IN', {timeZone: 'Asia/Kolkata', dateStyle: 'long'});
 const text = (value, max) => typeof value === 'string' && value.trim().length > 0 && value.length <= max;
 const optional = (value, test) => value == null || test(value);
 const list = (value, limit, test) => Array.isArray(value) && value.length <= limit && value.every(test);
@@ -40,7 +39,7 @@ export function newsTopic(item) {
 
 export const indiaNews = item => item.india === true || /\b(?:India|Indian)\b/i.test(item.title);
 export const newsDay = value => calendarDate(value) ? value : dayFormat.format(new Date(value));
-export const newsDateLabel = value => dayLabel.format(new Date(value));
+export const newsDateLabel = formatDate;
 export const newsHref = id => recordHref('news', id);
 export const hasNewsDetails = item => Boolean(item.summary || item.excerpt || item.changes?.length || item.event || item.impact || item.audience);
 const providerAliases = new Map([['GitHub Copilot','GitHub'], ['Google Gemini','Google'], ['Google One','Google']]);

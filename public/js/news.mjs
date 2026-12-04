@@ -1,4 +1,4 @@
-﻿import { providerMark } from './brand.mjs';
+﻿import { newsMark, providerMark } from './brand.mjs';
 import { catalogState } from './catalog.mjs';
 import { fmt } from './data.mjs';
 import { openDrawer } from './drawer.mjs';
@@ -26,7 +26,7 @@ function anchor(label, href, cls = '') {
 function meta(item, showDate = true) {
   const time = node('time', '', newsDateLabel(item.published));
   time.dateTime = item.published;
-  return box('news-meta', providerMark(item.provider === 'GitHub' && item.tags?.includes('Copilot') ? 'GitHub Copilot' : item.provider, 'globe'),
+  return box('news-meta', newsMark(item),
     node('span', '', item.provider), node('span', '', newsTopic(item)),
     ...(indiaNews(item) ? [node('span', 'news-region', 'India')] : []), ...(showDate ? [time] : []));
 }

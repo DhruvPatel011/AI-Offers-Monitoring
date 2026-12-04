@@ -7,7 +7,7 @@ import { loadHub, toggleBookmark } from './hub-state.mjs';
 import { monitoringView } from './monitoring.mjs';
 import { readPreference, writePreference } from './preferences.mjs';
 import { recordHref, routeQuery } from './routes.mjs';
-import { accessChip, box, button, icon, iconButton as sharedIconButton, link, node, search } from './ui.mjs';
+import { box, button, icon, iconButton as sharedIconButton, link, node, search } from './ui.mjs';
 
 const all = 'All offers';
 const categories = [all, 'Free premium', 'Trial', 'Student/partner', 'Discount', 'Saved', 'Credits', 'Referral', 'Other', 'India'];
@@ -82,6 +82,35 @@ export function accessLabel(item) {
     if (/^no (?:credit |debit )?card required\.?$/i.test(item.payment?.trim())) return 'Free premium · No card required';
   }
   return item.kind === 'Student/partner' ? 'Student / partner benefit' : item.kind;
+}
+
+function offerFacts(className, rows) {
+  const list = node('dl', className);
+  for (const [label, glyph, value, badge] of rows) {
+    if (value == null) continue;
+    const term = node('dt');
+    term.append(box('offers-fact-icon', icon(glyph)), node('span', '', label));
+    const description = node('dd');
+    if (badge) description.append(badge);
+    if (value !== '') description.append(badge ? node('span', 'offers-fact-note', value) : document.createTextNode(value));
+    list.append(box('offers-fact', term, description));
+  }
+  return list;
+}
+
+function detailSection(title, glyph, ...content) {
+  const section = node('section', 'offers-detail-section');
+  const heading = node('h3');
+  heading.append(icon(glyph), document.createTextNode(title));
+  section.append(heading, box('offers-section-body', ...content));
+  return section;
+}
+
+function detailBadge(label, tone, glyph) {
+  const badge = node('span', 'pill ' + tone);
+  if (glyph) badge.append(icon(glyph));
+  badge.append(document.createTextNode(label));
+  return badge;
 }
 
 export function offersView({latest, config, busy, loadError, origin, hash, routeChanged, today, refreshButton, status, expiry, expiring, provider, statusPill}) {
@@ -239,6 +268,10 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
         }
       }
     }, 'bookmark');
+    if (inDrawer) {
+      control.classList.remove('offers-icon');
+      control.append(node('span', 'offers-save-label'));
+    }
     control.dataset.bookmark = item.id;
     const sync = () => updateBookmark(control, item);
     sync();
@@ -251,20 +284,43 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
     control.setAttribute('aria-pressed', String(isSaved));
     control.setAttribute('aria-label', label);
     control.title = label;
+    const visible = control.querySelector('.offers-save-label');
+    if (visible) visible.textContent = isSaved ? 'Saved' : 'Save';
   }
 
   function openDetails(item, trigger) {
-    const terms = node('dl', 'detail-terms');
-    for (const [name, value] of Object.entries({
-      'Offer type': accessLabel(item), Plan: item.plan, Benefit: item.benefit, Price: item.price,
-      Currency: item.currency === 'None' ? null : item.currency, Region: item.region || item.india, Eligibility: item.eligibility,
-      Payment: item.payment, Renewal: item.renewal, Cancellation: item.cancellation, Starts: item.start,
-      Lifecycle: offerLifecycle(item, today) === active ? 'Active under last reviewed terms' : offerLifecycle(item, today),
-      Verification: offerVerification(item),
-      'Claim deadline': expiry(item), 'Benefit duration': item.benefitDuration, 'Benefit expiry': item.benefitExpiry && offerDate(item.benefitExpiry)
-    })) {
-      if (value != null) terms.append(node('dt', '', name), node('dd', '', value || 'Unknown'));
-    }
+    const lifecycle = status(item);
+    const current = lifecycle === active;
+    const reviewedLifecycle = offerLifecycle(item, today);
+    const verification = offerVerification(item);
+    const noCard = /(?:^|\.\s+)(?:[\w -]+ says )?no (credit|debit) card (?:is )?required\.?$/i.exec(item.payment?.trim());
+    const price = item.price || 'Unknown';
+    const priceBadge = /^(free\b|no (?:extra subscription|charge)\b)/i.test(price) ? detailBadge(price, 'good') : null;
+    const deadline = expiry(item);
+    const deadlineBadge = current && claimDeadline(item) && claimDeadline(item) !== 'Unknown'
+      ? detailBadge(deadline, expiring(item) ? 'warn' : 'good') : null;
+    const summary = detailSection('Offer summary', 'layers', offerFacts('offers-detail-facts', [
+      ['Offer type', 'tag', accessLabel(item)], ['Plan', 'crown', item.plan || 'Unknown'],
+      ['Benefit', 'gift', item.benefit || 'Unknown'], ['Price', 'credit-card', priceBadge ? '' : price, priceBadge],
+      ['Currency', 'database', item.currency === 'None' ? null : item.currency || 'Unknown'],
+      ['Region', 'map', item.region || item.india || 'Unknown']
+    ]));
+    const eligibility = detailSection('Eligibility & payment', 'users', offerFacts('offers-detail-facts', [
+      ['Eligibility', 'users', item.eligibility || 'Unknown'],
+      ['Payment', 'credit-card', item.payment || 'Unknown',
+        noCard ? detailBadge('No ' + noCard[1].toLowerCase() + ' card required', 'good', 'check') : null],
+      ['Renewal', 'refresh', item.renewal || 'Unknown'],
+      ['Cancellation', 'circle-x', item.cancellation || 'Unknown']
+    ]));
+    const dates = detailSection('Dates & duration', 'calendar', offerFacts('offers-detail-facts', [
+      ['Starts', 'calendar', offerDate(item.start)],
+      ['Lifecycle', 'activity', reviewedLifecycle === active ? 'Active under last reviewed terms' : reviewedLifecycle],
+      ['Verification', 'shield', '', detailBadge(verification, verification === 'Verified' ? 'good' : 'warn',
+        verification === 'Verified' ? 'check' : 'info')],
+      ['Claim deadline', 'calendar', deadlineBadge ? '' : deadline, deadlineBadge],
+      ['Benefit duration', 'hourglass', item.benefitDuration || 'Unknown'],
+      ['Benefit expiry', 'info', offerDate(item.benefitExpiry)]
+    ]));
 
     const notice = node('p', 'offers-feedback');
     notice.setAttribute('role', 'status');
@@ -282,61 +338,71 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
         manual.select();
         notice.textContent = 'Copy the selected link to share this offer.';
       }
-    }, 'share');
+    }, 'link');
     const manual = node('input', 'offers-share-url');
     manual.readOnly = true;
     manual.hidden = true;
     manual.setAttribute('aria-label', 'Offer share link');
 
     const instructions = node('ol', 'offers-redemption');
+    instructions.setAttribute('role', 'list');
     const read = node('li');
-    read.append(link('Read the official terms', item.source, 'offers-official', 'arrow'), document.createTextNode(' and check eligibility and payment requirements.'));
+    read.append(link('Read the official terms', item.source, 'offers-official'), document.createTextNode(' and check eligibility and payment requirements.'));
     instructions.append(read);
     const claim = node('li');
-    claim.append(link('Open the official claim page', item.claim, 'offers-official', 'arrow'), document.createTextNode(' and follow the provider’s instructions.'));
+    claim.append(link('Open the official claim page', item.claim, 'offers-official'), document.createTextNode(' and follow the provider’s instructions.'));
     instructions.append(claim);
     const recorded = node('details', 'offers-change-history');
-    recorded.append(node('summary', '', 'Offer change history'));
+    const disclosure = node('summary');
+    disclosure.append(icon('chevron-down'), document.createTextNode('Offer change history'));
+    recorded.append(disclosure);
     recorded.addEventListener('toggle', () => {
       if (recorded.open && recorded.children.length === 1) recorded.append(monitoringView('offers', config, undefined, item.id));
     });
-    const lifecycle = status(item);
-    const current = lifecycle === active;
     const restricted = ['Existing users only', 'Account-specific', 'Ongoing benefit'].includes(lifecycle);
+    const evidenceSources = item.evidenceSources?.length ? item.evidenceSources : [item.source];
+    const evidence = detailSection('Official evidence', 'file-text',
+      ...(item.evidenceExcerpt ? [node('blockquote', 'offers-evidence-quote', '“' + item.evidenceExcerpt + '”')] : []),
+      ...evidenceSources.map(url => {
+        const text = (item.evidenceSources?.length ? 'Supporting terms' : 'Official terms') + ' · ' + new URL(url).hostname;
+        const source = link(text, url, 'offers-evidence-link offers-official');
+        source.replaceChildren(icon('external-link'), node('span', '', text), icon('arrow'));
+        return source;
+      }));
+    const redemption = detailSection('How to redeem', 'zap', current ? instructions :
+      box('offers-claim-info',
+        node('p', '', lifecycle === 'Ended' ? 'Claims have closed.' : 'Check the official terms for current access.'),
+        link('Official terms', item.source, 'offers-official', 'arrow'),
+        ...(restricted && item.claim !== item.source ? [link('Check official access', item.claim, 'offers-official', 'arrow')] : [])));
     openDrawer(item.title, box('offer-details',
-      box('offers-detail-intro', provider(item.provider), statusPill(item)),
-      node('p', 'offers-detail-stamp', item.verifiedAt ? 'Last verified · ' + fmt(item.verifiedAt) : 'Record verification time unavailable'),
-      terms,
-      ...(item.evidenceExcerpt ? [box('offers-redemption-block', node('h3', '', 'Official evidence'),
-        node('p', 'muted', '“' + item.evidenceExcerpt + '”'),
-        ...(item.evidenceSources || []).map(url => link('Supporting terms · ' + new URL(url).hostname, url, 'offers-official', 'arrow')))] : []),
-      box('offers-redemption-block', node('h3', '', current ? 'How to redeem' : 'Official terms and claim information'),
-        current ? instructions : box('actions', link('Official terms', item.source, 'btn', 'arrow'),
-          ...(restricted && item.claim !== item.source ? [link('Check official access', item.claim, 'btn', 'arrow')] : []))),
-      box('actions', bookmark(item, true, notice), share), manual, notice, recorded), trigger);
+      box('offers-detail-meta', box('offers-detail-intro', provider(item.provider), statusPill(item)),
+        node('p', 'offers-detail-stamp', item.verifiedAt ? 'Last verified: ' + fmt(item.verifiedAt) : 'Record verification time unavailable')),
+      box('offers-detail-grid', summary, eligibility, dates, box('offers-detail-stack', evidence, redemption)),
+      recorded, box('offers-detail-footer', box('actions', bookmark(item, true, notice), share), manual, notice)),
+    trigger, {className: 'offer-drawer'});
   }
 
   function card(item) {
     const article = node('article', 'offers-card');
-    const detail = button('View offer', () => openDetails(item, detail), 'arrow-right');
+    const detail = button('View offer', () => openDetails(item, detail), 'arrow-right', true);
     detail.setAttribute('aria-label', 'View offer: ' + item.title);
     detail.dataset.focusKey = 'offer:' + item.id;
     const deadline = claimDeadline(item);
     const hasBenefitEnd = item.benefitExpiry && item.benefitExpiry !== 'Unknown';
     const lifecycleDate = status(item) === 'Ended' ?
       (item.availability === 'benefit' && hasBenefitEnd ? 'Benefit ended · ' + offerDate(item.benefitExpiry) :
-        deadline === 'Unknown' ? 'Claims closed' : 'Closed · ' + offerDate(deadline)) :
-      deadline !== 'Unknown' ? 'Claim by ' + expiry(item) :
+        !deadline || deadline === 'Unknown' ? 'Claims closed' : 'Closed · ' + offerDate(deadline)) :
+      deadline && deadline !== 'Unknown' ? 'Claim by ' + expiry(item) :
         hasBenefitEnd ? 'Benefit until ' + offerDate(item.benefitExpiry) : 'Claim deadline unknown';
-    const dates = box('offers-card-dates', icon('clock'), node('span', '', lifecycleDate));
+    const dates = box('offers-card-dates', icon('calendar'), node('span', '', lifecycleDate));
     if (expiring(item)) dates.classList.add('offers-expiring');
-    const facts = node('dl', 'offers-card-facts');
-    for (const [name, value] of [['Region', item.region || item.india], ['Eligibility', item.eligibility], ['Payment', item.payment]]) {
-      if (!value) continue;
-      facts.append(node('dt', '', name), node('dd', '', value));
-    }
+    const facts = offerFacts('offers-card-facts', [
+      ['Region', 'map', item.region || item.india || 'Unknown'],
+      ['Eligibility', 'users', item.eligibility || 'Unknown'],
+      ['Payment', 'credit-card', item.payment || 'Unknown']
+    ]);
     article.append(box('offers-card-top', provider(item.provider), bookmark(item)),
-      box('offers-card-main', box('offers-card-tags', accessChip(accessLabel(item), 'offers-kind'), statusPill(item)),
+      box('offers-card-main', box('offers-card-tags', node('span', 'offers-kind', accessLabel(item)), statusPill(item)),
         node('h2', '', item.title), node('p', 'offers-price', item.price), facts),
       box('offers-card-foot', dates, detail));
     return article;

@@ -458,23 +458,27 @@ p.sub {
 }
 
 .provider-mark {
+  --brand-tile: 34px;
+  --brand-glyph: 22px;
+  --partner-glyph: 20px;
   position: relative;
-  width: 32px;
-  height: 32px;
+  width: var(--brand-tile);
+  height: var(--brand-tile);
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 3px;
+  gap: 5px;
   color: var(--ink);
   background: var(--soft);
   border: 1px solid var(--line);
   border-radius: 8px;
   flex: none;
+  overflow: clip;
 }
 
 .brand-slot {
-  width: 19px;
-  height: 19px;
+  width: var(--brand-glyph);
+  height: var(--brand-glyph);
   display: grid;
   place-items: center;
   position: relative;
@@ -482,20 +486,26 @@ p.sub {
 }
 
 .brand-slot > .icon {
-  width: 18px;
-  height: 18px;
+  width: calc(var(--brand-glyph) - 2px);
+  height: calc(var(--brand-glyph) - 2px);
   grid-area: 1 / 1;
 }
 
 .brand-logo {
-  width: 19px;
-  height: 19px;
+  width: var(--brand-glyph);
+  height: var(--brand-glyph);
   object-fit: contain;
   display: block;
   grid-area: 1 / 1;
   visibility: hidden;
   filter: brightness(0);
 }
+
+/* Scale the rendered artwork of padded upstream files without changing the SVGs. */
+.brand-slot[data-logo="openai"] > .brand-logo { transform: scale(1.9); }
+.brand-slot[data-logo="elevenlabs"] > .brand-logo { transform: scale(2.8); }
+.brand-slot[data-logo="hugging-face"] > .brand-logo { transform: scale(1.14); }
+.brand-slot[data-logo="myshell"] > .brand-logo { transform: scale(1.9) translate(-12%, -6%); }
 
 .brand-slot.loaded > .icon {
   visibility: hidden;
@@ -533,19 +543,10 @@ html[data-theme=dark] .brand-variants.loaded-dark > .brand-logo-dark {
 }
 
 .partner-mark {
-  width: 47px;
+  width: calc(2 * var(--partner-glyph) + 15px);
 }
 
-.partner-mark .brand-slot,
-.partner-mark .brand-logo {
-  width: 16px;
-  height: 16px;
-}
-
-.partner-mark .brand-slot > .icon {
-  width: 15px;
-  height: 15px;
-}
+.partner-mark .brand-slot { --brand-glyph: var(--partner-glyph); }
 
 /* Status badges */
 
@@ -1144,12 +1145,9 @@ td .provider {
 }
 
 .bar-row .label .provider-mark {
-  width: 25px;
-  height: 25px;
-}
-
-.bar-row .label .partner-mark {
-  width: 42px;
+  --brand-tile: 27px;
+  --partner-glyph: 16px;
+  --brand-glyph: 18px;
 }
 
 progress {

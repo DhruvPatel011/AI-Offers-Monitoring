@@ -2,9 +2,10 @@ import { box, iconButton, node } from './ui.mjs';
 
 let drawerId = 0;
 
-export function openDrawer(title, content, trigger) {
+export function openDrawer(title, content, trigger, {className = ''} = {}) {
   const previous = document.activeElement;
   const drawer = node('dialog', 'detail-drawer');
+  if (className) drawer.classList.add(className);
   const heading = node('h2', '', title);
   heading.id = 'detail-title-' + ++drawerId;
   drawer.setAttribute('aria-labelledby', heading.id);

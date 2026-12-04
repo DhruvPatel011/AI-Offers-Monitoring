@@ -6,6 +6,9 @@
 
 ### Changed — 2026-12-04
 
+- T71 redesigns Offers cards with aligned footer actions and groups offer details into five sections with collapsible change history. The details panel uses one scroll area with two columns on desktop and one on narrow screens. Displayed dates use DD/MM/YYYY and manual date entry in My Hub accepts that format. Verified all 16 bundled offer links, countdown rollover, bookmarks, share fallback and history locally in Chrome at 320–1440 px across both themes. Sampled panels passed axe. All 47 Node and 65 Python tests passed.
+
+- T69 enlarges padded logo artwork, gives paired logos more room, and uses product-specific marks for Llama and Gemini news across the existing views. Checked eight routes in light and dark Chrome at 320, 390 and 1440 px, including a blocked logo fallback. All 46 Node tests passed.
 - T67 separates offer verification from lifecycle, shows scan attempt and success times, and revalidates published snapshots without rolling back to older data. Access filters separate purchase-linked benefits, payment-required trials, no-purchase benefits and discounts.
 - Added official Amazon, Jio, Canva campaign and Xiaomi coverage with independent checks for partner terms. The collector reads public accordion and inline terms, retries transient connection failures with bounded backoff and respects provider retry delays. The live isolated run verified 16 records, including six active offers, and collected 208 news records.
 - The scan workflow now runs on collection changes with Discord disabled and checks the latest branch tip before a backup scan. Vercel applies revalidation to the published News, monitoring and delivery endpoints. Production sent no unsupported Permissions-Policy directives in the observed responses.

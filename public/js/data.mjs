@@ -123,16 +123,34 @@ export function validSnapshot(snapshot) {
   return validSources && validOffers;
 }
 
-export function fmt(x) {
-  if (!x || !Number.isFinite(Date.parse(x))) {
-    return 'Not available';
-  }
+const indiaZone = 'Asia/Kolkata';
+const dateFormats = new Map();
 
+function displayDate(instant, timeZone) {
+  if (!dateFormats.has(timeZone)) {
+    dateFormats.set(timeZone, new Intl.DateTimeFormat('en-GB', {
+      timeZone, day: '2-digit', month: '2-digit', year: 'numeric'
+    }));
+  }
+  return dateFormats.get(timeZone).format(instant);
+}
+
+export function formatDate(value) {
+  if (calendarDate(value)) return displayDate(new Date(value), 'UTC');
+  const instant = new Date(value);
+  return value != null && Number.isFinite(+instant) ? displayDate(instant, indiaZone) : 'Not available';
+}
+
+export function fmt(x) {
+  if (calendarDate(x)) return formatDate(x);
+  if (!scanTimestamp(x)) return 'Not available';
   const {locale, timeZone} = settingsPreferences();
-  const zone = timeZone === 'local' ? undefined : timeZone === 'utc' ? 'UTC' : 'Asia/Kolkata';
-  return new Intl.DateTimeFormat(locale, {
+  const zone = timeZone === 'local' ? undefined : timeZone === 'utc' ? 'UTC' : indiaZone;
+  const instant = new Date(x);
+  const time = new Intl.DateTimeFormat(locale, {
     timeZone: zone,
-    dateStyle: 'medium',
     timeStyle: 'short'
-  }).format(new Date(x)) + (timeZone === 'local' ? ' (device time)' : timeZone === 'utc' ? ' UTC' : ' IST');
+  }).format(instant);
+  return displayDate(instant, zone) + ', ' + time +
+    (timeZone === 'local' ? ' (device time)' : timeZone === 'utc' ? ' UTC' : ' IST');
 }

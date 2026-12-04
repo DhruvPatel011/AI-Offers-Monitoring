@@ -1,16 +1,15 @@
-﻿import { openDrawer } from './drawer.mjs';
+﻿import { formatDate } from './data.mjs';
+import { openDrawer } from './drawer.mjs';
 import { dropdown, popup } from './filter-controls.mjs';
 import { dayNumber, hubBackupLimit } from './hub-state.mjs';
 import { box, button, icon, node } from './ui.mjs';
 
 const utc = {timeZone:'UTC'};
-const nice = new Intl.DateTimeFormat('en-IN', {...utc, day:'numeric', month:'short', year:'numeric'});
 const monthFormat = new Intl.DateTimeFormat('en-IN', {...utc, month:'long', year:'numeric'});
-const longDate = new Intl.DateTimeFormat('en-IN', {...utc, dateStyle:'full'});
 const dayMs = 86400000;
 let fieldId = 0;
 
-export const formatDay = date => nice.format(new Date(date));
+export const formatDay = formatDate;
 export const monthLabel = date => monthFormat.format(new Date(date));
 export const dayISO = value => new Date(value * dayMs).toISOString().slice(0,10);
 export const firstOf = date => date.slice(0,7) + '-01';
@@ -115,7 +114,7 @@ export function monthView({today, value, events = () => [], onPick}) {
       pick.dataset.day=date;
       pick.className='hub-day';
       pick.tabIndex = date===selected ? 0 : -1;
-      pick.setAttribute('aria-label',longDate.format(new Date(date)) + (label ? ', ' + label + (label === 1 ? ' event' : ' events') : ''));
+      pick.setAttribute('aria-label',formatDay(date) + (label ? ', ' + label + (label === 1 ? ' event' : ' events') : ''));
       pick.setAttribute('aria-pressed',String(date===selected));
       if(date===today) pick.setAttribute('aria-current','date');
       if(label) pick.append(node('span','hub-day-mark'));
@@ -141,13 +140,18 @@ export function monthView({today, value, events = () => [], onPick}) {
   return {element:view,set};
 }
 
+function inputDate(value) {
+  const [day, month, year] = value.split('/');
+  return year === undefined ? value : year + '-' + month + '-' + day;
+}
+
 export function dateField(label, name, value, today) {
-  const {element,input} = field(label,name,value,{hint:'YYYY-MM-DD', maxLength:10});
-  input.pattern = '[0-9]{4}-[0-9]{2}-[0-9]{2}';
+  const {element,input} = field(label,name,value ? formatDay(value) : '',{hint:'DD/MM/YYYY', maxLength:10});
+  input.pattern = '(?:[0-9]{2}/[0-9]{2}/[0-9]{4}|[0-9]{4}-[0-9]{2}-[0-9]{2})';
   input.autocomplete = 'off';
   const calendar = monthView({today, value:dayNumber(value) !== null ? value : today, onPick(date, commit) {
     if (!commit) return;
-    input.value=date;
+    input.value=formatDay(date);
     input.dispatchEvent(new Event('change'));
     picker.panel.hidePopover();
     picker.trigger.focus();
@@ -156,13 +160,14 @@ export function dateField(label, name, value, today) {
   picker.trigger.setAttribute('aria-label','Choose ' + label.toLowerCase());
   picker.panel.classList.add('hub-date-popover');
   picker.panel.addEventListener('beforetoggle', event => {
-    if (event.newState==='open') calendar.set(dayNumber(input.value) !== null ? input.value : today);
+    const date = inputDate(input.value);
+    if (event.newState==='open') calendar.set(dayNumber(date) !== null ? date : today);
   });
   picker.panel.addEventListener('toggle',()=>{
     if (picker.panel.matches(':popover-open')) calendar.element.querySelector('[data-day][aria-pressed="true"]')?.focus({preventScroll:true});
   });
   element.append(box('hub-date-field', input, picker.element));
-  return {input, element};
+  return {input, element, dateValue: () => inputDate(input.value)};
 }
 
 export function editDrawer(title, label, trigger, fields, save) {
@@ -175,7 +180,11 @@ export function editDrawer(title, label, trigger, fields, save) {
   form.append(box('hub-fields',...fields.map(field=>field.element||field)), feedback, box('actions',submit,cancel));
   form.addEventListener('submit', event => {
     event.preventDefault();
-    const error = save(Object.fromEntries(new FormData(form)));
+    const values = Object.fromEntries(new FormData(form));
+    for (const field of fields) {
+      if (field.dateValue) values[field.input.name] = field.dateValue();
+    }
+    const error = save(values);
     if (error) feedback.textContent=error;
     else form.closest('dialog').close();
   });

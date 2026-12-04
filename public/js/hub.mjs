@@ -67,7 +67,7 @@ export function hubView(section, {getLatest,getConfig,getToday}) {
     const note=field('Note','note',existing?.note,{required:false,multiline:true,maxLength:600});
     editDrawer(existing?'Edit reminder':'Add reminder',existing?'Save reminder':'Add reminder',trigger,[name,dateInput,note],values=>{
       const row={id:existing?.id||crypto.randomUUID(),name:values.name.trim(),date:values.date,note:values.note.trim()};
-      if (!row.name || dayNumber(row.date)===null) return 'Enter a name and a valid date in YYYY-MM-DD format.';
+      if (!row.name || dayNumber(row.date)===null) return 'Enter a name and a valid date in DD/MM/YYYY format.';
       return commit(current=>{
         if(existing && !current.calendar.some(item=>item.id===existing.id)) return 'This reminder is no longer available.';
         if(current.calendar.some(item=>item.id!==row.id && eventKey(item)===eventKey(row))) return 'This reminder already exists on that date.';

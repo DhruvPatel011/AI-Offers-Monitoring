@@ -114,6 +114,7 @@ function brandMark(assets, fallback) {
     slot.append(icon(fallback));
     mark.append(slot);
     if (!asset) continue;
+    slot.dataset.logo = asset;
     const dark = darkAssets.get(asset);
     if (originalColors.has(asset)) slot.classList.add('brand-original');
     addLogo(slot, asset);
@@ -128,8 +129,8 @@ function brandMark(assets, fallback) {
 export function providerMark(name, fallback = 'bot') {
   const label = normalize(String(name ?? ''));
   if (providerAssets.has(label)) return brandMark([providerAssets.get(label)], fallback);
-  const names = label.split('/').map(normalize).filter(Boolean).slice(0, 2);
-  return brandMark(names.length ? names.map(name => providerAssets.get(name)) : [null], fallback);
+  const assets = [...new Set(label.split('/').map(name => providerAssets.get(normalize(name))).filter(Boolean))].slice(0, 2);
+  return brandMark(assets.length ? assets : [null], fallback);
 }
 
 export function sourceMark(name) {
@@ -140,6 +141,7 @@ export function modelMark(item) {
   const provider = normalize(item.provider);
   const title = item.title.trim();
   if (provider === 'anthropic' && /^claude\b/i.test(title)) return providerMark('Claude', 'cpu');
+  if (provider === 'meta' && /^llama\b/i.test(title)) return brandMark(['llama'], 'cpu');
   const googleFamily = provider === 'google' && /^(gemma|gemini)\b/i.exec(title);
   if (googleFamily) return brandMark([googleFamily[1].toLowerCase() === 'gemma' ? 'gemma' : 'googlegemini'], 'cpu');
   return providerMark(item.provider, 'cpu');
@@ -148,4 +150,12 @@ export function modelMark(item) {
 export function productMark(item, fallback = 'layers') {
   const asset = productAssets.get(item.id);
   return asset ? brandMark([asset], fallback) : providerMark(item.provider, fallback);
+}
+
+export function newsMark(item) {
+  if (item.provider === 'GitHub' && item.tags?.includes('Copilot')) return providerMark('GitHub Copilot', 'globe');
+  if (item.provider === 'Google' && (/\bGemini\b/i.test(item.title) || item.products?.includes('Google Gen AI Python SDK'))) {
+    return providerMark('Gemini', 'globe');
+  }
+  return providerMark(item.provider, 'globe');
 }
