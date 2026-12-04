@@ -2,6 +2,7 @@ import { brandArtwork } from './brand-artwork.mjs';
 import { node } from './ui.mjs';
 
 const providerAliases = new Map([
+  ['ai offers monitoring', 'ai-offers-monitoring'],
   ['adobe firefly', 'firefly'],
   ['agent skills', 'agent-skills'],
   ['agentic ai foundation', 'aaif'],

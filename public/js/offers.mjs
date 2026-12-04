@@ -114,7 +114,7 @@ function detailBadge(label, tone, glyph) {
   return badge;
 }
 
-export function offersView({latest, config, busy, loadError, origin, hash, routeChanged, today, refreshButton, status, expiry, expiring, provider, statusPill}) {
+export function offersView({latest, config, busy, loadError, origin, hash, routeChanged, today, retry, status, expiry, expiring, provider, statusPill}) {
   const params = new URLSearchParams(hash.includes('?') ? hash.slice(hash.indexOf('?') + 1) : '');
   const history = params.get('view') === 'history';
   const shareId = history ? '' : params.get('offer');
@@ -137,7 +137,7 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
   ].filter(Boolean).join(' · ') : '';
   const records = latest?.offers || [];
   const view = box('offers-module');
-  const actions = box('actions', refreshButton());
+  const actions = box('actions');
   view.append(box('offers-heading',
     box('', node('h1', '', 'Offers'), node('p', 'sub', 'Find reviewed AI promotions and check the terms before you claim.')), actions));
   if (freshnessText) {
@@ -428,7 +428,7 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
       const skeleton = box('offers-skeleton', box(''), box(''), box(''), box(''));
       skeleton.setAttribute('aria-hidden', 'true');
       output.replaceChildren(loading ? skeleton : loadError ?
-        emptyState('Could not load offers', 'Refresh the published snapshot to try again.', button('Retry', () => actions.querySelector('#refresh-data').click(), 'refresh')) :
+        emptyState('Could not load offers', 'Refresh the published snapshot to try again.', button('Retry', retry, 'refresh')) :
         emptyState('Waiting for the first published offer scan', 'Reviewed offers appear after a scan has been published.'));
       return;
     }

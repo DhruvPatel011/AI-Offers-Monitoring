@@ -108,7 +108,7 @@ Use tabular numerals for prices, timestamps, counts and comparative metrics. Pre
 | Spacing scale | 4, 8, 12, 16, 20, 24, 32, 40, 48px |
 | Content width | 1320px maximum; centered |
 | Page gutters | 32px desktop, 24px tablet, 16px mobile |
-| Top navigation height | 60–68px desktop |
+| Shared header | 64px desktop, 58px mobile |
 | Page header → content | 24px |
 | Section spacing | 24–32px |
 | Card grid gap | 14–16px |
@@ -174,7 +174,8 @@ Do not use each reference screenshot as a new route. Follow `PROJECT_BLUEPRINT.m
 - Offers contains offer browsing, status filters, details, history and expired archive. No separate top-level ChatGPT report, offer history, source or offer details page.
 - Settings uses a grouped sidebar on desktop and a disclosure menu on mobile. Preferences and system monitoring keep separate, directly addressable views.
 - Keep the same header, active-route treatment, typography, toolbar, panel styles and footer across modules. Existing legacy routes should map to compatible destinations; do not break links unnecessarily.
-- Desktop: horizontal navigation with a neutral active background. On smaller screens, move navigation under the brand and utilities, then switch to four columns. Keep every route visible.
+- Desktop uses a fixed 224px sidebar that collapses to a 68px icon rail. Tablet starts in the compact rail. Mobile opens the same navigation in a modal drawer. My Hub and Settings sit below the main navigation.
+- Show the owner-supplied mark beside the site name in expanded navigation and the footer, and by itself in the compact rail. Put the India date, global search, published data refresh and theme control in the shared content header.
 - Page header: title + one concise description, with relevant actions aligned right on desktop and wrapped below on mobile.
 - Footer: actual data freshness, attribution and limitations where relevant; no fake uptime or scan status.
 - Refresh means reload published data. `Run scan on GitHub` is an external authorized workflow link, not a public privileged action. Never expose secrets or put an unauthenticated admin toggle on a public page.
@@ -251,7 +252,7 @@ The following specify the target visuals, not permission to implement every futu
 
 ### Official News feed
 
-- Lead with a few dated updates from distinct providers and keep the remaining feed in compact date groups. Use explicit release, pricing, API, deprecation and India cues.
+- Lead with one feature card and up to two stacked highlights from distinct providers. Use compact date-grouped cards for the remaining feed. Display exact timestamps in IST and use explicit release, pricing, API, deprecation and India cues.
 - Link headline-only updates directly to their official article. Use the drawer for source excerpts or reviewed details and show calendar dates separately from publication.
 - Keep News freshness independent from offer scans. Use compact feed health, read state, provider follows and shared bookmarks.
 

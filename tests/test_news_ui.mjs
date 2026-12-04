@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { readFileSync } from 'node:fs';
 import { validCatalog } from '../public/js/catalog.mjs';
-import { featuredNews, hasNewsDetails, indiaNews, newsDay, newsHref, newsProvider, newsRank } from '../public/js/news-data.mjs';
+import { featuredNews, hasNewsDetails, indiaNews, newsDay, newsHref, newsProvider, newsRank, newsTime, newsTimestamp } from '../public/js/news-data.mjs';
 
 const snapshot = JSON.parse(readFileSync(new URL('../public/data/news.json', import.meta.url), 'utf8'));
 
@@ -31,4 +31,10 @@ test('News ranks exact headlines and features distinct providers using explicit 
   assert.ok(Number.isFinite(newsRank(launch, 'India NotebookLM')));
   assert.equal(newsRank(launch, 'unrelated capability'), Infinity);
   assert.equal(newsProvider('GitHub Copilot'), 'GitHub');
+});
+
+test('News timestamps show the India date and preserve date-only evidence', () => {
+  assert.match(newsTimestamp('2026-12-01T22:00:00Z'), /^02\/12\/2026, 3:30\s*am IST$/i);
+  assert.equal(newsTimestamp('2026-12-01'), '01/12/2026');
+  assert.equal(newsTime('2026-12-01'), '');
 });

@@ -6,6 +6,8 @@
 
 ### Changed — 2026-12-04
 
+- T75 replaces the global navbar with a persistent collapsible sidebar and mobile navigation drawer. The shared content header carries the date, search, refresh and theme controls. News shows a lead story beside stacked highlights and uses separate date-grouped feed cards with IST timestamps. The supplied original logo is bundled with smaller assets for navigation, the footer and favicons. Chrome tested all nine routes in both themes at 320–1920 px. All 50 Node and 65 Python tests passed.
+
 - T74 adds Aider’s original project wordmark as a bundled PNG. Verified Tools and Developer details and global search in desktop light and mobile dark Chrome. All 49 Node tests passed.
 
 - T73 adds official raster artwork for AnythingLLM, Idiap, Midjourney, MinerU, Silero and Wan. Windsurf now uses its official light and dark symbols alongside Devin's publisher mark. Local Chrome decoded all 94 logo files and checked all 484 bundled catalog and source records. All 49 Node tests passed.

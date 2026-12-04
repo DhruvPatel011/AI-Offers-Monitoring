@@ -286,8 +286,7 @@ export function settingsView(active, context) {
   const heading = node('h1', '', settingsSections[active]);
   heading.tabIndex = -1;
   const system = groups[1][1].some(([key]) => key === active);
-  const header = box('settings-content-head', box('', heading, node('p', 'muted', descriptions[active])),
-    ...(system ? [context.refreshButton()] : []));
+  const header = box('settings-content-head', box('', heading, node('p', 'muted', descriptions[active])));
   const views = {general, appearance, notifications, privacy, sources:sourceSettings, analytics:analyticsSettings, automation,
     'service-status': ({config}) => titledSection('Reported incidents', box('settings-panel-body', monitoringView('incidents', config))),
     'alert-delivery': delivery,

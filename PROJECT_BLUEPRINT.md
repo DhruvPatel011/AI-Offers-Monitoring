@@ -47,7 +47,7 @@ Build a unified AI discovery, intelligence and utility platform. Users should be
 
 ## 2. Final proposed navigation structure
 
-Keep the top navigation compact. Secondary pages and operational views belong inside their parent modules. On smaller screens use an accessible overflow menu or drawer.
+Use a fixed collapsible left sidebar on desktop, a compact icon rail on tablet and an accessible drawer on mobile. Secondary pages and operational views belong inside their parent modules.
 
 | Main navigation | Route (proposed) | Purpose | Internal sections / tabs |
 | --- | --- | --- | --- |

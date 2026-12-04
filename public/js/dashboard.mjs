@@ -6,9 +6,6 @@ import { loadMonitoring } from './monitoring.mjs';
 import { recordHref, routeHref } from './routes.mjs';
 import { box, icon, link, node } from './ui.mjs';
 
-const dayLabel = new Intl.DateTimeFormat('en-IN', {
-  weekday: 'long', timeZone: 'Asia/Kolkata'
-});
 const week = 7 * 86400000;
 
 function routeLink(label, page, section, className = 'dash-link') {
@@ -59,18 +56,14 @@ function recordRow(item, group, description, external = false) {
   return a;
 }
 
-export function dashboardView({config, latest, busy, loadError, active, expiry, today, refreshButton}) {
+export function dashboardView({config, latest, busy, loadError, active, expiry, today}) {
   const {saved} = loadHub();
   const groups = ['news', 'tools', 'apis', 'models', ...(saved.developer.length ? ['developer'] : [])];
   const states = Object.fromEntries(groups.map(key => [key, catalogState(key, config)]));
   const dashboard = box('daily-dashboard');
-  const refresh = refreshButton();
-  const dateStamp = node('time', '', dayLabel.format(Date.now()) + ', ' + formatDate(Date.now()));
-  dateStamp.dateTime = today;
   const intro = box('dash-intro',
     box('dash-intro-copy', node('h1', '', 'Your AI briefing'),
-      node('p', 'sub', 'Official updates, free access and resources worth revisiting.')),
-    box('dash-date', icon('calendar'), dateStamp, refresh));
+      node('p', 'sub', 'Official updates, free access and resources worth revisiting.')));
 
   const headlines = box('dash-headlines');
   catalogContent(headlines, states.news, 'news', records => {

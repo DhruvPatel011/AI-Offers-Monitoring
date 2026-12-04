@@ -1,11 +1,10 @@
 ﻿import { newsMark, providerMark } from './brand.mjs';
 import { catalogState } from './catalog.mjs';
-import { fmt } from './data.mjs';
 import { openDrawer } from './drawer.mjs';
 import { dropdown, popup } from './filter-controls.mjs';
 import { loadHub, toggleBookmark, toggleWatch } from './hub-state.mjs';
 import { openReleaseCalendar } from './monitoring.mjs';
-import { featuredNews, hasNewsDetails, indiaNews, newsDateLabel, newsDay, newsGroups, newsHref, newsProvider, newsRank, newsTopic } from './news-data.mjs';
+import { featuredNews, hasNewsDetails, indiaNews, newsDateLabel, newsDay, newsGroups, newsHref, newsProvider, newsRank, newsTime, newsTimestamp, newsTopic } from './news-data.mjs';
 import { readPreference, writePreference } from './preferences.mjs';
 import { box, button, empty, icon, iconButton, link, node, search } from './ui.mjs';
 
@@ -24,11 +23,12 @@ function anchor(label, href, cls = '') {
 }
 
 function meta(item, showDate = true) {
-  const time = node('time', '', newsDateLabel(item.published));
+  const stamp = showDate ? newsTimestamp(item.published) : newsTime(item.published);
+  const time = node('time', '', stamp);
   time.dateTime = item.published;
   return box('news-meta', newsMark(item),
-    node('span', '', item.provider), node('span', '', newsTopic(item)),
-    ...(indiaNews(item) ? [node('span', 'news-region', 'India')] : []), ...(showDate ? [time] : []));
+    node('span', 'news-provider', item.provider), node('span', 'news-topic', newsTopic(item)),
+    ...(indiaNews(item) ? [node('span', 'news-region', 'India')] : []), ...(stamp ? [time] : []));
 }
 
 function detailsSection(label, ...content) {
@@ -48,7 +48,7 @@ export function newsView({config, getOffers, today, hash, query}) {
   const filters = {...defaults};
   const persisted = readPreference(readKey, []);
   let read = new Set(Array.isArray(persisted) ? persisted.filter(value => typeof value === 'string' && /^news-[a-z0-9-]{1,75}$/.test(value)).slice(-350) : []);
-  const refresh = button('Refresh news', () => load(true), 'refresh');
+  const refresh = button('Refresh news', () => load(true), 'refresh', true);
   const sources = button('Feed sources', () => sourceDrawer(), 'globe');
   const calendar = button('Release calendar', () => openReleaseCalendar(calendar, getOffers(), today, async () => {
     const models = catalogState('models', config);
@@ -64,10 +64,11 @@ export function newsView({config, getOffers, today, hash, query}) {
   copyField.readOnly = true;
   copyField.hidden = true;
   copyField.setAttribute('aria-label', 'Copyable article link');
-  const tabs = node('nav', 'api-tabs news-tabs');
+  const tabs = node('nav', 'news-tabs');
   tabs.setAttribute('aria-label', 'News collections');
-  for (const [name,value] of [['Latest',''], ['Saved','saved'], ['Following','following']]) {
+  for (const [name,value,glyph] of [['Latest','','clock'], ['Saved','saved','bookmark'], ['Following','following','users']]) {
     const a = anchor(name, value ? '#/news?view=' + value : '#/news', value === mode ? 'active' : '');
+    a.prepend(icon(glyph));
     if (value === mode) a.setAttribute('aria-current', 'page');
     tabs.append(a);
   }
@@ -99,7 +100,8 @@ export function newsView({config, getOffers, today, hash, query}) {
   const back = anchor('Back to latest', '#/news', 'btn');
   const page = box('tools-module news-module', box('tools-heading news-heading',
     box('', node('h1', '', 'AI News & Releases'), node('p', 'sub', 'Official announcements, changelogs and confirmed dates.')),
-    box('actions', calendar, sources, refresh)), status, tabs, topicBar, toolbar, back, count, notice, copyField, results);
+    box('actions', calendar, sources, refresh)), status, tabs, box('news-discovery', topicBar, toolbar),
+  back, count, notice, copyField, results);
   let choices = [];
 
   function clearFilters() {
@@ -206,7 +208,7 @@ export function newsView({config, getOffers, today, hash, query}) {
     }
   }
 
-  function articleLink(item, featured) {
+  function articleLink(item, featured, lead = false) {
     const title = hasNewsDetails(item)
       ? button(item.title, () => articleDrawer(item, title), 'arrow-right')
       : link(item.title, item.source, '', 'arrow');
@@ -218,7 +220,7 @@ export function newsView({config, getOffers, today, hash, query}) {
         setTimeout(() => { if (page.isConnected) renderWithFocus(); }, 0);
       });
     }
-    const row = node('article', featured ? 'news-feature-item' : 'news-row');
+    const row = node('article', lead ? 'news-feature-item news-feature-lead' : featured ? 'news-feature-item' : 'news-row');
     const heading = node(shared ? 'h2' : featured ? 'h3' : 'h4');
     heading.append(title);
     const body = box('news-item-copy', meta(item, featured || Boolean(shared)), heading);
@@ -238,7 +240,14 @@ export function newsView({config, getOffers, today, hash, query}) {
       unread.append(node('span', 'sr-only', 'Unread'));
       body.firstElementChild.append(unread);
     }
-    row.append(body, box('news-actions', bookmark(item), markRead, share));
+    const actions = box('news-actions', bookmark(item), markRead, share);
+    if (lead) {
+      const official = link('Official article', item.source, 'btn news-official', 'arrow');
+      official.addEventListener('click', () => {
+        if (updateRead(item, true)) setTimeout(() => { if (page.isConnected) renderWithFocus(); }, 0);
+      });
+      row.append(body, box('news-feature-footer', official, actions));
+    } else row.append(body, actions);
     return row;
   }
 
@@ -302,7 +311,7 @@ export function newsView({config, getOffers, today, hash, query}) {
       for (const entry of entries) {
         const count = state.data.records.filter(item => item.feed === entry.id).length;
         const isStale = entry.lastSuccess && Date.now() - Date.parse(entry.lastSuccess) > 6 * hour;
-        const last = entry.lastSuccess ? (isStale || entry.error ? 'Last successful check ' : 'Checked ') + fmt(entry.lastSuccess) : 'No successful check yet';
+        const last = entry.lastSuccess ? (isStale || entry.error ? 'Last successful check ' : 'Checked ') + newsTimestamp(entry.lastSuccess) : 'No successful check yet';
         group.append(box('news-source-line', link(entry.id, entry.url, '', 'arrow'),
           node('span', 'tools-meta', count + ' updates · ' + last),
           ...(entry.error ? [node('span', 'tools-meta', entry.error)] : [])));
@@ -353,15 +362,14 @@ export function newsView({config, getOffers, today, hash, query}) {
     status.textContent = [
       state.error && data ? 'Refresh failed. Showing the last valid snapshot.' : '',
       data && state.origin === 'Bundled snapshot' ? state.origin : '',
-      data ? (!lastSuccess || Date.now() - Date.parse(lastSuccess) > 6 * hour ? 'Older snapshot · ' : '') + 'Feeds checked ' + fmt(data.checked) :
+      data ? (!lastSuccess || Date.now() - Date.parse(lastSuccess) > 6 * hour ? 'Older snapshot · ' : '') + 'Feeds checked ' + newsTimestamp(data.checked) :
         state.pending ? 'Loading official updates…' : 'News snapshot unavailable.',
-      data ? 'Last successful feed check ' + fmt(lastSuccess) : '',
+      data ? 'Last successful feed check ' + newsTimestamp(lastSuccess) : '',
       data ? healthy + ' of ' + data.feeds.length + ' sources reached' : '',
       errors ? errors + ' need a recheck' : ''
     ].filter(Boolean).join(' · ');
     back.hidden = !shared;
-    toolbar.hidden = !!shared;
-    topicBar.hidden = !!shared;
+    toolbar.parentElement.hidden = !!shared;
     topics.forEach(([topic, action]) => {
       const selected = topic === filters.category;
       action.classList.toggle('active', selected);
@@ -415,7 +423,7 @@ export function newsView({config, getOffers, today, hash, query}) {
     const highlights = !mode && !input && Object.keys(defaults).every(key => filters[key] === defaults[key]) ? featuredNews(rows) : [];
     if (highlights.length) {
       const section = node('section', 'news-featured');
-      section.append(node('h2', '', 'Featured updates'), box('news-feature-layout', articleLink(highlights[0], true),
+      section.append(node('h2', '', 'Featured updates'), box('news-feature-layout', articleLink(highlights[0], true, true),
         ...(highlights.length > 1 ? [box('news-feature-list', ...highlights.slice(1).map(item => articleLink(item, true)))] : [])));
       results.append(section);
     }
@@ -427,12 +435,13 @@ export function newsView({config, getOffers, today, hash, query}) {
       results.append(heading, timeline(timelineRows.slice(0, visible).sort((a,b) => b.published.localeCompare(a.published))));
     }
     if (timelineRows.length > visible) {
-      results.append(button('Load more', () => {
+      const more = button('Load more', () => {
         const firstNew = timelineRows[visible]?.id;
         visible += pageSize;
         render();
-        [...results.querySelectorAll('.news-title')].find(el => el.dataset.focusKey === 'news-title:' + firstNew)?.focus({preventScroll:true});
-      }));
+        [...results.querySelectorAll('.news-title')].find(el => el.dataset.focusKey === 'news-title:' + firstNew)?.focus();
+      }, 'chevron-down');
+      results.append(box('news-pagination', more, node('p', 'tools-meta', 'Showing ' + visible + ' of ' + timelineRows.length + ' feed updates')));
     }
   }
 

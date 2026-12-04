@@ -1,4 +1,89 @@
-﻿<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#fafafa"><title>AI Offers Monitoring</title><meta name="description" content="Daily AI news, tools, free APIs, models and verified offers."><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="dashboard.css"><link rel="stylesheet" href="filter-controls.css"><link rel="stylesheet" href="offers.css"><link rel="stylesheet" href="tools.css"><link rel="stylesheet" href="apis.css"><link rel="stylesheet" href="models.css"><link rel="stylesheet" href="news.css"><link rel="stylesheet" href="developer.css"><link rel="stylesheet" href="hub.css"><link rel="stylesheet" href="settings.css"><script type="module" src="app.js"></script></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="navwrap"><a class="brand" href="#/dashboard"><span class="brand-dot"></span> AI Offers Monitoring</a><nav aria-label="Main navigation" id="nav"><a href="#/dashboard">Dashboard</a><a href="#/news">News</a><a href="#/tools">Tools</a><a href="#/apis">APIs</a><a href="#/models">Models</a><a href="#/offers">Offers</a><a href="#/developer">Developer</a></nav><div class="nav-actions"><a id="hub-link" class="quiet" href="#/my-hub" aria-label="My Hub" data-tooltip="My Hub"><span data-icon="inbox"></span><span class="utility-label">My Hub</span></a><a id="settings-link" class="quiet" href="#/settings" aria-label="Settings" data-tooltip="Settings"><span data-icon="settings"></span><span class="utility-label">Settings</span></a><button id="quick" class="quiet" type="button" aria-label="Search AI Hub" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" data-tooltip="Search (Ctrl or Cmd + K)"><span data-icon="search"></span><kbd aria-hidden="true">Ctrl K</kbd></button><button id="theme" class="quiet" type="button" aria-label="Toggle color theme" data-tooltip="Toggle color theme"><span data-icon="sun"></span></button></div></div></header>
-<main id="main" tabindex="-1"><div id="view"></div><footer><span><span class="brand-dot"></span> AI Offers Monitoring</span><span>India first · Official sources · Hourly cloud checks</span><a id="repo-footer" href="https://github.com/DhruvPatel011/AI-Offers-Monitoring" target="_blank" rel="noopener noreferrer">GitHub ↗</a></footer></main><noscript>Enable JavaScript to view the tracker.</noscript></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fafafa">
+  <title>AI Offers Monitoring</title>
+  <meta name="description" content="Daily AI news, tools, free APIs, models and verified offers.">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/brand/favicon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/brand/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="filter-controls.css">
+  <link rel="stylesheet" href="offers.css">
+  <link rel="stylesheet" href="tools.css">
+  <link rel="stylesheet" href="apis.css">
+  <link rel="stylesheet" href="models.css">
+  <link rel="stylesheet" href="news.css">
+  <link rel="stylesheet" href="developer.css">
+  <link rel="stylesheet" href="hub.css">
+  <link rel="stylesheet" href="settings.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Site sidebar">
+    <div class="sidebar-panel" id="sidebar-panel">
+      <div class="sidebar-brand">
+        <a class="brand" href="#/dashboard" aria-label="AI Offers Monitoring">
+          <img class="site-logo" src="assets/logos/ai-offers-monitoring.png" width="36" height="36" alt="">
+          <span class="sidebar-label">AI Offers Monitoring</span>
+        </a>
+        <button class="quiet sidebar-close" id="sidebar-close" type="button" aria-label="Close navigation" data-icon="x"></button>
+      </div>
+      <nav class="sidebar-nav" id="nav" aria-label="Main navigation">
+        <ul class="sidebar-pages">
+          <li><a href="#/dashboard"><span class="sidebar-label">Dashboard</span></a></li>
+          <li><a href="#/news"><span class="sidebar-label">News</span></a></li>
+          <li><a href="#/tools"><span class="sidebar-label">Tools</span></a></li>
+          <li><a href="#/apis"><span class="sidebar-label">APIs</span></a></li>
+          <li><a href="#/models"><span class="sidebar-label">Models</span></a></li>
+          <li><a href="#/offers"><span class="sidebar-label">Offers</span></a></li>
+          <li><a href="#/developer"><span class="sidebar-label">Developer</span></a></li>
+        </ul>
+        <ul class="sidebar-utility">
+          <li><a id="hub-link" href="#/my-hub"><span class="sidebar-label">My Hub</span></a></li>
+          <li><a id="settings-link" href="#/settings"><span class="sidebar-label">Settings</span></a></li>
+        </ul>
+      </nav>
+      <button class="quiet sidebar-toggle" id="sidebar-toggle" type="button" aria-controls="nav" aria-expanded="true">
+        <span data-icon="panel-left-close"></span><span class="sidebar-label">Collapse sidebar</span>
+      </button>
+    </div>
+  </aside>
+  <dialog class="mobile-navigation" id="mobile-navigation" aria-label="Site navigation"></dialog>
+  <div class="site-content">
+    <header class="site-header">
+      <div class="site-header-inner">
+        <button class="quiet mobile-menu" id="mobile-menu" type="button" aria-label="Open navigation" aria-haspopup="dialog" aria-controls="mobile-navigation" aria-expanded="false" data-icon="menu"></button>
+        <div class="header-date">
+          <span data-icon="calendar"></span>
+          <time id="header-date"><span id="header-weekday"></span><span id="header-day"></span></time>
+        </div>
+        <div class="header-actions">
+          <button id="quick" class="quiet header-search" type="button" aria-label="Search AI Hub" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" title="Search (Ctrl+K or Cmd+K)">
+            <span data-icon="search"></span><span class="header-action-label">Search</span><kbd aria-hidden="true">Ctrl K</kbd>
+          </button>
+          <button id="refresh-data" class="btn header-refresh" type="button" aria-label="Refresh data" title="Refresh published data">
+            <span data-icon="refresh"></span><span id="refresh-label" class="header-action-label">Refresh data</span>
+          </button>
+          <button id="theme" class="quiet header-theme" type="button" aria-label="Toggle color theme" title="Toggle color theme"></button>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div id="view"></div>
+      <footer>
+        <span><img class="site-logo footer-logo" src="assets/logos/ai-offers-monitoring.png" width="28" height="28" alt="">AI Offers Monitoring</span>
+        <span>India first · Official sources · Hourly cloud checks</span>
+        <a id="repo-footer" href="https://github.com/DhruvPatel011/AI-Offers-Monitoring" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </footer>
+    </main>
+  </div>
+  <noscript>Enable JavaScript to view the tracker.</noscript>
+</body>
+</html>

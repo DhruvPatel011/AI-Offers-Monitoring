@@ -1,6 +1,6 @@
-import { freshestSnapshot, getJSON, offerSnapshotStale, validSnapshot } from './js/data.mjs';
+import { formatDate, freshestSnapshot, getJSON, offerSnapshotStale, validSnapshot } from './js/data.mjs';
 import { hubSections, readRoute, routeHref, routeQuery, settingsSections } from './js/routes.mjs';
-import { box, button, icon, node } from './js/ui.mjs';
+import { box, icon, node } from './js/ui.mjs';
 import { catalogs, catalogState, newsSnapshotKey } from './js/catalog.mjs';
 import { settingsPreferenceKey, settingsPreferences, themePreference } from './js/preferences.mjs';
 import { hubView } from './js/hub.mjs';
@@ -15,7 +15,8 @@ import { apisView } from './js/apis.mjs';
 import { modelsView } from './js/models.mjs';
 import { newsView } from './js/news.mjs';
 import { developerView } from './js/developer.mjs';
-import { moduleIcons, openCommand } from './js/command.mjs';
+import { openCommand } from './js/command.mjs';
+import { setupSidebar } from './js/sidebar.mjs';
 
 const $ = id => document.getElementById(id);
 
@@ -58,13 +59,7 @@ function pillIcon(label) {
   return null;
 }
 
-function decorateNav() {
-  for (const a of $('nav').querySelectorAll('a')) {
-    const name = moduleIcons[readRoute(a.hash).page];
-
-    if (name) a.prepend(icon(name));
-  }
-
+function decorateFooter() {
   const f = $('repo-footer');
 
   f.replaceChildren(
@@ -86,6 +81,7 @@ let busy = false;
 let theme = 'light';
 let themeMode = 'light';
 const preferredTheme = matchMedia('(prefers-color-scheme: dark)');
+const weekday = new Intl.DateTimeFormat('en-IN', {weekday: 'long', timeZone: 'Asia/Kolkata'});
 let renderedHash;
 function repoUrl(path = '') {
   return config &&
@@ -180,20 +176,19 @@ function provider(name, mark = providerMark(name)) {
   );
 }
 
-function refreshButton(action = () => refresh(true)) {
-  const control = button(
-    busy ? 'Refreshing…' : 'Refresh data',
-    action,
-    'refresh'
-  );
-  control.id = 'refresh-data';
-  control.setAttribute('aria-disabled', String(busy));
-  return control;
+function updateHeader() {
+  const currentDay = day();
+  $('header-date').dateTime = currentDay;
+  $('header-weekday').textContent = weekday.format(new Date(currentDay));
+  $('header-day').textContent = formatDate(currentDay);
+  const label = busy ? 'Refreshing…' : 'Refresh data';
+  $('refresh-label').textContent = label;
+  $('refresh-data').setAttribute('aria-label', label);
+  $('refresh-data').setAttribute('aria-disabled', String(busy));
 }
 
 function dashboard() {
-  return dashboardView({config, latest, busy, loadError, active, expiry, today: day(),
-    refreshButton: () => refreshButton(() => refresh(true))});
+  return dashboardView({config, latest, busy, loadError, active, expiry, today: day()});
 }
 
 function applyTheme(mode, persist = false) {
@@ -218,6 +213,7 @@ function applyTheme(mode, persist = false) {
     'aria-label',
     `Switch to ${value === 'dark' ? 'light' : 'dark'} theme`
   );
+  $('theme').title = $('theme').getAttribute('aria-label');
   return saved;
 }
 
@@ -237,29 +233,20 @@ function render() {
   renderedHash = location.hash;
   const query = routeQuery(renderedHash);
 
-  for (const a of [...$('nav').querySelectorAll('a'), $('settings-link'), $('hub-link')]) {
-    const on = readRoute(a.hash).page === p;
-
-    a.classList.toggle('active', on);
-
-    if (on) {
-      a.setAttribute('aria-current', 'page');
-    } else {
-      a.removeAttribute('aria-current');
-    }
-  }
+  sidebar.setActive(p);
+  updateHeader();
 
   const views = {
     dashboard,
     offers: () => offersView({latest, config, busy, loadError, origin, hash: renderedHash, routeChanged,
-      today: day(), refreshButton, status, expiry, expiring, provider, statusPill}),
+      today: day(), retry: () => refresh(true), status, expiry, expiring, provider, statusPill}),
     tools: () => toolsView({latest, config, active, query, hash: renderedHash, routeChanged}),
     apis: () => apisView({config, query, hash: renderedHash, routeChanged}),
     models: () => modelsView({config, query, hash: renderedHash, routeChanged, today: day()}),
     news: () => newsView({config, query, hash: renderedHash, getOffers: () => latest, today: day()}),
     developer: () => developerView({config, query, hash: renderedHash, getOffers: () => latest}),
     'my-hub': section => hubView(section, {getLatest: () => latest, getConfig: () => config, getToday: () => day()}),
-    settings: section => settingsView(section, {latest, config, origin, loadError, busy, repoUrl, refreshButton,
+    settings: section => settingsView(section, {latest, config, origin, loadError, busy, repoUrl,
       today: day(), setTheme: mode => applyTheme(mode, true)})
   };
 
@@ -281,11 +268,7 @@ async function refresh(forceCatalogs = false) {
   const previousNewsSource = newsSnapshotKey(config);
   busy = true;
 
-  const control = $('refresh-data');
-  if (control) {
-    control.setAttribute('aria-disabled', 'true');
-    control.lastChild.textContent = 'Refreshing…';
-  }
+  updateHeader();
 
   try {
     const c = await getJSON('config.json');
@@ -313,6 +296,7 @@ async function refresh(forceCatalogs = false) {
 
   } finally {
     busy = false;
+    updateHeader();
     if (forceCatalogs) {
       for (const key of Object.keys(catalogs)) catalogState(key, config, true);
     }
@@ -356,15 +340,22 @@ async function refresh(forceCatalogs = false) {
 
 function quickSearch(event) {
   const trigger = $('quick');
-  openCommand(trigger, () => ({config, latest, busy, loadError}), event?.type === 'click' ? trigger : document.activeElement);
+  const opener = sidebar.closeDrawer() ? $('mobile-menu') : event?.type === 'click' ? trigger : document.activeElement;
+  openCommand(trigger, () => ({config, latest, busy, loadError}), opener);
 }
 
 window.addEventListener('hashchange', () => {
   if (location.hash !== renderedHash) {
-    const fromSettings = document.activeElement?.closest('.settings-sidebar');
+    const fromNavigation = document.activeElement?.closest('.settings-sidebar') || document.activeElement === $('mobile-menu');
     for (const dialog of document.querySelectorAll('dialog[open]')) dialog.close();
     render();
-    if (fromSettings) $('view').querySelector('h1')?.focus({preventScroll:true});
+    if (fromNavigation) {
+      const heading = $('view').querySelector('h1');
+      if (heading) {
+        heading.tabIndex = -1;
+        heading.focus({preventScroll: true});
+      }
+    }
     window.scrollTo(0, 0);
   }
 });
@@ -418,6 +409,7 @@ $('quick').addEventListener(
   'click',
   quickSearch
 );
+$('refresh-data').addEventListener('click', () => refresh(true));
 
 document.addEventListener('keydown', e => {
   if (
@@ -441,7 +433,8 @@ for (
    INITIALIZATION
 ======================================== */
 
-decorateNav();
+const sidebar = setupSidebar();
+decorateFooter();
 applyTheme(themePreference());
 applyDisplay();
 refresh();

@@ -3,6 +3,9 @@ import { lucide } from './lucide.mjs';
 
 const paths = {
   layers: 'M12 3 3 8l9 5 9-5-9-5ZM3 12l9 5 9-5M3 16l9 5 9-5',
+  menu: 'M4 6h16M4 12h16M4 18h16',
+  'panel-left-open': 'M9 4v16m5-11 3 3-3 3M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z',
+  'panel-left-close': 'M9 4v16m8-11-3 3 3 3M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z',
   clock: 'M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0',
   alert: 'M12 3 2.5 20h19L12 3Zm0 6v4m0 3v.1',
   download: 'M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4',
