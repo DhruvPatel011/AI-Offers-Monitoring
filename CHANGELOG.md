@@ -6,6 +6,8 @@
 
 ### Changed — 2026-12-04
 
+- T72 restores the compact four-column Offers grid and right-side details drawer while keeping the redesigned cards and detail sections. Scrollbars are hidden on Offers with keyboard, pointer and touch scrolling retained. A shared registry uses locally bundled official PNG/WebP marks, side-by-side partner tiles and an initials fallback. Chrome checked 87 image files, both themes at 320–1920 px, global search and drawer accessibility. The 48 Node and 65 Python tests passed.
+
 - T71 redesigns Offers cards with aligned footer actions and groups offer details into five sections with collapsible change history. The details panel uses one scroll area with two columns on desktop and one on narrow screens. Displayed dates use DD/MM/YYYY and manual date entry in My Hub accepts that format. Verified all 16 bundled offer links, countdown rollover, bookmarks, share fallback and history locally in Chrome at 320–1440 px across both themes. Sampled panels passed axe. All 47 Node and 65 Python tests passed.
 
 - T69 enlarges padded logo artwork, gives paired logos more room, and uses product-specific marks for Llama and Gemini news across the existing views. Checked eight routes in light and dark Chrome at 320, 390 and 1440 px, including a blocked logo fallback. All 46 Node tests passed.

@@ -163,7 +163,7 @@ export function financeView(context) {
     const cost=item.kind==='Free trial'?'Free trial':money(Math.round(item.amount * 100),item.currency)+' · '+item.cycle;
     const date=item.kind==='Free trial'?(item.date < today?'Trial ended ':'Trial ends ')+formatDay(item.date):
       (next?'Next '+formatDay(next):item.archived?'Archived':'No upcoming payment');
-    return personRow(item.name,item.provider+' · '+cost+' · '+date,providerMark(item.provider,'tag'),edit,stateAction,
+    return personRow(item.name,item.provider+' · '+cost+' · '+date,providerMark(item.provider),edit,stateAction,
       ...(item.archived?[remove]:item.kind==='Plan'?[record]:[]));
   }
   const planned = display('Active plans and trials',active.length?box('hub-lines',...active.map(planRow)):
@@ -176,7 +176,7 @@ export function financeView(context) {
   panels.append(planned);
   const estimates=workspaceSpending(state,month);
   const providers=estimates.providers.length ? box('hub-lines',...estimates.providers.map(row =>
-    personRow(row.name,money(row.cents,row.currency),providerMark(row.name,'tag')))) :
+    personRow(row.name,money(row.cents,row.currency),providerMark(row.name)))) :
     compactEmpty('No provider spending','Provider totals will use this month’s recorded payments.');
   const budgets=state.budgets.map(item=>{
     const edit=button('Edit',()=>budgetEditor(context,edit,item));
@@ -195,7 +195,7 @@ export function financeView(context) {
       'Delete payment',del,()=>commit(current=>({...current,payments:current.payments.filter(row=>row.id!==item.id)}),'Payment deleted.')));
     del.setAttribute('aria-label','Delete payment '+item.name);
     return personRow(item.name,item.provider+' · '+money(Math.round(item.amount*100),item.currency)+' · '+formatDay(item.date),
-      providerMark(item.provider,'tag'),edit,del);
+      providerMark(item.provider),edit,del);
   });
   panels.append(display('Recorded payments',rows.length?box('hub-lines',...rows):compactEmpty('No payments yet','Record a charge when you want it included in spending.')));
   return panels;

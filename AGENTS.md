@@ -61,7 +61,7 @@ Keep the shell modular. Released main modules may include Dashboard, Offers, Too
 ## 6. UI/UX and frontend standards
 
 - Match the supplied clean FreeLLMAPI-style SaaS references: light neutral surfaces, black typography, subtle borders, restrained rounded cards, compact layouts and consistent spacing. Dark mode must preserve the same hierarchy.
-- Use authentic permitted monochrome brand logos and consistent SVG outline icons. Prefer bundled assets with documented licenses; use an accessible neutral icon fallback, not initials or a misleading brand. Color is reserved for meaningful status.
+- Use locally bundled, permitted official PNG or WebP brand artwork with its original colors and aspect ratio. Show each partner in a 36×36 px logo tile. Use text initials when a verified asset is unavailable and keep functional SVG outline icons.
 - Group source cards by provider; three columns on desktop, two on tablet, one on mobile. Preserve source URLs, status, errors and scan timestamps inside expandable details.
 - Reuse shared cards, tables, filters, dialogs, formatting and navigation. Search/filter/sort must operate on real records, compose correctly and show accurate result counts.
 - Handle loading, empty, error, stale and offline states. Do not render a failed fetch as a genuine zero count. Historical charts require real collected history.

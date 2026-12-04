@@ -457,96 +457,29 @@ p.sub {
   min-width: 0;
 }
 
-.provider-mark {
-  --brand-tile: 34px;
-  --brand-glyph: 22px;
-  --partner-glyph: 20px;
-  position: relative;
-  width: var(--brand-tile);
-  height: var(--brand-tile);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  color: var(--ink);
-  background: var(--soft);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  flex: none;
-  overflow: clip;
-}
+.provider-mark { display: inline-flex; align-items: center; gap: 4px; flex: none; }
 
 .brand-slot {
-  width: var(--brand-glyph);
-  height: var(--brand-glyph);
+  inline-size: 36px;
+  block-size: 36px;
   display: grid;
   place-items: center;
-  position: relative;
   flex: none;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  color: var(--ink);
 }
 
-.brand-slot > .icon {
-  width: calc(var(--brand-glyph) - 2px);
-  height: calc(var(--brand-glyph) - 2px);
-  grid-area: 1 / 1;
-}
-
-.brand-logo {
-  width: var(--brand-glyph);
-  height: var(--brand-glyph);
-  object-fit: contain;
-  display: block;
-  grid-area: 1 / 1;
-  visibility: hidden;
-  filter: brightness(0);
-}
-
-/* Scale the rendered artwork of padded upstream files without changing the SVGs. */
-.brand-slot[data-logo="openai"] > .brand-logo { transform: scale(1.9); }
-.brand-slot[data-logo="elevenlabs"] > .brand-logo { transform: scale(2.8); }
-.brand-slot[data-logo="hugging-face"] > .brand-logo { transform: scale(1.14); }
-.brand-slot[data-logo="myshell"] > .brand-logo { transform: scale(1.9) translate(-12%, -6%); }
-
-.brand-slot.loaded > .icon {
-  visibility: hidden;
-}
-
-.brand-slot.loaded > .brand-logo {
-  visibility: visible;
-}
-
-html[data-theme=dark] .brand-logo {
-  filter: brightness(0) invert(1);
-}
-
-.brand-slot.brand-variants > .brand-logo,
-.brand-slot.brand-original > .brand-logo {
-  filter: none;
-}
-
-.brand-logo-dark,
-html[data-theme=dark] .brand-variants > .brand-logo:not(.brand-logo-dark) {
-  display: none;
-}
-
-html[data-theme=dark] .brand-variants > .icon {
-  visibility: visible;
-}
-
-html[data-theme=dark] .brand-variants.loaded-dark > .icon {
-  visibility: hidden;
-}
-
-html[data-theme=dark] .brand-variants.loaded-dark > .brand-logo-dark {
-  display: block;
-  visibility: visible;
-}
-
-.partner-mark {
-  width: calc(2 * var(--partner-glyph) + 15px);
-}
-
-.partner-mark .brand-slot { --brand-glyph: var(--partner-glyph); }
+.brand-initials { grid-area: 1 / 1; font-size: 11px; font-weight: 750; line-height: 1; }
+.brand-logo { inline-size: 28px; block-size: 28px; grid-area: 1 / 1; object-fit: contain; display: none; }
+.brand-logo.loaded:not(.brand-logo-dark) { display: block; }
+.brand-slot:has(.brand-logo.loaded:not(.brand-logo-dark)) { background: #fff; }
+.brand-slot:has(.brand-logo.loaded:not(.brand-logo-dark)) .brand-initials,
+html[data-theme=dark] .brand-slot:has(.brand-logo-dark.loaded) .brand-initials { visibility: hidden; }
+html[data-theme=dark] .brand-slot:has(.brand-logo-dark.loaded) { background: #202020; }
+html[data-theme=dark] .brand-slot:has(.brand-logo-dark.loaded) .brand-logo:not(.brand-logo-dark) { display: none; }
+html[data-theme=dark] .brand-logo-dark.loaded { display: block; }
 
 /* Status badges */
 
@@ -1142,12 +1075,6 @@ td .provider {
   display: flex;
   align-items: center;
   gap: 7px;
-}
-
-.bar-row .label .provider-mark {
-  --brand-tile: 27px;
-  --partner-glyph: 16px;
-  --brand-glyph: 18px;
 }
 
 progress {

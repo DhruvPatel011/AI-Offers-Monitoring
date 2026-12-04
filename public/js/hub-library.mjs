@@ -1,4 +1,4 @@
-﻿import { modelMark, productMark, providerMark } from './brand.mjs';
+﻿import { providerMark, recordMark } from './brand.mjs';
 import { fmt } from './data.mjs';
 import { activeOffer, offerStatus } from './offer-lifecycle.mjs';
 import { dropdown } from './filter-controls.mjs';
@@ -9,7 +9,6 @@ import { recordHref } from './routes.mjs';
 import { box, button, link, node, search } from './ui.mjs';
 
 const labels={offers:'Offers',tools:'Tools',apis:'APIs',models:'Models',news:'News',developer:'Developer'};
-const icons={offers:'gift',tools:'layers',apis:'key',models:'cpu',news:'globe',developer:'git'};
 const keyName = value => value.trim().replace(/\s+/g,' ').toLowerCase();
 export const providerKey = value => keyName(newsProvider(value));
 const noCollection='__none';
@@ -22,13 +21,8 @@ export function savedRecords(state, catalog) {
   }));
 }
 
-function recordMark(group,item) {
-  if (!item) return providerMark('',icons[group] || 'bookmark');
-  return group==='models' ? modelMark(item) : productMark(item, icons[group]);
-}
-
 export function compactResource(row) {
-  return box('hub-line',recordMark(row.group,row.item),box('hub-line-copy',
+  return box('hub-line',row.item ? recordMark(row.group,row.item) : providerMark(row.title),box('hub-line-copy',
     internal(row.title,row.item?recordHref(row.group,row.id):'#/'+row.group,'hub-text-link'),
     node('p','tools-meta',labels[row.group]+(row.item?' · '+row.item.provider:' · Outside the current catalog'))));
 }
@@ -87,7 +81,7 @@ export function watchlistView(context, filters) {
       action.dataset.focusKey='hub-watch:'+key;
       const newest=(catalog.news||[]).find(item=>providerKey(item.provider)===key);
       const card=node('article','hub-provider-card');
-      card.append(box('hub-provider-head',providerMark(name,'globe'),node('h3','',name),action));
+      card.append(box('hub-provider-head',providerMark(name),node('h3','',name),action));
       if (newest) card.append(internal(newest.title,recordHref('news',newest.id),'hub-text-link'),
         node('p','tools-meta',formatDay(newsDay(newest.published))));
       return card;
@@ -102,7 +96,7 @@ export function watchlistView(context, filters) {
     const stop=button('Unfollow',()=>commit(current=>({...current,watches:current.watches.filter(row=>
       row.group!==watch.group||row.id!==watch.id)}),'Resource unfollowed.'));
     stop.setAttribute('aria-label','Unfollow '+watch.name);
-    return box('hub-line',recordMark(watch.group,record),box('hub-line-copy',
+    return box('hub-line',record ? recordMark(watch.group,record) : providerMark(watch.id),box('hub-line-copy',
       internal(watch.name,record?recordHref(watch.group,watch.id):'#/'+watch.group,'hub-text-link'),
       node('p','tools-meta',labels[watch.group])),stop);
   });

@@ -1,3 +1,4 @@
+import { recordMark } from './brand.mjs';
 import { catalogs, catalogSearchText, catalogState } from './catalog.mjs';
 import { recordHref, routeHref } from './routes.mjs';
 import { box, button, icon, node } from './ui.mjs';
@@ -50,10 +51,10 @@ export function openCommand(trigger, getSnapshot, opener = document.activeElemen
   dialog.showModal();
   field.focus();
 
-  function row(group, title, description, href) {
+  function row(group, title, description, href, item) {
     const a = node('a', 'command-result');
     a.href = href;
-    a.append(icon(moduleIcons[group]), box('dash-row-copy', node('span', 'dash-row-title', title),
+    a.append(item ? recordMark(group, item) : icon(moduleIcons[group]), box('dash-row-copy', node('span', 'dash-row-title', title),
       description ? node('span', 'dash-row-meta', description) : ''), icon('arrow-right'));
     a.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -89,7 +90,7 @@ export function openCommand(trigger, getSnapshot, opener = document.activeElemen
           Object.values(item).join(' ').toLowerCase() : catalogSearchText(item))])
           .filter(([, rank]) => Number.isFinite(rank)).sort((a, b) => a[1] - b[1]).slice(0, 4);
         if (matches.length) groups.push([title, matches.map(([item]) =>
-          row(key, item.title, item.provider, recordHref(key, item.id))), matches[0][1]]);
+          row(key, item.title, item.provider, recordHref(key, item.id), item)), matches[0][1]]);
       }
     }
     const nodes = groups.sort((a, b) => a[2] - b[2])

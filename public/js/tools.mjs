@@ -206,7 +206,7 @@ export function toolsView({config, latest, active, query, hash, routeChanged}) {
     const details = button('Details', () => openTool(item,details), 'arrow-right');
     details.dataset.focusKey = 'tool:' + item.id;
     details.setAttribute('aria-label','Details for ' + item.title);
-    const mark = productMark(item, groupIcon.get(item.category));
+    const mark = productMark(item);
     const choose = node('input');
     choose.type = 'checkbox';
     choose.checked = compared.has(item.id);
@@ -309,7 +309,7 @@ export function toolsView({config, latest, active, query, hash, routeChanged}) {
     if (related.length && latest.checked && Date.now() - Date.parse(latest.checked) > 3 * 3600000) {
       offers.append(node('p','tools-meta','Offer snapshot from ' + fmt(latest.checked)));
     }
-    openDrawer(item.title, box('tools-detail', box('tools-detail-brand', productMark(item, groupIcon.get(item.category)),
+    openDrawer(item.title, box('tools-detail', box('tools-detail-brand', productMark(item),
       node('strong','',item.provider), accessChip(item.access)),
       node('p','tools-meta',item.verified ? 'Sources reviewed ' + fmt(item.verified) : 'Individual review date unavailable'),
       node('p','',item.summary), details, box('tools-detail-section',node('h3','','Official links'),docs),

@@ -28,6 +28,8 @@
 
 ## 3. Latest handoff — 2026-12-04 IST
 
+- T72 restores four compact Offers cards per row on wide desktops and the 620 px right-side drawer. The Offers page and drawer hide scrollbar tracks while preserving scrolling. The central registry ships 87 official PNG/WebP files in 36 px tiles with initials for unavailable artwork. Local Chrome verified both themes at 320–1920 px, all logo files, partnership and search marks, and keyboard drawer scrolling. All 48 Node and 65 Python tests passed. Check the hosted Offers page after Vercel publishes the GitHub update.
+
 - T71 redesigned Offers cards and the single-scroll details panel using the two supplied references. Dates display as DD/MM/YYYY and offers retain the existing IST calendar-day calculation. Chrome passed both themes across 320–1440 px, including all 16 bundled offer links, the countdown rollover, history and DD/MM/YYYY reminder entry. Axe passed sampled panels. All 47 Node and 65 Python tests passed. Next action after release authorization is a hosted Offers smoke test against the latest published snapshot.
 
 - T69 improves shared provider and product marks. Preserved the bundled SVGs and measured their rendered artwork in Chrome. Verified eight logo-bearing routes in both themes at 320, 390 and 1440 px and all 46 Node tests. Local changes await release authorization.

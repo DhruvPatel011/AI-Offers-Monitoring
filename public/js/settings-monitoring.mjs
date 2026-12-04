@@ -1,6 +1,6 @@
 import { fmt, lastSuccessfulCheck, offerSnapshotStale } from './data.mjs';
 import { openDrawer } from './drawer.mjs';
-import { sourceMark } from './brand.mjs';
+import { providerMark } from './brand.mjs';
 import { monitoringView } from './monitoring.mjs';
 import { settingsPreferences } from './preferences.mjs';
 import { box, button, empty, icon, link, node, search, select } from './ui.mjs';
@@ -149,7 +149,7 @@ export function sourceSettings(context) {
       action.dataset.focusKey = 'source:' + group.provider;
       const health = group.Error ? badge('Checks failed', 'bad') : group.Unchecked ?
         badge('Awaiting checks', 'neutral') : badge('Reached', 'good');
-      card.append(box('settings-source-heading', sourceMark(group.provider),
+      card.append(box('settings-source-heading', providerMark(group.provider),
         box('', node('h2', '', group.provider), node('p', 'muted', `${group.total} tracked`))),
       box('settings-source-health', health, node('span', 'muted', `${group.Reached} reached · ${group.Error} errors · ${group.Unchecked} unchecked`)),
       action);

@@ -8,7 +8,7 @@
 
 - Light is the default theme; dark and system themes share the same layout and hierarchy.
 - Use white and near-white surfaces, near-black text, thin neutral borders, small outline icons, understated rounded corners and restrained shadows.
-- Use authentic provider logos. Prefer monochrome marks and preserve an approved original palette where appropriate. Use color to distinguish access types, status, selected navigation and official external links.
+- Use authentic provider logos in their original colors. Use color to distinguish access types, status, selected navigation and official external links.
 - Keep the interface compact, calm, legible and information-rich. Favor useful content over oversized heroes, visual decoration or repeated explanations.
 - Use consistent typography and shared components across every module. A new module should look like part of the same product, not a separate website.
 - Preserve current branding until a new product name or identity is approved. Do not use another product's name or logo as the site's own identity.
@@ -129,10 +129,9 @@ Avoid inconsistent corner radii, double borders, unnecessary nested cards and ar
 ### Brand logos
 
 - Use recognizable authentic logos for OpenAI/ChatGPT, Claude/Anthropic, Gemini/Google, Perplexity, GitHub, Microsoft Copilot, Grok, DeepSeek, Cursor, Windsurf, Lovable, Replit, ElevenLabs, Midjourney, Adobe, Jio, Airtel and future providers when appropriate and permitted.
-- Prefer versioned, locally bundled SVG assets from official brand resources or a reputable licensed icon collection. Check each asset's license, trademark restrictions and correct product identity. Use a permitted monochrome variant; do not recolor logos contrary to brand rules.
-- Keep a central provider-ID → asset registry, normalize provider aliases and verify paths exist. A partner card may display two correct logos side by side. Never reuse a different brand as a substitute.
-- Use supplied black and white variants where available. Preserve approved full-color artwork when it works in both themes. If a usable brand asset is unavailable, show a neutral outline icon beside the visible provider or product name.
-- Typical logo tile: 40–44px in cards, 28–32px in tables; glyph 20–24px / 16–18px respectively. Keep aspect ratio and optical alignment.
+- Bundle PNG or WebP files from official sources and document their origin. Check usage terms and the brand or product each mark identifies.
+- Normalize aliases through the central registry. Give each verified partner its own tile. Use supplied theme variants and text initials where usable artwork is unavailable.
+- Use a 36×36 px tile with a contained image. Preserve the artwork's original proportions and colors.
 - Decorative logo beside visible provider text: empty alt or `aria-hidden`. Standalone meaningful logo: accessible provider name. Never use a logo alone to communicate verification.
 - Maintain strict CSP. Do not load remote executable scripts or open broad CSP permissions to fix icons. If existing remote images cannot load, migrate to vetted local assets. Sanitize any external SVG before bundling.
 
@@ -222,11 +221,12 @@ The following specify the target visuals, not permission to implement every futu
 
 - Use the shared neutral surfaces and system sans. Lead with one featured headline, then use divided rows for the other records. Stack the same reading order on phones.
 - Show static skeletons while the first data request is pending. A failed refresh keeps a validated snapshot if available and shows its date. Empty offer and bookmark sections use a short message and link.
-- Use [bundled Lucide SVGs](public/assets/LICENSE-lucide.txt) for dashboard and navigation controls, and permitted provider marks alongside visible text. Use an outline icon where a provider asset is unavailable.
+- Use [bundled Lucide SVGs](public/assets/LICENSE-lucide.txt) for dashboard and navigation controls. Pair provider names with official raster artwork or text initials.
 - Open search with Ctrl+K, Cmd+K or the header button. Group results by module, rank exact titles ahead of title prefixes and incidental mentions, and support arrows, Enter and Escape. Record results use the same ID-based links as catalog details and bookmarks. Keep keyboard focus visible and restore it on close.
 
 ### Offers detail (reference 6 + reference 3)
 
+- Use four compact offer cards per row on wide desktops and reduce the column count on narrower screens. Open details in the right-side drawer. The Offers page and drawer scroll with hidden scrollbar tracks.
 - Header with provider/partner logos, title, benefit and review/lifecycle labels.
 - Compact label/value grid: plan, pricing, eligibility, India availability, account restrictions, start, expiry, payment, renewal and cancellation.
 - Official terms and claim actions; show actual prerequisites and source caveats. Never default missing payment requirement to `No` or price to `₹0`.
@@ -278,7 +278,7 @@ The following specify the target visuals, not permission to implement every futu
 ### Settings → Sources (reference 1)
 
 - Show actual total/reached/errors/unchecked counts. Reached is fetch/extraction status as defined by the scanner, not offer verification or long-term uptime.
-- Group source records by provider. Three columns desktop, two tablet, one mobile. Show a permitted monochrome mark or neutral fallback, provider name, recorded counts and a health label.
+- Group source records by provider. Three columns desktop, two tablet, one mobile. Show the provider name, official artwork or initials, recorded counts and a health label.
 - `View sources` opens a drawer with official links, mode, last check, last successful check, last change and error details, keeping the card grid stable.
 - Search by provider, domain or error and filter by health. When filtered, clearly distinguish matching counts from full-provider totals so status is not falsely reported as healthy.
 - Analytics shows counts from the latest published scan, bars for recorded scans, an error breakdown and sortable provider totals. The scan table supplies exact counts and times.

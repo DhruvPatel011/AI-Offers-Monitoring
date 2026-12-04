@@ -1,3 +1,4 @@
+import { offerMark } from './brand.mjs';
 import { fmt, lastSuccessfulCheck, offerSnapshotStale } from './data.mjs';
 import { activeOffer as active, claimDeadline, deadlineTime, offerDate, offerLifecycle, offerVerification } from './offer-lifecycle.mjs';
 import { dropdown, popup } from './filter-controls.mjs';
@@ -375,7 +376,7 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
         link('Official terms', item.source, 'offers-official', 'arrow'),
         ...(restricted && item.claim !== item.source ? [link('Check official access', item.claim, 'offers-official', 'arrow')] : [])));
     openDrawer(item.title, box('offer-details',
-      box('offers-detail-meta', box('offers-detail-intro', provider(item.provider), statusPill(item)),
+      box('offers-detail-meta', box('offers-detail-intro', provider(item.provider, offerMark(item)), statusPill(item)),
         node('p', 'offers-detail-stamp', item.verifiedAt ? 'Last verified: ' + fmt(item.verifiedAt) : 'Record verification time unavailable')),
       box('offers-detail-grid', summary, eligibility, dates, box('offers-detail-stack', evidence, redemption)),
       recorded, box('offers-detail-footer', box('actions', bookmark(item, true, notice), share), manual, notice)),
@@ -401,7 +402,7 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
       ['Eligibility', 'users', item.eligibility || 'Unknown'],
       ['Payment', 'credit-card', item.payment || 'Unknown']
     ]);
-    article.append(box('offers-card-top', provider(item.provider), bookmark(item)),
+    article.append(box('offers-card-top', provider(item.provider, offerMark(item)), bookmark(item)),
       box('offers-card-main', box('offers-card-tags', node('span', 'offers-kind', accessLabel(item)), statusPill(item)),
         node('h2', '', item.title), node('p', 'offers-price', item.price), facts),
       box('offers-card-foot', dates, detail));
@@ -424,7 +425,7 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
     if (!scanned) {
       const loading = busy && !loadError;
       count.textContent = loading ? 'Loading published offers…' : loadError ? 'Offer data unavailable' : 'No published scan yet';
-      const skeleton = box('offers-skeleton', box(''), box(''), box(''));
+      const skeleton = box('offers-skeleton', box(''), box(''), box(''), box(''));
       skeleton.setAttribute('aria-hidden', 'true');
       output.replaceChildren(loading ? skeleton : loadError ?
         emptyState('Could not load offers', 'Refresh the published snapshot to try again.', button('Retry', () => actions.querySelector('#refresh-data').click(), 'refresh')) :

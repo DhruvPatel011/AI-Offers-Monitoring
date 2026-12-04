@@ -298,7 +298,7 @@ export function newsView({config, getOffers, today, hash, query}) {
     const groups = Map.groupBy(state.data?.feeds || [], entry => entry.provider);
     for (const [provider, entries] of [...groups].sort(([a],[b]) => a.localeCompare(b))) {
       const group = node('section', 'tools-detail-section');
-      group.append(box('news-source-heading', providerMark(provider, 'globe'), node('h3', '', provider), followButton(provider, feedback)));
+      group.append(box('news-source-heading', providerMark(provider), node('h3', '', provider), followButton(provider, feedback)));
       for (const entry of entries) {
         const count = state.data.records.filter(item => item.feed === entry.id).length;
         const isStale = entry.lastSuccess && Date.now() - Date.parse(entry.lastSuccess) > 6 * hour;

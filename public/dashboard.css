@@ -137,7 +137,6 @@
 .dash-lead > .icon { position: absolute; right: 15px; bottom: 17px; }
 .dash-lead-meta { color: var(--muted); font-size: 12px; flex-wrap: wrap; }
 .dash-lead-meta > span:last-child { font-variant-numeric: tabular-nums; }
-.dash-lead-meta .provider-mark { background: var(--surface); }
 
 .dash-row, .command-result {
   display: grid;

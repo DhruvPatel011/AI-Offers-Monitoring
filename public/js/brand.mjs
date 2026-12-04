@@ -1,86 +1,49 @@
-import { icon, node } from './ui.mjs';
+import { brandArtwork } from './brand-artwork.mjs';
+import { node } from './ui.mjs';
 
-const providerAssets = new Map([
-  ['adobe', 'adobe'],
-  ['ai2', 'ai2'],
-  ['airtel', 'airtel'],
-  ['anthropic', 'anthropic'],
-  ['assemblyai', 'assemblyai'],
+const providerAliases = new Map([
+  ['adobe firefly', 'firefly'],
+  ['agent skills', 'agent-skills'],
+  ['agentic ai foundation', 'aaif'],
   ['automatic1111', 'automatic'],
-  ['aws', 'aws'],
-  ['cerebras', 'cerebras'],
-  ['claude', 'claude'],
-  ['cline', 'cline'],
-  ['cohere', 'cohere'],
+  ['brisk teaching', 'brisk'],
   ['comfy org', 'comfyui'],
-  ['continue', 'continue'],
-  ['crewai', 'crewai'],
-  ['cursor', 'cursor'],
-  ['deepgram', 'deepgram'],
-  ['deepl', 'deepl'],
-  ['deepseek', 'deepseek'],
-  ['devin', 'devin'],
-  ['elevenlabs', 'elevenlabs'],
+  ['docling project', 'dokk'],
   ['fireworks ai', 'fireworks'],
-  ['gemini', 'googlegemini'],
   ['ggml-org', 'llamacpp'],
-  ['github', 'github'],
   ['github copilot', 'github-copilot'],
   ['github education', 'github'],
-  ['google gemini', 'googlegemini'],
-  ['grammarly', 'grammarly'],
-  ['grok', 'grok'],
-  ['groq', 'groq'],
+  ['google ai', 'google'],
+  ['google gemini', 'gemini'],
   ['hugging face', 'hugging-face'],
   ['infiniflow', 'ragflow'],
   ['invoke ai', 'invokeai'],
-  ['jetbrains', 'jetbrains'],
   ['jina ai', 'jina'],
-  ['jio', 'jio'],
-  ['langchain', 'langchain'],
-  ['langflow', 'langflow'],
-  ['litellm', 'litellm'],
+  ['khan academy', 'khan'],
+  ['langgenius', 'dify'],
   ['lm studio', 'lmstudio'],
-  ['localai', 'localai'],
-  ['lovable', 'lovable'],
-  ['lucide', 'lucide'],
-  ['meta', 'meta'],
-  ['midjourney', 'midjourney'],
+  ['microsoft azure', 'microsoft'],
   ['mistral ai', 'mistral'],
   ['model context protocol', 'mcp'],
-  ['n8n', 'n8n'],
-  ['notion', 'notion'],
-  ['ollama', 'ollama'],
+  ['myshell and mit collaborators', 'myshell'],
   ['open webui', 'openwebui'],
-  ['openai', 'openai'],
-  ['opencode', 'opencode'],
-  ['openhands', 'openhands'],
-  ['openrouter', 'openrouter'],
-  ['perplexity', 'perplexity'],
-  ['pytorch', 'pytorch'],
-  ['qwen', 'qwen'],
   ['radix ui', 'radixui'],
-  ['replit', 'replit'],
-  ['runway', 'runway'],
   ['shadcn', 'shadcnui'],
   ['shadcn/ui', 'shadcnui'],
   ['tencent hunyuan', 'hunyuan'],
   ['together ai', 'together'],
-  ['vercel', 'vercel'],
-  ['vllm', 'vllm'],
   ['vllm project', 'vllm'],
   ['voyage ai', 'voyage'],
-  ['windsurf', 'windsurf'],
 ]);
 
 const productAssets = new Map([
-  ['adobe-firefly', 'adobefirefly'],
+  ['adobe-firefly', 'firefly'],
   ['claude', 'claude'],
   ['claude-code', 'claudecode'],
-  ['codex', 'codex'],
-  ['codex-cli', 'codex'],
+  ['codex', 'openai'],
+  ['codex-cli', 'openai'],
   ['dify', 'dify'],
-  ['gemini', 'googlegemini'],
+  ['gemini', 'gemini'],
   ['gemini-cli', 'geminicli'],
   ['gemini-cli-agent', 'geminicli'],
   ['goose', 'goose'],
@@ -88,74 +51,91 @@ const productAssets = new Map([
   ['openvoice', 'myshell'],
 ]);
 
-const darkAssets = new Map([['openai', 'openai-dark']]);
-const originalColors = new Set(['continue', 'invokeai', 'litellm', 'localai', 'ragflow']);
 const normalize = name => name.trim().toLowerCase().replace(/\s+/g, ' ');
 
-function addLogo(slot, asset, dark = false) {
-  const img = node('img', dark ? 'brand-logo brand-logo-dark' : 'brand-logo');
-  img.alt = '';
-  img.width = 24;
-  img.height = 24;
-  img.decoding = 'async';
-  img.addEventListener('load', () => slot.classList.add(dark ? 'loaded-dark' : 'loaded'));
-  img.addEventListener('error', () => img.remove());
-  slot.append(img);
-  img.src = `assets/logos/${asset}.svg`;
+function providerNames(provider) {
+  const name = String(provider ?? '').trim();
+  return providerAliases.has(normalize(name)) ? [name] : name.split(/\s*\/\s*/).filter(Boolean);
 }
 
-function brandMark(assets, fallback) {
+function initials(name) {
+  const words = name.match(/[\p{L}\p{N}]+/gu) || [];
+  return words.slice(0, 2).map(word => [...word][0]).join('').toUpperCase() || '?';
+}
+
+function addLogo(slot, file, dark = false) {
+  const img = node('img', dark ? 'brand-logo brand-logo-dark' : 'brand-logo');
+  img.alt = '';
+  img.width = 28;
+  img.height = 28;
+  img.decoding = 'async';
+  img.addEventListener('load', () => img.classList.add('loaded'), {once: true});
+  img.addEventListener('error', () => img.remove(), {once: true});
+  slot.append(img);
+  img.src = 'assets/logos/' + file;
+}
+
+function brandMark(names, productAsset) {
   const mark = node('span', 'provider-mark');
   mark.setAttribute('aria-hidden', 'true');
-  if (assets.length > 1) mark.classList.add('partner-mark');
-
-  for (const asset of assets) {
+  const seen = new Set();
+  for (const name of names.length ? names : ['']) {
+    const asset = productAsset || providerAliases.get(normalize(name)) || normalize(name);
+    if (seen.has(asset)) continue;
+    seen.add(asset);
     const slot = node('span', 'brand-slot');
-    slot.append(icon(fallback));
+    slot.append(node('span', 'brand-initials', initials(name)));
     mark.append(slot);
-    if (!asset) continue;
+    if (!Object.hasOwn(brandArtwork, asset)) continue;
+    const art = brandArtwork[asset];
     slot.dataset.logo = asset;
-    const dark = darkAssets.get(asset);
-    if (originalColors.has(asset)) slot.classList.add('brand-original');
-    addLogo(slot, asset);
-    if (dark) {
-      slot.classList.add('brand-variants');
-      addLogo(slot, dark, true);
-    }
+    addLogo(slot, art.file);
+    if (art.dark) addLogo(slot, art.dark, true);
   }
   return mark;
 }
 
-export function providerMark(name, fallback = 'bot') {
-  const label = normalize(String(name ?? ''));
-  if (providerAssets.has(label)) return brandMark([providerAssets.get(label)], fallback);
-  const assets = [...new Set(label.split('/').map(name => providerAssets.get(normalize(name))).filter(Boolean))].slice(0, 2);
-  return brandMark(assets.length ? assets : [null], fallback);
+export function providerMark(provider) {
+  return brandMark(providerNames(provider));
 }
 
-export function sourceMark(name) {
-  return providerMark(name, 'globe');
+export function offerMark(item) {
+  const names = providerNames(item.provider);
+  const terms = [item.title, item.plan].join(' ');
+  for (const [brand, pattern] of [
+    ['Adobe', /\bAdobe Express\b/i], ['Canva', /\bCanva\b/i],
+    ['Gemini', /\b(?:Google AI (?:Plus|Pro)|Gemini)\b/i],
+    ['Perplexity', /\bPerplexity\b/i], ['Xiaomi', /\bXiaomi\b/i]
+  ]) {
+    if (pattern.test(terms)) names.push(brand);
+  }
+  return brandMark(names);
 }
 
 export function modelMark(item) {
   const provider = normalize(item.provider);
   const title = item.title.trim();
-  if (provider === 'anthropic' && /^claude\b/i.test(title)) return providerMark('Claude', 'cpu');
-  if (provider === 'meta' && /^llama\b/i.test(title)) return brandMark(['llama'], 'cpu');
-  const googleFamily = provider === 'google' && /^(gemma|gemini)\b/i.exec(title);
-  if (googleFamily) return brandMark([googleFamily[1].toLowerCase() === 'gemma' ? 'gemma' : 'googlegemini'], 'cpu');
-  return providerMark(item.provider, 'cpu');
+  if (provider === 'anthropic' && /^claude\b/i.test(title)) return providerMark('Claude');
+  if (provider === 'google' && /^gemini\b/i.test(title)) return providerMark('Gemini');
+  return providerMark(item.provider);
 }
 
-export function productMark(item, fallback = 'layers') {
+export function productMark(item) {
   const asset = productAssets.get(item.id);
-  return asset ? brandMark([asset], fallback) : providerMark(item.provider, fallback);
+  return asset ? brandMark([item.title], asset) : providerMark(item.provider);
 }
 
 export function newsMark(item) {
-  if (item.provider === 'GitHub' && item.tags?.includes('Copilot')) return providerMark('GitHub Copilot', 'globe');
+  if (item.provider === 'GitHub' && item.tags?.includes('Copilot')) return providerMark('GitHub Copilot');
   if (item.provider === 'Google' && (/\bGemini\b/i.test(item.title) || item.products?.includes('Google Gen AI Python SDK'))) {
-    return providerMark('Gemini', 'globe');
+    return providerMark('Gemini');
   }
-  return providerMark(item.provider, 'globe');
+  return providerMark(item.provider);
+}
+
+export function recordMark(group, item) {
+  if (group === 'offers') return offerMark(item);
+  if (group === 'models') return modelMark(item);
+  if (group === 'news') return newsMark(item);
+  return productMark(item);
 }

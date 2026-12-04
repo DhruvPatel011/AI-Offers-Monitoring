@@ -42,7 +42,7 @@ function download(item, label = 'Download') {
 }
 
 function intro(item) {
-  return box('dev-identity', productMark(item, developerSections[item.section]?.[1] || 'git'),
+  return box('dev-identity', productMark(item),
     box('', node('p', 'tools-meta', item.provider + ' · ' + item.category), node('h2', '', item.title)));
 }
 
@@ -209,7 +209,8 @@ export function developerView({config, query, hash, getOffers}) {
         feedback.textContent = 'Could not load this Markdown file for copying.';
       }
     }));
-    const body = box('dev-detail', node('p', 'tools-meta', item.provider + ' · ' + item.category),
+    const body = box('dev-detail', box('dev-identity', productMark(item),
+      node('p', 'tools-meta', item.provider + ' · ' + item.category)),
       node('p', '', item.summary), node('p', 'tools-meta', item.verified ? 'Source reviewed ' + fmt(item.verified) : 'Source review date unavailable.'),
       actions, fallback, feedback);
     const factList = node('dl', 'detail-terms');

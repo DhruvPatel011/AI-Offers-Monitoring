@@ -34,7 +34,6 @@
 .news-item-copy { display: grid; align-content: start; gap: 5px; min-width: 0; }
 .news-item-copy h3, .news-item-copy h4 { margin: 0; }
 .news-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 8px; color: var(--muted); font-size: 12px; }
-.news-meta .provider-mark { --brand-tile: 26px; --brand-glyph: 18px; }
 .news-meta > time { font-variant-numeric: tabular-nums; }
 .news-region { border: 1px solid var(--line); border-radius: 4px; padding-inline: 4px; }
 .news-title {
