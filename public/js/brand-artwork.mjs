@@ -97,3 +97,20 @@ export const brandArtwork = {
   'windsurf': { file: 'windsurf.png', dark: 'windsurf-dark.png' },
   'xiaomi': { file: 'xiaomi.png' }
 };
+
+// Site-created pictograms for providers and products without a usable mark.
+export const defaultBrandIllustration = 'illustration-general.png';
+export const brandIllustrations = new Map([
+  ['adobe', 'illustration-design.png'],
+  ['adobe-express', 'illustration-design.png'],
+  ['anthropic', 'illustration-research.png'],
+  ['automatic', 'illustration-canvas.png'],
+  ['claude', 'illustration-chat.png'],
+  ['claudecode', 'illustration-terminal.png'],
+  ['cloudflare', 'illustration-network.png'],
+  ['firefly', 'illustration-generative.png'],
+  ['fooocus contributors', 'illustration-focus.png'],
+  ['microsoft', 'illustration-compute.png'],
+  ['microsoft copilot', 'illustration-assistant.png'],
+  ['whispercpp', 'illustration-audio.png']
+]);

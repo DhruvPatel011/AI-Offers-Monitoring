@@ -130,7 +130,7 @@ Avoid inconsistent corner radii, double borders, unnecessary nested cards and ar
 
 - Use recognizable authentic logos for OpenAI/ChatGPT, Claude/Anthropic, Gemini/Google, Perplexity, GitHub, Microsoft Copilot, Grok, DeepSeek, Cursor, Windsurf, Lovable, Replit, ElevenLabs, Midjourney, Adobe, Jio, Airtel and future providers when appropriate and permitted.
 - Bundle PNG or WebP files from official sources and document their origin. Check usage terms and the brand or product each mark identifies.
-- Normalize aliases through the central registry. Give each verified partner its own tile. Use supplied theme variants and text initials where usable artwork is unavailable.
+- Normalize aliases through the central registry. Give each verified partner its own tile. Use supplied theme variants and locally drawn PNG pictograms where usable artwork is unavailable. Show initials if the pictogram cannot load.
 - Use a 36×36 px tile with a contained image. Preserve the artwork's original proportions and colors.
 - Decorative logo beside visible provider text: empty alt or `aria-hidden`. Standalone meaningful logo: accessible provider name. Never use a logo alone to communicate verification.
 - Maintain strict CSP. Do not load remote executable scripts or open broad CSP permissions to fix icons. If existing remote images cannot load, migrate to vetted local assets. Sanitize any external SVG before bundling.

@@ -1,12 +1,13 @@
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
-import { brandArtwork } from '../public/js/brand-artwork.mjs';
+import { brandArtwork, brandIllustrations, defaultBrandIllustration } from '../public/js/brand-artwork.mjs';
 import { providerMark, recordMark } from '../public/js/brand.mjs';
 
 test('the brand registry references only bundled raster images', () => {
   const directory = new URL('../public/assets/logos/', import.meta.url);
-  const files = Object.values(brandArtwork).flatMap(({file, dark}) => dark ? [file, dark] : [file]);
+  const files = [...Object.values(brandArtwork).flatMap(({file, dark}) => dark ? [file, dark] : [file]),
+    ...brandIllustrations.values(), defaultBrandIllustration];
   assert.deepEqual([...new Set(files)].sort(),
     readdirSync(directory).filter(file => /\.(png|webp|svg)$/i.test(file)).sort());
   for (const file of files) {
@@ -23,8 +24,17 @@ test('the brand registry references only bundled raster images', () => {
 function mockDocument(t) {
   globalThis.document = {
     createElement(tag) {
-      return { tag, children: [], dataset: {}, append(...children) { this.children.push(...children); },
-        setAttribute() {}, addEventListener() {} };
+      const listeners = new Map();
+      return { tag, children: [], dataset: {}, classList: new Set(), append(...children) {
+        for (const child of children) child.parent = this;
+        this.children.push(...children);
+      }, setAttribute() {}, addEventListener(event, listener) {
+        listeners.set(event, listener);
+      }, dispatchEvent(event) {
+        listeners.get(event.type)?.();
+      }, remove() {
+        this.parent.children = this.parent.children.filter(child => child !== this);
+      } };
     }
   };
   t.after(() => { delete globalThis.document; });
@@ -58,8 +68,24 @@ test('project artwork is shared across surfaces and missing art keeps a quiet fa
   }
   const whisper = recordMark('tools', {id: 'whisper-cpp', provider: 'ggml-org', title: 'Whisper.cpp'}).children[0];
   assert.equal(whisper.dataset.brand, 'whispercpp');
-  assert.equal(whisper.children[0].textContent, 'WC');
-  assert.equal(whisper.children.some(child => child.tag === 'img'), false);
+  assert.ok(whisper.children.find(child => child.tag === 'img').src.endsWith('/illustration-audio.png'));
+});
+
+test('known gaps and failed official images use local pictograms', t => {
+  mockDocument(t);
+  for (const [provider, file] of [
+    ['Adobe Express', 'design'], ['Claude', 'chat'], ['Anthropic', 'research'], ['Microsoft', 'compute'],
+    ['Cloudflare', 'network'], ['Unknown provider', 'general']
+  ]) {
+    const image = providerMark(provider).children[0].children.find(child => child.tag === 'img');
+    assert.ok(image.classList.has('brand-logo-illustration'));
+    assert.ok(image.src.endsWith('/illustration-' + file + '.png'));
+  }
+  const airtel = providerMark('Airtel').children[0];
+  const image = airtel.children.find(child => child.tag === 'img');
+  assert.ok(image.src.endsWith('/airtel.png'));
+  image.dispatchEvent(new Event('error'));
+  assert.ok(airtel.children.find(child => child.tag === 'img').src.endsWith('/illustration-general.png'));
 });
 
 test('Windsurf and Devin use distinct artwork in the shared provider tile', () => {

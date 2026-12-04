@@ -1,4 +1,4 @@
-import { brandArtwork } from './brand-artwork.mjs';
+import { brandArtwork, brandIllustrations, defaultBrandIllustration } from './brand-artwork.mjs';
 import { node } from './ui.mjs';
 
 const providerAliases = new Map([
@@ -88,14 +88,19 @@ function initials(name) {
   return words.slice(0, 2).map(word => [...word][0]).join('').toUpperCase() || '?';
 }
 
-function addLogo(slot, file, dark = false) {
-  const img = node('img', dark ? 'brand-logo brand-logo-dark' : 'brand-logo');
+function addLogo(slot, file, {dark = false, illustration = false, onError} = {}) {
+  const img = node('img', 'brand-logo');
+  if (dark) img.classList.add('brand-logo-dark');
+  if (illustration) img.classList.add('brand-logo-illustration');
   img.alt = '';
   img.width = 28;
   img.height = 28;
   img.decoding = 'async';
   img.addEventListener('load', () => img.classList.add('loaded'), {once: true});
-  img.addEventListener('error', () => img.remove(), {once: true});
+  img.addEventListener('error', () => {
+    img.remove();
+    onError?.();
+  }, {once: true});
   slot.append(img);
   img.src = new URL(file, logoDirectory).href;
 }
@@ -112,11 +117,15 @@ function brandMark(names, productAsset) {
     slot.dataset.brand = asset;
     slot.append(node('span', 'brand-initials', initials(name)));
     mark.append(slot);
-    if (!Object.hasOwn(brandArtwork, asset)) continue;
-    const art = brandArtwork[asset];
     slot.dataset.logo = asset;
-    addLogo(slot, art.file);
-    if (art.dark) addLogo(slot, art.dark, true);
+    const illustrate = () => addLogo(slot, brandIllustrations.get(asset) ?? defaultBrandIllustration, {illustration: true});
+    if (Object.hasOwn(brandArtwork, asset)) {
+      const art = brandArtwork[asset];
+      addLogo(slot, art.file, {onError: illustrate});
+      if (art.dark) addLogo(slot, art.dark, {dark: true});
+    } else {
+      illustrate();
+    }
   }
   return mark;
 }

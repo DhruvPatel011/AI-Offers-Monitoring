@@ -427,7 +427,7 @@ p.sub {
 .brand-initials { grid-area: 1 / 1; font-size: 11px; font-weight: 750; line-height: 1; }
 .brand-logo { inline-size: 28px; block-size: 28px; grid-area: 1 / 1; object-fit: contain; display: none; }
 .brand-logo.loaded:not(.brand-logo-dark) { display: block; }
-.brand-slot:has(.brand-logo.loaded:not(.brand-logo-dark)) { background: #fff; }
+.brand-slot:has(.brand-logo.loaded:not(.brand-logo-dark, .brand-logo-illustration)) { background: #fff; }
 .brand-slot:has(.brand-logo.loaded:not(.brand-logo-dark)) .brand-initials,
 html[data-theme=dark] .brand-slot:has(.brand-logo-dark.loaded) .brand-initials { visibility: hidden; }
 html[data-theme=dark] .brand-slot:has(.brand-logo-dark.loaded) { background: #202020; }

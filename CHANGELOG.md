@@ -6,6 +6,8 @@
 
 ### Changed — 2026-12-04
 
+- T78 replaces 46 initials-only slots with locally drawn PNG pictograms, keeps permitted original logos first, and uses an illustration if an official image fails to load. All 56 Node tests passed, and Chrome verified 112 local images across both themes and all nine modules.
+
 - T77 audits logo rendering across the site and standardizes provider, model-family and offer-partner resolution. Bundles LightRAG, SadTalker and Playwright logos plus the current llama.cpp light and dark variants. The Airtel offer’s second tile now identifies Adobe Express specifically. All 100 bundled logo files decoded in Chrome and all 55 Node tests passed. Adobe Express artwork remains subject to Adobe authorization. [Logo sources and licenses](public/assets/logos/README.md)
 
 - T76 separates Offers scan attempt, offer verification and publication times. Discover shows verified current and upcoming terms, Needs Recheck retains uncertain availability, and History includes expired records. Summary counts update with the search and filters, and bookmarks use the same results state. The collector uses a shared request budget and defers blocked sources, and the publisher keeps the offer snapshot moving when an optional collector times out. The hosted workflow verified all 16 records and published matching GitHub and Vercel snapshots. [Hosted run](https://github.com/DhruvPatel011/AI-Offers-Monitoring/actions/runs/47356229079)
