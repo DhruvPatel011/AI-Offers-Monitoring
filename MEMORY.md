@@ -28,8 +28,8 @@
 
 ## 3. Latest handoff — 2026-12-04 IST
 
-- T67 traced production staleness to matching old GitHub and Vercel snapshots and observed roughly 22–25 hour scheduled gaps. The local repair adds a default-branch push scan, latest-tip backup guard, revalidation and separate lifecycle and verification reporting. The owner authorized the T67 release to `main`.
-- An isolated live run verified 16 records, including six active, reached 65 of 67 sources, and collected 208 News records from 23 feeds. Perplexity enterprise pricing and Adobe Firefly India plans returned HTTP 403. Production Chrome reproduced no Permissions-Policy warning. See [AUDIT.md](AUDIT.md) for evidence and campaign decisions.
+- T67 shipped in `fecf9fb`. Hosted push run `47261139505` published `140d627` at 09:12 IST with 16 verified offers, six active (five confirmed in India), 64 of 67 sources reached and 208 News records. Discord was skipped. Chrome on production passed all nine routes at 390 and 1440 px and reproduced no Permissions-Policy warnings. Vercel and GitHub returned identical snapshots.
+- Perplexity enterprise pricing, Adobe Firefly India plans and Midjourney trial documentation returned HTTP 403 from the runner. Keep these coverage gaps visible. Confirm timestamps from future scheduled runs. The prior observed scheduled gaps were roughly 22–25 hours. See [AUDIT.md](AUDIT.md) for campaign evidence.
 
 ### Historical baseline on 2026-12-02 IST
 
