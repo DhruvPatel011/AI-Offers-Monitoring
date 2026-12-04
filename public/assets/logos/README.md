@@ -15,6 +15,7 @@ Midjourney is a trademark of Midjourney, Inc. AI Offers Monitoring operates inde
 | aaif.png | [Official source](https://cdn.sanity.io/images/4o10fa7h/production/cc9de238d88dab9eebd13cb1e1cfd858ba39509e-32x32.png?w=64&h=64) | Original PNG |
 | agent-skills.png | [Official source](https://agentskills.io/mintlify-assets/_mintlify/favicons/agent-skills/YI_e806pMNwgtBx4/_generated/favicon/android-chrome-192x192.png) | Original PNG |
 | ai2.png | [Official source](https://allenai.org/icon.png?56c26b049606f4e5) | Original PNG |
+| aider.png | [Aider’s official website wordmark](https://github.com/Aider-AI/aider/blob/main/aider/website/assets/logo.svg) | PNG export from original SVG, [upstream license](LICENSE-aider.txt) |
 | airtel.png | [Official source](https://s3-ap-southeast-1.amazonaws.com/bsy/iportal/images/airtel-logo1.png) | PNG export from original PNG |
 | amazon.png | [Official source](https://www.aboutamazon.in/_next/static/media/apple-touch-icon.706b1b87.png) | Original PNG |
 | anythingllm.webp | [AnythingLLM documentation icon](https://docs.anythingllm.com/favicon.png) | Original WebP |

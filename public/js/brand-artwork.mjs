@@ -3,6 +3,7 @@ export const brandArtwork = {
   'aaif': { file: 'aaif.png' },
   'agent-skills': { file: 'agent-skills.png' },
   'ai2': { file: 'ai2.png' },
+  'aider': { file: 'aider.png' },
   'airtel': { file: 'airtel.png' },
   'amazon': { file: 'amazon.png' },
   'anythingllm': { file: 'anythingllm.webp' },

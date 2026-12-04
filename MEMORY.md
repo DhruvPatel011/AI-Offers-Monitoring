@@ -28,6 +28,8 @@
 
 ## 3. Latest handoff — 2026-12-04 IST
 
+- T74 traced the screenshot fallbacks and added Aider’s official wordmark. Chrome confirmed Tools, Developer and search at 390 px dark and 1440 px light. All 49 Node tests passed. Further replacements for Adobe, Claude and Microsoft need permitted assets. No official brand mark was verified for AUTOMATIC1111 or Fooocus.
+
 - T73 adds six official marks and corrects the Windsurf / Devin pair with the official Windsurf theme variants. Local Chrome decoded all 94 bundled image files and checked logo or initials for 484 catalog and source records. Both themes passed at 320–1920 px and all 49 Node tests passed. The remaining initials cover records without a verified usable asset. Adobe, Anthropic, Microsoft and Cloudflare require permission for logo use under their linked [brand guidance](public/assets/logos/README.md).
 
 - T72 restores four compact Offers cards per row on wide desktops and the 620 px right-side drawer. The Offers page and drawer hide scrollbar tracks while preserving scrolling. The central registry ships 87 official PNG/WebP files in 36 px tiles with initials for unavailable artwork. Local Chrome verified both themes at 320–1920 px, all logo files, partnership and search marks, and keyboard drawer scrolling. All 48 Node and 65 Python tests passed. Check the hosted Offers page after Vercel publishes the GitHub update.

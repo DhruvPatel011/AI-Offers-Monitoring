@@ -16,6 +16,7 @@
 
 | ID | Status | Task / acceptance evidence |
 | --- | --- | --- |
+| T74 | DONE | Bundled Aider’s official wordmark. Chrome verified Tools and Developer details and global search at 390 and 1440 px in dark and light themes. All 49 Node tests passed. The other pictured tiles use initials. Adobe, Anthropic and Microsoft require logo-use permission. The official AUTOMATIC1111 and Fooocus repositories did not provide a verified logo. |
 | T73 | DONE | Added official artwork for AnythingLLM, Idiap, Midjourney, MinerU, Silero and Wan, and distinct Windsurf artwork in both themes. Chrome decoded all 94 local image files, checked logo or initials for 484 bundled records, and verified navigation, search, drawers and layout at 320–1920 px. All 49 Node tests passed. Python was outside this asset-only change. |
 | T72 | DONE | Restored the compact four-column Offers grid and right-side drawer with hidden, usable scrollbars. Bundled 87 official raster files for 85 brands and products, with 36×36 px tiles and initials where artwork is unavailable. Chrome verified 320–1920 px in both themes, global search, partner pairs and a blocked-image fallback. All 48 Node and 65 Python tests passed. |
 | T71 | DONE | Matched the card and detail layouts to the supplied references and unified displayed dates. Local Chrome verified both themes at 320–1440 px, all 16 bundled offer detail links, countdown rollover, narrow scrolling, bookmarks, share fallback, history and My Hub date entry. Sampled detail views passed axe. All 47 Node and 65 Python tests passed. |

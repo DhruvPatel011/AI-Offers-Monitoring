@@ -6,6 +6,8 @@
 
 ### Changed — 2026-12-04
 
+- T74 adds Aider’s original project wordmark as a bundled PNG. Verified Tools and Developer details and global search in desktop light and mobile dark Chrome. All 49 Node tests passed.
+
 - T73 adds official raster artwork for AnythingLLM, Idiap, Midjourney, MinerU, Silero and Wan. Windsurf now uses its official light and dark symbols alongside Devin's publisher mark. Local Chrome decoded all 94 logo files and checked all 484 bundled catalog and source records. All 49 Node tests passed.
 
 - T72 restores the compact four-column Offers grid and right-side details drawer while keeping the redesigned cards and detail sections. Scrollbars are hidden on Offers with keyboard, pointer and touch scrolling retained. A shared registry uses locally bundled official PNG/WebP marks, side-by-side partner tiles and an initials fallback. Chrome checked 87 image files, both themes at 320–1920 px, global search and drawer accessibility. The 48 Node and 65 Python tests passed.
