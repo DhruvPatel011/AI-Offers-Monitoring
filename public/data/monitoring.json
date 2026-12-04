@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-04T15:08:48+00:00",
+  "checked": "2026-12-04T19:29:27+00:00",
   "runs": [
+    {
+      "checked": "2026-12-04T19:29:24+00:00",
+      "started": "2026-12-04T19:29:04+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 20.3
+    },
     {
       "checked": "2026-12-04T15:08:48+00:00",
       "started": "2026-12-04T15:08:31+00:00",
@@ -1193,23 +1200,23 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-04T15:08:48+00:00",
-      "lastSuccess": "2026-12-04T15:08:48+00:00",
+      "checked": "2026-12-04T19:29:27+00:00",
+      "lastSuccess": "2026-12-04T19:29:27+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-04T15:08:48+00:00",
-      "lastSuccess": "2026-12-04T15:08:48+00:00",
+      "checked": "2026-12-04T19:29:27+00:00",
+      "lastSuccess": "2026-12-04T19:29:27+00:00",
       "incidents": [
         {
-          "id": "d8gph0w0uzdx",
-          "title": "Cloudflare Observability Dashboard / API",
-          "state": "investigating",
-          "updated": "2026-12-04T12:53:01+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx"
+          "id": "9g6zesv79jq6",
+          "title": "Elevated R2 latency for North America region",
+          "state": "monitoring",
+          "updated": "2026-12-04T19:15:19+00:00",
+          "url": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6"
         },
         {
           "id": "0ocqieaifg7h",
@@ -1224,8 +1231,8 @@
   ],
   "apiModels": {
     "source": "https://openrouter.ai/api/v1/models",
-    "checked": "2026-12-03T18:25:37+00:00",
-    "lastSuccess": "2026-12-03T18:25:37+00:00",
+    "checked": "2026-12-04T19:29:27+00:00",
+    "lastSuccess": "2026-12-04T19:29:27+00:00",
     "records": [
       "baidu/ernie-5.5-flash-preview:free",
       "google/gemma-4-26b-a4b-it:free",
