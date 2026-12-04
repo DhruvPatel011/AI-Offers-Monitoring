@@ -12,6 +12,7 @@ import time
 
 from monitor_collector import utc_timestamp
 from scanner import CANDIDATES, stamp, valid_state, write
+from offers_pipeline import instant
 
 
 STATE = 'public/data.json'
@@ -34,9 +35,16 @@ def backup_needed(path=Path(STATE), now=None):
         checked = utc_timestamp(state.get('checked')) if valid_state(state) else None
         if not checked or not state.get('successful'):
             return True
-        age = (now or datetime.now(timezone.utc)) - datetime.fromisoformat(checked)
-        return not timedelta(0) <= age <= timedelta(minutes=75)
-    except (OSError, ValueError):
+        now = now or datetime.now(timezone.utc)
+        max_age = timedelta(minutes=75)
+        if not timedelta(0) <= now - datetime.fromisoformat(checked) <= max_age:
+            return True
+        offers = [row for row in state['offers'] if row.get('status') != 'Ended']
+        return bool(state.get('offerSchema') == 2 and offers and not any(
+            row.get('verifiedAt') and not row.get('stale') and row.get('verification') == 'verified'
+            and timedelta(0) <= now - instant(row['verifiedAt']) <= max_age for row in offers
+        ))
+    except (OSError, ValueError, TypeError):
         return True
 
 
@@ -137,8 +145,14 @@ def publish(branch, credentials=None, *, backup=False):
         if Path(CANDIDATES).exists():
             outputs.append(CANDIDATES)
         monitoring_args = [duration, started] + ([recovered] if recovered else [])
-        for script, path, args in (('news_collector.py', NEWS_STATE, []), ('monitor_collector.py', MONITOR_STATE, monitoring_args)):
-            collector = subprocess.run([sys.executable, script, *args], check=False)
+        for script, path, args, timeout in (
+            ('news_collector.py', NEWS_STATE, [], 150), ('monitor_collector.py', MONITOR_STATE, monitoring_args, 90)
+        ):
+            try:
+                collector = subprocess.run([sys.executable, script, *args], check=False, timeout=timeout)
+            except subprocess.TimeoutExpired:
+                print(f'::warning::{script} exceeded its time budget. Keeping its published snapshot.')
+                continue
             if collector.returncode == 0:
                 outputs.append(path)
             else:
@@ -150,6 +164,10 @@ def publish(branch, credentials=None, *, backup=False):
                 raise RuntimeError('Pending alerts require a newly persisted snapshot')
             if updated.returncode != 1:
                 updated.check_returncode()
+        snapshot = json.loads(Path(STATE).read_bytes())
+        if snapshot.get('offerSchema') == 2:
+            snapshot['publishedAt'] = stamp()
+            write(Path(STATE), snapshot)
         pushed = commit_and_push(outputs, ref, credentials, 'Update offer monitor data [skip ci]')
         if pushed is None:
             print('Scan snapshot is unchanged')

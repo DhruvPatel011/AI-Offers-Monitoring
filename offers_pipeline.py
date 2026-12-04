@@ -164,7 +164,8 @@ def validate_offer(record, evidence, today, now=None, source_content=None):
         status = 'Unknown'
     # Access labels describe existing terms and do not create a new alert version.
     access = {'access': record['access']} if 'access' in record else {}
-    return {**terms, **access, 'status': status, 'version': fingerprint(terms)}
+    lifecycle = {'lifecycle': status} if extended else {}
+    return {**terms, **access, **lifecycle, 'status': status, 'version': fingerprint(terms)}
 
 
 def nearby(terms, evidence):

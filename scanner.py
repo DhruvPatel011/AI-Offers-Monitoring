@@ -9,7 +9,7 @@ from source_reader import SourceReadError, fetch, extract, retry_deferred, sha, 
 from offers_pipeline import (
     ACTIVE, BASE_FIELDS as OFFER_FIELDS, ENDED, IST, OPENAI_FREE_REFERRAL,
     PROMOTION, SAFE_STALE, UPCOMING, XML_TYPES, airtel_adobe, boundary, fingerprint, google_student,
-    instant, offer_terms, offer_url, openai_free_referral, parse_feed, validate_offer,
+    instant, offer_date, offer_terms, offer_url, openai_free_referral, parse_feed, validate_offer,
 )
 
 ROOT = Path(__file__).resolve().parent
@@ -86,9 +86,20 @@ def valid_state(state):
         last_success = instant(state.get('lastSuccess') or 'Unknown')
         if not checked or (last_success and last_success > checked):
             return False
+        if state.get('startedAt') is not None and instant(state['startedAt']) > checked:
+            return False
+        if state.get('publishedAt') is not None and instant(state['publishedAt']) < checked:
+            return False
         for row in offers:
-            if 'availability' in row and (not instant(row.get('verifiedAt')) or not instant(row.get('firstSeen'))):
-                return False
+            offer_date(row['start'])
+            offer_date(row['expiry'])
+            if 'availability' in row:
+                verified_at = instant(row.get('verifiedAt'))
+                first_seen = instant(row.get('firstSeen'))
+                if not verified_at or not first_seen or not first_seen <= verified_at <= checked:
+                    return False
+                boundary(row['claimDeadline'])
+                boundary(row['benefitExpiry'])
     except (TypeError, ValueError, OverflowError):
         return False
     failed = sum(bool(row.get('error')) for row in state['sources'])
@@ -216,6 +227,8 @@ def run(previous=None):
     seen = set(old.get('seenOffers', []))
     alerts = []
     hook = os.environ.get('DISCORD_ENABLED') == 'true'
+    failed_campaigns = {}
+    verified_sources = set()
     for record, evidence in entries:
         offer_id = record['id']
         prior = old_offers.get(offer_id)
@@ -223,13 +236,13 @@ def run(previous=None):
         if verified is None:
             url = discovery_url(offer_terms(record)['source'])
             row = candidates.get(url, {})
-            candidates[url] = {**row, 'url': url, 'provider': record['provider'], 'title': record['title'],
-                               'firstSeen': row.get('firstSeen', checked), 'lastSeen': checked, 'lastChecked': checked,
-                               'reason': 'Official terms could not be reverified' if prior else 'Evidence gate did not pass'}
+            failed_campaigns[url] = {**row, 'url': url, 'provider': record['provider'], 'title': record['title'],
+                                     'firstSeen': row.get('firstSeen', checked), 'lastSeen': checked, 'lastChecked': checked,
+                                     'reason': 'Official terms could not be reverified' if prior else 'Evidence gate did not pass'}
             continue
 
         url = verified['source']
-        candidates.pop(discovery_url(url), None)
+        verified_sources.add(discovery_url(url))
         verified['verification'] = 'verified'
         if 'availability' in verified:
             verified['verifiedAt'] = checked
@@ -254,20 +267,26 @@ def run(previous=None):
             if 'availability' in prior:
                 closed = boundary(prior['claimDeadline'])
                 benefit_end = boundary(prior['benefitExpiry']) if prior['availability'] == 'benefit' else None
-                status = ENDED if any(at and now >= at for at in (closed, benefit_end)) else prior['status']
+                status = ENDED if any(at and now >= at for at in (closed, benefit_end)) else prior.get('lifecycle', prior['status'])
                 reviewed[offer_id] = {**prior, 'status': status if status in SAFE_STALE else 'Needs recheck',
                                       'verification': 'needs-recheck', 'stale': True}
             else:
-                reviewed[offer_id] = {**prior, 'status': 'Needs recheck', 'verification': 'needs-recheck'}
+                status = ENDED if prior['status'] == ENDED or ((end := boundary(prior['expiry'])) and now >= end) else 'Needs recheck'
+                reviewed[offer_id] = {**prior, 'status': status, 'verification': 'needs-recheck'}
 
+    for url in verified_sources:
+        candidates.pop(url, None)
+    candidates.update(failed_campaigns)
     queue = sorted(candidates.values(), key=lambda row: (row['lastSeen'], row['url']), reverse=True)[:MAX_CANDIDATES]
     for candidate in queue:
         candidate['verification'] = 'unverified'
     successful = sum(not page['error'] for page in pages)
     last_success = max(
-        filter(None, [old.get('lastSuccess'), *(page.get('last_success') for page in (*pages, *old_pages.values()))]),
+        filter(None, [old.get('lastSuccess'), *(page.get('last_success') for page in (*pages, *old_pages.values())
+                                               if page.get('digest') != EMPTY_PAGE_DIGEST)]),
         key=instant, default=None)
-    data = {'schema': 1, 'offerSchema': 2, 'checked': checked, 'lastSuccess': last_success,
+    data = {'schema': 1, 'offerSchema': 2, 'startedAt': scan_time.isoformat(timespec='seconds'),
+            'checked': checked, 'lastSuccess': last_success,
             'sources': pages, 'offers': list(reviewed.values()),
             'notified': sorted(notified), 'seenOffers': sorted(seen),
             'successful': successful, 'failed': len(pages) - successful}

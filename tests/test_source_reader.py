@@ -57,6 +57,14 @@ class FetchTests(unittest.TestCase):
         self.assertEqual(self.get.call_count, 3)
         self.assertEqual([call.args for call in self.sleep.call_args_list], [(1,), (2,)])
 
+    @patch('source_reader.monotonic', side_effect=[0, 0, 35])
+    def test_retry_does_not_reset_source_time_budget(self, clock):
+        self.get.side_effect = requests.Timeout()
+        with self.assertRaisesRegex(SourceReadError, 'time budget exhausted'):
+            fetch(URL)
+        self.get.assert_called_once()
+        self.sleep.assert_not_called()
+
     def test_does_not_retry_access_denials_rate_limits_or_retry_after(self):
         for status, headers, reason in [
             (403, {}, 'access blocked'),
@@ -67,8 +75,9 @@ class FetchTests(unittest.TestCase):
             with self.subTest(status=status):
                 self.get.reset_mock()
                 self.get.return_value = response(status, **headers)
-                with self.assertRaisesRegex(SourceReadError, reason):
+                with self.assertRaisesRegex(SourceReadError, reason) as error:
                     fetch(URL)
+                self.assertIsNotNone(error.exception.retry_at)
                 self.get.assert_called_once()
         self.sleep.assert_not_called()
 

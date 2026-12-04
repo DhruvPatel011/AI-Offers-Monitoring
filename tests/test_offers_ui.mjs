@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { accessLabel, offerShareHash, selectOffers } from '../public/js/offers.mjs';
+import { accessLabel, offerShareHash, offerSummary, selectOffers } from '../public/js/offers.mjs';
 import { claimDays, offerLifecycle, offerStatus, offerVerification } from '../public/js/offer-lifecycle.mjs';
-import { validSnapshot } from '../public/js/data.mjs';
+import { lastOfferVerification, validSnapshot } from '../public/js/data.mjs';
 import { readRoute } from '../public/js/routes.mjs';
 
 const reviewed = 'Active (reviewed terms)';
@@ -73,4 +73,38 @@ test('exact cutoffs use the IST day, while verification remains independent of e
   assert.equal(offerStatus(offer, '2026-12-05', now), 'Ended');
   assert.equal(offerVerification(offer, now), 'Needs recheck');
   assert.equal(offerStatus({...offer, verification: 'unverified'}, '2026-12-05', now), 'Unverified');
+});
+
+test('Discover, rechecks, History and Saved share the same composable filters', () => {
+  const retained = {...records[0], id: 'retained', state: 'Needs recheck'};
+  const catalog = [...records, retained];
+  const saved = new Set(['ended', 'retained']);
+  const select = (view, extra = {}) => selectOffers(catalog, {...filters, view, lifecycle: null, ...extra}, saved,
+    item => item.state, item => item.state === reviewed && item.id === 'trial').map(item => item.id);
+  assert.deepEqual(select('discover'), ['free', 'trial']);
+  assert.deepEqual(select('recheck'), ['retained']);
+  assert.deepEqual(select('history'), ['ended']);
+  assert.deepEqual(select('discover', {savedOnly: true, provider: 'A'}), ['ended', 'retained']);
+  assert.deepEqual(select('recheck', {lifecycle: 'All statuses', query: 'ended premium'}), ['ended']);
+  assert.deepEqual(select('discover', {lifecycle: 'Expiring soon', category: 'Trial'}), ['trial']);
+});
+
+test('partial and unavailable data distinguish known counts from uncertainty', () => {
+  const status = item => item.state;
+  const expiring = item => item.state === reviewed && item.id === 'trial';
+  const retained = {...records[0], state: 'Needs recheck'};
+  assert.equal(offerSummary(records, 'Upcoming', status, expiring, true), 0);
+  assert.equal(offerSummary([], 'Active', status, expiring, false), null);
+  assert.equal(offerSummary([retained], 'Active', status, expiring, true), null);
+  assert.equal(offerSummary([retained, records[0]], 'Active', status, expiring, true), 1);
+  assert.equal(offerSummary([retained, records[0]], 'Expiring soon', status, expiring, true), 1);
+  assert.equal(offerSummary([retained, records[1]], 'Expired', status, expiring, true), 1);
+});
+
+test('publication and offer verification timestamps have independent meanings', () => {
+  const data = JSON.parse(readFileSync(new URL('../public/data.json', import.meta.url)));
+  assert.equal(lastOfferVerification(data), data.offers[0].verifiedAt);
+  assert.equal(lastOfferVerification({...data, offers: []}), null);
+  assert.ok(validSnapshot({...data, publishedAt: data.checked}));
+  assert.ok(!validSnapshot({...data, publishedAt: '2026-11-01T00:00:00Z'}));
 });

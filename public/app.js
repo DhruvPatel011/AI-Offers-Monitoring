@@ -270,6 +270,7 @@ async function refresh(forceCatalogs = false) {
 
   updateHeader();
 
+  let configError;
   try {
     const c = await getJSON('config.json');
 
@@ -284,11 +285,16 @@ async function refresh(forceCatalogs = false) {
     }
 
     config = c;
+  } catch (error) {
+    configError = error.message;
+  }
 
-    const snapshot = await freshestSnapshot('data.json', config, validSnapshot, latest, true);
+  try {
+    const snapshot = await freshestSnapshot('data.json', config, validSnapshot, latest, forceCatalogs);
     latest = snapshot.data;
     origin = snapshot.origin;
-    loadError = snapshot.error ? `Cloud refresh failed (${snapshot.error}).` : '';
+    const error = snapshot.error || configError;
+    loadError = error ? `Cloud refresh failed (${error}).` : '';
   } catch (e) {
     loadError = navigator.onLine === false
       ? 'You’re offline. Reconnect to refresh the snapshot.'

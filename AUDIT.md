@@ -1,5 +1,12 @@
 # Offers system audit
 
+## Offers screenshot audit — 4 December 2026 IST
+
+- GitHub and Vercel both returned the same 15:31 IST scan, with 64 successful source checks, three failures and 16 reviewed offers. Vercel returned `no-cache, max-age=0, must-revalidate`; the raw GitHub response advertised 300 seconds. The preceding scheduled run started at 11:38 IST. The gap between published scans exceeded the app's three-hour evidence freshness window. The old UI then hid all current counts and used all reviewed records as Discover's default. [Production snapshot](https://ai-offers-monitoring.vercel.app/data.json) · [Scheduled runs](https://github.com/DhruvPatel011/AI-Offers-Monitoring/actions/workflows/scan.yml)
+- The isolated 20:01 IST live scan followed each campaign's independent evidence checks. All 16 records verified, six were active and five of those had confirmed India eligibility. The three 403s affected discovery sources for Perplexity enterprise pricing, Adobe Firefly India pricing and Midjourney trial terms. The scanner also probed Perplexity's official billing FAQ and Adobe's equivalent product and help pages, which returned 403. The observed blocks remain visible and the scanner schedules a later recheck. Airtel's official terms still verify the separate Airtel-issued Adobe and historical Perplexity promotions.
+- The UI keeps offer dates in IST and shows a last verification time even when a later attempt fails. The scan and publication timestamps remain separate. The publisher retains existing scan and notification safeguards and preserves the schema 1 envelope. GitHub's schedule remains best effort. Existing first-party raster artwork stays in use, and the Adobe and Claude initials remain pending permitted artwork.
+- 67 Python tests, 53 Node tests, JavaScript syntax, Actionlint and Git whitespace checks passed. Local Chromium covered 320, 390, 768 and 1440 px, searches, filter combinations, summaries, bookmarks, list/grid, drawer Escape, menu dismissal and refresh with fresh, partially failed, stale and unavailable snapshots.
+
 ## End-to-end follow-up — December 4, 2026 IST
 
 - Before the repair, GitHub and Vercel served the same offer scan from December 3 at 23:59 IST. It had 11 reviewed records and 39 of 42 sources reached. The three-hour verification window had elapsed, so the site could no longer confirm current availability. News on both hosts was from December 3 at 10:52 IST. These were publication gaps. Browser cache revalidation alone could not make either snapshot current.

@@ -6,6 +6,8 @@
 
 ### Changed — 2026-12-04
 
+- T76 separates Offers scan attempt, offer verification and publication times. Discover shows verified current and upcoming terms, Needs Recheck retains uncertain availability, and History includes expired records. Summary counts, combined filters and bookmarks use the same results state. The collector uses a shared request budget and defers blocked sources, and the publisher keeps the offer snapshot moving when an optional collector times out.
+
 - T75 replaces the global navbar with a persistent collapsible sidebar and mobile navigation drawer. The shared content header carries the date, search, refresh and theme controls. News shows a lead story beside stacked highlights and uses separate date-grouped feed cards with IST timestamps. The supplied original logo is bundled with smaller assets for navigation, the footer and favicons. Chrome tested all nine routes in both themes at 320–1920 px. All 50 Node and 65 Python tests passed.
 
 - T74 adds Aider’s original project wordmark as a bundled PNG. Verified Tools and Developer details and global search in desktop light and mobile dark Chrome. All 49 Node tests passed.

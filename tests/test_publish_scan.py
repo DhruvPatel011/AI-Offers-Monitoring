@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import patch
 
 import publish_scan
+from offers_pipeline import ACTIVE, offer_terms
 
 
 SCAN_FIXTURE = '''\
@@ -139,6 +140,22 @@ class PublishTests(unittest.TestCase):
         self.assertTrue(publish_scan.backup_needed(path, datetime(2026, 12, 2, 1, 16, tzinfo=timezone.utc)))
         path.write_text('{invalid', encoding='utf-8')
         self.assertTrue(publish_scan.backup_needed(path))
+
+    def test_backup_rechecks_offers_when_only_unrelated_sources_succeeded(self):
+        path = Path(publish_scan.STATE)
+        registry = json.loads((Path(publish_scan.__file__).parent / 'offers.json').read_bytes())
+        terms = offer_terms(next(row for row in registry if row['id'] == 'airtel-adobe-express-2026'))
+        checked = '2026-12-04T10:00:00+00:00'
+        offer = {**terms, 'version': 'fixture', 'status': ACTIVE, 'firstSeen': checked, 'verifiedAt': checked}
+        state = {**self.initial, 'offerSchema': 2, 'checked': checked, 'successful': 1, 'failed': 0,
+                 'sources': [{'url': 'https://openai.com/news/'}],
+                 'offers': [{**offer, 'verification': 'needs-recheck', 'stale': True}]}
+        path.write_text(json.dumps(state), encoding='utf-8')
+        now = datetime.fromisoformat(state['checked'])
+        self.assertTrue(publish_scan.backup_needed(path, now))
+        path.write_text(json.dumps({**state, 'offers': [{**offer, 'verification': 'verified', 'stale': False,
+                                                        'verifiedAt': state['checked']}]}), encoding='utf-8')
+        self.assertFalse(publish_scan.backup_needed(path, now))
 
     def test_push_failure_does_not_release_alert_step(self):
         original_git = publish_scan.git

@@ -37,6 +37,7 @@ RELATED_HOSTS = tuple(frozenset(group.split()) for group in (
     'www.adobe.com helpx.adobe.com',
 ))
 RETRYABLE_HTTP = {408, 500, 502, 503, 504}
+ACCESS_RECHECK_SECONDS = 6 * 3600
 BLOCKED_HEADING = re.compile(
     r'^(?:just a moment\b|access denied\b|attention required[!\s]+.*cloudflare|'
     r'verify (?:that )?you are (?:a )?human\b|captcha\b|request blocked\b|'
@@ -97,17 +98,19 @@ def fetch(url, etag='', modified='', *, hosts=HOSTS, content_types=HTML_TYPES):
     headers={'User-Agent':'AI-Offers-Watch-India/1.0 (personal offer monitoring; public pages only)','Accept':','.join(content_types)}
     if etag: headers['If-None-Match']=etag
     if modified: headers['If-Modified-Since']=modified
+    deadline = monotonic() + 35
     with requests.Session() as session:
         for attempt in range(3):
             try:
-                return _fetch_content(session, url, headers.copy(), hosts, content_types)
+                return _fetch_content(session, url, headers.copy(), hosts, content_types, deadline)
             except requests.HTTPError as error:
                 response = error.response
                 if response is None:
                     raise SourceReadError('HTTP request failed') from error
                 status = response.status_code
                 if status in (401, 403):
-                    raise SourceReadError(f'HTTP {status} (access blocked)') from error
+                    raise SourceReadError(f'HTTP {status} (access blocked)',
+                                          retry_time(response.headers.get('Retry-After'), ACCESS_RECHECK_SECONDS)) from error
                 if status == 429:
                     raise SourceReadError('HTTP 429 (rate limited)',
                                           retry_time(response.headers.get('Retry-After'), 3600)) from error
@@ -121,21 +124,25 @@ def fetch(url, etag='', modified='', *, hosts=HOSTS, content_types=HTML_TYPES):
                     raise SourceReadError(message) from error
             except requests.RequestException as error:
                 raise SourceReadError('HTTP request failed') from error
-            sleep(2 ** attempt)
+            delay = 2 ** attempt
+            if deadline - monotonic() <= delay:
+                raise SourceReadError('Source request time budget exhausted')
+            sleep(delay)
 
 
-def _fetch_content(session, url, headers, hosts, content_types):
+def _fetch_content(session, url, headers, hosts, content_types, deadline):
     if not valid_url(url, hosts):
         raise SourceReadError('Unapproved source URL')
     initial_host = urlsplit(url).hostname
     redirect_hosts = hosts
     if hosts is HOSTS:
         redirect_hosts = next((group for group in RELATED_HOSTS if initial_host in group), {initial_host})
-    deadline = monotonic() + 35
     for _ in range(5):
-        if monotonic() >= deadline:
+        remaining = deadline - monotonic()
+        if remaining <= 0:
             raise requests.Timeout()
-        with session.get(url, headers=headers, timeout=(8, 20), stream=True, allow_redirects=False) as response:
+        with session.get(url, headers=headers, timeout=(min(5, remaining), min(8, remaining)),
+                         stream=True, allow_redirects=False) as response:
             if response.status_code in (301, 302, 303, 307, 308):
                 location = response.headers.get('Location')
                 try:
@@ -158,7 +165,7 @@ def _fetch_content(session, url, headers, hosts, content_types):
                 message = 'Access blocked (challenge page)'
                 if response.status_code != 200:
                     message = f'HTTP {response.status_code} — {message}'
-                raise SourceReadError(message)
+                raise SourceReadError(message, retry_time(response.headers.get('Retry-After'), ACCESS_RECHECK_SECONDS))
             response.raise_for_status()
             if response.status_code != 200:
                 raise SourceReadError(f'HTTP {response.status_code} (expected a full page)')

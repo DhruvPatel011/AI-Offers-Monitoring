@@ -1,4 +1,4 @@
-import { calendarDate, fmt, scanTimestamp, snapshotStaleMs } from './data.mjs';
+import { calendarDate, fmtIST, scanTimestamp, snapshotStaleMs } from './data.mjs';
 
 export const activeOffer = 'Active (reviewed terms)';
 export const claimDeadline = item => item.claimDeadline ?? item.expiry;
@@ -17,8 +17,9 @@ export function deadlineTime(value) {
 }
 
 export function offerLifecycle(item, today, now = Date.now()) {
+  const reviewed = item.lifecycle ?? item.status;
   const deadline = claimDeadline(item);
-  if (item.availability === 'closed' || item.status === 'Ended' ||
+  if (item.availability === 'closed' || reviewed === 'Ended' ||
       (calendarDate(deadline) ? deadline < today : deadlineTime(deadline) <= now)) return 'Ended';
   if (item.availability === 'benefit' && (scanTimestamp(item.benefitExpiry)
     ? Date.parse(item.benefitExpiry) <= now : calendarDate(item.benefitExpiry) && item.benefitExpiry < today)) return 'Ended';
@@ -26,15 +27,15 @@ export function offerLifecycle(item, today, now = Date.now()) {
     if (calendarDate(item.start) && item.start > today) return 'Upcoming';
     return Number.isFinite(deadlineTime(deadline)) ? activeOffer : 'Unknown';
   }
-  if (item.status === 'Upcoming' && calendarDate(item.start) && item.start <= today) {
+  if (reviewed === 'Upcoming' && calendarDate(item.start) && item.start <= today) {
     return deadline === 'Unknown' ? 'Unknown' : activeOffer;
   }
-  if (item.status === activeOffer && deadline === 'Unknown') return 'Unknown';
+  if (reviewed === activeOffer && deadline === 'Unknown') return 'Unknown';
   if (item.availability === 'account') return 'Account-specific';
   if (item.availability === 'existing') return 'Existing users only';
   if (item.availability === 'benefit') return 'Ongoing benefit';
-  if (item.status === 'Needs recheck') return 'Unknown';
-  return item.status || 'Unknown';
+  if (reviewed === 'Needs recheck') return 'Unknown';
+  return reviewed || 'Unknown';
 }
 
 export function offerStatus(item, today, now = Date.now()) {
@@ -52,5 +53,5 @@ export function claimDays(item, today) {
 }
 
 export function offerDate(value) {
-  return calendarDate(value) || scanTimestamp(value) ? fmt(value) : value || 'Unknown';
+  return calendarDate(value) || scanTimestamp(value) ? fmtIST(value) : value || 'Unknown';
 }

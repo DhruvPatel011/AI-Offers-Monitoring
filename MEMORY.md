@@ -28,6 +28,8 @@
 
 ## 3. Latest handoff — 2026-12-04 IST
 
+- T76 separates Offer verification from lifecycle, adds the Needs Recheck view and places expired offers in History. Filters, Saved, search and view controls share one state. The hourly workflow retains the backup slot and checks offer evidence freshness before skipping a backup. An isolated live scan reverified 16 records, including six active and five confirmed for India, with alerts disabled. Adobe Firefly India pricing, Perplexity Enterprise pricing and Midjourney trial documentation continued to deny automated access.
+
 - T75 introduces a collapsible global sidebar, mobile menu, shared utility header, updated News cards and the owner-supplied site logo with three favicon sizes. Local Chrome verified all nine routes in both themes at 320–1920 px, including sidebar persistence and News actions. Axe passed the sampled surfaces. All 50 Node and 65 Python tests passed. The site still reads the published scanner snapshots and retains existing routes.
 
 - T74 traced the screenshot fallbacks and added Aider’s official wordmark. Chrome confirmed Tools, Developer and search at 390 px dark and 1440 px light. All 49 Node tests passed. Further replacements for Adobe, Claude and Microsoft need permitted assets. No official brand mark was verified for AUTOMATIC1111 or Fooocus.

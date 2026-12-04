@@ -64,7 +64,10 @@ jobs:
           import json
           from pathlib import Path
           snapshot = json.loads(Path('public/data.json').read_bytes())
-          print(f"Published scan at {snapshot['checked']}")
+          print(f"Published snapshot at {snapshot.get('publishedAt', snapshot['checked'])}")
+          print(f"- Last scan attempt: {snapshot.get('startedAt', snapshot['checked'])}")
+          print("- Last successful offer verification: " + max(
+              (row['verifiedAt'] for row in snapshot['offers'] if row.get('verifiedAt')), default='Unavailable'))
           print(f"- {snapshot['successful']} successful checks, {snapshot['failed']} failed checks")
           print(f"- {len(snapshot['offers'])} verified or retained offer records")
           print(f"- Last successful source check: {snapshot.get('lastSuccess') or 'Unavailable'}")
