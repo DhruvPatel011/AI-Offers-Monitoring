@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-03T18:29:16+00:00",
+  "checked": "2026-12-04T03:42:43+00:00",
   "runs": [
+    {
+      "checked": "2026-12-04T03:42:40+00:00",
+      "started": "2026-12-04T03:42:22+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 18.49
+    },
     {
       "checked": "2026-12-03T18:29:16+00:00",
       "started": "2026-12-03T18:29:04+00:00",
@@ -46,6 +53,96 @@
     }
   ],
   "changes": [
+    {
+      "id": "80a3dcc8922b6d4ab7d63b531cc1387f47c47828d35aaf81cc353ba979ddc73b",
+      "kind": "offer",
+      "record": "airtel-adobe-express-2026",
+      "title": "Airtel Adobe Express Premium",
+      "source": "https://www.airtel.in/mobile/terms-conditions",
+      "observed": "2026-12-04T03:42:40+00:00",
+      "fields": [
+        {
+          "field": "payment",
+          "before": "Requires active Airtel service. The terms do not specify an Adobe payment method.",
+          "after": "Active Airtel service required. Airtel says no credit card is required."
+        }
+      ]
+    },
+    {
+      "id": "9a93b7ff67e7032c3ddf999bacc83e96a122ac5f01d07a2c2be8c753c250f678",
+      "kind": "offer",
+      "record": "amazon-alexa-plus-india-early-access-2026",
+      "title": "Alexa+ India Early Access",
+      "source": "https://www.aboutamazon.in/news/devices-and-alexa/alexa-plus-launch-india",
+      "observed": "2026-12-04T03:42:40+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "13dc9baad8a883c5401abfd7a8dbb11e91a3eb8f0bcc0e9de7c18cdf27faa0e4",
+      "kind": "offer",
+      "record": "jio-canva-pro-2026",
+      "title": "Canva Pro with Jio",
+      "source": "https://www.jio.com/en-in/jio-canva-offer/",
+      "observed": "2026-12-04T03:42:40+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "144fc8cf5d85336409ddb9c47f4363d766dcc1380fc32aea27c2c67d0e0efc30",
+      "kind": "offer",
+      "record": "jio-canva-pro-lite-2026",
+      "title": "Canva Pro Lite with Jio",
+      "source": "https://www.jio.com/en-in/jio-canva-offer/",
+      "observed": "2026-12-04T03:42:40+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "9bddf28d700cc37c42015714d33a7cd13af05759ac6a630c2e8291c035098578",
+      "kind": "offer",
+      "record": "xiaomi-17t-google-ai-pro-india-2026",
+      "title": "Google AI Pro with Xiaomi 17T",
+      "source": "https://www.mi.com/in/support/terms/google-ai-pro-17t/",
+      "observed": "2026-12-04T03:42:40+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
+    {
+      "id": "d3c995b374afc2d32068a271189a38e438e56f70e0c8ec248079776d4a9960da",
+      "kind": "offer",
+      "record": "jio-xiaomi-17-google-ai-pro-india-2026",
+      "title": "Jio Xiaomi 17 Series Google AI Pro",
+      "source": "https://www.jio.com/offers/brand-partners/jio-xiaomi-17-series-offer-2026/",
+      "observed": "2026-12-04T03:42:40+00:00",
+      "fields": [
+        {
+          "field": "Review",
+          "before": null,
+          "after": "First seen in reviewed offers"
+        }
+      ]
+    },
     {
       "id": "a406d19c07bd3ca177fb0ab0220931e8543fe27a42ca83a6bf5fb4f758e33184",
       "kind": "offer",
@@ -1068,24 +1165,17 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-03T18:25:37+00:00",
-      "lastSuccess": "2026-12-03T18:25:37+00:00",
+      "checked": "2026-12-04T03:42:43+00:00",
+      "lastSuccess": "2026-12-04T03:42:43+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-03T18:25:37+00:00",
-      "lastSuccess": "2026-12-03T18:25:37+00:00",
+      "checked": "2026-12-04T03:42:43+00:00",
+      "lastSuccess": "2026-12-04T03:42:43+00:00",
       "incidents": [
-        {
-          "id": "90i6uc320kvj",
-          "title": "Network Performance Issues in Dallas–Fort Worth",
-          "state": "monitoring",
-          "updated": "2026-12-02T19:48:04+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj"
-        },
         {
           "id": "0ocqieaifg7h",
           "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
