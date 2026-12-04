@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-04T10:01:42+00:00",
+  "checked": "2026-12-04T14:39:50+00:00",
   "runs": [
+    {
+      "checked": "2026-12-04T14:39:48+00:00",
+      "started": "2026-12-04T14:39:29+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 18.95
+    },
     {
       "checked": "2026-12-04T10:01:40+00:00",
       "started": "2026-12-04T10:01:23+00:00",
@@ -1179,17 +1186,24 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-04T10:01:42+00:00",
-      "lastSuccess": "2026-12-04T10:01:42+00:00",
+      "checked": "2026-12-04T14:39:50+00:00",
+      "lastSuccess": "2026-12-04T14:39:50+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-04T10:01:42+00:00",
-      "lastSuccess": "2026-12-04T10:01:42+00:00",
+      "checked": "2026-12-04T14:39:50+00:00",
+      "lastSuccess": "2026-12-04T14:39:50+00:00",
       "incidents": [
+        {
+          "id": "d8gph0w0uzdx",
+          "title": "Cloudflare Observability Dashboard / API",
+          "state": "investigating",
+          "updated": "2026-12-04T12:53:01+00:00",
+          "url": "https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx"
+        },
         {
           "id": "0ocqieaifg7h",
           "title": "Changes to Cloudflare Workers are not producing Event Subscription events",

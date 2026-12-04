@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-04T10:01:40+00:00",
+  "checked": "2026-12-04T14:39:48+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,8 +36,8 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "",
       "modified": "Fri, 04 Dec 2026 02:50:17 GMT"
@@ -46,18 +46,18 @@
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
-      "etag": "\"uVumag\"",
+      "etag": "\"phtTpQ\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,8 +66,8 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "W/\"42f89-LOT7deQLBflPrrCrdhDlTgxyY5o\"",
       "modified": ""
@@ -76,8 +76,8 @@
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "W/\"59b4f5b7ca24338456920d8d503400d8-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "W/\"0a4bf96dcf2612849b2151bf24bbd673\"",
       "modified": "Fri, 04 Dec 2026 00:02:45 GMT"
@@ -106,8 +106,8 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "\"73d29f8682be9e12bfc3c5807f3846c8\"",
       "modified": "Thu, 03 Dec 2026 22:22:58 GMT"
@@ -116,8 +116,8 @@
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "W/\"ed2ad063789ed829276ab005c634bb16dd96f486c2cf0c8aa28d1597c60f7c4e\"",
       "modified": ""
@@ -126,8 +126,8 @@
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "W/\"bcaa7638ad9d3f40ad829605c76e891d63023f011aebf841811ddc2555f4f0fe\"",
       "modified": ""
@@ -136,8 +136,8 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "W/\"2e06bdfa4e7492860bed94e54d04ccc2dd20fea51d104d9ccc1d22bb139ba5dc\"",
       "modified": ""
@@ -146,18 +146,18 @@
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
-      "etag": "W/\"8d8b5718df0b18dad45bbec9007d9afd38a83f7c1e297e9bab8e010b22ccad66\"",
+      "etag": "W/\"fd0f11aceac476ef520990eb2b7f2d50186434afe3f406caed9b13902b1c1485\"",
       "modified": ""
     },
     {
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
-      "etag": "W/\"5b28b8a23ea1fde44dbf60b8b63dabafb7db25565e55caec25fa4e1bfc8711b1\"",
+      "etag": "W/\"123074948625a68bae797d920e5f5cdc5e16cb32666bec0559d7a767226735c2\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
-      "etag": "W/\"9a561f73b2b3535ab7749f8c91b30b1f367483dd8dfe1c009117bee5f4a06b9e\"",
+      "etag": "W/\"8e15550237eaedf3d12a8bc3c15ab354a8f43bf49091b2be0b354bdeedb6d0d2\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
-      "etag": "W/\"8be96917078f69cb14a3d317f32eb4e8765cd4363dbc7cc50b48e4c08db77ad6\"",
+      "etag": "W/\"5e26856aed5cf2a5ab348af9521b1fc492cfac2e2f61ed8bac7f7617f30cfffe\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
-      "etag": "W/\"d07b97fa1e1e1460c79423755f7a375264d0378dcf8338c0e4ebfe1515d90584\"",
+      "etag": "W/\"fdac6fa47b6bcb195d3cf8dccad1fcc87d4f402338de74b2163a44da68250b05\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "W/\"ae13004d7b187084a08cd7c2d718e54f1a01d4ee1a915144dfef5982334a7fb4\"",
       "modified": ""
@@ -226,14 +226,42 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-04T10:01:40+00:00",
-      "lastSuccess": "2026-12-04T10:01:40+00:00",
+      "checked": "2026-12-04T14:39:48+00:00",
+      "lastSuccess": "2026-12-04T14:39:48+00:00",
       "error": null,
       "etag": "W/\"97cd76825085078f2a81707662673d8cffa023aa0fd81aa5729da4712ff1013c\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-d9bbca7afb77fd309b35",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "ElevenLabs earns Spain’s highest government security certification to support the Spanish public sector",
+      "category": "Company",
+      "tags": [
+        "Company"
+      ],
+      "source": "https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain",
+      "published": "2026-12-04T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "ElevenLabs is certified at ENS High, Spain's top security level, so Spanish public bodies can now consider ElevenAgents"
+    },
+    {
+      "id": "news-ccce927935dde52bb132",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents",
+      "category": "Customer Stories",
+      "tags": [
+        "Customer Stories"
+      ],
+      "source": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
+      "published": "2026-12-04T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "MatrixCloud, a South Korean CCaaS provider, uses ElevenAgents to deliver fast, natural, multilingual customer conversations on one platform."
+    },
     {
       "id": "news-a976c1664f369552e011",
       "provider": "Ollama",
@@ -1159,20 +1187,6 @@
       "excerpt": "Learn what is a knowledge base, the types (internal, external, AI-powered), examples, and how ElevenAgents uses knowledge bases with RAG to provide context"
     },
     {
-      "id": "news-a219f55e46ebbff61b29",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "Nothing’s new Ear (note) uses ElevenLabs Scribe v3 to transcribe recordings",
-      "category": "Company",
-      "tags": [
-        "Company"
-      ],
-      "source": "https://elevenlabs.io/blog/nothing-ear-note",
-      "published": "2026-12-01T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Nothing's first AI hardware product, Ear (note), records conversations and uses ElevenLabs Scribe v3 to turn them into accurate transcripts."
-    },
-    {
       "id": "news-48f77c7f1bb0ee4556cc",
       "provider": "Cloudflare",
       "feed": "cloudflare-ai",
@@ -1328,20 +1342,6 @@
       "published": "2026-11-30T12:00:18+00:00",
       "topic": "Product updates",
       "excerpt": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment."
-    },
-    {
-      "id": "news-6c829c501c557fd22af1",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "How to connect an AI phone agent to a phone number: Twilio, SIP trunk, or register call",
-      "category": "Resources",
-      "tags": [
-        "Resources"
-      ],
-      "source": "https://elevenlabs.io/blog/connect-an-ai-phone-agent",
-      "published": "2026-11-30T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Connect an AI phone agent to a phone number with Twilio import, a register call endpoint, or SIP trunking. Compare options, transfers, and…"
     },
     {
       "id": "news-c342853d324ffd162b14",
