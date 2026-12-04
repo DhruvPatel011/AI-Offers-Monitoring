@@ -1,5 +1,5 @@
-import { fmt, snapshotStaleMs } from './data.mjs';
-import { activeOffer as active, claimDeadline, offerDate } from './offer-lifecycle.mjs';
+import { fmt, lastSuccessfulCheck, offerSnapshotStale } from './data.mjs';
+import { activeOffer as active, claimDeadline, deadlineTime, offerDate, offerLifecycle, offerVerification } from './offer-lifecycle.mjs';
 import { dropdown, popup } from './filter-controls.mjs';
 import { openDrawer } from './drawer.mjs';
 import { downloadText } from './download.mjs';
@@ -19,7 +19,10 @@ const summaries = [
   ['Active', 'check'], ['Upcoming', 'calendar'], ['Expiring soon', 'clock'], ['Expired', 'ban']
 ];
 const lifecycles = ['All statuses', ...summaries.map(([name]) => name), 'Account-specific', 'Existing users only', 'Ongoing benefit', 'Needs recheck', 'Unknown'];
-const defaults = { category: all, lifecycle: 'All statuses', provider: 'All providers', region: 'All regions', query: '' };
+const accessTypes = {'All access types': '', 'No purchase required': 'free', 'Purchase-linked benefit': 'purchase',
+  'Payment method required': 'payment-trial', 'Paid discount': 'discount'};
+const defaults = { category: all, lifecycle: 'All statuses', provider: 'All providers', region: 'All regions',
+  access: 'All access types', query: '' };
 const state = {...defaults, sort: sorts[0], layout: readPreference('aow-offer-layout', 'Cards') === 'Table' ? 'List' : 'Grid'};
 let linkedQuery = '';
 let shareOpened = false;
@@ -30,11 +33,15 @@ function matchesLifecycle(item, filter, status, expiring) {
 }
 
 export function selectOffers(records, filters, saved, status, expiring) {
-  const query = filters.query.trim().toLowerCase();
+  const terms = filters.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
   return records.filter(item => {
-    if (query && !Object.values(item).join(' ').toLowerCase().includes(query)) return false;
+    const searchable = [item.title, item.provider, item.plan, item.benefit, item.eligibility, item.region, item.india,
+      item.kind, item.price, item.payment, item.renewal, item.cancellation, claimDeadline(item),
+      accessLabel(item), status(item)].join(' ').toLowerCase();
+    if (!terms.every(term => searchable.includes(term))) return false;
     if (filters.provider !== 'All providers' && filters.provider !== item.provider) return false;
     if (filters.region && filters.region !== defaults.region && filters.region !== item.india) return false;
+    if (accessTypes[filters.access] && accessTypes[filters.access] !== item.access) return false;
     if (!matchesLifecycle(item, filters.lifecycle, status, expiring)) return false;
     if (filters.category === all) return true;
     if (filters.category === 'Saved') return saved.has(item.id);
@@ -42,8 +49,7 @@ export function selectOffers(records, filters, saved, status, expiring) {
     return filters.category === item.kind;
   }).sort((a, b) => {
     if (filters.sort === 'Soonest expiry') {
-      const date = item => claimDeadline(item) === 'Unknown' ? '9999-99-99' : claimDeadline(item);
-      return date(a).localeCompare(date(b)) || a.title.localeCompare(b.title);
+      return deadlineTime(claimDeadline(a)) - deadlineTime(claimDeadline(b)) || a.title.localeCompare(b.title);
     }
     if (filters.sort === sorts[0]) {
       const rank = item => Number(status(item) !== active) * 4 + Number(item.kind !== 'Free premium') * 2 +
@@ -63,13 +69,17 @@ function iconButton(label, action, glyph) {
 }
 
 export function accessLabel(item) {
+  if (item.access === 'purchase') return 'Purchase-linked benefit';
+  if (item.access === 'payment-trial') return 'Payment method required';
+  if (item.access === 'discount' || item.kind === 'Discount') return 'Paid discount';
+  if (item.access === 'free') return 'No purchase required';
   if (item.kind === 'Trial' && /^(?:(?:a |credit |debit )*card (?:is )?required\b|requires (?:a )?(?:credit |debit )?card\b)/i.test(item.payment)) {
     return 'Card-required trial';
   }
   if (item.kind === 'Free premium' &&
-      /^(?:free|₹\s*0|0\s*(?:inr|usd))\.?$/i.test(item.price.trim())) {
-    if (/^no payment(?: method)? required\.?$/i.test(item.payment.trim())) return 'Free premium · No payment required';
-    if (/^no (?:credit |debit )?card required\.?$/i.test(item.payment.trim())) return 'Free premium · No card required';
+      /^(?:free|₹\s*0|0\s*(?:inr|usd))\.?$/i.test(item.price?.trim())) {
+    if (/^no payment(?: method)? required\.?$/i.test(item.payment?.trim())) return 'Free premium · No payment required';
+    if (/^no (?:credit |debit )?card required\.?$/i.test(item.payment?.trim())) return 'Free premium · No card required';
   }
   return item.kind === 'Student/partner' ? 'Student / partner benefit' : item.kind;
 }
@@ -87,9 +97,14 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
     }
   }
   const scanned = Boolean(latest?.checked);
-  const stale = scanned && Date.now() - Date.parse(latest.checked) > snapshotStaleMs;
-  const freshnessText = scanned ? (loadError && !busy ? 'Refresh failed · Showing saved snapshot from ' :
-    stale ? 'Older snapshot from ' : (origin || 'Published snapshot') + ' · ') + fmt(latest.checked) : '';
+  const stale = scanned && offerSnapshotStale(latest);
+  const lastSuccess = lastSuccessfulCheck(latest);
+  const freshnessText = scanned ? [
+    stale ? 'Stale snapshot' : origin || 'Published snapshot',
+    loadError && !busy ? 'Cloud refresh failed' : null,
+    'Last scan attempt ' + fmt(latest.checked),
+    'Last successful source check ' + fmt(lastSuccess)
+  ].filter(Boolean).join(' · ') : '';
   const records = latest?.offers || [];
   const view = box('offers-module');
   const actions = box('actions', refreshButton());
@@ -132,7 +147,8 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
       update();
     }, glyph);
     control.className = 'offers-summary-item';
-    const count = scanned ? records.filter(item => matchesLifecycle(item, name, status, expiring)).length : '—';
+    const count = scanned && (!stale || name === 'Expired')
+      ? records.filter(item => matchesLifecycle(item, name, status, expiring)).length : '—';
     control.append(node('strong', '', count), icon('arrow-right'));
     control.disabled = !scanned;
     summary.append(control);
@@ -167,7 +183,8 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
     ['Category', categories, 'category'],
     ['Provider', [defaults.provider, ...providers], 'provider'],
     ['Region', regions, 'region'],
-    ['Status', lifecycles, 'lifecycle']
+    ['Status', lifecycles, 'lifecycle'],
+    ['Access', Object.keys(accessTypes), 'access']
   ].map(([label, values, key]) => {
     const choice = dropdown(label, values, () => state[key], change(key), categoryLabel);
     return {choice, row: box('offers-advanced-row', node('span', '', label), choice.element)};
@@ -242,6 +259,8 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
       'Offer type': accessLabel(item), Plan: item.plan, Benefit: item.benefit, Price: item.price,
       Currency: item.currency === 'None' ? null : item.currency, Region: item.region || item.india, Eligibility: item.eligibility,
       Payment: item.payment, Renewal: item.renewal, Cancellation: item.cancellation, Starts: item.start,
+      Lifecycle: offerLifecycle(item, today) === active ? 'Active under last reviewed terms' : offerLifecycle(item, today),
+      Verification: offerVerification(item),
       'Claim deadline': expiry(item), 'Benefit duration': item.benefitDuration, 'Benefit expiry': item.benefitExpiry && offerDate(item.benefitExpiry)
     })) {
       if (value != null) terms.append(node('dt', '', name), node('dd', '', value || 'Unknown'));
@@ -286,10 +305,11 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
     const restricted = ['Existing users only', 'Account-specific', 'Ongoing benefit'].includes(lifecycle);
     openDrawer(item.title, box('offer-details',
       box('offers-detail-intro', provider(item.provider), statusPill(item)),
-      node('p', 'offers-detail-stamp', item.verifiedAt ? 'Official terms verified · ' + fmt(item.verifiedAt) : 'Record verification time unavailable'),
+      node('p', 'offers-detail-stamp', item.verifiedAt ? 'Last verified · ' + fmt(item.verifiedAt) : 'Record verification time unavailable'),
       terms,
       ...(item.evidenceExcerpt ? [box('offers-redemption-block', node('h3', '', 'Official evidence'),
-        node('p', 'muted', '“' + item.evidenceExcerpt + '”'))] : []),
+        node('p', 'muted', '“' + item.evidenceExcerpt + '”'),
+        ...(item.evidenceSources || []).map(url => link('Supporting terms · ' + new URL(url).hostname, url, 'offers-official', 'arrow')))] : []),
       box('offers-redemption-block', node('h3', '', current ? 'How to redeem' : 'Official terms and claim information'),
         current ? instructions : box('actions', link('Official terms', item.source, 'btn', 'arrow'),
           ...(restricted && item.claim !== item.source ? [link('Check official access', item.claim, 'btn', 'arrow')] : []))),
@@ -352,7 +372,8 @@ export function offersView({latest, config, busy, loadError, origin, hash, route
       button('Browse offers', () => { state.category = all; update(); categoryItems[0][1].focus(); }, 'arrow-right')));
     else if (!records.length) output.replaceChildren(emptyState('No reviewed offers published', 'Offers appear here once their official terms have been reviewed.'));
     else if (state.lifecycle === 'Active' && !records.some(item => status(item) === active)) output.replaceChildren(
-      emptyState('No verified active offers', 'Browse the other lifecycle statuses or refresh the published snapshot.',
+      emptyState(stale ? 'Current availability is unknown' : 'No verified active offers',
+        'Browse the other lifecycle statuses or refresh the published snapshot.',
         button('Show all statuses', () => { state.lifecycle = defaults.lifecycle; update(); }, 'arrow-right')));
     else output.replaceChildren(emptyState('No matching offers', 'Try a different search or clear your filters.',
       button('Clear filters', () => { reset.click(); field.querySelector('input').focus(); })));

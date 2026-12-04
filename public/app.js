@@ -1,4 +1,4 @@
-import { freshestSnapshot, getJSON, validSnapshot } from './js/data.mjs';
+import { freshestSnapshot, getJSON, offerSnapshotStale, validSnapshot } from './js/data.mjs';
 import { hubSections, readRoute, routeHref, routeQuery, settingsSections } from './js/routes.mjs';
 import { box, button, icon, node } from './js/ui.mjs';
 import { catalogs, catalogState, newsSnapshotKey } from './js/catalog.mjs';
@@ -39,11 +39,11 @@ function pillIcon(label) {
   }
 
   if (
-    label === 'Reviewed · Active' ||
+    label === 'Active' ||
     label === 'Reached'
   ) return 'check';
 
-  if (label === 'Ended') return 'ban';
+  if (label === 'Expired') return 'ban';
 
   if (
     label === 'Error' ||
@@ -113,7 +113,8 @@ function day() {
 }
 
 function status(o) {
-  return offerStatus(o, day());
+  const value = offerStatus(o, day());
+  return !o.verifiedAt && value !== 'Ended' && offerSnapshotStale(latest) ? 'Needs recheck' : value;
 }
 
 function active(o) {
@@ -136,8 +137,8 @@ function expiry(o) {
   return n === null
     ? deadline
     : deadline + (
-      n < 0
-        ? ' · Ended'
+      status(o) === 'Ended' || n < 0
+        ? ' · Expired'
         : n === 0
           ? ' · Today'
           : ` · ${n}d`
@@ -159,8 +160,8 @@ function statusPill(o) {
   const s = status(o);
   return pill(
     s === activeOffer
-      ? (expiring(o) ? 'Expiring soon' : 'Reviewed · Active')
-      : s,
+      ? (expiring(o) ? 'Expiring soon' : 'Active')
+      : s === 'Ended' ? 'Expired' : s,
     active(o)
       ? 'good'
       : s === 'Ended'
@@ -179,7 +180,7 @@ function provider(name, mark = providerMark(name)) {
   );
 }
 
-function refreshButton(action = refresh) {
+function refreshButton(action = () => refresh(true)) {
   const control = button(
     busy ? 'Refreshing…' : 'Refresh data',
     action,
@@ -312,19 +313,22 @@ async function refresh(forceCatalogs = false) {
 
   } finally {
     busy = false;
-    if (forceCatalogs === true) {
+    if (forceCatalogs) {
       for (const key of Object.keys(catalogs)) catalogState(key, config, true);
     }
     document.querySelector('.command-palette[open]')?.dispatchEvent(new Event('snapshotchange'));
 
     const currentRoute = activeRoute();
+    if (currentRoute.page === 'news' && newsSnapshotKey(config) === previousNewsSource) {
+      $('view').firstElementChild?.dispatchEvent(new Event('snapshotchange'));
+      return;
+    }
     if (currentRoute.page === 'my-hub') {
       $('view').querySelector('.hub-workspace')?.dispatchEvent(new Event('hub-refresh'));
       return;
     }
     if ((currentRoute.page === 'settings' && ['general', 'appearance', 'privacy', 'about'].includes(currentRoute.section)) ||
-        currentRoute.page === 'developer' ||
-        (currentRoute.page === 'news' && newsSnapshotKey(config) === previousNewsSource)) {
+        currentRoute.page === 'developer') {
       return;
     }
 

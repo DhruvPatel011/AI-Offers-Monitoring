@@ -6,6 +6,9 @@
 
 ### Changed — 2026-12-04
 
+- T67 separates offer verification from lifecycle, shows scan attempt and success times, and revalidates published snapshots without rolling back to older data. Access filters separate purchase-linked benefits, payment-required trials, no-purchase benefits and discounts.
+- Added official Amazon, Jio, Canva campaign and Xiaomi coverage with independent checks for partner terms. The collector reads public accordion and inline terms, retries transient connection failures with bounded backoff and respects provider retry delays. The live isolated run verified 16 records, including six active offers, and collected 208 news records.
+- The scan workflow now runs on collection changes with Discord disabled and checks the latest branch tip before a backup scan. Vercel applies revalidation to the published News, monitoring and delivery endpoints. Production sent no unsupported Permissions-Policy directives in the observed responses.
 - T66 adds a labeled × and backdrop dismissal to shared details drawers, with keyboard-scrollable content and setup examples. Bundled provider and model marks now reach more catalog records. Access badges and official drawer links use restrained semantic color in both themes.
 - Verified 44 Node tests, Chrome at 320–1440 px, and axe on the API drawer at 390 and 1440 px. Checked logo loading across Models, APIs, Tools, Developer and News. Changes are local.
 - T64 adds official offer discovery, deterministic provider adapters, a review queue, India and global eligibility, separate claim and benefit deadlines, and per-record evidence and verification. Replaced retired sources and kept unavailable sources visible in coverage.

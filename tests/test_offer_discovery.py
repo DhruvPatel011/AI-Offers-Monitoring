@@ -52,7 +52,7 @@ class DiscoveryTests(unittest.TestCase):
                 fetch.side_effect = SourceReadError('HTTP 403 (access blocked)')
                 scanner.run()
                 after, = scanner.read(data, {})['offers']
-                self.assertEqual(after, {**before, 'stale': True})
+                self.assertEqual(after, {**before, 'stale': True, 'verification': 'needs-recheck'})
                 self.assertEqual(scanner.read(data, {})['sources'][0]['error'], 'HTTP 403 (access blocked)')
 
     def test_airtel_reads_public_accordion_and_requires_multiple_terms(self):
@@ -66,11 +66,14 @@ class DiscoveryTests(unittest.TestCase):
             </div></article>'''.encode()
         evidence = extract(html, offer['source'], 'page', full=True)
         parsed, section = airtel_adobe(evidence, offer)
-        verified = validate_offer(parsed, section, date(2026, 12, 3))
+        secondary = {url: ' '.join(required) for url, required in offer['supportingEvidence'].items()}
+        self.assertIsNone(validate_offer(parsed, section, date(2026, 12, 3)))
+        verified = validate_offer(parsed, section, date(2026, 12, 3), source_content=secondary)
         self.assertEqual(verified['claimDeadline'], '2027-01-28')
         self.assertEqual(verified['benefitExpiry'], 'Unknown')
         self.assertIsNone(airtel_adobe(evidence.replace(offer['checks'][0], ''), offer))
-        self.assertIsNone(validate_offer(parsed, section + ' This offer is no longer available.', date(2026, 12, 3)))
+        self.assertIsNone(validate_offer(parsed, section + ' This offer is no longer available.', date(2026, 12, 3),
+                                         source_content=secondary))
 
     def test_global_claim_and_exact_benefit_end(self):
         google = REGISTRY['google-ai-pro-us-student-2026']

@@ -55,3 +55,18 @@ test('a hosted news failure identifies the validated bundled snapshot and reads 
   assert.equal(state.data.checked, snapshot.checked);
   assert.equal(fetch.mock.calls.filter(call => call.arguments[0] === 'data/news.json').length, 1);
 });
+
+test('manual News refresh bypasses the raw cache and keeps the latest valid observation', async t => {
+  const snapshot = catalog('news');
+  const older = {...snapshot, checked: '2026-11-30T00:00:00Z'};
+  const fetch = t.mock.method(globalThis, 'fetch', async () => new Response(JSON.stringify(snapshot)));
+  const config = {repository: 'Owner/Project', branch: 'force-news'};
+  const state = catalogState('news', config);
+  await state.pending;
+  fetch.mock.mockImplementation(async () => new Response(JSON.stringify(older)));
+  catalogState('news', config, true);
+  await state.pending;
+  assert.equal(state.origin, 'Last loaded snapshot');
+  assert.equal(state.data.checked, snapshot.checked);
+  assert.ok(fetch.mock.calls.some(call => /news\.json\?t=\d+$/.test(call.arguments[0])));
+});

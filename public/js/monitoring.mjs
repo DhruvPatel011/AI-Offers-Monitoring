@@ -27,7 +27,7 @@ export function validMonitoring(data, key) {
       count(row.successful) && count(row.failed) &&
       (row.durationSeconds === null || Number.isFinite(row.durationSeconds) && row.durationSeconds >= 0)) &&
     list(data.changes, 120, row => ['offer', 'pricing'].includes(row.kind) && [row.id, row.record, row.title].every(text) &&
-      scanTimestamp(row.observed) && httpsUrl(row.source) && list(row.fields, 12, field =>
+      scanTimestamp(row.observed) && httpsUrl(row.source) && list(row.fields, 24, field =>
         text(field.field) && [field.before, field.after].every(value => value === null || text(value)))) &&
     list(data.services, 10, row => text(row.provider) && httpsUrl(row.url) && scanTimestamp(row.checked) &&
       (row.error === null || text(row.error)) && (row.lastSuccess === null || scanTimestamp(row.lastSuccess)) &&

@@ -1,4 +1,4 @@
-import { fmt, snapshotStaleMs } from './data.mjs';
+import { fmt, lastSuccessfulCheck, offerSnapshotStale } from './data.mjs';
 import { openDrawer } from './drawer.mjs';
 import { sourceMark } from './brand.mjs';
 import { monitoringView } from './monitoring.mjs';
@@ -52,7 +52,7 @@ export function freshness({latest, origin, loadError, busy}) {
   let label = busy ? 'Refreshing snapshot' : 'No snapshot loaded';
   let color = 'neutral';
   if (latest?.checked) {
-    const stale = Date.now() - Date.parse(latest.checked) > snapshotStaleMs;
+    const stale = offerSnapshotStale(latest);
     label = stale ? 'Stale snapshot' : origin === 'GitHub snapshot' ? 'Published snapshot' : origin;
     color = stale ? 'warn' : origin === 'GitHub snapshot' ? 'good' : 'neutral';
   } else if (loadError && !busy) {
@@ -62,7 +62,10 @@ export function freshness({latest, origin, loadError, busy}) {
     label = 'No scan recorded';
   }
   const metadata = box('settings-fresh-meta', badge(label, color));
-  if (latest?.checked) metadata.append(stamped(latest.checked));
+  if (latest?.checked) metadata.append(
+    box('', node('span', 'muted', 'Last scan attempt '), stamped(latest.checked)),
+    box('', node('span', 'muted', 'Last successful source check '), stamped(lastSuccessfulCheck(latest)))
+  );
   if (latest?.checked && origin && label !== origin && origin !== 'GitHub snapshot') {
     metadata.append(node('span', 'muted', origin));
   }
@@ -88,7 +91,9 @@ function providerDetails(group, records, trigger) {
     const state = sourceStatus(source);
     const row = node('section', 'settings-source-detail');
     const dates = node('dl', 'settings-dates');
-    for (const [label, value] of [['Checked', source.checked], ['Last successful', source.last_success], ['Last changed', source.changed]]) {
+    const timestamps = [['Last attempted', source.checked], ['Last successful', source.last_success], ['Last changed', source.changed]];
+    if (source.retryAfter) timestamps.push(['Retry after', source.retryAfter]);
+    for (const [label, value] of timestamps) {
       const term = node('dd');
       term.append(stamped(value));
       dates.append(node('dt', '', label), term);

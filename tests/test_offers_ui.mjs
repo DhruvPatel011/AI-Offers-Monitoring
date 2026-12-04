@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { accessLabel, offerShareHash, selectOffers } from '../public/js/offers.mjs';
-import { claimDays, offerStatus } from '../public/js/offer-lifecycle.mjs';
+import { claimDays, offerLifecycle, offerStatus, offerVerification } from '../public/js/offer-lifecycle.mjs';
 import { validSnapshot } from '../public/js/data.mjs';
 import { readRoute } from '../public/js/routes.mjs';
 
@@ -60,4 +60,17 @@ test('lifecycle does not promise active access from missing or stale terms', () 
   assert.equal(offerStatus({...offer, claimDeadline: '2026-12-31'}, today, now + 4 * 3600000), 'Needs recheck');
   const benefit = {...offer, status: 'Ongoing benefit', availability: 'benefit', benefitExpiry: '2026-12-04T00:00:00+00:00'};
   assert.equal(offerStatus(benefit, today, Date.parse(benefit.benefitExpiry)), 'Ended');
+});
+
+test('exact cutoffs use the IST day, while verification remains independent of expiry', () => {
+  const checked = '2026-12-04T18:00:00Z';
+  const cutoff = '2026-12-04T19:15:00Z';
+  const now = Date.parse(cutoff);
+  const offer = {availability: 'public', claimDeadline: cutoff, verifiedAt: checked, verification: 'needs-recheck'};
+  assert.equal(claimDays(offer, '2026-12-05'), 0);
+  assert.equal(offerLifecycle(offer, '2026-12-05', now - 1), reviewed);
+  assert.equal(offerStatus(offer, '2026-12-05', now - 1), 'Needs recheck');
+  assert.equal(offerStatus(offer, '2026-12-05', now), 'Ended');
+  assert.equal(offerVerification(offer, now), 'Needs recheck');
+  assert.equal(offerStatus({...offer, verification: 'unverified'}, '2026-12-05', now), 'Unverified');
 });

@@ -30,7 +30,8 @@
       "college students in India"
     ],
     "imported": true,
-    "adapter": "google-student"
+    "adapter": "google-student",
+    "access": "payment-trial"
   },
   {
     "id": "google-ai-pro-us-student-2026",
@@ -62,7 +63,8 @@
       "automatically charge $19.99/month"
     ],
     "imported": true,
-    "adapter": "google-student"
+    "adapter": "google-student",
+    "access": "payment-trial"
   },
   {
     "id": "airtel-adobe-express-2026",
@@ -76,7 +78,7 @@
     "eligibility": "Active Airtel prepaid, postpaid, Wi-Fi or DTH customers. Prepaid requires an active pack. One redemption per customer.",
     "price": "No extra subscription charge",
     "currency": "INR",
-    "payment": "Requires active Airtel service. The terms do not specify an Adobe payment method.",
+    "payment": "Active Airtel service required. Airtel says no credit card is required.",
     "renewal": "The promotional subscription does not auto-renew.",
     "cancellation": "Porting out or losing active Airtel service ends the benefit.",
     "start": "2026-01-29",
@@ -95,7 +97,13 @@
       "ceases to hold an active account"
     ],
     "imported": true,
-    "adapter": "airtel-adobe"
+    "adapter": "airtel-adobe",
+    "access": "purchase",
+    "supportingEvidence": {
+      "https://www.airtel.in/press-release/01-2026/in-a-global-first-airtel-provides-360-million-indians-with-free-access-to-adobe-express-premium/": [
+        "with no credit card requirement"
+      ]
+    }
   },
   {
     "id": "github-education-copilot-student",
@@ -157,7 +165,8 @@
       "renews at ₹399 per month unless you cancel",
       "at least 24 hours before your next billing date"
     ],
-    "imported": true
+    "imported": true,
+    "access": "discount"
   },
   {
     "id": "chatgpt-promotional-invites",
@@ -282,7 +291,8 @@
       "if you have updated your payment details with Perplexity",
       "automatically renew the subscription"
     ],
-    "imported": true
+    "imported": true,
+    "access": "purchase"
   },
   {
     "id": "jio-google-ai-pro-2025",
@@ -313,6 +323,193 @@
       "until 29th October 2026",
       "will not auto-renew after the Subscription Period ends"
     ],
-    "imported": true
+    "imported": true,
+    "access": "purchase"
+  },
+  {
+    "id": "amazon-alexa-plus-india-early-access-2026",
+    "provider": "Amazon",
+    "title": "Alexa+ India Early Access",
+    "plan": "Alexa+",
+    "source": "https://www.aboutamazon.in/news/devices-and-alexa/alexa-plus-launch-india",
+    "claim": "https://www.amazon.in/alexaplus",
+    "kind": "Free premium",
+    "access": "free",
+    "region": "India",
+    "india": "Confirmed India",
+    "currency": "None",
+    "start": "2026-09-16",
+    "expiry": "Unknown",
+    "claimDeadline": "Unknown",
+    "benefitExpiry": "Unknown",
+    "benefitDuration": "Unknown",
+    "imported": true,
+    "availability": "account",
+    "benefit": "Complimentary Alexa+ during Early Access for eligible accounts.",
+    "eligibility": "Request Early Access in India. Amazon also offers immediate access with an eligible new Echo or Fire TV device.",
+    "price": "Free during Early Access",
+    "payment": "Amazon account required. Payment method for the access request is unspecified.",
+    "renewal": "Amazon says access will continue with full Prime. Other accounts do not auto-renew.",
+    "cancellation": "Unknown",
+    "evidence": "free for all customers during Early Access",
+    "checks": [
+      "check eligibility by visiting amazon.in/alexaplus",
+      "Alexa+ access will not auto-renew"
+    ],
+    "supportingEvidence": {
+      "https://www.aboutamazon.in/news/devices-and-alexa/alexa-plus-web-browser-india": [
+        "rolls out to all Alexa+ Early Access customers in India"
+      ]
+    }
+  },
+  {
+    "id": "jio-canva-pro-2026",
+    "provider": "Jio",
+    "title": "Canva Pro with Jio",
+    "plan": "Canva Pro",
+    "source": "https://www.jio.com/en-in/jio-canva-offer/",
+    "claim": "https://www.jio.com/jiocanvaoffer/",
+    "kind": "Student/partner",
+    "access": "purchase",
+    "region": "India",
+    "india": "Confirmed India",
+    "currency": "INR",
+    "start": "2026-09-16",
+    "expiry": "2027-09-15",
+    "claimDeadline": "2027-09-15",
+    "benefitExpiry": "Unknown",
+    "benefitDuration": "Up to 12 months after activation, while eligible.",
+    "imported": true,
+    "availability": "public",
+    "benefit": "Up to 12 months of Canva Pro with an eligible Jio recharge.",
+    "eligibility": "Retail Jio subscribers with a qualifying plan and no past paid Canva subscription. MyJio shows the eligible tier.",
+    "price": "No extra subscription fee on an eligible recharge",
+    "payment": "Requires ₹399 prepaid recharge. Canva payment method unspecified.",
+    "renewal": "Reverts to Canva Free at the end of the trial.",
+    "cancellation": "Changing to an ineligible Jio plan can suspend or cancel the benefit.",
+    "evidence": "commences on 16th September 2026 and remains valid for 12 (twelve) months",
+    "checks": [
+      "never held a paid Canva subscription",
+      "will not auto-renew after the Free Trial Period"
+    ],
+    "supportingEvidence": {
+      "https://www.jio.com/jiocanvaoffer/": [
+        "Jio SIM users recharging with ₹399 on or after offer launch date",
+        "complimentary 12-month Canva Pro subscription"
+      ]
+    }
+  },
+  {
+    "id": "jio-canva-pro-lite-2026",
+    "provider": "Jio",
+    "title": "Canva Pro Lite with Jio",
+    "plan": "Canva Pro Lite",
+    "source": "https://www.jio.com/en-in/jio-canva-offer/",
+    "claim": "https://www.jio.com/jiocanvaoffer/",
+    "kind": "Student/partner",
+    "access": "purchase",
+    "region": "India",
+    "india": "Confirmed India",
+    "currency": "INR",
+    "start": "2026-09-16",
+    "expiry": "2027-09-15",
+    "claimDeadline": "2027-09-15",
+    "benefitExpiry": "Unknown",
+    "benefitDuration": "Up to 12 months after activation, while eligible.",
+    "imported": true,
+    "availability": "public",
+    "benefit": "Up to 12 months of Canva Pro Lite with an eligible Jio recharge.",
+    "eligibility": "Retail Jio subscribers with a qualifying plan and no past paid Canva subscription. MyJio shows the eligible tier.",
+    "price": "No extra subscription fee on an eligible recharge",
+    "payment": "Requires ₹349 or another eligible 2 GB/day prepaid recharge or select add-on. Canva payment method unspecified.",
+    "renewal": "Reverts to Canva Free at the end of the trial.",
+    "cancellation": "Changing to an ineligible Jio plan can suspend or cancel the benefit.",
+    "evidence": "commences on 16th September 2026 and remains valid for 12 (twelve) months",
+    "checks": [
+      "never held a paid Canva subscription",
+      "will not auto-renew after the Free Trial Period"
+    ],
+    "supportingEvidence": {
+      "https://www.jio.com/jiocanvaoffer/": [
+        "₹349 plan (or any 2 GB/day plans above ₹349)",
+        "complimentary 12-month Canva Pro Lite subscription"
+      ]
+    }
+  },
+  {
+    "id": "xiaomi-17t-google-ai-pro-india-2026",
+    "provider": "Xiaomi",
+    "title": "Google AI Pro with Xiaomi 17T",
+    "plan": "Google AI Pro",
+    "source": "https://www.mi.com/in/support/terms/google-ai-pro-17t/",
+    "claim": "https://www.mi.com/in/support/terms/google-ai-pro-17t/",
+    "kind": "Trial",
+    "access": "purchase",
+    "region": "India",
+    "india": "Confirmed India",
+    "currency": "INR",
+    "start": "Unknown",
+    "expiry": "2027-06-12",
+    "claimDeadline": "2027-06-12T18:29:00+00:00",
+    "benefitExpiry": "Unknown",
+    "benefitDuration": "Three months from redemption.",
+    "imported": true,
+    "availability": "public",
+    "benefit": "Three months of Google AI Pro at no additional charge with an eligible Xiaomi 17T purchase.",
+    "eligibility": "Age 18+ in India. Buy and activate an eligible Xiaomi 17T and redeem in Google One. Google account exclusions apply.",
+    "payment": "Eligible device purchase and a qualifying Google Payments method required.",
+    "price": "No Google AI Pro charge during the trial",
+    "renewal": "Google One bills its standard monthly price after the trial unless canceled.",
+    "cancellation": "Cancel before the trial ends to avoid charges. A device return may cancel access.",
+    "evidence": "redeem the offer by June 12, 2027 11:59 PM (local time)",
+    "checks": [
+      "Only available for ages 18+",
+      "Google One will charge a monthly fee after the trial ends"
+    ],
+    "supportingEvidence": {
+      "https://one.google.com/offer/terms-and-conditions/xiaomi_3month_aip_trial": [
+        "at no charge for a period of 3 months",
+        "qualifying form of payment at sign-up",
+        "India, Indonesia, Iraq",
+        "Xiaomi 17T (2602DPT53G, 2602DPT53I)",
+        "June 13, 2027 12:59:59 AM UTC-07:00"
+      ]
+    }
+  },
+  {
+    "id": "jio-xiaomi-17-google-ai-pro-india-2026",
+    "provider": "Jio / Gemini",
+    "title": "Jio Xiaomi 17 Series Google AI Pro",
+    "plan": "Google AI Pro",
+    "source": "https://www.jio.com/offers/brand-partners/jio-xiaomi-17-series-offer-2026/",
+    "claim": "https://www.jio.com/offers/brand-partners/jio-xiaomi-17-series-offer-2026/",
+    "kind": "Student/partner",
+    "access": "purchase",
+    "region": "India",
+    "india": "Confirmed India",
+    "currency": "INR",
+    "start": "2026-03-18",
+    "expiry": "Unknown",
+    "claimDeadline": "Unknown",
+    "benefitExpiry": "Unknown",
+    "benefitDuration": "Up to 18 months. Individual access depends on eligibility.",
+    "imported": true,
+    "availability": "closed",
+    "benefit": "Up to 18 months of Google AI Pro with the historical Jio device promotion.",
+    "eligibility": "Indian Xiaomi 17 Series variant and qualifying Jio Unlimited 5G plan. New claims closed.",
+    "payment": "Required an eligible purchase and Jio plan of ₹349 or above.",
+    "price": "Included with qualifying Jio service and device",
+    "renewal": "Unknown",
+    "cancellation": "Unknown",
+    "evidence": "Offer closed for new subscriptions",
+    "checks": [
+      "active unlimited 5G plan of Rs 349 or above",
+      "applicable only on the Indian version"
+    ],
+    "supportingEvidence": {
+      "https://www.mi.com/in/support/terms/jio-benefits/": [
+        "Google Gemini Pro access free for 18 months"
+      ]
+    }
   }
 ]

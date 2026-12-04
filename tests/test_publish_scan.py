@@ -81,7 +81,7 @@ class PublishTests(unittest.TestCase):
         env = {'SCAN_PUSH_TOKEN': 'fixture', 'GITHUB_REF_NAME': 'main', 'GITHUB_OUTPUT': str(output)}
         with patch.dict(os.environ, env):
             publish_scan.main()
-        self.assertEqual(output.read_text(encoding='utf-8'), 'alerts=true\n')
+        self.assertEqual(output.read_text(encoding='utf-8'), 'published=true\nalerts=true\n')
         published = json.loads(self.read_remote(publish_scan.STATE))
         self.assertEqual(published['notified'], ['old-offer', 'new-offer'])
         changed = self.git(self.remote, 'diff-tree', '--no-commit-id', '--name-only', '-r', 'main')

@@ -26,7 +26,12 @@
 | Personal data | Local-first bookmarks, preferences and subscriptions; cloud sync, login and BYOK playground deferred pending approval. |
 | Git | Preserve user edits and scanner-generated commits. No force push, destructive cleanup, deployment or external notifications without authorization. |
 
-## 3. Verified baseline on 2026-12-02 IST
+## 3. Latest handoff — 2026-12-04 IST
+
+- T67 traced production staleness to matching old GitHub and Vercel snapshots and observed roughly 22–25 hour scheduled gaps. The local repair adds a default-branch push scan, latest-tip backup guard, revalidation and separate lifecycle and verification reporting. The owner authorized the T67 release to `main`.
+- An isolated live run verified 16 records, including six active, reached 65 of 67 sources, and collected 208 News records from 23 feeds. Perplexity enterprise pricing and Adobe Firefly India plans returned HTTP 403. Production Chrome reproduced no Permissions-Policy warning. See [AUDIT.md](AUDIT.md) for evidence and campaign decisions.
+
+### Historical baseline on 2026-12-02 IST
 
 | Area | Evidence and remaining work |
 | --- | --- |

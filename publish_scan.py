@@ -112,7 +112,7 @@ def recover_snapshot():
     raise RuntimeError('No valid offer snapshot found in the recent default-branch history')
 
 
-def publish(branch, credentials=None):
+def publish(branch, credentials=None, *, backup=False):
     ref = f'refs/heads/{branch}'
     git('check-ref-format', ref)
     if git('status', '--porcelain', '--untracked-files=no', capture=True).stdout:
@@ -124,6 +124,9 @@ def publish(branch, credentials=None):
         ensure_tested_inputs(tested, tip)
 
         git('switch', '--detach', tip)
+        if backup and not backup_needed():
+            print('Backup scan skipped: the latest default-branch snapshot is fresh')
+            return False
         recovered = recover_snapshot()
         started = stamp()
         start = time.monotonic()
@@ -152,6 +155,9 @@ def publish(branch, credentials=None):
             print('Scan snapshot is unchanged')
             return False
         if pushed:
+            if output := os.environ.get('GITHUB_OUTPUT'):
+                with Path(output).open('a', encoding='utf-8') as file:
+                    file.write('published=true\n')
             return alerts
 
         updated = remote_tip(ref, credentials)
@@ -235,7 +241,7 @@ def main():
         if sys.argv[1:] == ['delivery']:
             publish_delivery(os.environ['GITHUB_REF_NAME'], credentials)
             return
-        alerts = publish(os.environ['GITHUB_REF_NAME'], credentials)
+        alerts = publish(os.environ['GITHUB_REF_NAME'], credentials, backup=os.environ.get('SCAN_BACKUP') == 'true')
     except RuntimeError as error:
         raise SystemExit(str(error)) from error
     with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as output:

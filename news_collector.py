@@ -13,7 +13,7 @@ from xml.etree import ElementTree
 from bs4 import BeautifulSoup
 
 from scanner import read, write
-from source_reader import SourceReadError, clean, fetch, sha, valid_url
+from source_reader import SourceReadError, clean, fetch, retry_deferred, sha, valid_url
 
 
 ROOT = Path(__file__).resolve().parent
@@ -218,6 +218,8 @@ def refresh(feed, previous, old_records, checked):
     except SourceReadError as error:
         current = []
         state['error'] = str(error)
+        if error.retry_at:
+            state['retryAfter'] = error.retry_at
     combined = {row['id']: row for row in (*old_records, *current)}
     return state, sorted(combined.values(), key=lambda row: row['published'], reverse=True)[:limit(feed)]
 
@@ -227,13 +229,25 @@ def run(path=DESTINATION, now=None, include_reviewed=True):
     checked = now.isoformat(timespec='seconds')
     previous = read(path, {})
     old_feeds = {entry['id']: entry for entry in previous.get('feeds', [])}
-    last = timestamp(previous.get('checked'))
-    same_feeds = len(old_feeds) == len(FEEDS) and all(old_feeds.get(key, {}).get('url') == url for key, _, url, _ in FEEDS)
-    if last and same_feeds and timedelta(0) <= now - datetime.fromisoformat(last) < timedelta(hours=3):
+    def due(feed):
+        prior = old_feeds.get(feed[0], {})
+        attempted = timestamp(prior.get('checked'))
+        if prior.get('url') != feed[2] or not attempted:
+            return True
+        if retry_deferred(prior.get('retryAfter'), now):
+            return False
+        cadence = timedelta(hours=1 if prior.get('error') else 3)
+        return not timedelta(0) <= now - datetime.fromisoformat(attempted) < cadence
+
+    to_refresh = {feed[0] for feed in FEEDS if due(feed)}
+    if not to_refresh and set(old_feeds) == {feed[0] for feed in FEEDS}:
         return
     def request(feed):
         key = feed[0]
-        return refresh(feed, old_feeds.get(key, {}), [row for row in previous.get('records', []) if row['feed'] == key], checked)
+        cached = [row for row in previous.get('records', []) if row['feed'] == key]
+        if key not in to_refresh:
+            return old_feeds[key], cached
+        return refresh(feed, old_feeds.get(key, {}), cached, checked)
     with ThreadPoolExecutor(max_workers=4) as pool:
         collected = list(pool.map(request, FEEDS))
     feeds, records = [], {}
@@ -254,7 +268,8 @@ def run(path=DESTINATION, now=None, include_reviewed=True):
         fingerprint = row['provider'].casefold(), re.sub(r'[\W_]+', '', row['title'].casefold())
         distinct.setdefault(fingerprint, row)
     path.parent.mkdir(parents=True, exist_ok=True)
-    write(path, {'schema': 1, 'checked': checked, 'feeds': feeds, 'records': list(distinct.values())})
+    write(path, {'schema': 1, 'checked': checked if to_refresh else previous['checked'],
+                 'feeds': feeds, 'records': list(distinct.values())})
 
 
 if __name__ == '__main__':

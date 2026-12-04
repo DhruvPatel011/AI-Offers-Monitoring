@@ -40,25 +40,15 @@ export async function freshestSnapshot(path, config, validate, previous, cacheBu
   }
   const time = data => data?.checked ? Date.parse(data.checked) : 0;
   const raw = publishedUrl(path, config);
-  if (!raw) {
-    try { return {data: await read(path), origin: 'Bundled snapshot', cached: true}; }
-    catch (error) {
-      if (!previous) throw error;
-      return {data: previous, origin: 'Last loaded snapshot', cached: true, error: error.message};
-    }
-  }
-  let remote;
-  let error;
-  try {
-    remote = await read(cacheBust ? `${raw}?t=${Date.now()}` : raw);
-  } catch (failure) {
-    error = failure.message;
-  }
-  if (remote?.checked && time(remote) >= time(previous) && Date.now() - time(remote) <= snapshotStaleMs && path !== 'data.json') {
-    return {data: remote, origin: 'GitHub snapshot', cached: false};
-  }
-  const bundled = await read(path).catch(() => null);
-  const options = [[remote, 'GitHub snapshot'], [previous, 'Last loaded snapshot'], [bundled, 'Bundled snapshot']]
+  const [hosted, local] = await Promise.allSettled([
+    raw ? read(cacheBust ? `${raw}?t=${Date.now()}` : raw) : null,
+    read(path)
+  ]);
+  const remote = hosted.value;
+  const bundled = local.value;
+  const error = hosted.reason?.message || (!bundled && !remote ? local.reason?.message : undefined);
+  if (previous && !validate(previous)) previous = null;
+  const options = [[remote, 'GitHub snapshot'], [bundled, 'Bundled snapshot'], [previous, 'Last loaded snapshot']]
     .filter(([data]) => data).sort(([a], [b]) => time(b) - time(a));
   if (!options.length) throw Error(error || 'No valid snapshot');
   const [[data, origin]] = options;
@@ -66,6 +56,18 @@ export async function freshestSnapshot(path, config, validate, previous, cacheBu
 }
 
 export const snapshotStaleMs = 3 * 3600000;
+
+export function lastSuccessfulCheck(snapshot) {
+  if (scanTimestamp(snapshot?.lastSuccess)) return snapshot.lastSuccess;
+  if (snapshot?.successful > 0) return snapshot.checked;
+  return (snapshot?.sources || []).map(source => source.last_success).filter(scanTimestamp)
+    .reduce((latest, current) => Date.parse(current) > Date.parse(latest) || !latest ? current : latest, null);
+}
+
+export function offerSnapshotStale(snapshot, now = Date.now()) {
+  const success = lastSuccessfulCheck(snapshot);
+  return !success || now - Date.parse(success) > snapshotStaleMs;
+}
 
 export function calendarDate(value) {
   return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) &&
@@ -84,12 +86,14 @@ export function validSnapshot(snapshot) {
   // The shipped starter snapshot has no scans or records yet.
   if (snapshot.checked === null) return !snapshot.sources.length && !snapshot.offers.length;
   if (!scanTimestamp(snapshot.checked)) return false;
+  if (snapshot.lastSuccess != null && (!scanTimestamp(snapshot.lastSuccess) ||
+      Date.parse(snapshot.lastSuccess) > Date.parse(snapshot.checked))) return false;
 
   const text = value => typeof value === 'string' && value.trim() !== '';
   const validSources = snapshot.sources.every(source => source && text(source.provider) &&
     httpsUrl(source.url) && ['index', 'page', 'feed'].includes(source.mode) &&
     (source.error == null || text(source.error)) &&
-    [source.checked, source.last_success, source.changed].every(value => value == null || scanTimestamp(value)));
+    [source.checked, source.last_success, source.changed, source.retryAfter].every(value => value == null || scanTimestamp(value)));
   const offerText = ['provider', 'title', 'kind', 'eligibility', 'price', 'payment', 'renewal'];
   const offerStatuses = ['Active (reviewed terms)', 'Upcoming', 'Ended', 'Needs recheck', 'Unknown',
     'Account-specific', 'Existing users only', 'Ongoing benefit'];
@@ -101,6 +105,10 @@ export function validSnapshot(snapshot) {
     if (!offer || typeof offer.id !== 'string' || !/^[a-z0-9-]{1,80}$/.test(offer.id) || ids.has(offer.id)) return false;
     ids.add(offer.id);
     return offerText.every(key => text(offer[key])) &&
+      (offer.access === undefined || ['free', 'purchase', 'payment-trial', 'discount'].includes(offer.access)) &&
+      (offer.verification === undefined || ['verified', 'needs-recheck'].includes(offer.verification)) &&
+      (offer.evidenceSources === undefined || (Array.isArray(offer.evidenceSources) &&
+        offer.evidenceSources.length <= 4 && offer.evidenceSources.every(httpsUrl))) &&
       regions.includes(offer.india) && offerStatuses.includes(offer.status) &&
       httpsUrl(offer.source) && httpsUrl(offer.claim) &&
       [offer.start, offer.expiry].every(value => value === 'Unknown' || calendarDate(value)) &&

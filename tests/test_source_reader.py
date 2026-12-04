@@ -51,10 +51,11 @@ class FetchTests(unittest.TestCase):
         self.sleep.assert_called_once_with(1)
 
     def test_transient_http_retry_is_bounded(self):
-        self.get.side_effect = [response(503), response(503)]
+        self.get.side_effect = [response(503)] * 3
         with self.assertRaisesRegex(SourceReadError, 'HTTP 503'):
             fetch(URL)
-        self.assertEqual(self.get.call_count, 2)
+        self.assertEqual(self.get.call_count, 3)
+        self.assertEqual([call.args for call in self.sleep.call_args_list], [(1,), (2,)])
 
     def test_does_not_retry_access_denials_rate_limits_or_retry_after(self):
         for status, headers, reason in [
@@ -98,6 +99,17 @@ class FetchTests(unittest.TestCase):
 
 
 class ExtractionTests(unittest.TestCase):
+    def test_public_terms_in_collapsed_blocks_and_nested_divs_remain_readable(self):
+        url = 'https://www.jio.com/offers/brand-partners/jio-xiaomi-17-series-offer-2026/'
+        html = b'''<main><h1>Device promotion</h1><div aria-hidden="true" class="j-accordion-panel__inner">
+            <div><strong>Offer closed for new subscriptions</strong></div>
+            <div><span>Eligible customers previously received a subscription with an eligible recharge.</span></div>
+            </div><div aria-hidden="true">Unrelated hidden promotion</div></main>'''
+        evidence = extract(html, url, 'page', full=True)
+        self.assertIn('Offer closed for new subscriptions', evidence)
+        self.assertIn('eligible recharge', evidence)
+        self.assertNotIn('Unrelated hidden promotion', evidence)
+
     def test_empty_and_blocked_documents_fail_in_both_modes(self):
         for mode in ('page', 'index'):
             with self.subTest(mode=mode):
@@ -145,7 +157,7 @@ class ExtractionTests(unittest.TestCase):
             self.assertEqual(row['error'], 'No relevant offer or pricing content')
             for field in ('digest', 'changed', 'last_success'):
                 self.assertEqual(row[field], previous[field])
-            self.assertEqual(snapshot['offers'], [{**prior_offer, 'status': 'Needs recheck'}])
+            self.assertEqual(snapshot['offers'], [{**prior_offer, 'status': 'Needs recheck', 'verification': 'needs-recheck'}])
             self.assertEqual(json.loads((root / 'pending-alerts.json').read_text(encoding='utf-8')), [])
 
     def test_legacy_empty_page_digest_cannot_count_as_last_success(self):

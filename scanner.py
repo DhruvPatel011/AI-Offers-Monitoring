@@ -5,7 +5,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlsplit
 import requests
-from source_reader import SourceReadError, fetch, extract, sha, valid_url
+from source_reader import SourceReadError, fetch, extract, retry_deferred, sha, valid_url
 from offers_pipeline import (
     ACTIVE, BASE_FIELDS as OFFER_FIELDS, ENDED, IST, OPENAI_FREE_REFERRAL,
     PROMOTION, SAFE_STALE, UPCOMING, XML_TYPES, airtel_adobe, boundary, fingerprint, google_student,
@@ -31,7 +31,10 @@ def scan_one(item):
         result = parse_feed(html, final) if mode == 'feed' else extract(html, final, mode, full=True)
         return dict(provider=provider,url=url,mode=mode,checked=stamp(),error=None),result
     except SourceReadError as error:
-        return dict(provider=provider,url=url,mode=mode,checked=stamp(),error=str(error)),None
+        row = dict(provider=provider,url=url,mode=mode,checked=stamp(),error=str(error))
+        if error.retry_at:
+            row['retryAfter'] = error.retry_at
+        return row, None
 
 
 def discovery_url(url):
@@ -79,7 +82,9 @@ def valid_state(state):
     if state.get('offerSchema') != 2:
         return state.get('offerSchema') is None
     try:
-        if not instant(state.get('checked')):
+        checked = instant(state.get('checked'))
+        last_success = instant(state.get('lastSuccess') or 'Unknown')
+        if not checked or (last_success and last_success > checked):
             return False
         for row in offers:
             if 'availability' in row and (not instant(row.get('verifiedAt')) or not instant(row.get('firstSeen'))):
@@ -125,22 +130,35 @@ def run(previous=None):
         if not terms:
             raise ValueError('Invalid offer in previous snapshot')
         url = terms['source']
-        items.setdefault(url, [record['provider'], url, 'page'])
+        items[url] = [record['provider'], url, 'page']
+        for url in record.get('supportingEvidence', {}):
+            if not valid_url(url):
+                raise ValueError('Invalid supporting evidence URL')
+            items[url] = [record['provider'], url, 'page']
+    scan_time = datetime.now(timezone.utc)
+
+    def check(item):
+        provider, url, mode = item
+        previous = old_pages.get(url, {})
+        if previous.get('error') and retry_deferred(previous.get('retryAfter'), scan_time):
+            return {**previous, 'provider': provider, 'mode': mode}, None
+        return scan_one(item)
+
     with ThreadPoolExecutor(max_workers=4) as pool:
-        results = list(pool.map(scan_one, items.values()))
+        results = list(pool.map(check, items.values()))
 
     discovered_at = stamp()
     previous_queue = read(ROOT / CANDIDATES, {}).get('records', [])
-    candidates = {row['url']: row for row in previous_queue if valid_url(row.get('url'))}
+    candidates = {key: {**row, 'url': key} for row in previous_queue if (key := discovery_url(row.get('url')))}
     discovered = {}
     known_pages = {discovery_url(url) for url in items}
     # Rotate the backlog so permanent failures cannot crowd new campaign links out.
     for row, links in results:
         if not isinstance(links, dict):
             continue
-        for url, title in list(links.items())[:20]:
+        for url, title in links.items():
             key = discovery_url(url)
-            if key and key not in known_pages and PROMOTION.search(title):
+            if key and key not in known_pages and PROMOTION.search(f"{title} {urlsplit(key).path.replace('-', ' ')}"):
                 discovered.setdefault(key, (row['provider'], title))
     for url, (provider, title) in discovered.items():
         prior = candidates.get(url, {})
@@ -148,17 +166,21 @@ def run(previous=None):
                            'firstSeen': prior.get('firstSeen', discovered_at), 'lastSeen': discovered_at,
                            'reason': prior.get('reason', 'Awaiting campaign review')}
 
-    to_scan = sorted(discovered, key=lambda url: (candidates[url].get('lastChecked', ''), url))[:MAX_DISCOVERED]
+    # Previously discovered campaigns may have short-lived index entries.
+    backlog = [url for url, row in candidates.items() if url not in known_pages and
+               (url in discovered or (date.fromisoformat(discovered_at[:10]) - date.fromisoformat(row['lastSeen'][:10])).days <= 14)]
+    to_scan = sorted(backlog, key=lambda url: (candidates[url].get('lastChecked', ''), url))[:MAX_DISCOVERED]
     with ThreadPoolExecutor(max_workers=4) as pool:
-        results += list(pool.map(scan_one, ([discovered[url][0], url, 'page'] for url in to_scan)))
+        results += list(pool.map(check, ([candidates[url]['provider'], url, 'page'] for url in to_scan)))
     pages = []
     content = {}
     for row, evidence in results:
         url = row['url']
         pages.append(update_page(row, evidence, old_pages.get(url, {})))
         content[url] = evidence
-        if url in candidates:
-            candidates[url].update(lastChecked=row['checked'], reason=row['error'] or 'Awaiting campaign review')
+        key = discovery_url(url)
+        if key in candidates:
+            candidates[key].update(lastChecked=row['checked'], reason=row['error'] or 'Awaiting campaign review')
 
     checked = stamp()
     entries = []
@@ -178,11 +200,12 @@ def run(previous=None):
     known_sources = {record['source'] for record, _ in entries}
     for row, evidence in results:
         url = row['url']
-        if not isinstance(evidence, str) or url in known_sources or url in candidates:
+        key = discovery_url(url)
+        if not key or not isinstance(evidence, str) or url in known_sources or key in candidates:
             continue
         title = evidence.splitlines()[0][:200]
         if PROMOTION.search(title):
-            candidates[url] = {'url': url, 'provider': row['provider'], 'title': title,
+            candidates[key] = {'url': key, 'provider': row['provider'], 'title': title,
                 'firstSeen': checked, 'lastSeen': checked, 'lastChecked': row['checked'], 'reason': 'Awaiting campaign review'}
 
     now = datetime.now(IST)
@@ -196,9 +219,9 @@ def run(previous=None):
     for record, evidence in entries:
         offer_id = record['id']
         prior = old_offers.get(offer_id)
-        verified = validate_offer(record, evidence, today, now)
+        verified = validate_offer(record, evidence, today, now, content)
         if verified is None:
-            url = offer_terms(record)['source']
+            url = discovery_url(offer_terms(record)['source'])
             row = candidates.get(url, {})
             candidates[url] = {**row, 'url': url, 'provider': record['provider'], 'title': record['title'],
                                'firstSeen': row.get('firstSeen', checked), 'lastSeen': checked, 'lastChecked': checked,
@@ -206,11 +229,14 @@ def run(previous=None):
             continue
 
         url = verified['source']
-        candidates.pop(url, None)
+        candidates.pop(discovery_url(url), None)
+        verified['verification'] = 'verified'
         if 'availability' in verified:
             verified['verifiedAt'] = checked
             verified['firstSeen'] = (prior or {}).get('firstSeen', checked)
             verified['evidenceExcerpt'] = record['evidence']
+            if record.get('supportingEvidence'):
+                verified['evidenceSources'] = list(record['supportingEvidence'])
         reviewed[offer_id] = verified
         version = verified['version']
         already_claimed = version in notified or legacy_offer_notified(record, notified) or (
@@ -229,14 +255,22 @@ def run(previous=None):
                 closed = boundary(prior['claimDeadline'])
                 benefit_end = boundary(prior['benefitExpiry']) if prior['availability'] == 'benefit' else None
                 status = ENDED if any(at and now >= at for at in (closed, benefit_end)) else prior['status']
-                reviewed[offer_id] = {**prior, 'status': status if status in SAFE_STALE else 'Needs recheck', 'stale': True}
+                reviewed[offer_id] = {**prior, 'status': status if status in SAFE_STALE else 'Needs recheck',
+                                      'verification': 'needs-recheck', 'stale': True}
             else:
-                reviewed[offer_id] = {**prior, 'status': 'Needs recheck'}
+                reviewed[offer_id] = {**prior, 'status': 'Needs recheck', 'verification': 'needs-recheck'}
 
     queue = sorted(candidates.values(), key=lambda row: (row['lastSeen'], row['url']), reverse=True)[:MAX_CANDIDATES]
-    data = {'schema': 1, 'offerSchema': 2, 'checked': checked, 'sources': pages, 'offers': list(reviewed.values()),
+    for candidate in queue:
+        candidate['verification'] = 'unverified'
+    successful = sum(not page['error'] for page in pages)
+    last_success = max(
+        filter(None, [old.get('lastSuccess'), *(page.get('last_success') for page in (*pages, *old_pages.values()))]),
+        key=instant, default=None)
+    data = {'schema': 1, 'offerSchema': 2, 'checked': checked, 'lastSuccess': last_success,
+            'sources': pages, 'offers': list(reviewed.values()),
             'notified': sorted(notified), 'seenOffers': sorted(seen),
-            'successful': sum(not p['error'] for p in pages), 'failed': sum(bool(p['error']) for p in pages)}
+            'successful': successful, 'failed': len(pages) - successful}
     if not valid_state(data):
         raise ValueError('Refusing to write an invalid offer snapshot')
     write(DATA, data)

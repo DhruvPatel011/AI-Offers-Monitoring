@@ -1,10 +1,13 @@
 import hashlib
 import json
 import re
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from time import monotonic, sleep
 from urllib.parse import urlsplit, urljoin
 import requests
 from bs4 import BeautifulSoup
+from bs4.element import Comment, NavigableString
 
 MAX_BYTES = 3_000_000
 # Exact hosts only; configuration cannot silently trust an arbitrary new domain.
@@ -18,6 +21,7 @@ HOSTS = set('''
     windsurf.com www.windsurf.com devin.ai docs.devin.ai
     lovable.dev replit.com www.replit.com docs.replit.com elevenlabs.io www.elevenlabs.io
     docs.midjourney.com updates.midjourney.com www.adobe.com helpx.adobe.com
+    www.aboutamazon.in www.amazon.in www.mi.com www.canva.com
 '''.split())
 RELATED_HOSTS = tuple(frozenset(group.split()) for group in (
     'openai.com www.openai.com help.openai.com',
@@ -39,7 +43,7 @@ BLOCKED_HEADING = re.compile(
     r'(?:sign in|log in|login|please sign in|please log in)(?:\s*[|—-].*)?[.!]?$)',
     re.I,
 )
-OFFER = re.compile(r'\b(?:free|trial|offer|promotion|promo|discount|coupon|referral|student|credits?|complimentary|no charge|no cost|redeem|cashback|eligib\w*|expir\w*|renew\w*|payment|billing|subscription|pricing)\b|₹|\$\s*\d',re.I)
+OFFER = re.compile(r'\b(?:free|trial|offer|promotion|promo|discount|coupon|referral|student|credits?|complimentary|no charge|no cost|early access|redeem|cashback|eligib\w*|expir\w*|renew\w*|payment|billing|subscription|pricing)\b|₹|\$\s*\d',re.I)
 DISCOVERY = re.compile(r'\b(?:free|trial|offer|promotion|promo|discount|coupon|referral|student|credits?|complimentary|pricing|india|partner)\b',re.I)
 def sha(s): return hashlib.sha256(s.encode()).hexdigest()
 def clean(s): return ' '.join(s.split())
@@ -47,6 +51,35 @@ def clean(s): return ' '.join(s.split())
 
 class SourceReadError(ValueError):
     """A safe, actionable diagnosis for the public source snapshot."""
+
+    def __init__(self, message, retry_at=None):
+        super().__init__(message)
+        self.retry_at = retry_at
+
+
+def retry_time(value, default_seconds=None):
+    now = datetime.now(timezone.utc)
+    try:
+        if value is None:
+            if default_seconds is None:
+                return None
+            when = now + timedelta(seconds=default_seconds)
+        elif value.strip().isascii() and value.strip().isdecimal():
+            when = now + timedelta(seconds=int(value))
+        else:
+            when = parsedate_to_datetime(value)
+        if when.tzinfo is None or when <= now:
+            return None
+        return when.astimezone(timezone.utc).isoformat(timespec='seconds')
+    except (TypeError, ValueError, OverflowError):
+        return None
+
+
+def retry_deferred(value, now):
+    try:
+        return bool(value and datetime.fromisoformat(value) > now)
+    except (TypeError, ValueError, OverflowError):
+        return False
 
 
 def valid_url(url, hosts=HOSTS):
@@ -65,7 +98,7 @@ def fetch(url, etag='', modified='', *, hosts=HOSTS, content_types=HTML_TYPES):
     if etag: headers['If-None-Match']=etag
     if modified: headers['If-Modified-Since']=modified
     with requests.Session() as session:
-        for attempt in range(2):
+        for attempt in range(3):
             try:
                 return _fetch_content(session, url, headers.copy(), hosts, content_types)
             except requests.HTTPError as error:
@@ -76,18 +109,19 @@ def fetch(url, etag='', modified='', *, hosts=HOSTS, content_types=HTML_TYPES):
                 if status in (401, 403):
                     raise SourceReadError(f'HTTP {status} (access blocked)') from error
                 if status == 429:
-                    raise SourceReadError('HTTP 429 (rate limited)') from error
-                if attempt or status not in RETRYABLE_HTTP or 'Retry-After' in response.headers:
-                    raise SourceReadError(f'HTTP {status}') from error
+                    raise SourceReadError('HTTP 429 (rate limited)',
+                                          retry_time(response.headers.get('Retry-After'), 3600)) from error
+                if attempt == 2 or status not in RETRYABLE_HTTP or 'Retry-After' in response.headers:
+                    raise SourceReadError(f'HTTP {status}', retry_time(response.headers.get('Retry-After'))) from error
             except requests.exceptions.SSLError as error:
                 raise SourceReadError('TLS verification failed') from error
             except (requests.Timeout, requests.ConnectionError, requests.exceptions.ChunkedEncodingError) as error:
-                if attempt:
+                if attempt == 2:
                     message = 'Network timeout' if isinstance(error, requests.Timeout) else 'Network connection failed'
                     raise SourceReadError(message) from error
             except requests.RequestException as error:
                 raise SourceReadError('HTTP request failed') from error
-            sleep(1)
+            sleep(2 ** attempt)
 
 
 def _fetch_content(session, url, headers, hosts, content_types):
@@ -152,12 +186,16 @@ def extract(html, url, mode, *, full=False):
     metadata = structured_offer_links(soup, url) if mode == 'index' else {}
     if soup.head:
         soup.head.decompose()
-    airtel_terms = urlsplit(url).hostname == 'www.airtel.in' and urlsplit(url).path.rstrip('/') == '/mobile/terms-conditions'
+    parts = urlsplit(url)
+    public_accordions = {
+        'www.airtel.in': 'accordion-content',
+        'www.jio.com': 'j-accordion-panel__inner',
+    }
     for tag in soup.select('script,style,noscript,nav,footer,body > header,aside,svg,[role="navigation"],[aria-hidden="true"]'):
         if tag.attrs is None:
             continue  # A selected ancestor was already removed.
-        # Airtel's public terms are available under expandable accordion controls.
-        if airtel_terms and 'accordion-content' in tag.get('class', []):
+        # Published terms may be inside initially collapsed public accordion panels.
+        if public_accordions.get(parts.hostname) in tag.get('class', []):
             continue
         tag.decompose()
     # A terms page can contain many sibling articles, including accordion panels.
@@ -165,16 +203,29 @@ def extract(html, url, mode, *, full=False):
     headings = [clean(tag.get_text(' ', strip=True)) for tag in main.select('h1')]
     if any(BLOCKED_HEADING.match(label) for label in [title, *headings]):
         raise SourceReadError('Access blocked (sign-in or challenge page)')
-    lines=[]
-    for tag in main.find_all(['h1','h2','h3','h4','h5','h6','p','li','tr','dt','dd','figcaption','button']):
-        if tag.find_parent(['li','tr']): continue
-        t=clean(tag.get_text(' ',strip=True))
-        if 5<=len(t)<=5000 and t not in lines: lines.append(t)
-    if not lines:
-        for token in main.stripped_strings:
-            line = clean(token)
-            if 5 <= len(line) <= 5000:
-                lines.append(line)
+    blocks = ['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'li', 'tr', 'div', 'section',
+              'dt', 'dd', 'figcaption', 'button', 'article', 'pre']
+    lines = {}
+    pending = []
+    container = None
+
+    def flush():
+        line = clean(' '.join(pending))
+        if 5 <= len(line) <= 10000:
+            lines.setdefault(line, None)
+        pending.clear()
+
+    for part in main.descendants:
+        if isinstance(part, NavigableString) and not isinstance(part, Comment) and part.strip():
+            parent = part.find_parent(['li', 'tr']) or part.find_parent(blocks) or main
+            if parent is not container:
+                flush()
+                container = parent
+            pending.append(part.strip())
+        elif part.name == 'br':
+            flush()
+    flush()
+    lines = list(lines)
     if lines and BLOCKED_HEADING.match(lines[0]):
         raise SourceReadError('Access blocked (sign-in or challenge page)')
     if len('\n'.join(lines)) < 100 and len(clean(main.get_text(' ', strip=True))) < 100:

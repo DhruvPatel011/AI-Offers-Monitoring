@@ -133,7 +133,7 @@ class OfferScanTests(unittest.TestCase):
         self.fetch.return_value = (PAGE.replace(ANCHOR.encode(), b'The terms have changed.'), SOURCE, '', '')
         recheck, pending = self.scan()
         original, = before['offers']
-        self.assertEqual(recheck['offers'], [{**original, 'status': 'Needs recheck'}])
+        self.assertEqual(recheck['offers'], [{**original, 'status': 'Needs recheck', 'verification': 'needs-recheck'}])
         self.assertEqual(pending, [])
         self.fetch.return_value = (PAGE, SOURCE, '', '')
         self.assertEqual(self.scan()[1], [])

@@ -16,6 +16,7 @@
 
 | ID | Status | Task / acceptance evidence |
 | --- | --- | --- |
+| T67 | IN PROGRESS | Local repairs verified with 65 Python tests, 46 Node tests, Actionlint, and Chrome at 390 and 1440 px. The live isolated scan verified 16 offers and 208 News records. Owner authorized release. Hosted publication and hourly continuity need verification. [Audit](AUDIT.md) |
 | T64 | DONE | Local official scan produced 11 verified offers, including one automatic registration, with 39 successful checks, three failures and zero alerts. 64 Python tests, 44 Node tests, Actionlint and desktop/mobile Chrome passed. [Audit](AUDIT.md) |
 | T65 | IN PROGRESS | Owner authorized a direct push to GitHub main. Preserve scanner history and verify the published snapshot. Hosted scheduling continuity and live Discord delivery remain open. |
 | T66 | DONE | Shared drawer ×, backdrop dismissal and keyboard scrolling verified in Chrome at 320–1440 px. Bundled authentic marks cover 61 of 66 Models, 22 of 25 APIs and 39 of 58 Tools. Verified light/dark badge contrast, drawer accessibility, and all 44 Node tests. [Asset provenance](public/assets/logos/README.md) |

@@ -346,13 +346,16 @@ export function newsView({config, getOffers, today, hash, query}) {
     const data = state.data;
     const errors = data?.feeds.filter(feed => feed.error).length || 0;
     const healthy = data?.feeds.filter(feed => feed.lastSuccess && !feed.error).length || 0;
+    const lastSuccess = data?.feeds.map(feed => feed.lastSuccess).filter(Boolean)
+      .reduce((latest, time) => !latest || Date.parse(time) > Date.parse(latest) ? time : latest, null);
     refresh.setAttribute('aria-disabled', String(Boolean(state.pending)));
     refresh.lastChild.textContent = state.pending ? 'Refreshing…' : 'Refresh news';
     status.textContent = [
       state.error && data ? 'Refresh failed. Showing the last valid snapshot.' : '',
       data && state.origin === 'Bundled snapshot' ? state.origin : '',
-      data ? (Date.now() - Date.parse(data.checked) > 6 * hour ? 'Older snapshot · ' : '') + 'Feeds checked ' + fmt(data.checked) :
+      data ? (!lastSuccess || Date.now() - Date.parse(lastSuccess) > 6 * hour ? 'Older snapshot · ' : '') + 'Feeds checked ' + fmt(data.checked) :
         state.pending ? 'Loading official updates…' : 'News snapshot unavailable.',
+      data ? 'Last successful feed check ' + fmt(lastSuccess) : '',
       data ? healthy + ' of ' + data.feeds.length + ' sources reached' : '',
       errors ? errors + ' need a recheck' : ''
     ].filter(Boolean).join(' · ');
@@ -445,6 +448,7 @@ export function newsView({config, getOffers, today, hash, query}) {
       render();
     }
   }
+  page.addEventListener('snapshotchange', () => load());
   load();
   return page;
 }

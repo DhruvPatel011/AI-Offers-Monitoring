@@ -1,4 +1,4 @@
-import { calendarDate, getJSON, httpsUrl, publishedUrl, scanTimestamp } from './data.mjs';
+import { calendarDate, freshestSnapshot, getJSON, httpsUrl, scanTimestamp } from './data.mjs';
 import { validNewsRecord } from './news-data.mjs';
 import { validDeveloperResource } from './developer-data.mjs';
 
@@ -75,21 +75,12 @@ export function validCatalog(data, key) {
     (feed.lastSuccess == null || scanTimestamp(feed.lastSuccess)) && (feed.error == null || text(feed.error))));
 }
 
-async function catalogSnapshot(key, config) {
+async function catalogSnapshot(key, config, previous, force) {
   const path = `data/${key}.json`;
-  const url = key === 'news' ? publishedUrl(path, config) : null;
-  if (!url) {
-    const data = await getJSON(path);
-    if (!validCatalog(data, key)) throw Error('Invalid catalog');
-    return {data, origin: key === 'news' ? 'Bundled snapshot' : ''};
-  }
-  const responses = await Promise.allSettled([getJSON(url), getJSON(path)]);
-  const candidates = responses.map((result, index) => result.status === 'fulfilled' && validCatalog(result.value, key)
-    ? {data: result.value, origin: index === 0 ? 'GitHub snapshot' : 'Bundled snapshot'} : null)
-    .filter(Boolean).sort((a, b) => Date.parse(b.data.checked) - Date.parse(a.data.checked));
-  if (!candidates.length) throw Error('News snapshot unavailable');
-  const error = candidates.some(candidate => candidate.origin === 'GitHub snapshot') ? '' : 'Unavailable';
-  return {...candidates[0], error};
+  if (key === 'news') return freshestSnapshot(path, config, data => validCatalog(data, key), previous, force);
+  const data = await getJSON(path);
+  if (!validCatalog(data, key)) throw Error('Invalid catalog');
+  return {data, origin: ''};
 }
 
 export async function readCatalog(key, config) {
@@ -105,11 +96,10 @@ export function catalogState(key, config, force = false) {
   if (!states.has(cacheKey)) states.set(cacheKey, { query: '', selections: {}, data: null, error: '', pending: null, fetched: 0 });
   const state = states.get(cacheKey);
   if (!state.pending && (force || Date.now() - state.fetched > 300000)) {
-    state.pending = catalogSnapshot(key, config).then(({data, origin, error}) => {
-      if (key === 'news' && state.data && Date.parse(data.checked) < Date.parse(state.data.checked)) throw Error('Older news snapshot');
+    state.pending = catalogSnapshot(key, config, state.data, force).then(({data, origin, error}) => {
       state.data = data;
       state.origin = origin;
-      state.error = error || '';
+      state.error = error ? 'Unavailable' : '';
     }).catch(() => {
       state.error = 'Unavailable';
     }).finally(() => {

@@ -1,7 +1,7 @@
 import { modelMark, productMark, providerMark } from './brand.mjs';
 import { catalogState } from './catalog.mjs';
 import { moduleIcons } from './command.mjs';
-import { calendarDate, fmt } from './data.mjs';
+import { calendarDate, fmt, offerSnapshotStale } from './data.mjs';
 import { loadHub } from './hub-state.mjs';
 import { loadMonitoring } from './monitoring.mjs';
 import { recordHref, routeHref } from './routes.mjs';
@@ -128,12 +128,12 @@ export function dashboardView({config, latest, busy, loadError, active, expiry, 
 
   const activeOffers = latest?.offers.filter(active).sort((a, b) =>
     Number(b.kind === 'Free premium') - Number(a.kind === 'Free premium')) || [];
-  const staleOffers = latest?.checked && Date.now() - Date.parse(latest.checked) > 3 * 3600000;
+  const staleOffers = latest?.checked && offerSnapshotStale(latest);
   const offerContent = box('');
   if (!latest && !loadError && busy) offerContent.append(skeleton());
   else if (activeOffers.length) offerContent.append(...activeOffers.slice(0, 3).map(item => recordRow(item, 'offers',
     `${item.price} · ${item.eligibility} · ${expiry(item)}`)));
-  else offerContent.append(node('p', 'dash-empty', latest?.checked ?
+  else offerContent.append(node('p', 'dash-empty', staleOffers ? 'Current offer availability needs a fresh scan.' : latest?.checked ?
     'No active reviewed offers in the latest loaded snapshot.' : loadError ?
       'Offer data is unavailable. Use Refresh data to retry.' : 'Waiting for the first published offer scan.'));
   if (latest && (staleOffers || loadError)) offerContent.append(node('p', 'dash-status', `Showing an older offer snapshot from ${fmt(latest.checked)}.`));

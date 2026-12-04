@@ -21,6 +21,7 @@ DETAIL_FIELDS = (
 KINDS = ('Free premium', 'Trial', 'Credits', 'Student/partner', 'Discount', 'Referral', 'Other')
 REGIONS = ('Confirmed India', 'Global (supported markets)', 'Selected markets', 'Outside India', 'Region varies')
 AVAILABILITY = ('public', 'account', 'existing', 'benefit', 'closed', 'unknown')
+ACCESS = ('free', 'purchase', 'payment-trial', 'discount')
 ACTIVE = 'Active (reviewed terms)'
 UPCOMING = 'Upcoming'
 ENDED = 'Ended'
@@ -60,6 +61,8 @@ def offer_terms(record):
         return None
     if extended and (terms['availability'] not in AVAILABILITY or not re.fullmatch(r'[A-Z]{3}|Unknown|Multiple|None', terms['currency'])):
         return None
+    if 'access' in record and record['access'] not in ACCESS:
+        return None
     return terms
 
 
@@ -91,7 +94,14 @@ def fingerprint(terms):
     return sha(json.dumps(terms, sort_keys=True, ensure_ascii=False))
 
 
-def validate_offer(record, evidence, today, now=None):
+def evidence_matches(evidence, clauses):
+    return isinstance(evidence, str) and bool(clauses) and all(
+        isinstance(value, str) and 16 <= len(term(value)) <= 300 and
+        term(value).casefold() in evidence for value in clauses
+    )
+
+
+def validate_offer(record, evidence, today, now=None, source_content=None):
     terms = offer_terms(record)
     if terms is None or not isinstance(evidence, str):
         return None
@@ -101,8 +111,17 @@ def validate_offer(record, evidence, today, now=None):
         return None
     clauses = [primary, *checks]
     evidence = term(evidence).casefold()
-    if any(not isinstance(value, str) or not 16 <= len(term(value)) <= 300 or term(value).casefold() not in evidence for value in clauses):
+    if not evidence_matches(evidence, clauses):
         return None
+    supporting = record.get('supportingEvidence', {})
+    if not isinstance(supporting, dict) or len(supporting) > 4:
+        return None
+    for url, required in supporting.items():
+        text = (source_content or {}).get(url)
+        if not offer_url(url) or not isinstance(required, list) or not isinstance(text, str) or not evidence_matches(
+            term(text).casefold(), required
+        ):
+            return None
     extended = 'availability' in terms
     if extended and (len({term(value).casefold() for value in clauses}) < 3 or any(
         terms[field] == 'Unknown' for field in ('title', 'plan', 'benefit', 'eligibility', 'region')
@@ -111,7 +130,7 @@ def validate_offer(record, evidence, today, now=None):
     # Live withdrawal wording in the same scoped document overrides older promotional copy.
     if extended and terms['availability'] in ('public', 'existing') and re.search(
         r'\b(?:this (?:offer|promotion) (?:has ended|is (?:now closed|no longer available))|'
-        r'offer (?:has been withdrawn|is no longer available to claim))\b', evidence
+        r'offer (?:has been withdrawn|is no longer available to claim|closed for new subscriptions))\b', evidence
     ):
         return None
     try:
@@ -121,13 +140,15 @@ def validate_offer(record, evidence, today, now=None):
         deadline = boundary(terms['claimDeadline']) if extended else boundary(terms['expiry'])
         if extended:
             benefit_end = boundary(terms['benefitExpiry'])
-            if (legacy_end and terms['expiry'] != terms['claimDeadline']) or (benefit_end and deadline and benefit_end < deadline):
+            deadline_day = (deadline - timedelta(microseconds=1)).astimezone(IST).date() if deadline else None
+            if (legacy_end and legacy_end != deadline_day) or (benefit_end and deadline and benefit_end < deadline):
                 return None
         if start and deadline and datetime.combine(start, datetime.min.time(), IST) >= deadline:
             return None
     except (TypeError, ValueError, OverflowError):
         return None
     now = now or datetime.combine(today, datetime.min.time(), IST)
+    today = now.astimezone(IST).date()
     availability = terms.get('availability', 'public')
     if availability == 'closed' or (deadline and now >= deadline) or (
         availability == 'benefit' and benefit_end and now >= benefit_end
@@ -141,7 +162,9 @@ def validate_offer(record, evidence, today, now=None):
         status = ACTIVE
     else:
         status = 'Unknown'
-    return {**terms, 'status': status, 'version': fingerprint(terms)}
+    # Access labels describe existing terms and do not create a new alert version.
+    access = {'access': record['access']} if 'access' in record else {}
+    return {**terms, **access, 'status': status, 'version': fingerprint(terms)}
 
 
 def nearby(terms, evidence):
