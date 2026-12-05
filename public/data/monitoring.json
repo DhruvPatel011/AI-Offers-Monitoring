@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-05T14:34:38+00:00",
+  "checked": "2026-12-05T19:35:14+00:00",
   "runs": [
+    {
+      "checked": "2026-12-05T19:35:12+00:00",
+      "started": "2026-12-05T19:34:51+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 21.5
+    },
     {
       "checked": "2026-12-05T14:34:36+00:00",
       "started": "2026-12-05T14:34:16+00:00",
@@ -1235,24 +1242,17 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-05T14:34:38+00:00",
-      "lastSuccess": "2026-12-05T14:34:38+00:00",
+      "checked": "2026-12-05T19:35:14+00:00",
+      "lastSuccess": "2026-12-05T19:35:14+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-05T14:34:38+00:00",
-      "lastSuccess": "2026-12-05T14:34:38+00:00",
+      "checked": "2026-12-05T19:35:14+00:00",
+      "lastSuccess": "2026-12-05T19:35:14+00:00",
       "incidents": [
-        {
-          "id": "u03uuo520xhp",
-          "title": "Increased latency and errors for Workflows in WNAM",
-          "state": "investigating",
-          "updated": "2026-12-05T14:08:36+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp"
-        },
         {
           "id": "0ocqieaifg7h",
           "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -1266,8 +1266,8 @@
   ],
   "apiModels": {
     "source": "https://openrouter.ai/api/v1/models",
-    "checked": "2026-12-04T19:29:27+00:00",
-    "lastSuccess": "2026-12-04T19:29:27+00:00",
+    "checked": "2026-12-05T19:35:14+00:00",
+    "lastSuccess": "2026-12-05T19:35:14+00:00",
     "records": [
       "baidu/ernie-5.5-flash-preview:free",
       "google/gemma-4-26b-a4b-it:free",
