@@ -2,11 +2,31 @@
   "schema": 1,
   "records": [
     {
+      "url": "https://www.airtel.in/mobile/terms-conditions",
+      "provider": "Airtel / Adobe",
+      "title": "Airtel Adobe Express Premium",
+      "firstSeen": "2026-12-07T00:44:17+00:00",
+      "lastSeen": "2026-12-07T00:44:17+00:00",
+      "lastChecked": "2026-12-07T00:44:17+00:00",
+      "reason": "Official terms could not be reverified",
+      "verification": "unverified"
+    },
+    {
+      "url": "https://www.airtel.in/airtel-app/faq",
+      "provider": "Perplexity / Airtel",
+      "title": "Airtel Perplexity Pro",
+      "firstSeen": "2026-12-07T00:44:17+00:00",
+      "lastSeen": "2026-12-07T00:44:17+00:00",
+      "lastChecked": "2026-12-07T00:44:17+00:00",
+      "reason": "Official terms could not be reverified",
+      "verification": "unverified"
+    },
+    {
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
       "provider": "Claude",
       "title": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and t",
       "firstSeen": "2026-12-03T18:20:45+00:00",
-      "lastSeen": "2026-12-06T20:45:23+00:00",
+      "lastSeen": "2026-12-07T00:43:58+00:00",
       "reason": "Awaiting campaign review",
       "lastChecked": "2026-12-06T12:17:04+00:00",
       "verification": "unverified"
@@ -207,9 +227,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, today said that it has deployed ‘V-Fiber’ technology to offer superfast broadband speeds to its customers. ‘V-Fiber’ is ",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T09:31:51+00:00"
+      "lastChecked": "2026-12-07T00:44:17+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/09-2024/airtel-nokia-and-mediatek-successfully-complete-trials-combining-the-efficient-use-of-tdd-and-fdd-bands-for-uplink-on-the-latest-generation-chipset",
@@ -217,9 +237,9 @@
       "title": "Airtel, MediaTek and Nokia today announced the successful completion of trials that efficiently combine TDD and FDD mid-band spectrum on a time basis utilising the latest generation chipset. The trial",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T09:31:50+00:00"
+      "lastChecked": "2026-12-07T00:44:16+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/09-2024/airtel-digital-tvs-new-plan-offers-amazon-prime-benefits-to-customers",
@@ -227,9 +247,9 @@
       "title": "Airtel Digital TV has joined hands with Amazon Prime to offer live TV and Prime Lite benefits as part of its new Ultimate and Amazon Prime Lite plan. Subscribers of...",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T09:31:49+00:00"
+      "lastChecked": "2026-12-07T00:44:13+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/09-2022/pepsico-india-partners-with-airtel-offers-recharge-coupon-with-beverage-brand",
@@ -237,9 +257,9 @@
       "title": "Ahead of the festive season, PepsiCo India and Bharti Airtel (“Airtel”), India’s leading provider of telecommunications services, have joined hands to bring an innovative offer for the consumers. With",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T09:31:50+00:00"
+      "lastChecked": "2026-12-07T00:44:13+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/09-2017/airtel-launches-volte-services-go-live-in-mumbai",
@@ -247,9 +267,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, today announced the launch of its Voice over LTE (VoLTE) services in Mumbai. Airtel VoLTE, which works over 4G, will off",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T09:31:50+00:00"
+      "lastChecked": "2026-12-07T00:44:14+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/08-2018/airtel-payments-and-bharti-axa-life-insurance-announce-first-of-its-kind-alliance-to-offer",
@@ -257,9 +277,9 @@
       "title": "Bharti AXA Life Insurance and Airtel Payments Bank announced a first-of-its-kind alliance to offer the ‘Pradhan Mantri Jeevan Jyoti Bima Yojana’ (PMJJBY), a government-backed life insurance scheme aim",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T09:31:49+00:00"
+      "lastChecked": "2026-12-07T00:44:11+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/08-2017/airtel-and-symantec-announce-strategic-partnership-to-offer-leading-cyber-security-solutions-to-businesses-in-india",
@@ -267,9 +287,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, and Symantec Corp. (Nasdaq: SYMC), the world’s leading cyber security company, today announced a strategic partnership t",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T09:31:48+00:00"
+      "lastChecked": "2026-12-07T00:44:08+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/08-2016/airtels-latest-prepaid-innovation-mega-saver-pack",
@@ -277,9 +297,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, today announced the launch of Mega Saver Pack for prepaid customer. The innovative packs, which are available in two den",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T09:31:48+00:00"
+      "lastChecked": "2026-12-07T00:44:08+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/08-2016/airtel-broadband-homes-now-get-free-additional-data-benefits-with-myhome-rewards",
@@ -287,9 +307,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, today launched ‘myHome Rewards’ programme for its broadband customers. In a never before offer, Airtel broadband homes c",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T09:31:48+00:00"
+      "lastChecked": "2026-12-07T00:44:09+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/07-2025/airtel-partners-with-perplexity-powers-every-single-of-its-360mn-customers-with-perplexity-pro",
@@ -297,9 +317,9 @@
       "title": "Bharti Airtel has partnered with Perplexity, to offer 12-month Perplexity Pro subscription free of cost to all its 360mn customers. Perplexity is an AI-powered search and answer engine that offers...",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T09:31:48+00:00"
+      "lastChecked": "2026-12-07T00:44:07+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/07-2024/nokia-and-bharti-airtel-complete-successful-5g-nsa-cloud-ran-trial-in-india",
@@ -307,9 +327,9 @@
       "title": "Nokia today announced that it has successfully completed its first 5G non-standalone (NSA) Cloud RAN trial with Bharti Airtel (Airtel) in India. The project supports Airtel’s aim to deliver a...",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T03:21:34+00:00"
+      "lastChecked": "2026-12-07T00:44:04+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/07-2022/airtel-deploys-indias-first-private-5g-network-at-bosch-facility",
@@ -317,9 +337,9 @@
       "title": "Bharti Airtel (\"Airtel\"), India's premier communications solutions provider today announced successful trial of India’s first 5G Private Network at Bosch Automotive Electronics India Pvt Ltd (RBAI) fa",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T03:21:35+00:00"
+      "lastChecked": "2026-12-07T00:44:03+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/07-2021/airtel-upgrades-its-prepaid-plans-to-offer-more-value-to-customers",
@@ -327,9 +347,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s premier communications solutions provider, today announced revisions to its Prepaid plans. Airtel has discontinued its Rs 49 entry level Prepaid recharge. The Company",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T03:21:35+00:00"
+      "lastChecked": "2026-12-07T00:44:04+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/07-2019/as-part-of-airtelthanks-benefits-airtel-now-offers-free-access-to-renowned-online-courses-from-global-ed-tech-shaw-academy",
@@ -337,9 +357,9 @@
       "title": "As part of the fast expanding range of exciting benefits under its refreshed #AirtelThanks program, Bharti Airtel (“Airtel”) has now partnered with Irish and India based global EdTech, Shaw Academy...",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-06T20:45:23+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 503",
       "verification": "unverified",
-      "lastChecked": "2026-12-06T03:21:34+00:00"
+      "lastChecked": "2026-12-07T00:44:03+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/07-2019/airtel-payments-bank-ties-up-with-bharti-axa-life-insurance-to-offer-bharti-axa-life-pos-saral-jeevan-bima-yojana",
@@ -607,7 +627,7 @@
       "title": "Offer Details",
       "firstSeen": "2026-12-04T03:42:40+00:00",
       "lastSeen": "2026-12-04T03:42:40+00:00",
-      "lastChecked": "2026-12-06T20:45:21+00:00",
+      "lastChecked": "2026-12-07T00:43:56+00:00",
       "reason": "Awaiting campaign review",
       "verification": "unverified"
     },
@@ -617,8 +637,8 @@
       "title": "In a global first, Airtel provides 360 million Indians with free access to Adobe Express Premium",
       "firstSeen": "2026-12-04T03:42:40+00:00",
       "lastSeen": "2026-12-04T03:42:40+00:00",
-      "lastChecked": "2026-12-06T20:45:18+00:00",
-      "reason": "Awaiting campaign review",
+      "lastChecked": "2026-12-07T00:43:56+00:00",
+      "reason": "HTTP 503",
       "verification": "unverified"
     },
     {
@@ -627,7 +647,7 @@
       "title": "Google One membership Offer terms",
       "firstSeen": "2026-12-04T03:42:40+00:00",
       "lastSeen": "2026-12-04T03:42:40+00:00",
-      "lastChecked": "2026-12-06T20:45:20+00:00",
+      "lastChecked": "2026-12-07T00:43:55+00:00",
       "reason": "Awaiting campaign review",
       "verification": "unverified"
     },
@@ -637,7 +657,7 @@
       "title": "Claim a Google One student offer",
       "firstSeen": "2026-12-03T18:20:45+00:00",
       "lastSeen": "2026-12-03T18:20:45+00:00",
-      "lastChecked": "2026-12-06T20:45:12+00:00",
+      "lastChecked": "2026-12-07T00:43:45+00:00",
       "reason": "Awaiting campaign review",
       "verification": "unverified"
     },
@@ -647,7 +667,7 @@
       "title": "Why is a coupon or promotion not available for my account?",
       "firstSeen": "2026-12-03T18:20:45+00:00",
       "lastSeen": "2026-12-03T18:20:45+00:00",
-      "lastChecked": "2026-12-06T20:45:11+00:00",
+      "lastChecked": "2026-12-07T00:43:44+00:00",
       "reason": "Awaiting campaign review",
       "verification": "unverified"
     },
@@ -657,7 +677,7 @@
       "title": "Google One Special Pricing Offer Terms",
       "firstSeen": "2026-12-03T18:20:45+00:00",
       "lastSeen": "2026-12-03T18:20:45+00:00",
-      "lastChecked": "2026-12-06T20:45:12+00:00",
+      "lastChecked": "2026-12-07T00:43:45+00:00",
       "reason": "Awaiting campaign review",
       "verification": "unverified"
     },
@@ -667,7 +687,7 @@
       "title": "GitHub Student Developer Pack",
       "firstSeen": "2026-12-03T18:20:45+00:00",
       "lastSeen": "2026-12-03T18:20:45+00:00",
-      "lastChecked": "2026-12-06T20:45:14+00:00",
+      "lastChecked": "2026-12-07T00:43:48+00:00",
       "reason": "Awaiting campaign review",
       "verification": "unverified"
     }

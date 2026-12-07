@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-06T20:45:30+00:00",
+  "checked": "2026-12-07T00:44:18+00:00",
   "runs": [
+    {
+      "checked": "2026-12-07T00:44:17+00:00",
+      "started": "2026-12-07T00:43:43+00:00",
+      "successful": 45,
+      "failed": 22,
+      "durationSeconds": 33.65
+    },
     {
       "checked": "2026-12-06T20:45:29+00:00",
       "started": "2026-12-06T20:45:10+00:00",
@@ -1291,16 +1298,16 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-06T20:45:30+00:00",
-      "lastSuccess": "2026-12-06T20:45:30+00:00",
+      "checked": "2026-12-07T00:44:18+00:00",
+      "lastSuccess": "2026-12-07T00:44:18+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-06T20:45:30+00:00",
-      "lastSuccess": "2026-12-06T20:45:30+00:00",
+      "checked": "2026-12-07T00:44:18+00:00",
+      "lastSuccess": "2026-12-07T00:44:18+00:00",
       "incidents": [
         {
           "id": "0ocqieaifg7h",
