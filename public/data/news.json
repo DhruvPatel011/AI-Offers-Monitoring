@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-07T13:55:14+00:00",
+  "checked": "2026-12-07T23:24:41+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,28 +36,28 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
       "etag": "",
-      "modified": "Sun, 06 Dec 2026 23:25:58 GMT"
+      "modified": "Mon, 07 Dec 2026 22:54:24 GMT"
     },
     {
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "\"ymbupQ\"",
+      "etag": "\"6gyZ9A\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,18 +66,18 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "W/\"430e4-vG2SBhQE5uJ3a8bpagxU+kSTGQo\"",
+      "etag": "W/\"431f9-IIAaYKHOpI2qdSDrOiEEEbGJUUk\"",
       "modified": ""
     },
     {
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
       "etag": "W/\"59b4f5b7ca24338456920d8d503400d8-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,68 +96,68 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "W/\"655a85ffdd98a9eceaeb3dc26a204d77\"",
-      "modified": "Fri, 04 Dec 2026 18:57:11 GMT"
+      "etag": "W/\"f76f64bef04a62b38b290530c4ad04f1\"",
+      "modified": "Mon, 07 Dec 2026 18:56:54 GMT"
     },
     {
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "\"10edb8a7347778b5d2db169d9b7e9d33\"",
-      "modified": "Fri, 04 Dec 2026 21:18:39 GMT"
+      "etag": "\"101d3a74d99ee980d27dd7606b6a9cc9\"",
+      "modified": "Mon, 07 Dec 2026 22:00:28 GMT"
     },
     {
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "W/\"7871dade67adf32009dd9b74aa152e8813fcb1a0562bc470c04970e5dd2a1b1f\"",
+      "etag": "W/\"2e91aa74ce868cb6f2af30caeb6a833475a092b521fb4790716bbbd966212102\"",
       "modified": ""
     },
     {
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "W/\"bcaa7638ad9d3f40ad829605c76e891d63023f011aebf841811ddc2555f4f0fe\"",
+      "etag": "W/\"5efb52b3eddaccf8827f588bb94950aaa43aac5ce956cb5949a3a90bb177abfa\"",
       "modified": ""
     },
     {
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "W/\"1231e0f3f94a6234929fa296c70d844952b63b23dd8f1926d73cb08021396007\"",
+      "etag": "W/\"f3b2a76b482002268465c11df8ae4d16970865f824b881b68e70885b38f12d42\"",
       "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "W/\"97966226e3a6366faf00b900188d7a2d5ae7aa3b41930b5a037346dba29051bd\"",
+      "etag": "W/\"e6ed5cbc859833f466fbe9a5586eeacddcd9bf8d16d2c3ca0baf44e2a34a3948\"",
       "modified": ""
     },
     {
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "W/\"e29b7c6ddde97305d2aaf954c5957ea1116d4c9123b759a46914bb3a95df7474\"",
+      "etag": "W/\"9d9b35ea623fcc549a3a743ab585bb09c78e4d414026da5d2d64333e5c6242f6\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "W/\"8447b02f5ea81fd14de615fb372a560740fb86bc0fae34e975cba17be40958d3\"",
+      "etag": "W/\"66f557092220d246429cd60186ddab6a9b9d3aa316350870eede8e9d53864d1a\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "W/\"60bc767294b30efdbde8e7655af74b26975eed837f188a469c6f2c6b6f06c3c8\"",
+      "etag": "W/\"810362fc45c5c8ddefbc57db11217afe4500a8473fab3aa1d713c6d63094baf7\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "W/\"db0a97997a4abe626b48413dd28674f1c752b2316f7e0c9a88e57d336fc42999\"",
+      "etag": "W/\"25502f9ed5236aee66649bbce0fff67c8609ec760b4b99f363007f425f31776e\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
       "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
       "etag": "W/\"ae13004d7b187084a08cd7c2d718e54f1a01d4ee1a915144dfef5982334a7fb4\"",
       "modified": ""
@@ -226,14 +226,257 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-07T13:55:14+00:00",
-      "lastSuccess": "2026-12-07T13:55:14+00:00",
+      "checked": "2026-12-07T23:24:41+00:00",
+      "lastSuccess": "2026-12-07T23:24:41+00:00",
       "error": null,
-      "etag": "W/\"35e22e96b0ef026d17a153bccc6b8357ab6c862025ad2ef97f15d2209ee02ba3\"",
+      "etag": "W/\"d5339f76240b25988a7fbbd36a9a54252e0422c9ebc2c315200c30f5028e9d0a\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-88fcfb910d75dfb8c411",
+      "provider": "Open WebUI",
+      "feed": "open-webui",
+      "title": "Open WebUI · v0.14.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/open-webui/open-webui/releases/tag/v0.14.0",
+      "published": "2026-12-07T23:23:39+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Open WebUI"
+      ]
+    },
+    {
+      "id": "news-483bcfaa2ccaca1f8331",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "category": "Amazon SageMaker HyperPod",
+      "tags": [
+        "Amazon SageMaker HyperPod",
+        "Amazon SageMaker Studio",
+        "Announcements",
+        "Foundational (100)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+      "published": "2026-12-07T21:20:42+00:00",
+      "topic": "Product updates",
+      "excerpt": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray…"
+    },
+    {
+      "id": "news-12181c5f33dc927ae90b",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.66.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+      "published": "2026-12-07T20:09:43+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
+    },
+    {
+      "id": "news-c8d7572b3b797e075d24",
+      "provider": "Anthropic",
+      "feed": "claude-python",
+      "title": "Claude Python SDK · v2.18.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+      "published": "2026-12-07T18:36:26+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Claude Python SDK"
+      ]
+    },
+    {
+      "id": "news-c47f42f469fa4b6f4824",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-openai==1.8.8",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8",
+      "published": "2026-12-07T18:27:36+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-cc0676b033594f75df68",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "category": "Developer tools",
+      "tags": [
+        "Developer tools",
+        "AI",
+        "Gemini models",
+        "Google Cloud",
+        "Google DeepMind"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "published": "2026-12-07T18:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+    },
+    {
+      "id": "news-0a6cf23fae54b1592517",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "category": "Amazon Bedrock AgentCore",
+      "tags": [
+        "Amazon Bedrock AgentCore",
+        "Amazon ElastiCache",
+        "Expert (400)",
+        "Technical How-to"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
+      "published": "2026-12-07T17:08:31+00:00",
+      "topic": "Announcements",
+      "excerpt": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds…"
+    },
+    {
+      "id": "news-d8e657b2dcb0d0d273a3",
+      "provider": "Hugging Face",
+      "feed": "transformers",
+      "title": "Transformers · Release v5.27.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "published": "2026-12-07T17:05:26+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Transformers"
+      ]
+    },
+    {
+      "id": "news-783d66600e0237959e94",
+      "provider": "Meta",
+      "feed": "meta-ml",
+      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "category": "ML Applications",
+      "tags": [
+        "ML Applications"
+      ],
+      "source": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta",
+      "published": "2026-12-07T17:00:57+00:00",
+      "topic": "Announcements",
+      "excerpt": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers…"
+    },
+    {
+      "id": "news-cae403aa88f4b43af47f",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon Bedrock AgentCore",
+        "Technical How-to"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway",
+      "published": "2026-12-07T16:54:18+00:00",
+      "topic": "Announcements",
+      "excerpt": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies…"
+    },
+    {
+      "id": "news-7f1398a1090283f62ae4",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon Bedrock AgentCore",
+        "Amazon Neptune Analytics",
+        "Customer Solutions"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage",
+      "published": "2026-12-07T16:45:13+00:00",
+      "topic": "Announcements",
+      "excerpt": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and…"
+    },
+    {
+      "id": "news-8069a655fcba98ba42cd",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "category": "Announcements",
+      "tags": [
+        "Announcements",
+        "AWS Quick",
+        "Foundational (100)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai",
+      "published": "2026-12-07T16:25:10+00:00",
+      "topic": "Announcements",
+      "excerpt": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built…"
+    },
+    {
+      "id": "news-2f2d2e3fd7ebac378d37",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "category": "AWS Quick",
+      "tags": [
+        "AWS Quick",
+        "Intermediate (200)",
+        "Technical How-to"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation",
+      "published": "2026-12-07T16:24:34+00:00",
+      "topic": "Announcements",
+      "excerpt": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This…"
+    },
+    {
+      "id": "news-142aa9f43e00ccb60a63",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "category": "AWS Quick",
+      "tags": [
+        "AWS Quick",
+        "Foundational (100)",
+        "Technical How-to"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick",
+      "published": "2026-12-07T16:24:27+00:00",
+      "topic": "Announcements",
+      "excerpt": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post…"
+    },
+    {
+      "id": "news-9d04c49e3093fcea1f7d",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon Bedrock AgentCore",
+        "Technical How-to"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore",
+      "published": "2026-12-07T16:22:10+00:00",
+      "topic": "Announcements",
+      "excerpt": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and…"
+    },
     {
       "id": "news-91f4fb003b42ebeecce1",
       "provider": "ElevenLabs",
@@ -277,6 +520,17 @@
       "products": [
         "LangChain"
       ]
+    },
+    {
+      "id": "news-d46886757902f8d67810",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Harness Adapters for All, Now!",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/harness-adapters-for-all",
+      "published": "2026-12-07T00:00:00+00:00",
+      "topic": "Announcements"
     },
     {
       "id": "news-4f74d0be62886077cb1d",
@@ -488,23 +742,6 @@
       "published": "2026-12-04T16:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how…"
-    },
-    {
-      "id": "news-3f26aeedf307d65bc673",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "AWS Quick",
-        "Kiro",
-        "Technical How-to"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
-      "published": "2026-12-04T15:47:36+00:00",
-      "topic": "Announcements",
-      "excerpt": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows…"
     },
     {
       "id": "news-4d233fcb8e8623e42c81",
@@ -805,22 +1042,6 @@
       ],
       "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
       "published": "2026-12-03T16:59:39+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "LangChain"
-      ]
-    },
-    {
-      "id": "news-104bdbc9d9e035c7363d",
-      "provider": "LangChain",
-      "feed": "langchain",
-      "title": "LangChain · langchain-core==1.9.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
-      "published": "2026-12-03T16:25:38+00:00",
       "topic": "Developer updates",
       "products": [
         "LangChain"
@@ -1390,17 +1611,6 @@
       "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
     },
     {
-      "id": "news-167cc122864d48b1c744",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "published": "2026-12-01T15:50:26+00:00",
-      "topic": "Announcements"
-    },
-    {
       "id": "news-f4a660aad11ca908181d",
       "provider": "Mistral AI",
       "feed": "mistral",
@@ -1490,29 +1700,6 @@
       "products": [
         "Claude Python SDK"
       ]
-    },
-    {
-      "id": "news-e3b34c50ac1a4b34e15e",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon SageMaker",
-        "Amazon SageMaker AI",
-        "Europe",
-        "Generative AI*",
-        "Industries",
-        "Responsible AI",
-        "Technical How-to",
-        "Fine Tuning",
-        "Generative AI"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
-      "published": "2026-11-30T18:55:54+00:00",
-      "topic": "Announcements",
-      "excerpt": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit…"
     },
     {
       "id": "news-af6f245f558be2b21504",
@@ -1628,22 +1815,6 @@
       "topic": "Developer updates",
       "products": [
         "Ollama"
-      ]
-    },
-    {
-      "id": "news-9e0d0eeab0a50f4ec7e7",
-      "provider": "OpenAI",
-      "feed": "openai-python",
-      "title": "OpenAI Python SDK · v3.60.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
-      "published": "2026-11-26T07:09:55+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "OpenAI Python SDK"
       ]
     },
     {
@@ -1781,22 +1952,6 @@
       "published": "2026-11-24T13:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
-    },
-    {
-      "id": "news-b24333cc89f9425e4c7b",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "category": "Amazon Bedrock",
-      "tags": [
-        "Amazon Bedrock",
-        "Announcements",
-        "Intermediate (200)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls",
-      "published": "2026-11-24T05:01:14+00:00",
-      "topic": "Developer updates",
-      "excerpt": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two…"
     },
     {
       "id": "news-dbf3279a2f3448f95b8e",
@@ -1970,22 +2125,6 @@
       }
     },
     {
-      "id": "news-7cedfd958b6d7a17aac2",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Meta ads is now available in AWS Quick",
-      "category": "Announcements",
-      "tags": [
-        "Announcements",
-        "AWS Quick",
-        "Foundational (100)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick",
-      "published": "2026-11-22T01:59:13+00:00",
-      "topic": "Product updates",
-      "excerpt": "AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns…"
-    },
-    {
       "id": "news-4bdb6d39f683fd871529",
       "provider": "Hugging Face",
       "feed": "transformers",
@@ -2000,70 +2139,6 @@
       "products": [
         "Transformers"
       ]
-    },
-    {
-      "id": "news-4867bfdeb843196c6aa5",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-      "category": "Announcements",
-      "tags": [
-        "Announcements",
-        "AWS Quick",
-        "Foundational (100)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together",
-      "published": "2026-11-21T01:06:42+00:00",
-      "topic": "Product updates",
-      "excerpt": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and…"
-    },
-    {
-      "id": "news-f6e744ab21c05cebfa08",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
-      "category": "Amazon ElastiCache",
-      "tags": [
-        "Amazon ElastiCache",
-        "Expert (400)",
-        "Technical How-to"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill",
-      "published": "2026-11-21T00:14:26+00:00",
-      "topic": "Announcements",
-      "excerpt": "Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference…"
-    },
-    {
-      "id": "news-24a3a35b947b3236755b",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
-      "category": "Amazon SageMaker HyperPod",
-      "tags": [
-        "Amazon SageMaker HyperPod",
-        "Announcements",
-        "Intermediate (200)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm",
-      "published": "2026-11-20T23:07:03+00:00",
-      "topic": "Product updates",
-      "excerpt": "Amazon SageMaker HyperPod now offers managed cluster extensions for observability and user management, bringing declarative, API- and console-driven configuration to the software running…"
-    },
-    {
-      "id": "news-d5bec1fa3b07f6176fa0",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon SageMaker HyperPod",
-        "Technical How-to"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters",
-      "published": "2026-11-20T22:35:24+00:00",
-      "topic": "Product updates",
-      "excerpt": "Amazon SageMaker HyperPod introduces the Global Inference Gateway, one managed endpoint that routes inference requests across your HyperPod clusters in one Region or…"
     },
     {
       "id": "news-8fd5a8e76f0db8219e41",
@@ -2269,22 +2344,6 @@
       "topic": "Developer updates",
       "products": [
         "Google Gen AI Python SDK"
-      ]
-    },
-    {
-      "id": "news-8dc839ee9693568f48e5",
-      "provider": "Anthropic",
-      "feed": "claude-python",
-      "title": "Claude Python SDK · v2.10.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.10.0",
-      "published": "2026-11-17T18:28:13+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Claude Python SDK"
       ]
     },
     {
@@ -2620,26 +2679,6 @@
       "excerpt": "Triton Low-Level Extensions (TLX), is an extension to Triton that helps engineers optimize GPU performance while preserving Triton’s productive programming model. TLX introduces…"
     },
     {
-      "id": "news-e192e4f92a704298f96f",
-      "provider": "Google",
-      "feed": "google",
-      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "category": "Company announcements (DEPRECATED)",
-      "tags": [
-        "Company announcements (DEPRECATED)",
-        "AI",
-        "Gemini App",
-        "Gemini models",
-        "Google Cloud",
-        "Google DeepMind",
-        "Google Workspace"
-      ],
-      "source": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration",
-      "published": "2026-11-10T14:00:00+00:00",
-      "topic": "Deprecations",
-      "excerpt": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in…"
-    },
-    {
       "id": "news-9e6aebddb26b309846fc",
       "provider": "Ollama",
       "feed": "ollama",
@@ -2784,21 +2823,6 @@
       ]
     },
     {
-      "id": "news-118b730385e3e12aa051",
-      "provider": "Meta",
-      "feed": "meta-ml",
-      "title": "F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale",
-      "category": "ML Applications",
-      "tags": [
-        "ML Applications",
-        "Production Engineering"
-      ],
-      "source": "https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production",
-      "published": "2026-11-03T17:00:35+00:00",
-      "topic": "Announcements",
-      "excerpt": "Facebook Feature Framework (F3) is Meta’s framework for authoring, compiling, and serving the machine learning features underlying ads ranking models, where a single…"
-    },
-    {
       "id": "news-e0f30097ee56763488a5",
       "provider": "Open WebUI",
       "feed": "open-webui",
@@ -2863,22 +2887,6 @@
       ]
     },
     {
-      "id": "news-75a20b079e3b9559a8e8",
-      "provider": "Hugging Face",
-      "feed": "transformers",
-      "title": "Transformers · Patch release v5.22.1",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/huggingface/transformers/releases/tag/v5.22.1",
-      "published": "2026-10-30T09:36:03+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Transformers"
-      ]
-    },
-    {
       "id": "news-5a25565ab71a8d06b3b9",
       "provider": "Mistral AI",
       "feed": "mistral",
@@ -2936,22 +2944,6 @@
       "topic": "Developer updates",
       "products": [
         "Diffusers"
-      ]
-    },
-    {
-      "id": "news-10b8e7d800673a716b11",
-      "provider": "Open WebUI",
-      "feed": "open-webui",
-      "title": "Open WebUI · v0.12.4",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/open-webui/open-webui/releases/tag/v0.12.4",
-      "published": "2026-10-25T08:07:13+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Open WebUI"
       ]
     },
     {
