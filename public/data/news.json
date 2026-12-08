@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-08T15:44:11+00:00",
+  "checked": "2026-12-08T20:57:18+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,28 +36,28 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "",
-      "modified": "Mon, 07 Dec 2026 22:54:24 GMT"
+      "modified": "Tue, 08 Dec 2026 20:56:07 GMT"
     },
     {
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
-      "etag": "\"S4hpmg\"",
+      "etag": "\"NI7PPA\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,18 +66,18 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
-      "etag": "W/\"432fb-GTKn7gzKByyR1XJbvan8OSWoRB8\"",
+      "etag": "W/\"432ed-IXq+iQ/9e+rM8MNyWcOG8GDRGGI\"",
       "modified": ""
     },
     {
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "W/\"59b4f5b7ca24338456920d8d503400d8-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "W/\"f76f64bef04a62b38b290530c4ad04f1\"",
       "modified": "Mon, 07 Dec 2026 18:56:54 GMT"
@@ -106,18 +106,18 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
-      "etag": "\"101d3a74d99ee980d27dd7606b6a9cc9\"",
-      "modified": "Mon, 07 Dec 2026 22:00:28 GMT"
+      "etag": "\"bd69f0443be1bdc6ca5a50731a056c96\"",
+      "modified": "Tue, 08 Dec 2026 19:47:53 GMT"
     },
     {
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "W/\"2e91aa74ce868cb6f2af30caeb6a833475a092b521fb4790716bbbd966212102\"",
       "modified": ""
@@ -126,8 +126,8 @@
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "W/\"5efb52b3eddaccf8827f588bb94950aaa43aac5ce956cb5949a3a90bb177abfa\"",
       "modified": ""
@@ -136,18 +136,18 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
-      "etag": "W/\"d5955d731eb3c8bb51698fbc3a8cd680ae0dbea64ce6946b6a5af323ecc17354\"",
+      "etag": "W/\"863a1467b09b9a6873e67499910047a90334efff94c3b62237aa28009b533034\"",
       "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "W/\"6237fbb359cf9f04c1f5347a0d8aacb47f82fba68214fbc98b16d61b66c423dd\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
-      "etag": "W/\"e10dde7f4d12cb4ed5aacaa596b495eae6e62b3247d514e36672a240349a0d49\"",
+      "etag": "W/\"2bc7085b49d428b8e7671f6d464ce9fea70ef9495a0a82db4b0d89a4adef36a0\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
-      "etag": "W/\"329a0a5e5d3902348d6fbe3bf6d9fefa3afc5c39180fb872ebe24d4fa0e64fea\"",
+      "etag": "W/\"433d53cf5b554cc20901169d68d8a7014a7f5d13bde66adbd12f94c60341a202\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
-      "etag": "W/\"0e01e2ff59265fd56b907ef715a8a13e92861ea88121fae551c51df5aca5e3f6\"",
+      "etag": "W/\"8b3cd6c6d06de664b5d305bc77b1ffc9e5307acc796702dc173ff9b84bf28717\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
-      "etag": "W/\"bc2ba46710a010c25b0e736faaf26b10ed9ef4cdead20fe7d512971fe4c52f18\"",
+      "etag": "W/\"ac8a5bbadb86b6bee25ef20f7aac23911b884b3bc0db6661540147923a12baf1\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
       "etag": "W/\"ae13004d7b187084a08cd7c2d718e54f1a01d4ee1a915144dfef5982334a7fb4\"",
       "modified": ""
@@ -226,14 +226,223 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-08T15:44:11+00:00",
-      "lastSuccess": "2026-12-08T15:44:11+00:00",
+      "checked": "2026-12-08T20:57:18+00:00",
+      "lastSuccess": "2026-12-08T20:57:18+00:00",
       "error": null,
-      "etag": "W/\"3cd9312183eb881488f3742b1101242e106ce21f871f5a8015841359852c6e09\"",
+      "etag": "W/\"e89939440a756d297b327435065a59efa36906c98bb65faba110fd1425240b2c\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-4816f202c85eefc0393d",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/allenai/specter3",
+      "published": "2026-12-08T20:06:21+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-87c407d6c8627645844c",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "How CentralSquare builds and tests software with AI-driven development",
+      "category": "Amazon Bedrock",
+      "tags": [
+        "Amazon Bedrock",
+        "Customer Solutions",
+        "Intermediate (200)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development",
+      "published": "2026-12-08T19:52:51+00:00",
+      "topic": "Announcements",
+      "excerpt": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon…"
+    },
+    {
+      "id": "news-25cabf7b0ce6901d03ed",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "category": "Amazon Bedrock AgentCore",
+      "tags": [
+        "Amazon Bedrock AgentCore",
+        "Announcements",
+        "Intermediate (200)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime",
+      "published": "2026-12-08T19:17:05+00:00",
+      "topic": "Announcements",
+      "excerpt": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production.…"
+    },
+    {
+      "id": "news-f90405b8c3619b86cfa7",
+      "provider": "Cloudflare",
+      "feed": "cloudflare-ai",
+      "title": "Making sites using Cloudflare easier to find",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "AI Search",
+        "Bots",
+        "Crawlers",
+        "Discovery"
+      ],
+      "source": "https://blog.cloudflare.com/ai-discovery",
+      "published": "2026-12-08T19:06:08+00:00",
+      "topic": "Announcements",
+      "excerpt": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to…"
+    },
+    {
+      "id": "news-4be7f359805b1b5a3fd2",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "category": "Data Center / Cloud",
+      "tags": [
+        "Data Center / Cloud",
+        "Developer Tools & Techniques",
+        "AI Factory",
+        "DSX",
+        "DSX AI Factory Platform"
+      ],
+      "source": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+      "published": "2026-12-08T18:23:01+00:00",
+      "topic": "Announcements",
+      "excerpt": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A…"
+    },
+    {
+      "id": "news-7a3ef1de99357690c73e",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+      "category": "Data Science",
+      "tags": [
+        "Data Science",
+        "Developer Tools & Techniques",
+        "Healthcare & Life Sciences",
+        "Parabricks"
+      ],
+      "source": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap",
+      "published": "2026-12-08T17:24:54+00:00",
+      "topic": "Announcements",
+      "excerpt": "Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma...."
+    },
+    {
+      "id": "news-dd8cfd0a4d0efedb24b3",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "category": "Search",
+      "tags": [
+        "Search",
+        "AI"
+      ],
+      "source": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "published": "2026-12-08T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+    },
+    {
+      "id": "news-be75dfda4215472870bb",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+      "category": "Data Center / Cloud",
+      "tags": [
+        "Data Center / Cloud",
+        "Developer Tools & Techniques",
+        "Simulation / Modeling / Design",
+        "Climate / Weather / Ocean Modeling",
+        "Earth-2",
+        "Energy",
+        "NeurIPS 2026",
+        "NVIDIA Research"
+      ],
+      "source": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency",
+      "published": "2026-12-08T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain.…"
+    },
+    {
+      "id": "news-65949432abcb606cdc9b",
+      "provider": "Google",
+      "feed": "google",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "category": "Analytics",
+      "tags": [
+        "Analytics",
+        "AI",
+        "Google Ads"
+      ],
+      "source": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "published": "2026-12-08T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+    },
+    {
+      "id": "news-49a442a8bede4824323d",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain==1.5.3.dev2",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2",
+      "published": "2026-12-08T15:52:37+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-515ad748ff1bd072b28f",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "category": "Agentic AI / Generative AI",
+      "tags": [
+        "Agentic AI / Generative AI",
+        "AI Platforms/Deployment",
+        "Data Center / Cloud",
+        "AI Agent",
+        "AI Inference",
+        "Inference Performance",
+        "Vera Rubin NVL72"
+      ],
+      "source": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+      "published": "2026-12-08T15:33:42+00:00",
+      "topic": "Announcements",
+      "excerpt": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of…"
+    },
+    {
+      "id": "news-d8b919d25b6982d04512",
+      "provider": "Google",
+      "feed": "deepmind",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "published": "2026-12-08T14:20:38+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-d684cabeaee21f801c55",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "Knowmad Institut brings audio to open science research",
+      "category": "Impact",
+      "tags": [
+        "Impact"
+      ],
+      "source": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+      "published": "2026-12-08T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German."
+    },
     {
       "id": "news-c51fd84c7caa9482f8d3",
       "provider": "ElevenLabs",
@@ -247,6 +456,20 @@
       "published": "2026-12-08T12:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "Ryanair’s creative team voices ad campaigns in five European markets and 200+ help center videos with Text to Speech in ElevenCreative."
+    },
+    {
+      "id": "news-8a92c891c80402adf6bd",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "Introducing Memory and Routines in ElevenAgents",
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "source": "https://elevenlabs.io/blog/memory-and-routines",
+      "published": "2026-12-08T12:00:00+00:00",
+      "topic": "Product updates",
+      "excerpt": "Memory carries context between interactions. Routines run the operations before and after conversations. Now in beta in ElevenAgents."
     },
     {
       "id": "news-63cc90e121952431e31d",
@@ -263,6 +486,20 @@
       "products": [
         "vLLM"
       ]
+    },
+    {
+      "id": "news-6e720a665ec56d087e1e",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "category": "Startup",
+      "tags": [
+        "Startup"
+      ],
+      "source": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "published": "2026-12-08T08:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
     },
     {
       "id": "news-9d9823e93f22dcd61429",
@@ -515,38 +752,6 @@
       "published": "2026-12-07T16:24:34+00:00",
       "topic": "Announcements",
       "excerpt": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This…"
-    },
-    {
-      "id": "news-142aa9f43e00ccb60a63",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Migrate your Microsoft Copilot agents to AWS Quick",
-      "category": "AWS Quick",
-      "tags": [
-        "AWS Quick",
-        "Foundational (100)",
-        "Technical How-to"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick",
-      "published": "2026-12-07T16:24:27+00:00",
-      "topic": "Announcements",
-      "excerpt": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post…"
-    },
-    {
-      "id": "news-9d04c49e3093fcea1f7d",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon Bedrock AgentCore",
-        "Technical How-to"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore",
-      "published": "2026-12-07T16:22:10+00:00",
-      "topic": "Announcements",
-      "excerpt": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and…"
     },
     {
       "id": "news-91f4fb003b42ebeecce1",
@@ -868,34 +1073,6 @@
       "excerpt": "MatrixCloud, a South Korean CCaaS provider, uses ElevenAgents to deliver fast, natural, multilingual customer conversations on one platform."
     },
     {
-      "id": "news-bd5cbdddea6e86d15085",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "The agentic contact center",
-      "category": "Company",
-      "tags": [
-        "Company"
-      ],
-      "source": "https://elevenlabs.io/blog/agentic-contact-center-report",
-      "published": "2026-12-04T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "ElevenLabs’ new report, The Agentic Contact Center, shows what changes when AI agents work alongside contact center staff."
-    },
-    {
-      "id": "news-75ae5ff830af1f471247",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "Get more from the image and video API by running full content pipelines",
-      "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "source": "https://elevenlabs.io/blog/image-video-api",
-      "published": "2026-12-04T12:00:00+00:00",
-      "topic": "Developer updates",
-      "excerpt": "Chain image, video, voice, music, sound effects, and lip sync in one API call. Build pipelines in ElevenCreative Flows and run them from…"
-    },
-    {
       "id": "news-a976c1664f369552e011",
       "provider": "Ollama",
       "feed": "ollama",
@@ -1103,22 +1280,6 @@
       "excerpt": "Here are Google’s latest AI updates from November 2026"
     },
     {
-      "id": "news-dd8e6425b9f8aa2da726",
-      "provider": "LangChain",
-      "feed": "langchain",
-      "title": "LangChain · langchain-openai==1.8.6",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
-      "published": "2026-12-03T16:59:39+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "LangChain"
-      ]
-    },
-    {
       "id": "news-c86dc9c84cf7f4909bc1",
       "provider": "Hugging Face",
       "feed": "huggingface",
@@ -1128,29 +1289,6 @@
       "source": "https://huggingface.co/blog/allenai/molmo3",
       "published": "2026-12-03T15:55:32+00:00",
       "topic": "Announcements"
-    },
-    {
-      "id": "news-6b895a8431436e588ac2",
-      "provider": "NVIDIA",
-      "feed": "nvidia-dev",
-      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
-      "category": "Developer Tools & Techniques",
-      "tags": [
-        "Developer Tools & Techniques",
-        "Edge Computing",
-        "Robotics",
-        "Top Stories",
-        "autonomous vehicles",
-        "Cosmos",
-        "GTC DC",
-        "Isaac Sim",
-        "Jetson",
-        "Robotics Simulation"
-      ],
-      "source": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
-      "published": "2026-12-03T15:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and..."
     },
     {
       "id": "news-f72d1d40936600152823",
@@ -1320,26 +1458,6 @@
       "excerpt": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published…"
     },
     {
-      "id": "news-6507bf4c3c7c82dd01a4",
-      "provider": "NVIDIA",
-      "feed": "nvidia-dev",
-      "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
-      "category": "Agentic AI / Generative AI",
-      "tags": [
-        "Agentic AI / Generative AI",
-        "Data Science",
-        "Simulation / Modeling / Design",
-        "BioNeMo",
-        "Drug Discovery",
-        "GTC DC",
-        "Parabricks"
-      ],
-      "source": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b",
-      "published": "2026-12-02T18:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Different RNA sequences can encode the same protein but produce different amounts, making sequence selection a major challenge for therapeutic RNA design. The..."
-    },
-    {
       "id": "news-df4d582138149c864442",
       "provider": "Hugging Face",
       "feed": "transformers",
@@ -1356,28 +1474,6 @@
       ]
     },
     {
-      "id": "news-e5e272e7744c80be5ffb",
-      "provider": "NVIDIA",
-      "feed": "nvidia-dev",
-      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
-      "category": "Agentic AI / Generative AI",
-      "tags": [
-        "Agentic AI / Generative AI",
-        "Developer Tools & Techniques",
-        "Computational Chemistry / Materials Science",
-        "Machine Learning & Artificial Intelligence",
-        "NeMo",
-        "Nemotron",
-        "Reinforcement Learning",
-        "SC26",
-        "Scientific Computing"
-      ],
-      "source": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain",
-      "published": "2026-12-02T17:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents..."
-    },
-    {
       "id": "news-b63be8ae138dbd99f726",
       "provider": "Hugging Face",
       "feed": "huggingface",
@@ -1387,39 +1483,6 @@
       "source": "https://huggingface.co/blog/allenai/molmoweb2",
       "published": "2026-12-02T15:59:23+00:00",
       "topic": "Product updates"
-    },
-    {
-      "id": "news-c304407594bd76da7368",
-      "provider": "NVIDIA",
-      "feed": "nvidia-dev",
-      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-      "category": "Agentic AI / Generative AI",
-      "tags": [
-        "Agentic AI / Generative AI",
-        "Data Center / Cloud",
-        "Developer Tools & Techniques",
-        "Top Stories",
-        "Groq 3 LPU",
-        "Groq 3 LPX",
-        "GTC DC",
-        "HPC / Scientific Computing",
-        "Quantum Computing"
-      ],
-      "source": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
-      "published": "2026-12-02T15:10:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction…"
-    },
-    {
-      "id": "news-8d911eb36001a8ea18e1",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "published": "2026-12-02T15:06:47+00:00",
-      "topic": "Announcements"
     },
     {
       "id": "news-f428fd236726746dfb2f",
@@ -1818,18 +1881,6 @@
       "published": "2026-11-30T00:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
-    },
-    {
-      "id": "news-a435f3dde9cf1dba2e55",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "published": "2026-11-30T00:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
     },
     {
       "id": "news-940ee6f9a672f7748cd3",
@@ -2512,17 +2563,6 @@
       ]
     },
     {
-      "id": "news-5b69826eead48a963c75",
-      "provider": "Google",
-      "feed": "deepmind",
-      "title": "Introducing Gemini 4 Hydrogen",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
-      "published": "2026-11-12T18:00:50+00:00",
-      "topic": "Model releases"
-    },
-    {
       "id": "news-d6d23163b98ddfa1ea7a",
       "provider": "Google",
       "feed": "google",
@@ -2615,22 +2655,6 @@
       "excerpt": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist."
     },
     {
-      "id": "news-e09fad6dcc25f1ba697c",
-      "provider": "Google",
-      "feed": "google",
-      "title": "Experience the art and legacy of Dr. Esther Mahlangu",
-      "category": "Arts & Culture",
-      "tags": [
-        "Arts & Culture",
-        "Google in Africa",
-        "AI"
-      ],
-      "source": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu",
-      "published": "2026-11-11T09:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "A new online archive of Esther Mahlangu’s life and art is now on Google Arts & Culture."
-    },
-    {
       "id": "news-ab2c14a0d266a4c96cc2",
       "provider": "Ollama",
       "feed": "ollama",
@@ -2645,23 +2669,6 @@
       "products": [
         "Ollama"
       ]
-    },
-    {
-      "id": "news-fafff4292c09fd9370c5",
-      "provider": "Google",
-      "feed": "google",
-      "title": "Gemini Intelligence: New features, on more devices",
-      "category": "Android",
-      "tags": [
-        "Android",
-        "AI",
-        "Gemini App",
-        "Gemini Notebook"
-      ],
-      "source": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices",
-      "published": "2026-11-10T19:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more."
     },
     {
       "id": "news-d45227965598a9a1d43b",
@@ -2994,22 +3001,6 @@
       "published": "2026-10-21T13:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "Almost 100,000 Commerce.com domains now give AI agents real shopping tools through WebMCP on Cloudflare. Here's how we turned it on across every…"
-    },
-    {
-      "id": "news-c6300898f978f64e66ae",
-      "provider": "Cloudflare",
-      "feed": "cloudflare-ai",
-      "title": "Cutting our inference bill by 68% by being obsessive about optimization",
-      "category": "Agents",
-      "tags": [
-        "Agents",
-        "AI",
-        "Durable Objects"
-      ],
-      "source": "https://blog.cloudflare.com/obsessive-inference-optimization",
-      "published": "2026-10-19T19:12:53+00:00",
-      "topic": "Announcements",
-      "excerpt": "When our AI code reviewer's cost per run doubled, we dug into the token usage to find out why. Learn how we used…"
     },
     {
       "id": "news-83a753b4160cba93855a",
