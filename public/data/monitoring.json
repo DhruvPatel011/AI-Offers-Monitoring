@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-08T20:57:20+00:00",
+  "checked": "2026-12-09T01:58:06+00:00",
   "runs": [
+    {
+      "checked": "2026-12-09T01:58:04+00:00",
+      "started": "2026-12-09T01:57:44+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 19.4
+    },
     {
       "checked": "2026-12-08T20:57:18+00:00",
       "started": "2026-12-08T20:56:57+00:00",
@@ -1354,24 +1361,17 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-08T20:57:20+00:00",
-      "lastSuccess": "2026-12-08T20:57:20+00:00",
+      "checked": "2026-12-09T01:58:06+00:00",
+      "lastSuccess": "2026-12-09T01:58:06+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-08T20:57:20+00:00",
-      "lastSuccess": "2026-12-08T20:57:20+00:00",
+      "checked": "2026-12-09T01:58:06+00:00",
+      "lastSuccess": "2026-12-09T01:58:06+00:00",
       "incidents": [
-        {
-          "id": "nmqedpx9x5rc",
-          "title": "Unable to Change CNI Configuration",
-          "state": "monitoring",
-          "updated": "2026-12-08T19:54:43+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc"
-        },
         {
           "id": "0ocqieaifg7h",
           "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -1385,12 +1385,13 @@
   ],
   "apiModels": {
     "source": "https://openrouter.ai/api/v1/models",
-    "checked": "2026-12-07T23:24:43+00:00",
-    "lastSuccess": "2026-12-07T23:24:43+00:00",
+    "checked": "2026-12-09T01:58:06+00:00",
+    "lastSuccess": "2026-12-09T01:58:06+00:00",
     "records": [
       "google/gemma-4-26b-a4b-it:free",
       "google/gemma-4-31b-it:free",
       "liquid/lfm-3-1.7b:free",
+      "meta/muse-ember-1.1:free",
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "nvidia/nemotron-3-ultra-550b-a55b:free",
       "nvidia/nemotron-3.5-lightning:free",
@@ -1403,6 +1404,7 @@
       "google/gemma-4-26b-a4b-it:free": 262144,
       "google/gemma-4-31b-it:free": 262144,
       "liquid/lfm-3-1.7b:free": 262144,
+      "meta/muse-ember-1.1:free": 1048576,
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": 256000,
       "nvidia/nemotron-3-ultra-550b-a55b:free": 1000000,
       "nvidia/nemotron-3.5-lightning:free": 1000000,

@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-08T20:57:18+00:00",
+  "checked": "2026-12-09T01:58:04+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,28 +36,28 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "",
-      "modified": "Tue, 08 Dec 2026 20:56:07 GMT"
+      "modified": "Tue, 08 Dec 2026 22:00:59 GMT"
     },
     {
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
-      "etag": "\"NI7PPA\"",
+      "etag": "\"9aFoHw\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,8 +66,8 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "W/\"432ed-IXq+iQ/9e+rM8MNyWcOG8GDRGGI\"",
       "modified": ""
@@ -76,8 +76,8 @@
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "W/\"59b4f5b7ca24338456920d8d503400d8-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,28 +96,28 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
-      "etag": "W/\"f76f64bef04a62b38b290530c4ad04f1\"",
-      "modified": "Mon, 07 Dec 2026 18:56:54 GMT"
+      "etag": "W/\"33afad216a06939a40cf682e00ba0426\"",
+      "modified": "Wed, 09 Dec 2026 00:09:37 GMT"
     },
     {
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
-      "etag": "\"bd69f0443be1bdc6ca5a50731a056c96\"",
-      "modified": "Tue, 08 Dec 2026 19:47:53 GMT"
+      "etag": "\"94466d8dd992cfbc5981bb1b03a9f53c\"",
+      "modified": "Tue, 08 Dec 2026 21:50:30 GMT"
     },
     {
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "W/\"2e91aa74ce868cb6f2af30caeb6a833475a092b521fb4790716bbbd966212102\"",
       "modified": ""
@@ -126,8 +126,8 @@
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "W/\"5efb52b3eddaccf8827f588bb94950aaa43aac5ce956cb5949a3a90bb177abfa\"",
       "modified": ""
@@ -136,18 +136,18 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
-      "etag": "W/\"863a1467b09b9a6873e67499910047a90334efff94c3b62237aa28009b533034\"",
+      "etag": "W/\"b43ef5c50ece585a7eea17dca4d80416342a8e70caf894a377b1522076056b97\"",
       "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "W/\"6237fbb359cf9f04c1f5347a0d8aacb47f82fba68214fbc98b16d61b66c423dd\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
-      "etag": "W/\"2bc7085b49d428b8e7671f6d464ce9fea70ef9495a0a82db4b0d89a4adef36a0\"",
+      "etag": "W/\"7cdb215ed1394bcb19e123adac9b2cbae4855b50cbdd47845361579f120abf4a\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
-      "etag": "W/\"433d53cf5b554cc20901169d68d8a7014a7f5d13bde66adbd12f94c60341a202\"",
+      "etag": "W/\"bcd23b201b00a0ca296078b07e396ef2a0e628ca1fc958cd3940e8fabad0592b\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
-      "etag": "W/\"8b3cd6c6d06de664b5d305bc77b1ffc9e5307acc796702dc173ff9b84bf28717\"",
+      "etag": "W/\"2190c84fb63332205c7bc07bee9ab7fc30bff9a4aaee6b2e4db366919378548d\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
-      "etag": "W/\"ac8a5bbadb86b6bee25ef20f7aac23911b884b3bc0db6661540147923a12baf1\"",
+      "etag": "W/\"410a3e41cf56394fac8b0025ad004fbcf77a1b61cb187474c3fec187ecb2c111\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "W/\"ae13004d7b187084a08cd7c2d718e54f1a01d4ee1a915144dfef5982334a7fb4\"",
       "modified": ""
@@ -226,14 +226,46 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-08T20:57:18+00:00",
-      "lastSuccess": "2026-12-08T20:57:18+00:00",
+      "checked": "2026-12-09T01:58:04+00:00",
+      "lastSuccess": "2026-12-09T01:58:04+00:00",
       "error": null,
       "etag": "W/\"e89939440a756d297b327435065a59efa36906c98bb65faba110fd1425240b2c\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-aa09e4830182a400b834",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon EC2",
+        "Customer Solutions"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
+      "published": "2026-12-08T21:36:23+00:00",
+      "topic": "Announcements",
+      "excerpt": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap…"
+    },
+    {
+      "id": "news-dbbca72cae11f6bb20b8",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "category": "Amazon Transcribe",
+      "tags": [
+        "Amazon Transcribe",
+        "Announcements",
+        "Intermediate (200)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api",
+      "published": "2026-12-08T21:31:51+00:00",
+      "topic": "Developer updates",
+      "excerpt": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back…"
+    },
     {
       "id": "news-4816f202c85eefc0393d",
       "provider": "Hugging Face",
@@ -312,6 +344,20 @@
       "published": "2026-12-08T18:23:01+00:00",
       "topic": "Announcements",
       "excerpt": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A…"
+    },
+    {
+      "id": "news-ed1489c8631c87b39cf4",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "category": "Security",
+      "tags": [
+        "Security"
+      ],
+      "source": "https://openai.com/index/vulnerability-response-with-ai",
+      "published": "2026-12-08T18:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
     },
     {
       "id": "news-7a3ef1de99357690c73e",
@@ -470,6 +516,20 @@
       "published": "2026-12-08T12:00:00+00:00",
       "topic": "Product updates",
       "excerpt": "Memory carries context between interactions. Routines run the operations before and after conversations. Now in beta in ElevenAgents."
+    },
+    {
+      "id": "news-2c543c7b7f7bc7e1c8e1",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "What is an SDK? A practical guide to faster development",
+      "category": "Resources",
+      "tags": [
+        "Resources"
+      ],
+      "source": "https://elevenlabs.io/blog/what-is-an-sdk",
+      "published": "2026-12-08T12:00:00+00:00",
+      "topic": "Developer updates",
+      "excerpt": "Learn what an SDK is, how it works, and how it differs from an API. See SDK examples for voice AI in Python,…"
     },
     {
       "id": "news-63cc90e121952431e31d",
@@ -720,38 +780,6 @@
       "published": "2026-12-07T16:45:13+00:00",
       "topic": "Announcements",
       "excerpt": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and…"
-    },
-    {
-      "id": "news-8069a655fcba98ba42cd",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
-      "category": "Announcements",
-      "tags": [
-        "Announcements",
-        "AWS Quick",
-        "Foundational (100)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai",
-      "published": "2026-12-07T16:25:10+00:00",
-      "topic": "Announcements",
-      "excerpt": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built…"
-    },
-    {
-      "id": "news-2f2d2e3fd7ebac378d37",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
-      "category": "AWS Quick",
-      "tags": [
-        "AWS Quick",
-        "Intermediate (200)",
-        "Technical How-to"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation",
-      "published": "2026-12-07T16:24:34+00:00",
-      "topic": "Announcements",
-      "excerpt": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This…"
     },
     {
       "id": "news-91f4fb003b42ebeecce1",
@@ -1057,20 +1085,6 @@
       "published": "2026-12-04T12:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "ElevenLabs is certified at ENS High, Spain's top security level, so Spanish public bodies can now consider ElevenAgents"
-    },
-    {
-      "id": "news-ccce927935dde52bb132",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents",
-      "category": "Customer Stories",
-      "tags": [
-        "Customer Stories"
-      ],
-      "source": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
-      "published": "2026-12-04T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "MatrixCloud, a South Korean CCaaS provider, uses ElevenAgents to deliver fast, natural, multilingual customer conversations on one platform."
     },
     {
       "id": "news-a976c1664f369552e011",
@@ -1867,20 +1881,6 @@
       "published": "2026-11-30T08:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
-    },
-    {
-      "id": "news-ed36a6f663ddfbb00cf6",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "People must remain in control of the future",
-      "category": "Company",
-      "tags": [
-        "Company"
-      ],
-      "source": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "published": "2026-11-30T00:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
     },
     {
       "id": "news-940ee6f9a672f7748cd3",
