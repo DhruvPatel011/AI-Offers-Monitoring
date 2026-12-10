@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-09T21:50:20+00:00",
+  "checked": "2026-12-10T05:50:24+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,28 +36,28 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "",
-      "modified": "Wed, 09 Dec 2026 21:49:02 GMT"
+      "modified": "Thu, 10 Dec 2026 00:51:25 GMT"
     },
     {
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
-      "etag": "\"vScszg\"",
+      "etag": "\"_4mA8Q\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,8 +66,8 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "W/\"4359c-9QPX8XRon/iUflTvMCymiaRguhw\"",
       "modified": ""
@@ -76,8 +76,8 @@
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "W/\"c7ce685ea915d62b3d5dc9ee788479b7-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,28 +96,28 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
-      "etag": "W/\"3b3f03ea4b098dadf8018958ca16a50e\"",
-      "modified": "Wed, 09 Dec 2026 19:42:05 GMT"
+      "etag": "W/\"a2bafb9f8f2614fd8792e42ae989776e\"",
+      "modified": "Wed, 09 Dec 2026 23:11:44 GMT"
     },
     {
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
-      "etag": "\"b8576b462eac570681ea7cc9d06e7205\"",
-      "modified": "Wed, 09 Dec 2026 19:19:55 GMT"
+      "etag": "\"98509d78e49b1cd9082f4511b7817807\"",
+      "modified": "Thu, 10 Dec 2026 02:37:41 GMT"
     },
     {
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "W/\"2e91aa74ce868cb6f2af30caeb6a833475a092b521fb4790716bbbd966212102\"",
       "modified": ""
@@ -126,8 +126,8 @@
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "W/\"f3d75fd4a2c5c5be1e14b22211b606a71bd8b1094ccd6d80b395f9a0690c7368\"",
       "modified": ""
@@ -136,18 +136,18 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
-      "etag": "W/\"a0028e04d16f224ba83e4ccf41ed64e5633e9f65d45306ae96acdb90671e1767\"",
+      "etag": "W/\"b413365ca3de357304a787b328daa686294840d14351d60e39348a728d33b63c\"",
       "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "W/\"1b3fc22b32c7042e7bb7a23f3cb057907be26a68e99b439b8bdf9b4842300f47\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
-      "etag": "W/\"fea1d7bd12897d4e9b7debd71e4a64b0564b35c544c764d0f60217634ffcfe39\"",
+      "etag": "W/\"14810ca02c825b909a3f2f4c060d5f2f8ed528304344235ac43a64480da5d9ff\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
-      "etag": "W/\"577cabd4db50c56eb626c90ae7b9c0fec358b1bc183701285a81a9d32081f675\"",
+      "etag": "W/\"e00a7b11eb15443dcb3c93ffbe40521b581d4d7609799d653900fb508ad22f11\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
-      "etag": "W/\"9a7b9a4c6ef4d86cccb87ca0c31b9d475eb8d385a6de9f07b2ae5d8c64e380ae\"",
+      "etag": "W/\"470f746ac4bdcfed1db77ae60ce0eed9c59166aaf1390cca91d986c69041b9a9\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
-      "etag": "W/\"bbb1c0aa2d170d6585583ec4dcd726cc72db12c53d4c3a2876a4a6fa25d813a2\"",
+      "etag": "W/\"6312fb5d3191d35fc3d5a4db5a1a345dc6964246bda87d5a411a0d0c1e445e91\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
       "etag": "W/\"ae13004d7b187084a08cd7c2d718e54f1a01d4ee1a915144dfef5982334a7fb4\"",
       "modified": ""
@@ -226,14 +226,62 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-09T21:50:20+00:00",
-      "lastSuccess": "2026-12-09T21:50:20+00:00",
+      "checked": "2026-12-10T05:50:24+00:00",
+      "lastSuccess": "2026-12-10T05:50:24+00:00",
       "error": null,
-      "etag": "W/\"0ea8e2f47eb76dfdae631b09d6f3d1fe45b60a219d2076f34108f5b603af3bbc\"",
+      "etag": "W/\"403ff817ddd02047ab029d55b3279242ca4320e2679dd73b3ab6e40808c4cc4e\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-af2f7064ed33c684fa6a",
+      "provider": "Google",
+      "feed": "gemini-python",
+      "title": "Google Gen AI Python SDK · v3.9.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
+      "published": "2026-12-09T23:41:53+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Google Gen AI Python SDK"
+      ]
+    },
+    {
+      "id": "news-ba565683dff6a5058b94",
+      "provider": "GitHub",
+      "feed": "github-copilot",
+      "title": "Severity filters for GitHub Copilot code review",
+      "category": "Improvement",
+      "tags": [
+        "Improvement",
+        "Copilot"
+      ],
+      "source": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "published": "2026-12-09T22:36:10+00:00",
+      "topic": "Announcements",
+      "excerpt": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post…"
+    },
+    {
+      "id": "news-e472e806ce2378d49626",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "category": "Developer tools",
+      "tags": [
+        "Developer tools",
+        "AI",
+        "Gemini",
+        "Google DeepMind"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "published": "2026-12-09T22:30:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+    },
     {
       "id": "news-ea35b30b4cf06622515f",
       "provider": "Cloudflare",
@@ -313,7 +361,7 @@
       "source": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
       "published": "2026-12-09T18:09:51+00:00",
       "topic": "Announcements",
-      "excerpt": "The NVIDIA Collective Communication Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When..."
+      "excerpt": "The NVIDIA Collective Communications Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When..."
     },
     {
       "id": "news-9aaa3714ce73d7126d38",
@@ -429,6 +477,20 @@
       "published": "2026-12-09T12:00:00+00:00",
       "topic": "Product updates",
       "excerpt": "Why we built ElevenAI, a desktop app for accurate meeting notes and dictation that connects what teams decide to their AI tools and…"
+    },
+    {
+      "id": "news-1814b72e7d2c613b8644",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "Enterprise conversational AI buyer's guide for voice agents",
+      "category": "Resources",
+      "tags": [
+        "Resources"
+      ],
+      "source": "https://elevenlabs.io/blog/enterprise-conversational-ai-buyers-guide",
+      "published": "2026-12-09T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Use this enterprise conversational AI buyer's guide to compare voice agent platforms on accuracy, pricing, integrations, security, scale, and contracts."
     },
     {
       "id": "news-9b2057289b8cc8403896",
@@ -1016,20 +1078,6 @@
       "excerpt": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers…"
     },
     {
-      "id": "news-91f4fb003b42ebeecce1",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "What's new in Flows: video editing, voice design, smarter setup and a cleaner canvas",
-      "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "source": "https://elevenlabs.io/blog/whats-new-in-flows",
-      "published": "2026-12-07T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "What's new in Flows December 2026 update."
-    },
-    {
       "id": "news-37fce2860926818c268e",
       "provider": "LangChain",
       "feed": "langchain",
@@ -1187,10 +1235,10 @@
       "provider": "Meta",
       "feed": "meta-ml",
       "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-      "category": "Data Infrastructure",
+      "category": "ML Applications",
       "tags": [
-        "Data Infrastructure",
         "ML Applications",
+        "Data Infrastructure",
         "Production Engineering"
       ],
       "source": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search",
@@ -1577,11 +1625,11 @@
       "provider": "Meta",
       "feed": "meta-ml",
       "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
-      "category": "ML Applications",
+      "category": "Security & Privacy",
       "tags": [
+        "Security & Privacy",
         "ML Applications",
-        "Networking & Traffic",
-        "Security & Privacy"
+        "Networking & Traffic"
       ],
       "source": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
       "published": "2026-12-02T18:00:15+00:00",
@@ -2404,10 +2452,10 @@
       "provider": "Meta",
       "feed": "meta-ml",
       "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
-      "category": "DevInfra",
+      "category": "ML Applications",
       "tags": [
-        "DevInfra",
-        "ML Applications"
+        "ML Applications",
+        "DevInfra"
       ],
       "source": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models",
       "published": "2026-11-18T17:00:00+00:00",
@@ -2435,10 +2483,10 @@
       "provider": "Meta",
       "feed": "meta-ml",
       "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
-      "category": "DevInfra",
+      "category": "ML Applications",
       "tags": [
-        "DevInfra",
-        "ML Applications"
+        "ML Applications",
+        "DevInfra"
       ],
       "source": "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem",
       "published": "2026-11-18T16:59:38+00:00",
@@ -2643,37 +2691,6 @@
       ]
     },
     {
-      "id": "news-02bfed5e7aa817ea9dcb",
-      "provider": "Google",
-      "feed": "google",
-      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-      "category": "Developer tools",
-      "tags": [
-        "Developer tools",
-        "AI"
-      ],
-      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
-      "published": "2026-11-11T18:00:00+00:00",
-      "topic": "Developer updates",
-      "excerpt": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions."
-    },
-    {
-      "id": "news-c933882f1a7e1eeadb11",
-      "provider": "Google",
-      "feed": "gemini-python",
-      "title": "Google Gen AI Python SDK · v3.2.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.2.0",
-      "published": "2026-11-11T17:22:30+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Google Gen AI Python SDK"
-      ]
-    },
-    {
       "id": "news-a9d455a278e954da5c52",
       "provider": "Meta",
       "feed": "meta-ml",
@@ -2722,11 +2739,11 @@
       "provider": "Meta",
       "feed": "meta-ml",
       "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
-      "category": "DevInfra",
+      "category": "Open Source",
       "tags": [
+        "Open Source",
         "DevInfra",
         "ML Applications",
-        "Open Source",
         "Production Engineering"
       ],
       "source": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml",

@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-09T21:50:22+00:00",
+  "checked": "2026-12-10T05:50:25+00:00",
   "runs": [
+    {
+      "checked": "2026-12-10T05:50:24+00:00",
+      "started": "2026-12-10T05:50:05+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 18.97
+    },
     {
       "checked": "2026-12-09T21:50:19+00:00",
       "started": "2026-12-09T21:49:58+00:00",
@@ -1382,16 +1389,16 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-09T21:50:22+00:00",
-      "lastSuccess": "2026-12-09T21:50:22+00:00",
+      "checked": "2026-12-10T05:50:25+00:00",
+      "lastSuccess": "2026-12-10T05:50:25+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-09T21:50:22+00:00",
-      "lastSuccess": "2026-12-09T21:50:22+00:00",
+      "checked": "2026-12-10T05:50:25+00:00",
+      "lastSuccess": "2026-12-10T05:50:25+00:00",
       "incidents": [
         {
           "id": "0ocqieaifg7h",
@@ -1406,8 +1413,8 @@
   ],
   "apiModels": {
     "source": "https://openrouter.ai/api/v1/models",
-    "checked": "2026-12-09T01:58:06+00:00",
-    "lastSuccess": "2026-12-09T01:58:06+00:00",
+    "checked": "2026-12-10T05:50:25+00:00",
+    "lastSuccess": "2026-12-10T05:50:25+00:00",
     "records": [
       "google/gemma-4-26b-a4b-it:free",
       "google/gemma-4-31b-it:free",
@@ -1417,7 +1424,6 @@
       "nvidia/nemotron-3-ultra-550b-a55b:free",
       "nvidia/nemotron-3.5-lightning:free",
       "nvidia/nemotron-3.5-super-vl:free",
-      "particle-ai/particle-1:free",
       "recursive/flint-v1.1:free",
       "scaledown/toolcall:free"
     ],
@@ -1430,7 +1436,6 @@
       "nvidia/nemotron-3-ultra-550b-a55b:free": 1000000,
       "nvidia/nemotron-3.5-lightning:free": 1000000,
       "nvidia/nemotron-3.5-super-vl:free": 1000000,
-      "particle-ai/particle-1:free": 1048576,
       "recursive/flint-v1.1:free": 262144,
       "scaledown/toolcall:free": 1000000
     },
