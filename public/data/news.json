@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-10T10:00:58+00:00",
+  "checked": "2026-12-10T23:14:23+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,28 +36,28 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
       "etag": "",
-      "modified": "Thu, 10 Dec 2026 00:51:25 GMT"
+      "modified": "Thu, 10 Dec 2026 22:36:06 GMT"
     },
     {
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
-      "etag": "\"xIARsA\"",
+      "etag": "\"wd1ppw\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,18 +66,18 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
-      "etag": "W/\"435b5-Gg7/CnhNl1HfOQ8CjnSRdMLAlPw\"",
+      "etag": "W/\"43959-XQ+oJSpW9MMMSjDwoomiL1Llp0I\"",
       "modified": ""
     },
     {
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
       "etag": "W/\"c7ce685ea915d62b3d5dc9ee788479b7-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,28 +96,28 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
-      "etag": "W/\"a2bafb9f8f2614fd8792e42ae989776e\"",
-      "modified": "Wed, 09 Dec 2026 23:11:44 GMT"
+      "etag": "W/\"d03e868d8a738d72848d3fd5bfab911a\"",
+      "modified": "Thu, 10 Dec 2026 18:00:37 GMT"
     },
     {
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
-      "etag": "\"98509d78e49b1cd9082f4511b7817807\"",
-      "modified": "Thu, 10 Dec 2026 02:37:41 GMT"
+      "etag": "\"d5f44ac1cf6c16bc26401d21ad9210fa\"",
+      "modified": "Thu, 10 Dec 2026 20:27:46 GMT"
     },
     {
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
       "etag": "W/\"2e91aa74ce868cb6f2af30caeb6a833475a092b521fb4790716bbbd966212102\"",
       "modified": ""
@@ -126,28 +126,28 @@
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
-      "etag": "W/\"f3d75fd4a2c5c5be1e14b22211b606a71bd8b1094ccd6d80b395f9a0690c7368\"",
+      "etag": "W/\"628e836abec76a39ea9c3681b300a185a7a8371e09d8f6802ba59e473e95b098\"",
       "modified": ""
     },
     {
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
-      "etag": "W/\"b413365ca3de357304a787b328daa686294840d14351d60e39348a728d33b63c\"",
+      "etag": "W/\"d3b2471bf590f851f61f9116574838f664670c3b6b36375b767956bf19cb5a05\"",
       "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
       "etag": "W/\"1b3fc22b32c7042e7bb7a23f3cb057907be26a68e99b439b8bdf9b4842300f47\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
-      "etag": "W/\"44c337e52229a39ef9ddef37de6fca3fe4e84cb599ab76132f5fc5e29c2e317e\"",
+      "etag": "W/\"03c702b9797fcf703fcff6fb3814af1e0b9e8f6d33f17a25fcd75db78d0fa572\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
-      "etag": "W/\"9393fa8b67be5fa870f0d6be7f8c264f24123a183e9e3c8f78e7333e2abbd316\"",
+      "etag": "W/\"ae56b0148db2670589d56816b004947a7c9242c851177123863506a7541088d1\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
-      "etag": "W/\"8f2d8c8817ea02e1ac1dcb558556f8a2c74b7577c21580b205e6342af43df51b\"",
+      "etag": "W/\"53e59742f51001a0b7f844f628530da3d073827a5c66f7d5f69f5cd5d9104e08\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
-      "etag": "W/\"00b3c18b739220dde3016e0f42ae1fe10e6d898eeb9bce4de64e92ab3d0dcc1f\"",
+      "etag": "W/\"a683ea45823df7d8edeb5e4140da2ae1a3cb58ccd533f7385c8cbea94d349bc4\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
       "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
       "etag": "W/\"ae13004d7b187084a08cd7c2d718e54f1a01d4ee1a915144dfef5982334a7fb4\"",
       "modified": ""
@@ -226,14 +226,484 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-10T10:00:58+00:00",
-      "lastSuccess": "2026-12-10T10:00:58+00:00",
+      "checked": "2026-12-10T23:14:23+00:00",
+      "lastSuccess": "2026-12-10T23:14:23+00:00",
       "error": null,
-      "etag": "W/\"403ff817ddd02047ab029d55b3279242ca4320e2679dd73b3ab6e40808c4cc4e\"",
+      "etag": "W/\"3b2dcbbeab921e993a422fb61a1784432519a00d993b6a7771dcabc8940890b2\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-f1ced45513c8b7d64e73",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon Bedrock",
+        "Amazon Bedrock AgentCore",
+        "Customer Solutions"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
+      "published": "2026-12-10T22:29:27+00:00",
+      "topic": "Announcements",
+      "excerpt": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post…"
+    },
+    {
+      "id": "news-3baa282a83f6b37a867c",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon Interactive Video Service",
+        "Announcements"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs",
+      "published": "2026-12-10T21:29:28+00:00",
+      "topic": "Announcements",
+      "excerpt": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux…"
+    },
+    {
+      "id": "news-14f8043db451c29fcfa0",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain==1.6.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
+      "published": "2026-12-10T21:20:06+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-a4370d0fc0a3903f49fa",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-core==1.9.4",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4",
+      "published": "2026-12-10T21:01:39+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-9e85afc27f696ecfd475",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "category": "Amazon Bedrock AgentCore",
+      "tags": [
+        "Amazon Bedrock AgentCore",
+        "Customer Solutions",
+        "Intermediate (200)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory",
+      "published": "2026-12-10T20:12:17+00:00",
+      "topic": "Announcements",
+      "excerpt": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to…"
+    },
+    {
+      "id": "news-4a4294b9a23a4deed8d9",
+      "provider": "GitHub",
+      "feed": "github-copilot",
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "category": "Release",
+      "tags": [
+        "Release",
+        "Copilot",
+        "CLI"
+      ],
+      "source": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "published": "2026-12-10T19:34:24+00:00",
+      "topic": "Product updates",
+      "excerpt": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in…"
+    },
+    {
+      "id": "news-413991a54afca56ae059",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "The Open Data Behind Nemotron Models",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "published": "2026-12-10T19:15:09+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-9ba5e1c529236731cdba",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon Bedrock AgentCore",
+        "Announcements"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
+      "published": "2026-12-10T19:11:01+00:00",
+      "topic": "Announcements",
+      "excerpt": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions,…"
+    },
+    {
+      "id": "news-551632e0f72aebf3273c",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "category": "Amazon SageMaker AI",
+      "tags": [
+        "Amazon SageMaker AI",
+        "Announcements",
+        "AWS Glue",
+        "Intermediate (200)",
+        "Generative AI",
+        "re:Invent"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context",
+      "published": "2026-12-10T18:52:09+00:00",
+      "topic": "Announcements",
+      "excerpt": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators,…"
+    },
+    {
+      "id": "news-b18658c443f0f3f2432f",
+      "provider": "Anthropic",
+      "feed": "claude-python",
+      "title": "Claude Python SDK · v2.20.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
+      "published": "2026-12-10T18:10:09+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Claude Python SDK"
+      ]
+    },
+    {
+      "id": "news-c25240e046ea63b1bc2e",
+      "provider": "GitHub",
+      "feed": "github-copilot",
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "category": "Release",
+      "tags": [
+        "Release",
+        "Client Apps",
+        "Copilot"
+      ],
+      "source": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+      "published": "2026-12-10T17:56:49+00:00",
+      "topic": "Product updates",
+      "excerpt": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot…"
+    },
+    {
+      "id": "news-6d73916f7b91eafccbd0",
+      "provider": "GitHub",
+      "feed": "github-copilot",
+      "title": "Image generation in GitHub Copilot is generally available",
+      "category": "Release",
+      "tags": [
+        "Release",
+        "Copilot"
+      ],
+      "source": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
+      "published": "2026-12-10T17:42:01+00:00",
+      "topic": "Product updates",
+      "excerpt": "You can describe the image you need in chat and get a file you can use in your project now that this feature…"
+    },
+    {
+      "id": "news-585b0585129e8983686b",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon SageMaker AI",
+        "Technical How-to"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer",
+      "published": "2026-12-10T17:09:29+00:00",
+      "topic": "Announcements",
+      "excerpt": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the…"
+    },
+    {
+      "id": "news-a66c1182f9780ed0e404",
+      "provider": "Google",
+      "feed": "deepmind",
+      "title": "Accurate, robust transcription for real-world audio",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "published": "2026-12-10T17:06:40+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-4012272751c6d9f4f0c8",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon Bedrock AgentCore",
+        "Customer Solutions"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore",
+      "published": "2026-12-10T17:02:23+00:00",
+      "topic": "Announcements",
+      "excerpt": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and…"
+    },
+    {
+      "id": "news-f2b8fd3b28cd3345ae8e",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "category": "AI",
+      "tags": [
+        "AI"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+      "published": "2026-12-10T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+    },
+    {
+      "id": "news-d84a02b6fe9592f353c2",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "category": "Search",
+      "tags": [
+        "Search",
+        "AI"
+      ],
+      "source": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+      "published": "2026-12-10T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+    },
+    {
+      "id": "news-bc3116dc3ac1ff8a8ca8",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+      "category": "Developer Tools & Techniques",
+      "tags": [
+        "Developer Tools & Techniques",
+        "Simulation / Modeling / Design",
+        "Trustworthy AI / Cybersecurity",
+        "autonomous vehicles",
+        "NeurIPS 2026",
+        "Physical AI",
+        "Slurm",
+        "VLMs"
+      ],
+      "source": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe",
+      "published": "2026-12-10T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of..."
+    },
+    {
+      "id": "news-aef799911ce974c41e47",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+      "category": "Content Creation / Rendering",
+      "tags": [
+        "Content Creation / Rendering",
+        "Developer Tools & Techniques",
+        "Best practice",
+        "CUDA",
+        "Gaming",
+        "OptiX",
+        "Ray Tracing / Path Tracing",
+        "Tutorial"
+      ],
+      "source": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
+      "published": "2026-12-10T17:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the…"
+    },
+    {
+      "id": "news-1da7d8d014844a5c3612",
+      "provider": "Google",
+      "feed": "google",
+      "title": "New updates to SynthID Detector",
+      "category": "AI",
+      "tags": [
+        "AI"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "published": "2026-12-10T17:00:00+00:00",
+      "topic": "Product updates",
+      "excerpt": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+    },
+    {
+      "id": "news-adb9ea4239c5bf881804",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon Bedrock",
+        "Customer Solutions"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock",
+      "published": "2026-12-10T16:52:43+00:00",
+      "topic": "Announcements",
+      "excerpt": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable…"
+    },
+    {
+      "id": "news-8b61f33c514458c8625b",
+      "provider": "Google",
+      "feed": "google",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "category": "Global Network",
+      "tags": [
+        "Global Network",
+        "AI",
+        "Families",
+        "Sustainability"
+      ],
+      "source": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+      "published": "2026-12-10T16:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
+    },
+    {
+      "id": "news-33270ab39ee3c0db26b8",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "published": "2026-12-10T15:05:52+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-41662e5aecd5b067d63c",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Investing in San Francisco",
+      "category": "Global Affairs",
+      "tags": [
+        "Global Affairs"
+      ],
+      "source": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published": "2026-12-10T15:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in…"
+    },
+    {
+      "id": "news-cf030aa2cfc262793e89",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Honoring human rights defenders",
+      "category": "Global Affairs",
+      "tags": [
+        "Global Affairs"
+      ],
+      "source": "https://openai.com/index/honoring-human-rights-defenders",
+      "published": "2026-12-10T14:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and…"
+    },
+    {
+      "id": "news-f3b98ebd5cc3efb04e7a",
+      "provider": "Google",
+      "feed": "deepmind",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "published": "2026-12-10T13:59:25+00:00",
+      "topic": "Announcements",
+      "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+    },
+    {
+      "id": "news-54a0dee79f3527f92fad",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "How the San Francisco Giants use ElevenCreative to create custom sponsorship mockups",
+      "category": "Customer Stories",
+      "tags": [
+        "Customer Stories"
+      ],
+      "source": "https://elevenlabs.io/blog/san-francisco-giants",
+      "published": "2026-12-10T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "The San Francisco Giants partnerships team uses Flows in ElevenCreative to create signage mockups for about 200 brands."
+    },
+    {
+      "id": "news-525da080de9d9465e2c5",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "How our AI customer success manager improved response time by 96%",
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "source": "https://elevenlabs.io/blog/ai-csm",
+      "published": "2026-12-10T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "We used ElevenAgents to build El, our AI CSM,. El is now a single front door to customer requests, solving 45% on its…"
+    },
+    {
+      "id": "news-262bf506e3e1dae9622e",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Additional privacy information for Australian users",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/policies/au-privacy-information",
+      "published": "2026-12-10T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+    },
+    {
+      "id": "news-6de7923783aa69f26e90",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "Pocket FM gives 300,000 writers tools to produce audio series with ElevenLabs",
+      "category": "Customer Stories",
+      "tags": [
+        "Customer Stories"
+      ],
+      "source": "https://elevenlabs.io/blog/pocket-fm",
+      "published": "2026-12-10T11:30:23+00:00",
+      "topic": "Announcements",
+      "excerpt": "Pocket FM produces audio 10x faster and has generated 50B+ characters with ElevenLabs across 4+ Indian languages."
+    },
+    {
+      "id": "news-0dd1374f274432447977",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "Urban Company scales partner support by 6x with voice agents",
+      "category": "Customer Stories",
+      "tags": [
+        "Customer Stories"
+      ],
+      "source": "https://elevenlabs.io/blog/urbancompany",
+      "published": "2026-12-10T11:30:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "86% of CX queries 55% of partner experience queries are now resolved with AI agents powered by ElevenLabs"
+    },
     {
       "id": "news-83f53d7fcbd43b0dff8a",
       "provider": "Hugging Face",
@@ -244,6 +714,20 @@
       "source": "https://huggingface.co/blog/qvac/transcribepsy2",
       "published": "2026-12-10T09:18:08+00:00",
       "topic": "Announcements"
+    },
+    {
+      "id": "news-4009cd96dd7293702503",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Reconstructing molecular structures with AI",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "source": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "published": "2026-12-10T08:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
     },
     {
       "id": "news-3c88d05b000115f8b94b",
@@ -259,6 +743,39 @@
       "published": "2026-12-10T06:51:01+00:00",
       "topic": "Product updates",
       "excerpt": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot…"
+    },
+    {
+      "id": "news-e139230d88f71be26c8c",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Accelerating Color’s beta development with open models",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/color-speech",
+      "published": "2026-12-10T00:00:00+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-cfa192dac0f252fe3815",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Phonon TTS now speaks 15 languages",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/phonon-15-languages",
+      "published": "2026-12-10T00:00:00+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-361e2de483d07cc46886",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "published": "2026-12-10T00:00:00+00:00",
+      "topic": "Announcements"
     },
     {
       "id": "news-af2f7064ed33c684fa6a",
@@ -404,38 +921,6 @@
       "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
     },
     {
-      "id": "news-165bd755a4e2d7c94508",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Enable safe agentic payments through your agent with AgentCore payments",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon Bedrock AgentCore",
-        "Announcements"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
-      "published": "2026-12-09T17:59:42+00:00",
-      "topic": "Announcements",
-      "excerpt": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with…"
-    },
-    {
-      "id": "news-afce53640cc55b89a21a",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-      "category": "Amazon Bedrock AgentCore",
-      "tags": [
-        "Amazon Bedrock AgentCore",
-        "Announcements",
-        "Intermediate (200)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
-      "published": "2026-12-09T17:59:36+00:00",
-      "topic": "Announcements",
-      "excerpt": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a…"
-    },
-    {
       "id": "news-43db9794c5546acd7bc5",
       "provider": "Hugging Face",
       "feed": "huggingface",
@@ -475,6 +960,20 @@
       "published": "2026-12-09T16:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+    },
+    {
+      "id": "news-97119ff77529f5a9a899",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "ElevenAgents for financial services: build a card dispute agent with Architect",
+      "category": "Resources",
+      "tags": [
+        "Resources"
+      ],
+      "source": "https://elevenlabs.io/blog/build-card-dispute-agent-architect",
+      "published": "2026-12-09T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Build a banking voice agent to verify cardholders, open disputes, freeze cards, with guardrails, tests and compliance, using ElevenAgents Architect."
     },
     {
       "id": "news-8f85b137a196dc96efa9",
@@ -519,21 +1018,6 @@
       "excerpt": "Use this enterprise conversational AI buyer's guide to compare voice agent platforms on accuracy, pricing, integrations, security, scale, and contracts."
     },
     {
-      "id": "news-9b2057289b8cc8403896",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "Cars24 uses ElevenAgents to power India’s largest voice-driven car retail operation",
-      "category": "Customer Stories",
-      "tags": [
-        "Customer Stories"
-      ],
-      "source": "https://elevenlabs.io/blog/cars24",
-      "published": "2026-12-09T11:30:00+00:00",
-      "topic": "Announcements",
-      "india": true,
-      "excerpt": "How Cars24 uses ElevenAgents to increase conversions, reduce operational gaps, and standardize quality across 300+ hubs."
-    },
-    {
       "id": "news-d07834eb3d561c9210d3",
       "provider": "OpenAI",
       "feed": "openai",
@@ -562,92 +1046,6 @@
       "products": [
         "LangChain"
       ]
-    },
-    {
-      "id": "news-39b148bd8d8c41677030",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/recall-eval",
-      "published": "2026-12-09T00:00:00+00:00",
-      "topic": "Product updates"
-    },
-    {
-      "id": "news-aa09e4830182a400b834",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon EC2",
-        "Customer Solutions"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
-      "published": "2026-12-08T21:36:23+00:00",
-      "topic": "Announcements",
-      "excerpt": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap…"
-    },
-    {
-      "id": "news-dbbca72cae11f6bb20b8",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
-      "category": "Amazon Transcribe",
-      "tags": [
-        "Amazon Transcribe",
-        "Announcements",
-        "Intermediate (200)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api",
-      "published": "2026-12-08T21:31:51+00:00",
-      "topic": "Developer updates",
-      "excerpt": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back…"
-    },
-    {
-      "id": "news-4816f202c85eefc0393d",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/allenai/specter3",
-      "published": "2026-12-08T20:06:21+00:00",
-      "topic": "Announcements"
-    },
-    {
-      "id": "news-87c407d6c8627645844c",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "How CentralSquare builds and tests software with AI-driven development",
-      "category": "Amazon Bedrock",
-      "tags": [
-        "Amazon Bedrock",
-        "Customer Solutions",
-        "Intermediate (200)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development",
-      "published": "2026-12-08T19:52:51+00:00",
-      "topic": "Announcements",
-      "excerpt": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon…"
-    },
-    {
-      "id": "news-25cabf7b0ce6901d03ed",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
-      "category": "Amazon Bedrock AgentCore",
-      "tags": [
-        "Amazon Bedrock AgentCore",
-        "Announcements",
-        "Intermediate (200)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime",
-      "published": "2026-12-08T19:17:05+00:00",
-      "topic": "Announcements",
-      "excerpt": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production.…"
     },
     {
       "id": "news-f90405b8c3619b86cfa7",
@@ -816,62 +1214,6 @@
       "topic": "Announcements"
     },
     {
-      "id": "news-d684cabeaee21f801c55",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "Knowmad Institut brings audio to open science research",
-      "category": "Impact",
-      "tags": [
-        "Impact"
-      ],
-      "source": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
-      "published": "2026-12-08T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German."
-    },
-    {
-      "id": "news-c51fd84c7caa9482f8d3",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "Ryanair goes from script to voiceover in 10 minutes with ElevenCreative",
-      "category": "Customer Stories",
-      "tags": [
-        "Customer Stories"
-      ],
-      "source": "https://elevenlabs.io/blog/ryanair",
-      "published": "2026-12-08T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Ryanair’s creative team voices ad campaigns in five European markets and 200+ help center videos with Text to Speech in ElevenCreative."
-    },
-    {
-      "id": "news-8a92c891c80402adf6bd",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "Introducing Memory and Routines in ElevenAgents",
-      "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "source": "https://elevenlabs.io/blog/memory-and-routines",
-      "published": "2026-12-08T12:00:00+00:00",
-      "topic": "Product updates",
-      "excerpt": "Memory carries context between interactions. Routines run the operations before and after conversations. Now in beta in ElevenAgents."
-    },
-    {
-      "id": "news-2c543c7b7f7bc7e1c8e1",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "What is an SDK? A practical guide to faster development",
-      "category": "Resources",
-      "tags": [
-        "Resources"
-      ],
-      "source": "https://elevenlabs.io/blog/what-is-an-sdk",
-      "published": "2026-12-08T12:00:00+00:00",
-      "topic": "Developer updates",
-      "excerpt": "Learn what an SDK is, how it works, and how it differs from an API. See SDK examples for voice AI in Python,…"
-    },
-    {
       "id": "news-63cc90e121952431e31d",
       "provider": "vLLM",
       "feed": "vllm",
@@ -932,17 +1274,6 @@
       ]
     },
     {
-      "id": "news-21baa3a3dd6fd4ff7e59",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "Post-quantum SSH on the Hub",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/ssh-post-quantum",
-      "published": "2026-12-08T00:00:00+00:00",
-      "topic": "Announcements"
-    },
-    {
       "id": "news-2973301badf4430910be",
       "provider": "GitHub",
       "feed": "github-copilot",
@@ -972,23 +1303,6 @@
       "products": [
         "Open WebUI"
       ]
-    },
-    {
-      "id": "news-483bcfaa2ccaca1f8331",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-      "category": "Amazon SageMaker HyperPod",
-      "tags": [
-        "Amazon SageMaker HyperPod",
-        "Amazon SageMaker Studio",
-        "Announcements",
-        "Foundational (100)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
-      "published": "2026-12-07T21:20:42+00:00",
-      "topic": "Product updates",
-      "excerpt": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray…"
     },
     {
       "id": "news-12181c5f33dc927ae90b",
@@ -1057,23 +1371,6 @@
       "excerpt": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
     },
     {
-      "id": "news-0a6cf23fae54b1592517",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
-      "category": "Amazon Bedrock AgentCore",
-      "tags": [
-        "Amazon Bedrock AgentCore",
-        "Amazon ElastiCache",
-        "Expert (400)",
-        "Technical How-to"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
-      "published": "2026-12-07T17:08:31+00:00",
-      "topic": "Announcements",
-      "excerpt": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds…"
-    },
-    {
       "id": "news-d8e657b2dcb0d0d273a3",
       "provider": "Hugging Face",
       "feed": "transformers",
@@ -1118,17 +1415,6 @@
       "products": [
         "LangChain"
       ]
-    },
-    {
-      "id": "news-d46886757902f8d67810",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "Harness Adapters for All, Now!",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/harness-adapters-for-all",
-      "published": "2026-12-07T00:00:00+00:00",
-      "topic": "Announcements"
     },
     {
       "id": "news-4f74d0be62886077cb1d",
@@ -1210,38 +1496,6 @@
       ]
     },
     {
-      "id": "news-b992d9456985040d4916",
-      "provider": "LangChain",
-      "feed": "langchain",
-      "title": "LangChain · langchain-openai==1.8.7",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
-      "published": "2026-12-04T21:18:43+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "LangChain"
-      ]
-    },
-    {
-      "id": "news-c466e5a095bd0d055add",
-      "provider": "LangChain",
-      "feed": "langchain",
-      "title": "LangChain · langchain-anthropic==1.9.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0",
-      "published": "2026-12-04T21:15:17+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "LangChain"
-      ]
-    },
-    {
       "id": "news-176cbcb97efa2ed5e936",
       "provider": "GitHub",
       "feed": "github-copilot",
@@ -1290,28 +1544,6 @@
       "excerpt": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible…"
     },
     {
-      "id": "news-d468bc9f4b51526f7b6b",
-      "provider": "NVIDIA",
-      "feed": "nvidia-dev",
-      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-      "category": "Data Center / Cloud",
-      "tags": [
-        "Data Center / Cloud",
-        "Developer Tools & Techniques",
-        "MLOps",
-        "AI Factory",
-        "Cloud Services",
-        "DSX",
-        "DSX AI Factory Platform",
-        "Open Source",
-        "Software-Defined Data Center"
-      ],
-      "source": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
-      "published": "2026-12-04T16:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we…"
-    },
-    {
       "id": "news-7dd96501f27b5a89d487",
       "provider": "OpenAI",
       "feed": "openai",
@@ -1324,17 +1556,6 @@
       "published": "2026-12-04T16:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how…"
-    },
-    {
-      "id": "news-4d233fcb8e8623e42c81",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "published": "2026-12-04T15:30:06+00:00",
-      "topic": "Announcements"
     },
     {
       "id": "news-a976c1664f369552e011",
@@ -1443,23 +1664,6 @@
       "products": [
         "Claude Python SDK"
       ]
-    },
-    {
-      "id": "news-7fb88366096936502558",
-      "provider": "NVIDIA",
-      "feed": "nvidia-dev",
-      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
-      "category": "Developer Tools & Techniques",
-      "tags": [
-        "Developer Tools & Techniques",
-        "Simulation / Modeling / Design",
-        "CUDA",
-        "CUDA Tile"
-      ],
-      "source": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
-      "published": "2026-12-03T18:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate…"
     },
     {
       "id": "news-4346a676d698d15a2edc",
@@ -1690,20 +1894,6 @@
       "topic": "Announcements"
     },
     {
-      "id": "news-5bd1befd09e03063d77c",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "category": "Security",
-      "tags": [
-        "Security"
-      ],
-      "source": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "published": "2026-12-02T08:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
-    },
-    {
       "id": "news-aebbfcc22f9e39429d85",
       "provider": "Mistral AI",
       "feed": "mistral",
@@ -1746,46 +1936,6 @@
       "products": [
         "OpenAI Python SDK"
       ]
-    },
-    {
-      "id": "news-1e64b36b869d8d72f4a2",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "category": "Company",
-      "tags": [
-        "Company"
-      ],
-      "source": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "published": "2026-12-02T01:05:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
-    },
-    {
-      "id": "news-b0b0d8a03e09294cc39e",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Momentic builds software tests that adapt as products change",
-      "category": "Startup",
-      "tags": [
-        "Startup"
-      ],
-      "source": "https://openai.com/business/customer-stories/momentic",
-      "published": "2026-12-02T00:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
-    },
-    {
-      "id": "news-29451cfad35c65c6713a",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://openai.com/business/customer-stories/godaddy",
-      "published": "2026-12-02T00:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
     },
     {
       "id": "news-ca3a682dd88315fcf916",
@@ -2351,22 +2501,6 @@
       ]
     },
     {
-      "id": "news-8fd5a8e76f0db8219e41",
-      "provider": "Anthropic",
-      "feed": "claude-python",
-      "title": "Claude Python SDK · v2.12.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.12.0",
-      "published": "2026-11-20T15:56:21+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Claude Python SDK"
-      ]
-    },
-    {
       "id": "news-056cf0b58a3dbace6833",
       "provider": "Google",
       "feed": "google",
@@ -2441,28 +2575,6 @@
       "topic": "Model releases"
     },
     {
-      "id": "news-a946de570e778246012f",
-      "provider": "Google",
-      "feed": "deepmind",
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
-      "published": "2026-11-18T21:35:43+00:00",
-      "topic": "Model releases"
-    },
-    {
-      "id": "news-ca9ca0837de1673fe715",
-      "provider": "Google",
-      "feed": "deepmind",
-      "title": "Genie 4 is now available",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://deepmind.google/blog/genie-4-is-now-available",
-      "published": "2026-11-18T18:13:42+00:00",
-      "topic": "Product updates"
-    },
-    {
       "id": "news-3d16b33e276c2c798960",
       "provider": "Meta",
       "feed": "meta-ml",
@@ -2476,22 +2588,6 @@
       "published": "2026-11-18T17:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "Our previous post in this series introduced the Ranking Engineer Agent (REA), an autonomous system that generates hypotheses, designs experiments, and proves new…"
-    },
-    {
-      "id": "news-0191a8cf5007a7e305ee",
-      "provider": "Google",
-      "feed": "google",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "category": "Gemini App",
-      "tags": [
-        "Gemini App",
-        "Android",
-        "AI"
-      ],
-      "source": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
-      "published": "2026-11-18T17:00:00+00:00",
-      "topic": "Product updates",
-      "excerpt": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today."
     },
     {
       "id": "news-4b89713f18e26e2b61b9",
@@ -2541,23 +2637,6 @@
       ]
     },
     {
-      "id": "news-830da74434e8505c737e",
-      "provider": "Google",
-      "feed": "google",
-      "title": "Put Gemini to work for you",
-      "category": "Gemini App",
-      "tags": [
-        "Gemini App",
-        "AI",
-        "Google Labs",
-        "Google Pay"
-      ],
-      "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
-      "published": "2026-11-17T17:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration…"
-    },
-    {
       "id": "news-984b1b256996788c565d",
       "provider": "Open WebUI",
       "feed": "open-webui",
@@ -2604,22 +2683,6 @@
       "products": [
         "Google Gen AI Python SDK"
       ]
-    },
-    {
-      "id": "news-11608d311d0047796796",
-      "provider": "Google",
-      "feed": "google",
-      "title": "New Ask Maps features to help with holiday travel and prep",
-      "category": "Maps",
-      "tags": [
-        "Maps",
-        "Travel",
-        "AI"
-      ],
-      "source": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026",
-      "published": "2026-11-16T14:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Plan holiday road trips, get route tips, find local appointments, and search your saved lists with new Ask Maps features."
     },
     {
       "id": "news-a443b3b05538516102c1",
@@ -2672,22 +2735,6 @@
       "products": [
         "Google Gen AI Python SDK"
       ]
-    },
-    {
-      "id": "news-d6d23163b98ddfa1ea7a",
-      "provider": "Google",
-      "feed": "google",
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "category": "Search",
-      "tags": [
-        "Search",
-        "AI",
-        "Gemini models"
-      ],
-      "source": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade",
-      "published": "2026-11-12T18:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses."
     },
     {
       "id": "news-16d1d30dcd8fe22bce6b",
