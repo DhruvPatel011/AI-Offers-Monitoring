@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-11T03:56:30+00:00",
+  "checked": "2026-12-11T12:09:45+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,8 +36,8 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "",
       "modified": "Thu, 10 Dec 2026 23:51:20 GMT"
@@ -46,18 +46,18 @@
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
-      "etag": "\"6XDAhA\"",
+      "etag": "\"wZ5M3g\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,18 +66,18 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
-      "etag": "W/\"43959-XQ+oJSpW9MMMSjDwoomiL1Llp0I\"",
+      "etag": "W/\"43a76-3ND3VZj5rT6wQRBezLK9dKJbSLM\"",
       "modified": ""
     },
     {
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "W/\"c7ce685ea915d62b3d5dc9ee788479b7-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "W/\"d03e868d8a738d72848d3fd5bfab911a\"",
       "modified": "Thu, 10 Dec 2026 18:00:37 GMT"
@@ -106,8 +106,8 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "\"5763887edc50df53223176b54b667850\"",
       "modified": "Thu, 10 Dec 2026 23:41:17 GMT"
@@ -116,8 +116,8 @@
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "W/\"2e91aa74ce868cb6f2af30caeb6a833475a092b521fb4790716bbbd966212102\"",
       "modified": ""
@@ -126,8 +126,8 @@
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "W/\"628e836abec76a39ea9c3681b300a185a7a8371e09d8f6802ba59e473e95b098\"",
       "modified": ""
@@ -136,8 +136,8 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "W/\"d3b2471bf590f851f61f9116574838f664670c3b6b36375b767956bf19cb5a05\"",
       "modified": ""
@@ -146,8 +146,8 @@
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "W/\"1b3fc22b32c7042e7bb7a23f3cb057907be26a68e99b439b8bdf9b4842300f47\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
-      "etag": "W/\"bf93939ec10c16e4f5ffe2cb17ccf6c614bda5bf7ee2dba978ce9f9b5febc64a\"",
+      "etag": "W/\"d02b1d1eda3ee2a92392c69044fcc133b5d5b1c9690f97696061137c0e277443\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
-      "etag": "W/\"8759b980734bfd86e76894a5aa6dfb25839d4ced0f41eb5be9b04a6e951229cf\"",
+      "etag": "W/\"3cc66dd5edcccb22c8ae58ed9257219d8108934bc4af1b9b6c694b3f1372a7aa\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
-      "etag": "W/\"2e82b3aed4a4a6f498a5a0c4fa18c6b7266b10025dcc5676bdd211dda9fbd739\"",
+      "etag": "W/\"f642a78b5d889d77ce2dcd5f19eea085b640d3a503856e2cdbaa8441b89d1014\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
-      "etag": "W/\"796dee1e356390eb9aefd00e40b43685bf2cb9e288c9807d9b573ffcd7b385ba\"",
+      "etag": "W/\"f784ef9ddeb5214b48ca5e861d657db3882f4febc9438c154b560688fd70e195\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "W/\"ae13004d7b187084a08cd7c2d718e54f1a01d4ee1a915144dfef5982334a7fb4\"",
       "modified": ""
@@ -226,14 +226,53 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-11T03:56:30+00:00",
-      "lastSuccess": "2026-12-11T03:56:30+00:00",
+      "checked": "2026-12-11T12:09:45+00:00",
+      "lastSuccess": "2026-12-11T12:09:45+00:00",
       "error": null,
       "etag": "W/\"3b2dcbbeab921e993a422fb61a1784432519a00d993b6a7771dcabc8940890b2\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-e4d6477ddbe5854ca17a",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "UniCredit clients accept offers tailored by ElevenLabs AI agents more than three times the bank's target",
+      "category": "Customer Stories",
+      "tags": [
+        "Customer Stories"
+      ],
+      "source": "https://elevenlabs.io/blog/unicredit",
+      "published": "2026-12-11T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "UniCredit's AI agents on ElevenAgents answer client questions in its mobile app, and clients accept their offers over three times as often as…"
+    },
+    {
+      "id": "news-3c99de516a998ee5fee6",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "ElevenLabs debuts its first compilation album composed entirely of voices restored by AI",
+      "category": "Impact",
+      "tags": [
+        "Impact"
+      ],
+      "source": "https://elevenlabs.io/blog/impact-album",
+      "published": "2026-12-11T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "ElevenLabs releases Impact Album, Volume 1 on ElevenMusic, with seven artists singing in voices restored or created by AI after voice loss."
+    },
+    {
+      "id": "news-5232e4b68b587092bc7d",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/hf-s3ream",
+      "published": "2026-12-11T00:00:00+00:00",
+      "topic": "Announcements"
+    },
     {
       "id": "news-f1ced45513c8b7d64e73",
       "provider": "AWS",
@@ -722,7 +761,7 @@
       "id": "news-6de7923783aa69f26e90",
       "provider": "ElevenLabs",
       "feed": "elevenlabs",
-      "title": "Pocket FM gives 300,000 writers tools to produce audio series with ElevenLabs",
+      "title": "Pocket FM gives 550,000 writers tools to produce audio series with ElevenLabs",
       "category": "Customer Stories",
       "tags": [
         "Customer Stories"
@@ -731,20 +770,6 @@
       "published": "2026-12-10T11:30:23+00:00",
       "topic": "Announcements",
       "excerpt": "Pocket FM produces audio 10x faster and has generated 50B+ characters with ElevenLabs across 4+ Indian languages."
-    },
-    {
-      "id": "news-0dd1374f274432447977",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "Urban Company scales partner support by 6x with voice agents",
-      "category": "Customer Stories",
-      "tags": [
-        "Customer Stories"
-      ],
-      "source": "https://elevenlabs.io/blog/urbancompany",
-      "published": "2026-12-10T11:30:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "86% of CX queries 55% of partner experience queries are now resolved with AI agents powered by ElevenLabs"
     },
     {
       "id": "news-83f53d7fcbd43b0dff8a",
@@ -963,17 +988,6 @@
       "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
     },
     {
-      "id": "news-43db9794c5546acd7bc5",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "published": "2026-12-09T17:04:49+00:00",
-      "topic": "Announcements"
-    },
-    {
       "id": "news-ab54aee8fed58cfbedbc",
       "provider": "Google",
       "feed": "google",
@@ -1002,20 +1016,6 @@
       "published": "2026-12-09T16:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
-    },
-    {
-      "id": "news-97119ff77529f5a9a899",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "ElevenAgents for financial services: build a card dispute agent with Architect",
-      "category": "Resources",
-      "tags": [
-        "Resources"
-      ],
-      "source": "https://elevenlabs.io/blog/build-card-dispute-agent-architect",
-      "published": "2026-12-09T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Build a banking voice agent to verify cardholders, open disputes, freeze cards, with guardrails, tests and compliance, using ElevenAgents Architect."
     },
     {
       "id": "news-d07834eb3d561c9210d3",
