@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-10T23:14:26+00:00",
+  "checked": "2026-12-11T03:56:31+00:00",
   "runs": [
+    {
+      "checked": "2026-12-11T03:56:29+00:00",
+      "started": "2026-12-11T03:56:06+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 23.23
+    },
     {
       "checked": "2026-12-10T23:14:23+00:00",
       "started": "2026-12-10T23:14:01+00:00",
@@ -1403,24 +1410,17 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-10T23:14:26+00:00",
-      "lastSuccess": "2026-12-10T23:14:26+00:00",
+      "checked": "2026-12-11T03:56:31+00:00",
+      "lastSuccess": "2026-12-11T03:56:31+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-10T23:14:26+00:00",
-      "lastSuccess": "2026-12-10T23:14:26+00:00",
+      "checked": "2026-12-11T03:56:31+00:00",
+      "lastSuccess": "2026-12-11T03:56:31+00:00",
       "incidents": [
-        {
-          "id": "fcxza02y1yhq",
-          "title": "Increased HTTP Errors in a few locations in the Middle East and Africa",
-          "state": "monitoring",
-          "updated": "2026-12-10T21:49:14+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq"
-        },
         {
           "id": "0ocqieaifg7h",
           "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
