@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-14T17:44:47+00:00",
+  "checked": "2026-12-15T05:45:28+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,28 +36,28 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "",
-      "modified": "Mon, 14 Dec 2026 17:38:26 GMT"
+      "modified": "Tue, 15 Dec 2026 04:45:47 GMT"
     },
     {
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
-      "etag": "\"jyOqng\"",
+      "etag": "\"yqhpgA\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,18 +66,18 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
-      "etag": "W/\"43bbe-IYD8SA9X5QPs2QtdwwRiQ9DX0VU\"",
+      "etag": "W/\"43bc5-XIrWKeqCA8rAvk2/FEiOGqfVzAE\"",
       "modified": ""
     },
     {
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "W/\"c7ce685ea915d62b3d5dc9ee788479b7-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "W/\"da6c4d92a92553b2e5709874b58f3b08\"",
       "modified": "Mon, 14 Dec 2026 17:00:56 GMT"
@@ -106,48 +106,48 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
-      "etag": "\"3a05afa820cc1f6e8f8dd04f5b1253cc\"",
-      "modified": "Mon, 14 Dec 2026 17:00:00 GMT"
+      "etag": "\"443cb87fd008f662fdacc3dc1ffa56a2\"",
+      "modified": "Tue, 15 Dec 2026 00:07:43 GMT"
     },
     {
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
-      "etag": "W/\"82bf07805bc38d84e8c2c798caaf87af9826623a98dc1d86b35470990dd6c609\"",
+      "etag": "W/\"88f1d204215b6d592aba652c67d4a0e14dc82df57c2d2f26205425f021f43c7b\"",
       "modified": ""
     },
     {
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
-      "etag": "W/\"628e836abec76a39ea9c3681b300a185a7a8371e09d8f6802ba59e473e95b098\"",
+      "etag": "W/\"6762a48108fc6f6e443d4aa415800cb899bcd0b02c4f9a03210c6d765717791e\"",
       "modified": ""
     },
     {
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
-      "etag": "W/\"220ebafb87f57a2353a783a33ffb14a83bba3572c8e0f4620baf3b37a900a32c\"",
+      "etag": "W/\"9f393036a6ea17804c34d58f241efb513209348ad8746be624ad0206f601ae69\"",
       "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "W/\"4e6515fb4b2c17cc09376197f1bb5fcb6c6f7bfbd939e21add68bdacb596224c\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
-      "etag": "W/\"345767b8f05094ce6d388f34b6ac2950737909d47c60605eb1ebb2d4b0bc5d13\"",
+      "etag": "W/\"9767686e9144148a8b32fd87baab56039b8a3d2ac58d525b38400d6e195fdeb2\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
-      "etag": "W/\"797b45f8d6283702da1cad6521284a76940042bf5252a1d7047e42e1274ec19b\"",
+      "etag": "W/\"61e511b4b068e7157c5f96c0b6ad86c0cdbcdfacc72d94163419bee50898c590\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
-      "etag": "W/\"1a63b44a6e6f3428c121ebbd645b04480eb746f995fb19f86a53347a61db9ec5\"",
+      "etag": "W/\"e11a545e7bd1a12f4a7a3fc93af47543aba814f8f4c4e6e25002faee9d2953dc\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
-      "etag": "W/\"486648a7e0c96bee7d1bb036dce0a4ecf0a4291864582f72b77c8de39e62a7b9\"",
+      "etag": "W/\"747ac219188f950787941037ff543a97e659f6c0a4e9dfa529354ec6970c8470\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "W/\"ae13004d7b187084a08cd7c2d718e54f1a01d4ee1a915144dfef5982334a7fb4\"",
       "modified": ""
@@ -226,14 +226,162 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-14T17:44:47+00:00",
-      "lastSuccess": "2026-12-14T17:44:47+00:00",
+      "checked": "2026-12-15T05:45:28+00:00",
+      "lastSuccess": "2026-12-15T05:45:28+00:00",
       "error": null,
       "etag": "W/\"0cbe5c1962c931fc43604df04916e8b880bec66114514ab10948150a2fa4d110\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-8a866a0f8b020a4b8c59",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain==1.7.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
+      "published": "2026-12-15T00:01:25+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-b6c79cf27a648a9057f8",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.69.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
+      "published": "2026-12-14T22:08:00+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
+    },
+    {
+      "id": "news-227cc7531f91ba329ec0",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "published": "2026-12-14T21:49:44+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-6862f40837bf28b98971",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-core==1.9.5",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
+      "published": "2026-12-14T21:09:50+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-b739d6df33666a7be4ae",
+      "provider": "Anthropic",
+      "feed": "claude-python",
+      "title": "Claude Python SDK · v2.21.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
+      "published": "2026-12-14T20:12:18+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Claude Python SDK"
+      ]
+    },
+    {
+      "id": "news-3ed42d96398929bee573",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "category": "AWS Quick",
+      "tags": [
+        "AWS Quick",
+        "Best Practices",
+        "Intermediate (200)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
+      "published": "2026-12-14T20:02:11+00:00",
+      "topic": "Announcements",
+      "excerpt": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security…"
+    },
+    {
+      "id": "news-974ad9b2839a5e5f6e74",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/index/norad-tracks-santa-2026",
+      "published": "2026-12-14T20:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your…"
+    },
+    {
+      "id": "news-2d7364aee2f870a58f75",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "category": "Amazon Bedrock",
+      "tags": [
+        "Amazon Bedrock",
+        "Amazon Bedrock AgentCore",
+        "Announcements",
+        "Intermediate (200)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
+      "published": "2026-12-14T18:44:07+00:00",
+      "topic": "Announcements",
+      "excerpt": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands…"
+    },
+    {
+      "id": "news-db0dc8bb8f4891559202",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Meet Skydive",
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "source": "https://openai.com/index/meet-skydive",
+      "published": "2026-12-14T18:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+      "id": "news-07658956d3a447949aaa",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Is insurance the answer?",
+      "category": "Intelligence Age",
+      "tags": [
+        "Intelligence Age"
+      ],
+      "source": "https://openai.com/index/is-insurance-the-answer",
+      "published": "2026-12-14T18:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    },
     {
       "id": "news-5ef51183e5f1d46c6632",
       "provider": "Cloudflare",
@@ -367,6 +515,34 @@
       "excerpt": "How Motorway built Hattie, a conversational agent on ElevenAgents that routes seller conversations and hands over to specialists, resolving up to 30% autonomously."
     },
     {
+      "id": "news-0d30475715daa9e4431e",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "Call center metrics that improve customer experience",
+      "category": "Resources",
+      "tags": [
+        "Resources"
+      ],
+      "source": "https://elevenlabs.io/blog/call-center-metrics",
+      "published": "2026-12-14T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Learn which key call center metrics to track for human and AI agents, from service level and customer satisfaction to automated resolution and…"
+    },
+    {
+      "id": "news-062ab09e0119b326dbd6",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "category": "Company",
+      "tags": [
+        "Company"
+      ],
+      "source": "https://openai.com/index/preserving-human-understanding",
+      "published": "2026-12-14T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+    },
+    {
       "id": "news-dda3b0c24f458e13a2aa",
       "provider": "ElevenLabs",
       "feed": "elevenlabs",
@@ -379,6 +555,56 @@
       "published": "2026-12-14T08:30:00+00:00",
       "topic": "Announcements",
       "excerpt": "ElevenLabs opens its first office in India, in Bengaluru, and signs a second MOU with the Government of Karnataka"
+    },
+    {
+      "id": "news-cf43bdf1328935a67eb6",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "published": "2026-12-14T00:00:00+00:00",
+      "topic": "Developer updates",
+      "excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+    },
+    {
+      "id": "news-be7dd943d58146611d41",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "How teams across MIXI build software with Codex",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/business/customer-stories/mixi-codex",
+      "published": "2026-12-14T00:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a…"
+    },
+    {
+      "id": "news-5410625b4f9dcddccce5",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "published": "2026-12-14T00:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to…"
+    },
+    {
+      "id": "news-2ee78bfe84cb2073d472",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "How Qida's agents run 60% of its caregiver selection interviews",
+      "category": "Customer Stories",
+      "tags": [
+        "Customer Stories"
+      ],
+      "source": "https://elevenlabs.io/blog/qida",
+      "published": "2026-12-13T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Qida uses ElevenAgents on voice and WhatsApp to run 60% of caregiver interviews and complete 77% of paperwork, gaining 24% more capacity."
     },
     {
       "id": "news-f599b547901cf6373463",
@@ -660,34 +886,6 @@
       "excerpt": "Learn how LLM-as-a-judge scores AI agent conversations at scale, from writing rubrics to validating against human reviewers and improving QA iteratively."
     },
     {
-      "id": "news-3c99de516a998ee5fee6",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "ElevenLabs debuts its first compilation album composed entirely of voices restored by AI",
-      "category": "Impact",
-      "tags": [
-        "Impact"
-      ],
-      "source": "https://elevenlabs.io/blog/impact-album",
-      "published": "2026-12-11T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "ElevenLabs releases Impact Album, Volume 1 on ElevenMusic, with seven artists singing in voices restored or created by AI after voice loss."
-    },
-    {
-      "id": "news-371d48a03d7a7591ff4c",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "Accelerating protection against post-quantum attacks",
-      "category": "Company",
-      "tags": [
-        "Company"
-      ],
-      "source": "https://elevenlabs.io/blog/post-quantum",
-      "published": "2026-12-11T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Hybrid post-quantum key exchange now protects connections to ElevenAPI, ElevenCreative, and ElevenAgents phone lines that carry customers' voice data"
-    },
-    {
       "id": "news-e81222d1930030d56abf",
       "provider": "OpenAI",
       "feed": "openai",
@@ -765,22 +963,6 @@
       ],
       "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
       "published": "2026-12-10T21:20:06+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "LangChain"
-      ]
-    },
-    {
-      "id": "news-a4370d0fc0a3903f49fa",
-      "provider": "LangChain",
-      "feed": "langchain",
-      "title": "LangChain · langchain-core==1.9.4",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4",
-      "published": "2026-12-10T21:01:39+00:00",
       "topic": "Developer updates",
       "products": [
         "LangChain"
@@ -912,22 +1094,6 @@
       "excerpt": "You can describe the image you need in chat and get a file you can use in your project now that this feature…"
     },
     {
-      "id": "news-585b0585129e8983686b",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon SageMaker AI",
-        "Technical How-to"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer",
-      "published": "2026-12-10T17:09:29+00:00",
-      "topic": "Announcements",
-      "excerpt": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the…"
-    },
-    {
       "id": "news-a66c1182f9780ed0e404",
       "provider": "Google",
       "feed": "deepmind",
@@ -937,22 +1103,6 @@
       "source": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
       "published": "2026-12-10T17:06:40+00:00",
       "topic": "Announcements"
-    },
-    {
-      "id": "news-4012272751c6d9f4f0c8",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon Bedrock AgentCore",
-        "Customer Solutions"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore",
-      "published": "2026-12-10T17:02:23+00:00",
-      "topic": "Announcements",
-      "excerpt": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and…"
     },
     {
       "id": "news-f2b8fd3b28cd3345ae8e",
@@ -1182,17 +1332,6 @@
       "topic": "Announcements"
     },
     {
-      "id": "news-361e2de483d07cc46886",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "published": "2026-12-10T00:00:00+00:00",
-      "topic": "Announcements"
-    },
-    {
       "id": "news-af2f7064ed33c684fa6a",
       "provider": "Google",
       "feed": "gemini-python",
@@ -1258,22 +1397,6 @@
       "published": "2026-12-09T20:27:24+00:00",
       "topic": "Announcements",
       "excerpt": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier…"
-    },
-    {
-      "id": "news-ada45d5be6304ad49dfc",
-      "provider": "LangChain",
-      "feed": "langchain",
-      "title": "LangChain · langchain-core==1.9.3",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3",
-      "published": "2026-12-09T19:30:08+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "LangChain"
-      ]
     },
     {
       "id": "news-3774a79705a1a522aeb1",
@@ -1508,20 +1631,6 @@
       "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
     },
     {
-      "id": "news-9d9823e93f22dcd61429",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "category": "Company",
-      "tags": [
-        "Company"
-      ],
-      "source": "https://openai.com/index/millennium-expands-openai-access",
-      "published": "2026-12-08T05:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
-    },
-    {
       "id": "news-d170840c524105e1334a",
       "provider": "Google",
       "feed": "gemini-python",
@@ -1665,20 +1774,6 @@
       ]
     },
     {
-      "id": "news-4f74d0be62886077cb1d",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "category": "Security",
-      "tags": [
-        "Security"
-      ],
-      "source": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "published": "2026-12-05T09:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
-    },
-    {
       "id": "news-3a75fd8ad4b02e46e5f5",
       "provider": "OpenAI",
       "feed": "openai-python",
@@ -1759,20 +1854,6 @@
       "excerpt": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver…"
     },
     {
-      "id": "news-7dd96501f27b5a89d487",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Expanding AI access for California’s public servants",
-      "category": "Global Affairs",
-      "tags": [
-        "Global Affairs"
-      ],
-      "source": "https://openai.com/index/expanding-ai-access-california-government",
-      "published": "2026-12-04T16:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how…"
-    },
-    {
       "id": "news-a976c1664f369552e011",
       "provider": "Ollama",
       "feed": "ollama",
@@ -1818,20 +1899,6 @@
       "published": "2026-12-04T01:29:34+00:00",
       "topic": "Announcements",
       "excerpt": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with…"
-    },
-    {
-      "id": "news-d5586bff1aad9fb6a4c5",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "category": "Startup",
-      "tags": [
-        "Startup"
-      ],
-      "source": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "published": "2026-12-04T00:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
     },
     {
       "id": "news-7e809406becf35b27f95",
@@ -1931,18 +1998,6 @@
       "excerpt": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
     },
     {
-      "id": "news-4cb875fa8c036c79f5f0",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://openai.com/business/customer-stories/intuit",
-      "published": "2026-12-03T14:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
-    },
-    {
       "id": "news-1ccb733e36ad74d30546",
       "provider": "Mistral AI",
       "feed": "mistral",
@@ -1953,32 +2008,6 @@
       "published": "2026-12-03T12:00:09+00:00",
       "topic": "Product updates",
       "excerpt": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
-    },
-    {
-      "id": "news-945434b71ed25cba0649",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "How we measure alignment",
-      "category": "Safety and Alignment",
-      "tags": [
-        "Safety and Alignment"
-      ],
-      "source": "https://openai.com/index/how-we-measure-alignment",
-      "published": "2026-12-03T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where…"
-    },
-    {
-      "id": "news-3e66faa090f5761e701a",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://openai.com/business/customer-stories/pillsbury",
-      "published": "2026-12-03T08:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their…"
     },
     {
       "id": "news-53024bcc8f727ffe584e",
@@ -2093,22 +2122,6 @@
       "published": "2026-12-02T05:19:19+00:00",
       "topic": "Product updates",
       "excerpt": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window."
-    },
-    {
-      "id": "news-0abb83084e8c2bbed409",
-      "provider": "OpenAI",
-      "feed": "openai-python",
-      "title": "OpenAI Python SDK · v3.62.2",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
-      "published": "2026-12-02T02:35:18+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "OpenAI Python SDK"
-      ]
     },
     {
       "id": "news-03131219414bb0369d3a",
@@ -2454,22 +2467,6 @@
       "topic": "Developer updates",
       "products": [
         "Ollama"
-      ]
-    },
-    {
-      "id": "news-eb8d6c92b28dd998d009",
-      "provider": "Anthropic",
-      "feed": "claude-python",
-      "title": "Claude Python SDK · v2.13.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
-      "published": "2026-11-23T18:34:26+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Claude Python SDK"
       ]
     },
     {
