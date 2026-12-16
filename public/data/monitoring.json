@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-16T18:09:55+00:00",
+  "checked": "2026-12-16T21:57:36+00:00",
   "runs": [
+    {
+      "checked": "2026-12-16T21:57:34+00:00",
+      "started": "2026-12-16T21:57:16+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 18.22
+    },
     {
       "checked": "2026-12-16T18:09:52+00:00",
       "started": "2026-12-16T18:09:36+00:00",
@@ -1529,24 +1536,17 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-16T18:09:55+00:00",
-      "lastSuccess": "2026-12-16T18:09:55+00:00",
+      "checked": "2026-12-16T21:57:36+00:00",
+      "lastSuccess": "2026-12-16T21:57:36+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-16T18:09:55+00:00",
-      "lastSuccess": "2026-12-16T18:09:55+00:00",
+      "checked": "2026-12-16T21:57:36+00:00",
+      "lastSuccess": "2026-12-16T21:57:36+00:00",
       "incidents": [
-        {
-          "id": "228mnyxy3xlo",
-          "title": "Magic Transit packet loss in São Paulo",
-          "state": "monitoring",
-          "updated": "2026-12-16T16:51:10+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo"
-        },
         {
           "id": "0ocqieaifg7h",
           "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
