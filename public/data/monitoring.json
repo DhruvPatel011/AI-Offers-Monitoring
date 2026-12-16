@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-16T01:38:29+00:00",
+  "checked": "2026-12-16T07:04:08+00:00",
   "runs": [
+    {
+      "checked": "2026-12-16T07:04:06+00:00",
+      "started": "2026-12-16T07:03:49+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 17.18
+    },
     {
       "checked": "2026-12-16T01:38:19+00:00",
       "started": "2026-12-16T01:38:00+00:00",
@@ -1508,16 +1515,16 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-16T01:38:29+00:00",
-      "lastSuccess": "2026-12-16T01:38:29+00:00",
+      "checked": "2026-12-16T07:04:08+00:00",
+      "lastSuccess": "2026-12-16T07:04:08+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-16T01:38:29+00:00",
-      "lastSuccess": "2026-12-16T01:38:29+00:00",
+      "checked": "2026-12-16T07:04:08+00:00",
+      "lastSuccess": "2026-12-16T07:04:08+00:00",
       "incidents": [
         {
           "id": "0ocqieaifg7h",
@@ -1532,8 +1539,8 @@
   ],
   "apiModels": {
     "source": "https://openrouter.ai/api/v1/models",
-    "checked": "2026-12-15T05:45:31+00:00",
-    "lastSuccess": "2026-12-15T05:45:31+00:00",
+    "checked": "2026-12-16T07:04:08+00:00",
+    "lastSuccess": "2026-12-16T07:04:08+00:00",
     "records": [
       "google/gemma-4-26b-a4b-it:free",
       "google/gemma-4-31b-it:free",
@@ -1544,6 +1551,7 @@
       "nvidia/nemotron-3.5-lightning:free",
       "nvidia/nemotron-3.5-super-vl:free",
       "recursive/flint-v1.1:free",
+      "scaledown/toolcall-fast:free",
       "scaledown/toolcall:free",
       "z-ai/glm-5.3:free"
     ],
@@ -1557,6 +1565,7 @@
       "nvidia/nemotron-3.5-lightning:free": 1000000,
       "nvidia/nemotron-3.5-super-vl:free": 1000000,
       "recursive/flint-v1.1:free": 262144,
+      "scaledown/toolcall-fast:free": 100000,
       "scaledown/toolcall:free": 1000000,
       "z-ai/glm-5.3:free": 1048576
     },
