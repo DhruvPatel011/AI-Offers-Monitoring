@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-17T10:38:27+00:00",
+  "checked": "2026-12-17T16:58:35+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,28 +36,28 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "",
-      "modified": "Wed, 16 Dec 2026 20:49:54 GMT"
+      "modified": "Thu, 17 Dec 2026 16:56:47 GMT"
     },
     {
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
-      "etag": "\"Ox__WA\"",
+      "etag": "\"GVtyFw\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,18 +66,18 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
-      "etag": "W/\"440cd-CHxesj1SMcbmWBbw6ljt1fL4MRE\"",
+      "etag": "W/\"44324-ktdWTSBMyyTNclo6Dy/aDLpMBEc\"",
       "modified": ""
     },
     {
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "W/\"c7ce685ea915d62b3d5dc9ee788479b7-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "W/\"8b0b029181375b8ec63b41f936a09109\"",
       "modified": "Thu, 17 Dec 2026 00:30:37 GMT"
@@ -106,18 +106,18 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
-      "etag": "\"d9ec5ab7978d70abf3996d58f721b5cd\"",
-      "modified": "Wed, 16 Dec 2026 17:00:00 GMT"
+      "etag": "\"5f25cb8144473c30a7527db124bc64fb\"",
+      "modified": "Thu, 17 Dec 2026 16:06:12 GMT"
     },
     {
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "W/\"e5eee1140a71f2cecba25a7cc8728d021a20b37573e10a3d17d5d77457b2fdec\"",
       "modified": ""
@@ -126,8 +126,8 @@
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "W/\"567084b080b8b83ff46c48d5926587dd601316d734c9f84842cf7b37ea0a0473\"",
       "modified": ""
@@ -136,18 +136,18 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
-      "etag": "W/\"f4a450428c6b55f39eb1e14caf518af994f917241f3e0dc71210416a8f0ae6bc\"",
+      "etag": "W/\"ccf3e35c21f421e059e89e84efa1e575e101f8566618c1dadf427520540e69a3\"",
       "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "W/\"4e6515fb4b2c17cc09376197f1bb5fcb6c6f7bfbd939e21add68bdacb596224c\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
-      "etag": "W/\"7cc502738ccb18de8edffe75b97ac79d4411cefe5da2c05785ddf02ec80aeab0\"",
+      "etag": "W/\"552c0339acb35bbae1d343f70efe147575a5b872ab8622c1013eab7673f7a209\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
-      "etag": "W/\"0a75ca977544bf85ed74ad81fc87b9fbfc8611b37cadd09233fe8f88f88bd234\"",
+      "etag": "W/\"594f682a96fda1674f06beb78b5acb21dae948d98cee7e6f40666ddc979ca133\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
-      "etag": "W/\"60a2f5447895f1cdcfd4a51a7814452ed017f448f4a62d00af2aa1cbdd44c184\"",
+      "etag": "W/\"975183a0a7d3a2a589c88d7366980245adef1c2405dc8536988d8f287cded8e7\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
-      "etag": "W/\"7e9a1f1ad4cc09ea3bda6732ef12e48007da3e0e392f2a88d1101842e05c0df3\"",
+      "etag": "W/\"de4786b8332a66381f8667cfc3e2e6ade58732a23a3f7192005475bf885b6ed2\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
       "etag": "W/\"d0db2b6fa0b06d76553faaea076fc99c560175d021e5787c80ea85002111ea1f\"",
       "modified": ""
@@ -226,14 +226,133 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-17T10:38:27+00:00",
-      "lastSuccess": "2026-12-17T10:38:27+00:00",
+      "checked": "2026-12-17T16:58:35+00:00",
+      "lastSuccess": "2026-12-17T16:58:35+00:00",
       "error": null,
-      "etag": "W/\"6ba35700af360f2bcbb458b15dcd434459812f49252a8f5d9d57b84ce1ea03bf\"",
+      "etag": "W/\"037a0c7408f352d7d0c5dddb904102657ea771ef71c813e2df7a621033e15a20\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-5c8eda3f0ea97798a808",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Where to split large models across GPU nodes, Part 1: Training",
+      "category": "Best Practices",
+      "tags": [
+        "Best Practices",
+        "Expert (400)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training",
+      "published": "2026-12-17T16:07:20+00:00",
+      "topic": "Announcements",
+      "excerpt": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network.…"
+    },
+    {
+      "id": "news-bcf6caadcaa18453e476",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "category": "Best Practices",
+      "tags": [
+        "Best Practices",
+        "Expert (400)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
+      "published": "2026-12-17T16:07:06+00:00",
+      "topic": "Announcements",
+      "excerpt": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow…"
+    },
+    {
+      "id": "news-0c990036e4da0f262e58",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon SageMaker AI",
+        "Announcements"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
+      "published": "2026-12-17T16:02:12+00:00",
+      "topic": "Announcements",
+      "excerpt": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI…"
+    },
+    {
+      "id": "news-8483b1efd9a4276fadd1",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "category": "Agentic AI / Generative AI",
+      "tags": [
+        "Agentic AI / Generative AI",
+        "Developer Tools & Techniques",
+        "Edge Computing",
+        "AI Agent",
+        "Blackwell",
+        "Inference Performance",
+        "Local AI",
+        "Model Optimizer",
+        "TensorRT",
+        "Tutorial"
+      ],
+      "source": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+      "published": "2026-12-17T16:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on..."
+    },
+    {
+      "id": "news-046fc6aa7fd4d727db82",
+      "provider": "NVIDIA",
+      "feed": "nvidia-dev",
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "category": "Agentic AI / Generative AI",
+      "tags": [
+        "Agentic AI / Generative AI",
+        "Simulation / Modeling / Design",
+        "AI Agent",
+        "Isaac Sim",
+        "NeMo",
+        "OpenShell"
+      ],
+      "source": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+      "published": "2026-12-17T16:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code…"
+    },
+    {
+      "id": "news-9c77a1b5e0b6291529fc",
+      "provider": "Google",
+      "feed": "google",
+      "title": "What artists taught us about creative tools in 2026",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Arts & Culture",
+        "Gemini models",
+        "Google DeepMind"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "published": "2026-12-17T14:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
+    },
+    {
+      "id": "news-91f4fb003b42ebeecce1",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "What’s new in Flows: Create and edit videos on one infinite canvas",
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "source": "https://elevenlabs.io/blog/whats-new-in-flows",
+      "published": "2026-12-17T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "What's new in Flows December 2026 update."
+    },
     {
       "id": "news-dda3a2003a9ca67077fb",
       "provider": "Open WebUI",
@@ -276,6 +395,28 @@
       "published": "2026-12-17T00:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global…"
+    },
+    {
+      "id": "news-995fb32450b59999efcb",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "published": "2026-12-17T00:00:00+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-41ca1e71c1d1023b9e2c",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/smolswarm",
+      "published": "2026-12-17T00:00:00+00:00",
+      "topic": "Announcements"
     },
     {
       "id": "news-523759f7982ddc318d9b",
@@ -830,26 +971,6 @@
       "excerpt": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in…"
     },
     {
-      "id": "news-f4a6c4cb88ef771000e8",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon Bedrock",
-        "Amazon CloudWatch",
-        "Amazon SageMaker AI",
-        "Amazon SageMaker Studio",
-        "Announcements",
-        "Generative AI"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer",
-      "published": "2026-12-15T19:22:56+00:00",
-      "topic": "Announcements",
-      "excerpt": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We…"
-    },
-    {
       "id": "news-f32437f6f03eec581593",
       "provider": "Google",
       "feed": "deepmind",
@@ -943,40 +1064,6 @@
       "source": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
       "published": "2026-12-15T17:53:30+00:00",
       "topic": "Announcements"
-    },
-    {
-      "id": "news-440fecda3ab782e1f840",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
-      "category": "AWS Quick",
-      "tags": [
-        "AWS Quick",
-        "Best Practices",
-        "Generative AI",
-        "Intermediate (200)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick",
-      "published": "2026-12-15T16:39:10+00:00",
-      "topic": "Announcements",
-      "excerpt": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is…"
-    },
-    {
-      "id": "news-9ec102d0819d0c761945",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Harness engineering in practice: moving Deep Insight from development to production",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon Bedrock AgentCore",
-        "AWS Fargate",
-        "Thought Leadership"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production",
-      "published": "2026-12-15T16:34:45+00:00",
-      "topic": "Announcements",
-      "excerpt": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state…"
     },
     {
       "id": "news-aaad0062b6c5af23aa95",
@@ -1146,20 +1233,6 @@
       "excerpt": "Eleven Dubbing v2.5 is the first dubbing model that can sing. It dubs songs and video in 90+ languages, keeping the original voice…"
     },
     {
-      "id": "news-d354898797450796baf0",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "Session border controller: How it secures voice networks",
-      "category": "Resources",
-      "tags": [
-        "Resources"
-      ],
-      "source": "https://elevenlabs.io/blog/session-border-controller",
-      "published": "2026-12-15T12:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Learn what a session border controller (SBC) does, how it secures VoIP with TLS/SRTP encryption and NAT traversal, and how to connect one…"
-    },
-    {
       "id": "news-33f75fa8623c51b024d4",
       "provider": "Google",
       "feed": "deepmind",
@@ -1224,17 +1297,6 @@
       "topic": "Announcements"
     },
     {
-      "id": "news-1e8315f87ebad291c626",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/diffusersjs",
-      "published": "2026-12-15T00:00:00+00:00",
-      "topic": "Product updates"
-    },
-    {
       "id": "news-b6c79cf27a648a9057f8",
       "provider": "OpenAI",
       "feed": "openai-python",
@@ -1249,17 +1311,6 @@
       "products": [
         "OpenAI Python SDK"
       ]
-    },
-    {
-      "id": "news-227cc7531f91ba329ec0",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "published": "2026-12-14T21:49:44+00:00",
-      "topic": "Announcements"
     },
     {
       "id": "news-6862f40837bf28b98971",
@@ -1399,27 +1450,6 @@
       "published": "2026-12-14T17:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing..."
-    },
-    {
-      "id": "news-1bbfacbf7e00fdfc8d14",
-      "provider": "NVIDIA",
-      "feed": "nvidia-dev",
-      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-      "category": "Agentic AI / Generative AI",
-      "tags": [
-        "Agentic AI / Generative AI",
-        "Data Science",
-        "Developer Tools & Techniques",
-        "LLM Benchmarking",
-        "MLPerf",
-        "Reinforcement Learning",
-        "Training",
-        "Vera Rubin"
-      ],
-      "source": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
-      "published": "2026-12-14T17:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin…"
     },
     {
       "id": "news-e3f73663c8b24824fbee",
@@ -1615,23 +1645,6 @@
       "products": [
         "LangChain"
       ]
-    },
-    {
-      "id": "news-cfa0ae296747d5718ef9",
-      "provider": "NVIDIA",
-      "feed": "nvidia-dev",
-      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
-      "category": "Agentic AI / Generative AI",
-      "tags": [
-        "Agentic AI / Generative AI",
-        "Developer Tools & Techniques",
-        "Dynamo",
-        "Nemotron"
-      ],
-      "source": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
-      "published": "2026-12-11T22:35:56+00:00",
-      "topic": "Announcements",
-      "excerpt": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the…"
     },
     {
       "id": "news-81271cf7d68824afcdc8",
@@ -2517,23 +2530,6 @@
       "products": [
         "Claude Python SDK"
       ]
-    },
-    {
-      "id": "news-af6f245f558be2b21504",
-      "provider": "Google",
-      "feed": "google",
-      "title": "How agents are reshaping software engineering",
-      "category": "Developer tools",
-      "tags": [
-        "Developer tools",
-        "Gemini models",
-        "Google DeepMind",
-        "AI"
-      ],
-      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "published": "2026-11-30T17:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
     },
     {
       "id": "news-47bb3376ffa7931ebf73",
