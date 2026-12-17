@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-16T21:57:34+00:00",
+  "checked": "2026-12-17T02:53:46+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,8 +36,8 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "",
       "modified": "Wed, 16 Dec 2026 20:49:54 GMT"
@@ -46,18 +46,18 @@
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
-      "etag": "\"OEvabQ\"",
+      "etag": "\"4CVlqw\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,8 +66,8 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "W/\"440cd-CHxesj1SMcbmWBbw6ljt1fL4MRE\"",
       "modified": ""
@@ -76,8 +76,8 @@
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "W/\"c7ce685ea915d62b3d5dc9ee788479b7-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,18 +96,18 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
-      "etag": "W/\"1c2a0521271a0dcf35b086e5632a0981\"",
-      "modified": "Wed, 16 Dec 2026 20:04:59 GMT"
+      "etag": "W/\"8b0b029181375b8ec63b41f936a09109\"",
+      "modified": "Thu, 17 Dec 2026 00:30:37 GMT"
     },
     {
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "\"d9ec5ab7978d70abf3996d58f721b5cd\"",
       "modified": "Wed, 16 Dec 2026 17:00:00 GMT"
@@ -116,18 +116,18 @@
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
-      "etag": "W/\"ec463c34a9654de8c92c628be765aab00d951b9f0557405569feaaed1475dca4\"",
+      "etag": "W/\"e5eee1140a71f2cecba25a7cc8728d021a20b37573e10a3d17d5d77457b2fdec\"",
       "modified": ""
     },
     {
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "W/\"567084b080b8b83ff46c48d5926587dd601316d734c9f84842cf7b37ea0a0473\"",
       "modified": ""
@@ -136,18 +136,18 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
-      "etag": "W/\"a2f7b7266e5b8a67012a36a58259c4c3dfa4740d3c8d3352454c11c74f40e848\"",
+      "etag": "W/\"f4a450428c6b55f39eb1e14caf518af994f917241f3e0dc71210416a8f0ae6bc\"",
       "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "W/\"4e6515fb4b2c17cc09376197f1bb5fcb6c6f7bfbd939e21add68bdacb596224c\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
-      "etag": "W/\"f8a7cabbdd2e5cb7dff862df9f86be4e97a9f9bd2e0c52ff37504831875bbf3c\"",
+      "etag": "W/\"774f21e2540862f57ecc29b71067c34e994ab37d51ad76dadbdf57afa99fc875\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
-      "etag": "W/\"dfbb0571af9f5135aca4a619f53febf33152e7e3a8ae7cc89083099bbaa40b37\"",
+      "etag": "W/\"ece2da1d25b075f06365440e267cc907c473853a785bf6bb51f35bc5161f9704\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
-      "etag": "W/\"40d984b14df01d8645ea5bf98d779e905ac81cbc07222f1c9c3e3e81d7ae356e\"",
+      "etag": "W/\"385e077f71f352a3c54f06cf694145ce126143370d296f76e5a40d9a5940cb3e\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
-      "etag": "W/\"e7cb016aef581d6d3feed95425a90415847231927aedab9b3686b8875a5acd3e\"",
+      "etag": "W/\"be054b99236c51e9b29276d05f521c7e0e5422c2ad633e8a67ef1491e9ca1774\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "W/\"d0db2b6fa0b06d76553faaea076fc99c560175d021e5787c80ea85002111ea1f\"",
       "modified": ""
@@ -226,14 +226,61 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-16T21:57:34+00:00",
-      "lastSuccess": "2026-12-16T21:57:34+00:00",
+      "checked": "2026-12-17T02:53:46+00:00",
+      "lastSuccess": "2026-12-17T02:53:46+00:00",
       "error": null,
       "etag": "W/\"427fa520cf4f37484e21331498795dd13cdb9808bd1bc30cbf8e8382c20c1188\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-ff101eacf26ce32936db",
+      "provider": "GitHub",
+      "feed": "github-copilot",
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "category": "Release",
+      "tags": [
+        "Release",
+        "Copilot"
+      ],
+      "source": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "published": "2026-12-17T01:09:56+00:00",
+      "topic": "Product updates",
+      "excerpt": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration…"
+    },
+    {
+      "id": "news-523759f7982ddc318d9b",
+      "provider": "Google",
+      "feed": "gemini-python",
+      "title": "Google Gen AI Python SDK · v3.11.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.11.1",
+      "published": "2026-12-16T23:25:51+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Google Gen AI Python SDK"
+      ]
+    },
+    {
+      "id": "news-388d19149017c705c710",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.72.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
+      "published": "2026-12-16T22:29:46+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
+    },
     {
       "id": "news-5721f67a5081697833db",
       "provider": "AWS",
@@ -1203,6 +1250,22 @@
       ]
     },
     {
+      "id": "news-d43fb9f901ee73c09ce8",
+      "provider": "Ollama",
+      "feed": "ollama",
+      "title": "Ollama · v0.40.23",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "published": "2026-12-14T20:48:44+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Ollama"
+      ]
+    },
+    {
       "id": "news-b739d6df33666a7be4ae",
       "provider": "Anthropic",
       "feed": "claude-python",
@@ -2043,21 +2106,6 @@
       ]
     },
     {
-      "id": "news-2973301badf4430910be",
-      "provider": "GitHub",
-      "feed": "github-copilot",
-      "title": "GitHub Copilot in Visual Studio — November update",
-      "category": "Release",
-      "tags": [
-        "Release",
-        "Copilot"
-      ],
-      "source": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2",
-      "published": "2026-12-07T23:47:58+00:00",
-      "topic": "Product updates",
-      "excerpt": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. The…"
-    },
-    {
       "id": "news-88fcfb910d75dfb8c411",
       "provider": "Open WebUI",
       "feed": "open-webui",
@@ -2167,22 +2215,6 @@
       "topic": "Developer updates",
       "products": [
         "Ollama"
-      ]
-    },
-    {
-      "id": "news-3a75fd8ad4b02e46e5f5",
-      "provider": "OpenAI",
-      "feed": "openai-python",
-      "title": "OpenAI Python SDK · v3.65.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
-      "published": "2026-12-05T04:19:10+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "OpenAI Python SDK"
       ]
     },
     {
@@ -2784,22 +2816,6 @@
       ]
     },
     {
-      "id": "news-6090d5abd57ae0a1f4da",
-      "provider": "Google",
-      "feed": "gemini-python",
-      "title": "Google Gen AI Python SDK · v3.5.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/googleapis/python-genai/releases/tag/v3.5.0",
-      "published": "2026-11-18T02:17:01+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Google Gen AI Python SDK"
-      ]
-    },
-    {
       "id": "news-984b1b256996788c565d",
       "provider": "Open WebUI",
       "feed": "open-webui",
@@ -2982,22 +2998,6 @@
       "published": "2026-11-05T12:00:14+00:00",
       "topic": "Announcements",
       "excerpt": "Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure."
-    },
-    {
-      "id": "news-53eff4b4e1cfd4521d99",
-      "provider": "Ollama",
-      "feed": "ollama",
-      "title": "Ollama · v0.40.15",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.15",
-      "published": "2026-11-03T22:52:31+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Ollama"
-      ]
     },
     {
       "id": "news-e0f30097ee56763488a5",
