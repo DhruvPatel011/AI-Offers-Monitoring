@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-17T06:14:42+00:00",
+  "checked": "2026-12-17T10:38:29+00:00",
   "runs": [
+    {
+      "checked": "2026-12-17T10:38:26+00:00",
+      "started": "2026-12-17T10:38:08+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 18.54
+    },
     {
       "checked": "2026-12-17T06:14:40+00:00",
       "started": "2026-12-17T06:14:22+00:00",
@@ -1557,16 +1564,16 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-17T06:14:42+00:00",
-      "lastSuccess": "2026-12-17T06:14:42+00:00",
+      "checked": "2026-12-17T10:38:29+00:00",
+      "lastSuccess": "2026-12-17T10:38:29+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-17T06:14:42+00:00",
-      "lastSuccess": "2026-12-17T06:14:42+00:00",
+      "checked": "2026-12-17T10:38:29+00:00",
+      "lastSuccess": "2026-12-17T10:38:29+00:00",
       "incidents": [
         {
           "id": "0ocqieaifg7h",
@@ -1581,13 +1588,12 @@
   ],
   "apiModels": {
     "source": "https://openrouter.ai/api/v1/models",
-    "checked": "2026-12-16T07:04:08+00:00",
-    "lastSuccess": "2026-12-16T07:04:08+00:00",
+    "checked": "2026-12-17T10:38:29+00:00",
+    "lastSuccess": "2026-12-17T10:38:29+00:00",
     "records": [
       "google/gemma-4-26b-a4b-it:free",
       "google/gemma-4-31b-it:free",
       "liquid/lfm-3-1.7b:free",
-      "meta/muse-ember-1.1:free",
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "nvidia/nemotron-3-ultra-550b-a55b:free",
       "nvidia/nemotron-3.5-lightning:free",
@@ -1601,7 +1607,6 @@
       "google/gemma-4-26b-a4b-it:free": 262144,
       "google/gemma-4-31b-it:free": 262144,
       "liquid/lfm-3-1.7b:free": 262144,
-      "meta/muse-ember-1.1:free": 1048576,
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": 256000,
       "nvidia/nemotron-3-ultra-550b-a55b:free": 1000000,
       "nvidia/nemotron-3.5-lightning:free": 1000000,
