@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-18T01:02:51+00:00",
+  "checked": "2026-12-18T07:23:09+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,8 +36,8 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "",
       "modified": "Thu, 17 Dec 2026 23:13:37 GMT"
@@ -46,18 +46,18 @@
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
-      "etag": "\"yR-eWw\"",
+      "etag": "\"aSGytg\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,18 +66,18 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
-      "etag": "W/\"44420-vLh0vdQv2uzJcX6yg/KtjilL9KU\"",
+      "etag": "W/\"44441-+0lsDv3bi9moO1No6qi0dXff6R0\"",
       "modified": ""
     },
     {
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "W/\"9834a7f96a48b4beef5e40b61c68dbc5-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "W/\"8b0b029181375b8ec63b41f936a09109\"",
       "modified": "Thu, 17 Dec 2026 00:30:37 GMT"
@@ -106,8 +106,8 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "\"8a9213cd7649f1aca4349f3cf8bcbe79\"",
       "modified": "Thu, 17 Dec 2026 21:44:29 GMT"
@@ -116,18 +116,18 @@
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
-      "etag": "W/\"e5eee1140a71f2cecba25a7cc8728d021a20b37573e10a3d17d5d77457b2fdec\"",
+      "etag": "W/\"be9c1509c4dea36bf0988f47aaa53b0090e52e34cccaea0950cfdb1a2b38559f\"",
       "modified": ""
     },
     {
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "W/\"567084b080b8b83ff46c48d5926587dd601316d734c9f84842cf7b37ea0a0473\"",
       "modified": ""
@@ -136,8 +136,8 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "W/\"450f35126acb99557d53f412fbe5ace5991a4d86bb9303e166d38b53143b567a\"",
       "modified": ""
@@ -146,8 +146,8 @@
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "W/\"4e6515fb4b2c17cc09376197f1bb5fcb6c6f7bfbd939e21add68bdacb596224c\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
-      "etag": "W/\"bf22be462c82c20f0e7c710a54617a6d2668080d6339dc4f119b3f8e1d20df8a\"",
+      "etag": "W/\"d7261ff04cab979fc2e4c77a6876bae7585a3d4877081ef69e2e68e34c749486\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
-      "etag": "W/\"4d6cb99736240f087204f07a5f4f86d7b157725aea60b041f45e90d520ac28d0\"",
+      "etag": "W/\"f0151c840f6582a4aed8efcc3da4821bcff3b29cb43bc923b176c627a82ca395\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
-      "etag": "W/\"89a9a6ebb98978edac78c12698fb2b91909667b915d56297bce6b2cff9542219\"",
+      "etag": "W/\"3dd2b268907200bfd7a6f2991a9e1d81142e0c3b1f2d5f1bedbc3ee821086d6e\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
-      "etag": "W/\"c6d7621969bcdc774974097373c77d5ccf4cc0f61bfbbf7356bced08d5c93f20\"",
+      "etag": "W/\"65771fabb5d360dcd90614782947250467105fc8660477a790596ff42546b20f\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
       "etag": "W/\"d0db2b6fa0b06d76553faaea076fc99c560175d021e5787c80ea85002111ea1f\"",
       "modified": ""
@@ -226,14 +226,74 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-18T01:02:51+00:00",
-      "lastSuccess": "2026-12-18T01:02:51+00:00",
+      "checked": "2026-12-18T07:23:09+00:00",
+      "lastSuccess": "2026-12-18T07:23:09+00:00",
       "error": null,
-      "etag": "W/\"897f138112be899de2d824bbb1aab07b6ff3b0c87105ef1d9f3b9727c639dfda\"",
+      "etag": "W/\"8805dd73b3edd36a7d5b5355084ac873abe6205997b939294f2abed417fc768c\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-bfb1dfb3f52ab1a91d7f",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "published": "2026-12-18T05:00:13+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-f3885f9a678abe526249",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.73.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+      "published": "2026-12-18T03:37:56+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
+    },
+    {
+      "id": "news-f5b5e5aaee13ad051643",
+      "provider": "Open WebUI",
+      "feed": "open-webui",
+      "title": "Open WebUI · v0.14.2",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/open-webui/open-webui/releases/tag/v0.14.2",
+      "published": "2026-12-18T01:23:38+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Open WebUI"
+      ]
+    },
+    {
+      "id": "news-71b662a530543c98b443",
+      "provider": "GitHub",
+      "feed": "github-copilot",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "category": "Improvement",
+      "tags": [
+        "Improvement",
+        "Copilot",
+        "Enterprise Management Tools",
+        "Account Management"
+      ],
+      "source": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "published": "2026-12-18T00:58:37+00:00",
+      "topic": "Announcements",
+      "excerpt": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage…"
+    },
     {
       "id": "news-c95c04a9321362beaf1e",
       "provider": "GitHub",
@@ -277,6 +337,22 @@
       "source": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
       "published": "2026-12-17T22:51:03+00:00",
       "topic": "Announcements"
+    },
+    {
+      "id": "news-efb8eae1a318c68d6f5d",
+      "provider": "Ollama",
+      "feed": "ollama",
+      "title": "Ollama · v0.40.24",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+      "published": "2026-12-17T22:05:01+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Ollama"
+      ]
     },
     {
       "id": "news-2065b295ecbd951f6505",
@@ -1202,17 +1278,6 @@
       "topic": "Announcements"
     },
     {
-      "id": "news-470c3da240f30e89a189",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "published": "2026-12-15T18:00:53+00:00",
-      "topic": "Announcements"
-    },
-    {
       "id": "news-e86aae62215a24bc76a7",
       "provider": "OpenAI",
       "feed": "openai",
@@ -1914,21 +1979,6 @@
       "excerpt": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot…"
     },
     {
-      "id": "news-6d73916f7b91eafccbd0",
-      "provider": "GitHub",
-      "feed": "github-copilot",
-      "title": "Image generation in GitHub Copilot is generally available",
-      "category": "Release",
-      "tags": [
-        "Release",
-        "Copilot"
-      ],
-      "source": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
-      "published": "2026-12-10T17:42:01+00:00",
-      "topic": "Product updates",
-      "excerpt": "You can describe the image you need in chat and get a file you can use in your project now that this feature…"
-    },
-    {
       "id": "news-a66c1182f9780ed0e404",
       "provider": "Google",
       "feed": "deepmind",
@@ -2204,22 +2254,6 @@
       "topic": "Developer updates",
       "products": [
         "Open WebUI"
-      ]
-    },
-    {
-      "id": "news-12181c5f33dc927ae90b",
-      "provider": "OpenAI",
-      "feed": "openai-python",
-      "title": "OpenAI Python SDK · v3.66.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
-      "published": "2026-12-07T20:09:43+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "OpenAI Python SDK"
       ]
     },
     {
@@ -2957,22 +2991,6 @@
       "excerpt": "Your algorithm is a suite of AI-powered tools that makes Facebook recommendations more transparent and steerable, with a single editable view of the…"
     },
     {
-      "id": "news-9e6aebddb26b309846fc",
-      "provider": "Ollama",
-      "feed": "ollama",
-      "title": "Ollama · v0.40.16",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/ollama/ollama/releases/tag/v0.40.16",
-      "published": "2026-11-09T18:21:19+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Ollama"
-      ]
-    },
-    {
       "id": "news-39ffeccec83e6a89a32c",
       "provider": "Open WebUI",
       "feed": "open-webui",
@@ -3031,22 +3049,6 @@
       "published": "2026-11-05T12:00:14+00:00",
       "topic": "Announcements",
       "excerpt": "Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure."
-    },
-    {
-      "id": "news-e0f30097ee56763488a5",
-      "provider": "Open WebUI",
-      "feed": "open-webui",
-      "title": "Open WebUI · v0.13.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/open-webui/open-webui/releases/tag/v0.13.0",
-      "published": "2026-11-03T12:23:16+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Open WebUI"
-      ]
     },
     {
       "id": "news-109261365670d3352ab7",

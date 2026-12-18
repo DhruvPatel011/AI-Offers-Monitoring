@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-18T02:32:28+00:00",
+  "checked": "2026-12-18T07:23:11+00:00",
   "runs": [
+    {
+      "checked": "2026-12-18T07:23:09+00:00",
+      "started": "2026-12-18T07:22:53+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 16.22
+    },
     {
       "checked": "2026-12-18T02:32:28+00:00",
       "started": "2026-12-18T02:32:08+00:00",
@@ -1613,30 +1620,23 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-18T02:32:28+00:00",
-      "lastSuccess": "2026-12-18T02:32:28+00:00",
+      "checked": "2026-12-18T07:23:11+00:00",
+      "lastSuccess": "2026-12-18T07:23:11+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-18T02:32:28+00:00",
-      "lastSuccess": "2026-12-18T02:32:28+00:00",
+      "checked": "2026-12-18T07:23:11+00:00",
+      "lastSuccess": "2026-12-18T07:23:11+00:00",
       "incidents": [
         {
           "id": "kd9clyqk8rp5",
           "title": "Increased HTTP Response Times",
-          "state": "investigating",
-          "updated": "2026-12-17T18:03:18+00:00",
+          "state": "identified",
+          "updated": "2026-12-18T02:33:55+00:00",
           "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5"
-        },
-        {
-          "id": "yjleq6nkou95",
-          "title": "Network Performance Issues in Asia Pacific",
-          "state": "monitoring",
-          "updated": "2026-12-17T12:52:27+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95"
         },
         {
           "id": "0ocqieaifg7h",
