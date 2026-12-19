@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-19T06:33:33+00:00",
+  "checked": "2026-12-19T13:25:51+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-19T06:33:33+00:00",
-      "lastSuccess": "2026-12-19T06:33:33+00:00",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-19T06:33:33+00:00",
-      "lastSuccess": "2026-12-19T06:33:33+00:00",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-19T06:33:33+00:00",
-      "lastSuccess": "2026-12-19T06:33:33+00:00",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,8 +36,8 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-19T06:33:33+00:00",
-      "lastSuccess": "2026-12-19T06:33:33+00:00",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
       "error": null,
       "etag": "",
       "modified": "Fri, 18 Dec 2026 20:46:06 GMT"
@@ -46,18 +46,18 @@
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-19T06:33:33+00:00",
-      "lastSuccess": "2026-12-19T06:33:33+00:00",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
       "error": null,
-      "etag": "\"lVTdFg\"",
+      "etag": "\"YozpKw\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-19T06:33:33+00:00",
-      "lastSuccess": "2026-12-19T06:33:33+00:00",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,8 +66,8 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-19T06:33:33+00:00",
-      "lastSuccess": "2026-12-19T06:33:33+00:00",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
       "error": null,
       "etag": "W/\"7a8d-4TwuJIA+WvL8s7eCi6YUz/hfN50\"",
       "modified": ""
@@ -76,8 +76,8 @@
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-19T06:33:33+00:00",
-      "lastSuccess": "2026-12-19T06:33:33+00:00",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
       "error": null,
       "etag": "W/\"9834a7f96a48b4beef5e40b61c68dbc5-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-19T06:33:33+00:00",
-      "lastSuccess": "2026-12-19T06:33:33+00:00",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-19T06:33:33+00:00",
-      "lastSuccess": "2026-12-19T06:33:33+00:00",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
       "error": null,
       "etag": "W/\"a4d3807d14c580a5e6644dbb6b7ff403\"",
       "modified": "Fri, 18 Dec 2026 18:02:29 GMT"
@@ -106,8 +106,8 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-19T06:33:33+00:00",
-      "lastSuccess": "2026-12-19T06:33:33+00:00",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
       "error": null,
       "etag": "\"8cb16232babe6bee8cd7c6a020656016\"",
       "modified": "Fri, 18 Dec 2026 17:40:22 GMT"
@@ -116,136 +116,140 @@
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-18T23:10:37+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"4f5dda29d9fecc3a6bd8bba4133c6150c7f08d6d82092316eaeefba70022657c\"",
-      "modified": "",
-      "retryAfter": "2026-12-19T08:45:01+00:00"
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
+      "error": null,
+      "etag": "W/\"da8f0b8cfa4b176cae935a24ed6a9a7479fff8ad17ba8d6a3f3963397b447dfd\"",
+      "modified": ""
     },
     {
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-18T23:10:37+00:00",
-      "error": "HTTP 403 (access blocked)",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
+      "error": null,
       "etag": "W/\"33a99d5bbe8f7f6b120a66f2f7e047760a91cf84a97257b537f7cfe8f6f3829b\"",
-      "modified": "",
-      "retryAfter": "2026-12-19T08:45:01+00:00"
+      "modified": ""
     },
     {
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-18T23:10:37+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"49857478238498a7565d174e3e504a1abd509bea2a8ede9fb2053c23195f576f\"",
-      "modified": "",
-      "retryAfter": "2026-12-19T08:45:01+00:00"
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
+      "error": null,
+      "etag": "W/\"48130139f0cf0e20e419da6e3901d34d05fae1d5d8e79cef1fdf344bd84fec8a\"",
+      "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-18T23:10:37+00:00",
-      "error": "HTTP 403 (access blocked)",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
+      "error": null,
       "etag": "W/\"4e6515fb4b2c17cc09376197f1bb5fcb6c6f7bfbd939e21add68bdacb596224c\"",
-      "modified": "",
-      "retryAfter": "2026-12-19T08:45:01+00:00"
+      "modified": ""
     },
     {
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-18T23:10:37+00:00",
-      "error": "HTTP 403 (access blocked)",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
+      "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
-      "modified": "",
-      "retryAfter": "2026-12-19T08:45:01+00:00"
+      "modified": ""
     },
     {
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-18T23:10:37+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"f30aa7b03fed6553894bce03eb16bc5eea32362d56d9b218a69f0938ed973245\"",
-      "modified": "",
-      "retryAfter": "2026-12-19T08:45:01+00:00"
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
+      "error": null,
+      "etag": "W/\"e97299a8ee3fe7692f85c15819d029e60f535b5a3d147014c6fe99d4612a1cf8\"",
+      "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-18T23:10:37+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"341279efb5d6d2338b6f82d3094d2a9d8db6df4f84b2b26717a0d930fa9d1200\"",
-      "modified": "",
-      "retryAfter": "2026-12-19T08:45:01+00:00"
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
+      "error": null,
+      "etag": "W/\"1768857bf5f53a0c07e492a3fb19fe8d0b0aa4a3b802560d5a7f7e060723c62e\"",
+      "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-18T23:10:37+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"ac32c003797c3e80059817e1ef97ba11dff72c36ec2aed1b0d3a3f9a02b17485\"",
-      "modified": "",
-      "retryAfter": "2026-12-19T08:45:01+00:00"
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
+      "error": null,
+      "etag": "W/\"44cfa127482cf95696f6e8ad9bbbaed7944211458866c6059061c35622c805f4\"",
+      "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-18T23:10:37+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"e8595cb0cfb1b7cb144637e4c422b11308755c7194a6e481ea121fba68e0b4ec\"",
-      "modified": "",
-      "retryAfter": "2026-12-19T08:45:01+00:00"
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
+      "error": null,
+      "etag": "W/\"9bc71f6f088b90667353001dfbaef2364ddf6b44e101111131d1c12ebd7377f6\"",
+      "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-18T23:10:37+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"017d9ecd3de1736d5e4d3a523dd4a0af7307808ea507671aaf8ad7aaf4b3c962\"",
-      "modified": "",
-      "retryAfter": "2026-12-19T08:45:01+00:00"
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
+      "error": null,
+      "etag": "W/\"40b3cd175548a8be8357926f9f1aac1b7431070f793e036b87b4d3ca69082ade\"",
+      "modified": ""
     },
     {
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-18T23:10:37+00:00",
-      "error": "HTTP 403 (access blocked)",
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
+      "error": null,
       "etag": "W/\"d0db2b6fa0b06d76553faaea076fc99c560175d021e5787c80ea85002111ea1f\"",
-      "modified": "",
-      "retryAfter": "2026-12-19T08:45:01+00:00"
+      "modified": ""
     },
     {
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-18T23:10:37+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"c7ed030d1cf40fb216baa6852e22b24af1a1fe6d9abbeec77ca239bf9f3b9a26\"",
-      "modified": "",
-      "retryAfter": "2026-12-19T08:45:01+00:00"
+      "checked": "2026-12-19T13:25:51+00:00",
+      "lastSuccess": "2026-12-19T13:25:51+00:00",
+      "error": null,
+      "etag": "W/\"36f5aad7c0f699f15223ddf677cbd3c2e9446b22a1f48e1f0db518e1bb850354\"",
+      "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-5389b2209593009d4108",
+      "provider": "Model Context Protocol",
+      "feed": "mcp-python",
+      "title": "MCP Python SDK · v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+      "published": "2026-12-18T23:33:21+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "MCP Python SDK"
+      ]
+    },
     {
       "id": "news-a3d54e47b8887b2eff4e",
       "provider": "OpenAI",
@@ -3381,22 +3385,6 @@
       "topic": "Developer updates",
       "products": [
         "Diffusers"
-      ]
-    },
-    {
-      "id": "news-bbda7908f1b85d4ffa8e",
-      "provider": "Model Context Protocol",
-      "feed": "mcp-python",
-      "title": "MCP Python SDK · v2.0.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.0.0",
-      "published": "2026-07-28T13:41:36+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "MCP Python SDK"
       ]
     },
     {
