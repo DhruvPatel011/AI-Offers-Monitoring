@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-19T02:45:01+00:00",
+  "checked": "2026-12-19T06:33:33+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-19T02:45:01+00:00",
+      "checked": "2026-12-19T06:33:33+00:00",
+      "lastSuccess": "2026-12-19T06:33:33+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-19T02:45:01+00:00",
+      "checked": "2026-12-19T06:33:33+00:00",
+      "lastSuccess": "2026-12-19T06:33:33+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-19T02:45:01+00:00",
+      "checked": "2026-12-19T06:33:33+00:00",
+      "lastSuccess": "2026-12-19T06:33:33+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,8 +36,8 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-19T02:45:01+00:00",
+      "checked": "2026-12-19T06:33:33+00:00",
+      "lastSuccess": "2026-12-19T06:33:33+00:00",
       "error": null,
       "etag": "",
       "modified": "Fri, 18 Dec 2026 20:46:06 GMT"
@@ -46,18 +46,18 @@
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-19T02:45:01+00:00",
+      "checked": "2026-12-19T06:33:33+00:00",
+      "lastSuccess": "2026-12-19T06:33:33+00:00",
       "error": null,
-      "etag": "\"FM2q4g\"",
+      "etag": "\"lVTdFg\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-19T02:45:01+00:00",
+      "checked": "2026-12-19T06:33:33+00:00",
+      "lastSuccess": "2026-12-19T06:33:33+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,8 +66,8 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-19T02:45:01+00:00",
+      "checked": "2026-12-19T06:33:33+00:00",
+      "lastSuccess": "2026-12-19T06:33:33+00:00",
       "error": null,
       "etag": "W/\"7a8d-4TwuJIA+WvL8s7eCi6YUz/hfN50\"",
       "modified": ""
@@ -76,8 +76,8 @@
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-19T02:45:01+00:00",
+      "checked": "2026-12-19T06:33:33+00:00",
+      "lastSuccess": "2026-12-19T06:33:33+00:00",
       "error": null,
       "etag": "W/\"9834a7f96a48b4beef5e40b61c68dbc5-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-19T02:45:01+00:00",
+      "checked": "2026-12-19T06:33:33+00:00",
+      "lastSuccess": "2026-12-19T06:33:33+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-19T02:45:01+00:00",
+      "checked": "2026-12-19T06:33:33+00:00",
+      "lastSuccess": "2026-12-19T06:33:33+00:00",
       "error": null,
       "etag": "W/\"a4d3807d14c580a5e6644dbb6b7ff403\"",
       "modified": "Fri, 18 Dec 2026 18:02:29 GMT"
@@ -106,8 +106,8 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-19T02:45:01+00:00",
-      "lastSuccess": "2026-12-19T02:45:01+00:00",
+      "checked": "2026-12-19T06:33:33+00:00",
+      "lastSuccess": "2026-12-19T06:33:33+00:00",
       "error": null,
       "etag": "\"8cb16232babe6bee8cd7c6a020656016\"",
       "modified": "Fri, 18 Dec 2026 17:40:22 GMT"
