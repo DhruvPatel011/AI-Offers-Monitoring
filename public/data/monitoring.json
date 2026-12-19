@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-19T13:25:52+00:00",
+  "checked": "2026-12-19T14:45:19+00:00",
   "runs": [
+    {
+      "checked": "2026-12-19T14:45:19+00:00",
+      "started": "2026-12-19T14:45:03+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 16.08
+    },
     {
       "checked": "2026-12-19T13:25:50+00:00",
       "started": "2026-12-19T13:25:32+00:00",
@@ -1697,16 +1704,16 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-19T13:25:52+00:00",
-      "lastSuccess": "2026-12-19T13:25:52+00:00",
+      "checked": "2026-12-19T14:45:19+00:00",
+      "lastSuccess": "2026-12-19T14:45:19+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-19T13:25:52+00:00",
-      "lastSuccess": "2026-12-19T13:25:52+00:00",
+      "checked": "2026-12-19T14:45:19+00:00",
+      "lastSuccess": "2026-12-19T14:45:19+00:00",
       "incidents": [
         {
           "id": "qknwl1v68721",
@@ -1728,8 +1735,8 @@
   ],
   "apiModels": {
     "source": "https://openrouter.ai/api/v1/models",
-    "checked": "2026-12-18T14:28:31+00:00",
-    "lastSuccess": "2026-12-18T14:28:31+00:00",
+    "checked": "2026-12-19T14:45:19+00:00",
+    "lastSuccess": "2026-12-19T14:45:19+00:00",
     "records": [
       "google/gemma-4-26b-a4b-it:free",
       "google/gemma-4-31b-it:free",
@@ -1738,6 +1745,7 @@
       "nvidia/nemotron-3-ultra-550b-a55b:free",
       "nvidia/nemotron-3.5-lightning:free",
       "nvidia/nemotron-3.5-super-vl:free",
+      "prime-intellect/intellect-4:free",
       "recursive/flint-v1.1:free",
       "scaledown/toolcall-fast:free",
       "scaledown/toolcall:free",
@@ -1751,6 +1759,7 @@
       "nvidia/nemotron-3-ultra-550b-a55b:free": 1000000,
       "nvidia/nemotron-3.5-lightning:free": 1000000,
       "nvidia/nemotron-3.5-super-vl:free": 1000000,
+      "prime-intellect/intellect-4:free": 1048576,
       "recursive/flint-v1.1:free": 262144,
       "scaledown/toolcall-fast:free": 100000,
       "scaledown/toolcall:free": 1000000,
