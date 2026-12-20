@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-20T06:41:28+00:00",
+  "checked": "2026-12-20T13:36:12+00:00",
   "runs": [
+    {
+      "checked": "2026-12-20T13:36:10+00:00",
+      "started": "2026-12-20T13:35:53+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 17.26
+    },
     {
       "checked": "2026-12-20T06:41:26+00:00",
       "started": "2026-12-20T06:41:10+00:00",
@@ -1732,22 +1739,22 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-20T06:41:28+00:00",
-      "lastSuccess": "2026-12-20T06:41:28+00:00",
+      "checked": "2026-12-20T13:36:12+00:00",
+      "lastSuccess": "2026-12-20T13:36:12+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-20T06:41:28+00:00",
-      "lastSuccess": "2026-12-20T06:41:28+00:00",
+      "checked": "2026-12-20T13:36:12+00:00",
+      "lastSuccess": "2026-12-20T13:36:12+00:00",
       "incidents": [
         {
           "id": "1se6byabmz0c",
           "title": "Network Performance Issues in São Paulo, Brazil",
-          "state": "identified",
-          "updated": "2026-12-19T21:21:01+00:00",
+          "state": "monitoring",
+          "updated": "2026-12-20T07:36:49+00:00",
           "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c"
         },
         {
