@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-20T13:36:12+00:00",
+  "checked": "2026-12-20T17:59:20+00:00",
   "runs": [
+    {
+      "checked": "2026-12-20T17:59:18+00:00",
+      "started": "2026-12-20T17:59:02+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 15.82
+    },
     {
       "checked": "2026-12-20T13:36:10+00:00",
       "started": "2026-12-20T13:35:53+00:00",
@@ -1739,24 +1746,17 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-20T13:36:12+00:00",
-      "lastSuccess": "2026-12-20T13:36:12+00:00",
+      "checked": "2026-12-20T17:59:20+00:00",
+      "lastSuccess": "2026-12-20T17:59:20+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-20T13:36:12+00:00",
-      "lastSuccess": "2026-12-20T13:36:12+00:00",
+      "checked": "2026-12-20T17:59:20+00:00",
+      "lastSuccess": "2026-12-20T17:59:20+00:00",
       "incidents": [
-        {
-          "id": "1se6byabmz0c",
-          "title": "Network Performance Issues in São Paulo, Brazil",
-          "state": "monitoring",
-          "updated": "2026-12-20T07:36:49+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c"
-        },
         {
           "id": "qknwl1v68721",
           "title": "Incorrect geo location for some Cloudflare WARP users",
@@ -1777,8 +1777,8 @@
   ],
   "apiModels": {
     "source": "https://openrouter.ai/api/v1/models",
-    "checked": "2026-12-19T14:45:19+00:00",
-    "lastSuccess": "2026-12-19T14:45:19+00:00",
+    "checked": "2026-12-20T17:59:20+00:00",
+    "lastSuccess": "2026-12-20T17:59:20+00:00",
     "records": [
       "google/gemma-4-26b-a4b-it:free",
       "google/gemma-4-31b-it:free",
