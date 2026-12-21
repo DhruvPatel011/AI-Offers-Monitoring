@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-21T07:57:41+00:00",
+  "checked": "2026-12-21T18:16:37+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,8 +36,8 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
       "etag": "",
       "modified": "Fri, 18 Dec 2026 20:46:06 GMT"
@@ -46,18 +46,18 @@
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
-      "etag": "\"2LvPxA\"",
+      "etag": "\"3qoA6A\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,18 +66,18 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
-      "etag": "W/\"7a8d-4TwuJIA+WvL8s7eCi6YUz/hfN50\"",
+      "etag": "W/\"7ab6-uNwIQk9yXLaP4w7f+q0san3cZSQ\"",
       "modified": ""
     },
     {
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
       "etag": "W/\"9834a7f96a48b4beef5e40b61c68dbc5-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,28 +96,28 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
-      "etag": "W/\"a4d3807d14c580a5e6644dbb6b7ff403\"",
-      "modified": "Fri, 18 Dec 2026 18:02:29 GMT"
+      "etag": "W/\"9837b4f0db6cea9c31005af9fb311c0c\"",
+      "modified": "Mon, 21 Dec 2026 17:00:22 GMT"
     },
     {
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
-      "etag": "\"8cb16232babe6bee8cd7c6a020656016\"",
-      "modified": "Fri, 18 Dec 2026 17:40:22 GMT"
+      "etag": "\"2a3246071218e3db4f925c957eb57b5b\"",
+      "modified": "Mon, 21 Dec 2026 18:00:31 GMT"
     },
     {
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
       "etag": "W/\"da8f0b8cfa4b176cae935a24ed6a9a7479fff8ad17ba8d6a3f3963397b447dfd\"",
       "modified": ""
@@ -126,8 +126,8 @@
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
       "etag": "W/\"33a99d5bbe8f7f6b120a66f2f7e047760a91cf84a97257b537f7cfe8f6f3829b\"",
       "modified": ""
@@ -136,18 +136,18 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
-      "etag": "W/\"310bedc97834bf5150a6caec5f225196d3156f51db097043e2f42e704b3a3c98\"",
+      "etag": "W/\"f46c50ada28f9bbc099f2213100fa9698a53fffbb10f56834c1c5856f67ac95f\"",
       "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
       "etag": "W/\"4e6515fb4b2c17cc09376197f1bb5fcb6c6f7bfbd939e21add68bdacb596224c\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,58 +166,58 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
-      "etag": "W/\"7d5b10ae5332b1fc322de38b703b790aabc7e152136a2a5d54461747a3a983b9\"",
+      "etag": "W/\"06fb5760bebc5d7fec8602244b851fde6fdbcdf90c721522ae8e9c4f920799b8\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
-      "etag": "W/\"2e6b545b14ad3f872eb29e46fe89f69c315824fe0cffa843f50e7bc5665c5325\"",
+      "etag": "W/\"416c1f10c64477eaebf58cbe09420effc049457227bde26492cb8e7bbae57ba2\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
-      "etag": "W/\"9a3866f05a28a6a5fb7d5c9c283d3fcc2672a6614274e766c8072f8adcdd08eb\"",
+      "etag": "W/\"c29deb8468e628f49f761abeccd3d0f3a719aa00b37b83938ee2fe6a53d6c318\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
-      "etag": "W/\"1ce58252ba5f99d2f68180a35f804361e84349d058b0bdc80546c9cd7aa8cc40\"",
+      "etag": "W/\"e68d6b0cf734b9e789247471e5965258b5d3860419a2f441e4a443072710fd5b\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
-      "etag": "W/\"f762064d47e0499444801e156fc19ca41114a01baf2d9428ba7b6ee32250fddf\"",
+      "etag": "W/\"52d55637e56cb593ba94140be9dd9908c65bed98d0681bc8cb5ba081c6172630\"",
       "modified": ""
     },
     {
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
       "etag": "W/\"d0db2b6fa0b06d76553faaea076fc99c560175d021e5787c80ea85002111ea1f\"",
       "modified": ""
@@ -226,14 +226,111 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-21T07:57:41+00:00",
-      "lastSuccess": "2026-12-21T07:57:41+00:00",
+      "checked": "2026-12-21T18:16:37+00:00",
+      "lastSuccess": "2026-12-21T18:16:37+00:00",
       "error": null,
-      "etag": "W/\"15cfc10c47819fd63778e1024e94d4f016ff18a7fb2c19009fd9badf15536e5e\"",
+      "etag": "W/\"d812381d485d6dd5578dbe34d5ac2c1ac7085ef4c6412047d53d4b712fdf3b63\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-67626c11204e8ab4f9de",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "published": "2026-12-21T18:12:39+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-52890464b930b8e67fe1",
+      "provider": "Hugging Face",
+      "feed": "huggingface",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "published": "2026-12-21T17:08:49+00:00",
+      "topic": "Announcements"
+    },
+    {
+      "id": "news-4b2875e9b88e23f234af",
+      "provider": "GitHub",
+      "feed": "github-copilot",
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "category": "Release",
+      "tags": [
+        "Release",
+        "Copilot"
+      ],
+      "source": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "published": "2026-12-21T14:43:59+00:00",
+      "topic": "Product updates",
+      "excerpt": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in…"
+    },
+    {
+      "id": "news-9935b53850acd7226995",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "Introducing OpenAI Voyager",
+      "category": "Release",
+      "tags": [
+        "Release"
+      ],
+      "source": "https://openai.com/index/voyager",
+      "published": "2026-12-21T14:00:00+00:00",
+      "topic": "Product updates",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems…"
+    },
+    {
+      "id": "news-8c8e5c4bc232cde90604",
+      "provider": "Model Context Protocol",
+      "feed": "mcp-python",
+      "title": "MCP Python SDK · v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
+      "published": "2026-12-21T13:12:47+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "MCP Python SDK"
+      ]
+    },
+    {
+      "id": "news-bdf19ecf275ab913eb83",
+      "provider": "Model Context Protocol",
+      "feed": "mcp-python",
+      "title": "MCP Python SDK · v1.30.1 - Validation, OAuth, logging, and error handling fixes",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1",
+      "published": "2026-12-21T13:05:29+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "MCP Python SDK"
+      ]
+    },
+    {
+      "id": "news-69f32b9507b434205de0",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "ElevenLabs Academy is now open to everyone",
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "source": "https://elevenlabs.io/blog/elevenlabs-academy",
+      "published": "2026-12-21T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Free training on how to design, build, and deploy conversational agents with ElevenLabs Agents. Start with ElevenAgents 101."
+    },
     {
       "id": "news-f4ad637331e3f3fe62f0",
       "provider": "LangChain",
@@ -313,6 +410,34 @@
       "products": [
         "LangChain"
       ]
+    },
+    {
+      "id": "news-446ffdd3202a17c57ae8",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "category": "Science",
+      "tags": [
+        "Science"
+      ],
+      "source": "https://openai.com/index/gpt-ada-physics",
+      "published": "2026-12-21T06:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real…"
+    },
+    {
+      "id": "news-7686e777aa8296aa1571",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "The next generation of game development",
+      "category": "Publication",
+      "tags": [
+        "Publication"
+      ],
+      "source": "https://openai.com/index/next-generation-game-development",
+      "published": "2026-12-21T05:44:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
     },
     {
       "id": "news-bbb8c416511fd2aa7a01",
@@ -1252,17 +1377,6 @@
       "topic": "Announcements"
     },
     {
-      "id": "news-41ca1e71c1d1023b9e2c",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/smolswarm",
-      "published": "2026-12-17T00:00:00+00:00",
-      "topic": "Announcements"
-    },
-    {
       "id": "news-523759f7982ddc318d9b",
       "provider": "Google",
       "feed": "gemini-python",
@@ -1340,20 +1454,6 @@
       "published": "2026-12-16T17:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team…"
-    },
-    {
-      "id": "news-38b579ad5fc3d0d09c84",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "Introducing ElevenAPI Wrapped",
-      "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "source": "https://elevenlabs.io/blog/elevenapi-wrapped",
-      "published": "2026-12-16T17:00:00+00:00",
-      "topic": "Product updates",
-      "excerpt": "See what your products said, heard and did with ElevenLabs in 2026, and where you rank among active ElevenAPI workspaces."
     },
     {
       "id": "news-1cfba329b887f350fe53",
@@ -1451,17 +1551,6 @@
       "published": "2026-12-16T14:00:00+00:00",
       "topic": "Announcements",
       "excerpt": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help…"
-    },
-    {
-      "id": "news-b274f631b75044d1dbb7",
-      "provider": "Hugging Face",
-      "feed": "huggingface",
-      "title": "Hugging Face Memo Series",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "published": "2026-12-16T12:20:44+00:00",
-      "topic": "Announcements"
     },
     {
       "id": "news-1bb506b92f2602d8b925",
@@ -1907,46 +1996,6 @@
       ]
     },
     {
-      "id": "news-974ad9b2839a5e5f6e74",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://openai.com/index/norad-tracks-santa-2026",
-      "published": "2026-12-14T20:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your…"
-    },
-    {
-      "id": "news-db0dc8bb8f4891559202",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Meet Skydive",
-      "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "source": "https://openai.com/index/meet-skydive",
-      "published": "2026-12-14T18:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-    },
-    {
-      "id": "news-07658956d3a447949aaa",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Is insurance the answer?",
-      "category": "Intelligence Age",
-      "tags": [
-        "Intelligence Age"
-      ],
-      "source": "https://openai.com/index/is-insurance-the-answer",
-      "published": "2026-12-14T18:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
-    },
-    {
       "id": "news-5ef51183e5f1d46c6632",
       "provider": "Cloudflare",
       "feed": "cloudflare-ai",
@@ -2011,21 +2060,6 @@
       "published": "2026-12-12T20:14:56+00:00",
       "topic": "Product updates",
       "excerpt": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub…"
-    },
-    {
-      "id": "news-8c2f4a08cdb3395919f5",
-      "provider": "GitHub",
-      "feed": "github-copilot",
-      "title": "GPT-6.3 Astra in GitHub Copilot",
-      "category": "Release",
-      "tags": [
-        "Release",
-        "Copilot"
-      ],
-      "source": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-      "published": "2026-12-12T00:36:06+00:00",
-      "topic": "Product updates",
-      "excerpt": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal…"
     },
     {
       "id": "news-c15bef7450e2c4bc4043",
@@ -3334,38 +3368,6 @@
       ],
       "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.1.1",
       "published": "2026-08-25T15:58:21+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "MCP Python SDK"
-      ]
-    },
-    {
-      "id": "news-1f28b2de0ae2dab45908",
-      "provider": "Model Context Protocol",
-      "feed": "mcp-python",
-      "title": "MCP Python SDK · v2.1.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.1.0",
-      "published": "2026-08-24T19:00:24+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "MCP Python SDK"
-      ]
-    },
-    {
-      "id": "news-0394e2c0693128682223",
-      "provider": "Model Context Protocol",
-      "feed": "mcp-python",
-      "title": "MCP Python SDK · v1.29.1",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.29.1",
-      "published": "2026-08-24T18:24:41+00:00",
       "topic": "Developer updates",
       "products": [
         "MCP Python SDK"

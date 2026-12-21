@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-21T09:16:56+00:00",
+  "checked": "2026-12-21T18:16:40+00:00",
   "runs": [
+    {
+      "checked": "2026-12-21T18:16:37+00:00",
+      "started": "2026-12-21T18:16:19+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 18.53
+    },
     {
       "checked": "2026-12-21T09:16:56+00:00",
       "started": "2026-12-21T09:16:28+00:00",
@@ -1795,22 +1802,29 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-21T09:16:56+00:00",
-      "lastSuccess": "2026-12-21T09:16:56+00:00",
+      "checked": "2026-12-21T18:16:40+00:00",
+      "lastSuccess": "2026-12-21T18:16:40+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-21T09:16:56+00:00",
-      "lastSuccess": "2026-12-21T09:16:56+00:00",
+      "checked": "2026-12-21T18:16:40+00:00",
+      "lastSuccess": "2026-12-21T18:16:40+00:00",
       "incidents": [
+        {
+          "id": "afbqfnpw4xve",
+          "title": "Increased HTTP Errors in Amsterdam",
+          "state": "monitoring",
+          "updated": "2026-12-21T14:43:32+00:00",
+          "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve"
+        },
         {
           "id": "qknwl1v68721",
           "title": "Incorrect geo location for some Cloudflare WARP users",
           "state": "investigating",
-          "updated": "2026-12-18T07:26:16+00:00",
+          "updated": "2026-12-21T15:35:44+00:00",
           "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
         },
         {
@@ -1826,8 +1840,8 @@
   ],
   "apiModels": {
     "source": "https://openrouter.ai/api/v1/models",
-    "checked": "2026-12-20T17:59:20+00:00",
-    "lastSuccess": "2026-12-20T17:59:20+00:00",
+    "checked": "2026-12-21T18:16:40+00:00",
+    "lastSuccess": "2026-12-21T18:16:40+00:00",
     "records": [
       "google/gemma-4-26b-a4b-it:free",
       "google/gemma-4-31b-it:free",
