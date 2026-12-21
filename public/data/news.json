@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-21T01:37:13+00:00",
+  "checked": "2026-12-21T07:57:41+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,8 +36,8 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "",
       "modified": "Fri, 18 Dec 2026 20:46:06 GMT"
@@ -46,18 +46,18 @@
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
-      "etag": "\"BEqNaQ\"",
+      "etag": "\"2LvPxA\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,8 +66,8 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "W/\"7a8d-4TwuJIA+WvL8s7eCi6YUz/hfN50\"",
       "modified": ""
@@ -76,8 +76,8 @@
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "W/\"9834a7f96a48b4beef5e40b61c68dbc5-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "W/\"a4d3807d14c580a5e6644dbb6b7ff403\"",
       "modified": "Fri, 18 Dec 2026 18:02:29 GMT"
@@ -106,8 +106,8 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "\"8cb16232babe6bee8cd7c6a020656016\"",
       "modified": "Fri, 18 Dec 2026 17:40:22 GMT"
@@ -116,8 +116,8 @@
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "W/\"da8f0b8cfa4b176cae935a24ed6a9a7479fff8ad17ba8d6a3f3963397b447dfd\"",
       "modified": ""
@@ -126,8 +126,8 @@
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "W/\"33a99d5bbe8f7f6b120a66f2f7e047760a91cf84a97257b537f7cfe8f6f3829b\"",
       "modified": ""
@@ -136,8 +136,8 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "W/\"310bedc97834bf5150a6caec5f225196d3156f51db097043e2f42e704b3a3c98\"",
       "modified": ""
@@ -146,8 +146,8 @@
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "W/\"4e6515fb4b2c17cc09376197f1bb5fcb6c6f7bfbd939e21add68bdacb596224c\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,58 +166,58 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
-      "etag": "W/\"1f7c840e749ee1fa7ac8db821dcbc32e2c77f07dab713b5db57ca0bf676661be\"",
+      "etag": "W/\"7d5b10ae5332b1fc322de38b703b790aabc7e152136a2a5d54461747a3a983b9\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
-      "etag": "W/\"4a4a9176659fcfa4f228880a84ec9025d4315a5a46f9c0727979bacf4ab3acfb\"",
+      "etag": "W/\"2e6b545b14ad3f872eb29e46fe89f69c315824fe0cffa843f50e7bc5665c5325\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
-      "etag": "W/\"38bb167d7b7c76c21723d1fcf2caf24bad6664d801abefa6fd084dcfa1d06fa1\"",
+      "etag": "W/\"9a3866f05a28a6a5fb7d5c9c283d3fcc2672a6614274e766c8072f8adcdd08eb\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
-      "etag": "W/\"492ea173aa9c41f8d092867ba1c8ca0f043792531711ebad29354a2c1638778b\"",
+      "etag": "W/\"1ce58252ba5f99d2f68180a35f804361e84349d058b0bdc80546c9cd7aa8cc40\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
-      "etag": "W/\"40b3cd175548a8be8357926f9f1aac1b7431070f793e036b87b4d3ca69082ade\"",
+      "etag": "W/\"f762064d47e0499444801e156fc19ca41114a01baf2d9428ba7b6ee32250fddf\"",
       "modified": ""
     },
     {
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "W/\"d0db2b6fa0b06d76553faaea076fc99c560175d021e5787c80ea85002111ea1f\"",
       "modified": ""
@@ -226,14 +226,94 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-21T01:37:13+00:00",
-      "lastSuccess": "2026-12-21T01:37:13+00:00",
+      "checked": "2026-12-21T07:57:41+00:00",
+      "lastSuccess": "2026-12-21T07:57:41+00:00",
       "error": null,
       "etag": "W/\"15cfc10c47819fd63778e1024e94d4f016ff18a7fb2c19009fd9badf15536e5e\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-f4ad637331e3f3fe62f0",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-openrouter==0.3.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1",
+      "published": "2026-12-21T06:57:56+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-a1c54b8a7efd3b1c8243",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-fireworks==1.8.3",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3",
+      "published": "2026-12-21T06:56:23+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-c532d4158951c1a63690",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-anthropic==1.9.2",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2",
+      "published": "2026-12-21T06:51:34+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-49001b929fb3f46beeb0",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain==1.7.1",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
+      "published": "2026-12-21T06:50:01+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
+    {
+      "id": "news-3793e09f726b287101e3",
+      "provider": "LangChain",
+      "feed": "langchain",
+      "title": "LangChain · langchain-core==1.9.6",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6",
+      "published": "2026-12-21T06:45:44+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "LangChain"
+      ]
+    },
     {
       "id": "news-bbb8c416511fd2aa7a01",
       "provider": "Ollama",
@@ -1795,22 +1875,6 @@
       ]
     },
     {
-      "id": "news-6862f40837bf28b98971",
-      "provider": "LangChain",
-      "feed": "langchain",
-      "title": "LangChain · langchain-core==1.9.5",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
-      "published": "2026-12-14T21:09:50+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "LangChain"
-      ]
-    },
-    {
       "id": "news-d43fb9f901ee73c09ce8",
       "provider": "Ollama",
       "feed": "ollama",
@@ -1916,22 +1980,6 @@
       "excerpt": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re…"
     },
     {
-      "id": "news-e3f73663c8b24824fbee",
-      "provider": "LangChain",
-      "feed": "langchain",
-      "title": "LangChain · langchain-openai==1.8.10",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
-      "published": "2026-12-14T16:37:34+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "LangChain"
-      ]
-    },
-    {
       "id": "news-52a80f46cd3ba42c31af",
       "provider": "OpenAI",
       "feed": "openai-python",
@@ -1965,22 +2013,6 @@
       "excerpt": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub…"
     },
     {
-      "id": "news-c0a538e30a1f2815f9cd",
-      "provider": "LangChain",
-      "feed": "langchain",
-      "title": "LangChain · langchain-openai==1.8.9",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9",
-      "published": "2026-12-12T00:52:04+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "LangChain"
-      ]
-    },
-    {
       "id": "news-8c2f4a08cdb3395919f5",
       "provider": "GitHub",
       "feed": "github-copilot",
@@ -1994,38 +2026,6 @@
       "published": "2026-12-12T00:36:06+00:00",
       "topic": "Product updates",
       "excerpt": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal…"
-    },
-    {
-      "id": "news-cf15bcedee2978f9ff06",
-      "provider": "LangChain",
-      "feed": "langchain",
-      "title": "LangChain · langchain-fireworks==1.8.1",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1",
-      "published": "2026-12-11T23:18:16+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "LangChain"
-      ]
-    },
-    {
-      "id": "news-5394e7f26c40f87f0c4e",
-      "provider": "LangChain",
-      "feed": "langchain",
-      "title": "LangChain · langchain-anthropic==1.9.1",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1",
-      "published": "2026-12-11T23:07:59+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "LangChain"
-      ]
     },
     {
       "id": "news-c15bef7450e2c4bc4043",
