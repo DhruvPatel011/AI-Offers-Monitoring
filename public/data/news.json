@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-22T16:15:33+00:00",
+  "checked": "2026-12-22T21:43:18+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,28 +36,28 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "",
-      "modified": "Tue, 22 Dec 2026 15:48:35 GMT"
+      "modified": "Tue, 22 Dec 2026 21:41:22 GMT"
     },
     {
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
-      "etag": "\"s28ycg\"",
+      "etag": "\"Ah4B3Q\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,8 +66,8 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "W/\"7ab6-uNwIQk9yXLaP4w7f+q0san3cZSQ\"",
       "modified": ""
@@ -76,8 +76,8 @@
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "W/\"2aa5d19821b457254c38834e29f5df79-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "W/\"9837b4f0db6cea9c31005af9fb311c0c\"",
       "modified": "Mon, 21 Dec 2026 17:00:22 GMT"
@@ -106,8 +106,8 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "\"b96bfe2ecf0662859c6cf932db9eb979\"",
       "modified": "Mon, 21 Dec 2026 21:03:59 GMT"
@@ -116,38 +116,38 @@
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
-      "etag": "W/\"da8f0b8cfa4b176cae935a24ed6a9a7479fff8ad17ba8d6a3f3963397b447dfd\"",
+      "etag": "W/\"79b3ca9d9dcdf914cbbf1a43dcef9e33238e21f5bc5b98cf264204889a754a50\"",
       "modified": ""
     },
     {
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
-      "etag": "W/\"734d469050dbc9632f47b6ed4d093edc912dcb4b7cba187c0ba6bc8de9206679\"",
+      "etag": "W/\"577127d3bf5922f19cae3102e9cb24dcc4e4d36a19510d0d023e149f2ff4f7fa\"",
       "modified": ""
     },
     {
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
-      "etag": "W/\"d8b0d2b065b40774fc79a58bab9b3b95b51de6eb6f3e7aec4e8939ca5f1a67b2\"",
+      "etag": "W/\"49f1ab1a4d6960e8fa820a2ba318aa4d661ef640072c76f57d2d8633d543ccd8\"",
       "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "W/\"4e6515fb4b2c17cc09376197f1bb5fcb6c6f7bfbd939e21add68bdacb596224c\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
-      "etag": "W/\"7dc677c7da876b41641b42de5332b8bba3b567734174785272d748177e6c437b\"",
+      "etag": "W/\"c027265867bb1c5a45411248844c3fa8798a43ae855c893a79bf0673ddd60bac\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
-      "etag": "W/\"4ea71e3939bf4210d1128e320f1e53788182d1ecaf1acefbc7cf9c26d6d083ee\"",
+      "etag": "W/\"920c2f154cb4b332b85c13c1bfd36fbf3d9abc67a07feabab07779b884bd6596\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
-      "etag": "W/\"5868f1f0ef611df85e52aa0e1ab90d850ccbc036771eeb2411abab4c6f3d7675\"",
+      "etag": "W/\"5e58d1811acd30ef7486f1a54145674fe7ab9c1b52a253ed4fd5249b4bc8795a\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
-      "etag": "W/\"cbdc62e56c4a3f46995f434369d0d9ea57ae84b821320309f7defe8412fb0e06\"",
+      "etag": "W/\"5d1b945cfe2c3fd66783ad87cb08ff0d6f8d43200f4b3e0c4cc1225a10d900f4\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "W/\"52d55637e56cb593ba94140be9dd9908c65bed98d0681bc8cb5ba081c6172630\"",
       "modified": ""
@@ -216,24 +216,205 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
-      "etag": "W/\"d0db2b6fa0b06d76553faaea076fc99c560175d021e5787c80ea85002111ea1f\"",
+      "etag": "W/\"29521eac3fd6792e2e9872d82dc2e9d3b1798b9c89bd3a63089fcdd1fa2edf24\"",
       "modified": ""
     },
     {
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-22T16:15:33+00:00",
-      "lastSuccess": "2026-12-22T16:15:33+00:00",
+      "checked": "2026-12-22T21:43:18+00:00",
+      "lastSuccess": "2026-12-22T21:43:18+00:00",
       "error": null,
       "etag": "W/\"c45ab1b375801df5f14413a1b39620ef59f2fd82defdfe00048afffa88bfc953\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-cb9bb8557ff3099be40b",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "category": "Amazon Bedrock AgentCore",
+      "tags": [
+        "Amazon Bedrock AgentCore",
+        "Foundational (100)",
+        "Technical How-to"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
+      "published": "2026-12-22T21:40:14+00:00",
+      "topic": "Announcements",
+      "excerpt": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post…"
+    },
+    {
+      "id": "news-d3de2dde974b082de023",
+      "provider": "Cloudflare",
+      "feed": "cloudflare-ai",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "Security",
+        "Threat Intelligence",
+        "WAF"
+      ],
+      "source": "https://blog.cloudflare.com/autonomous-waf",
+      "published": "2026-12-22T20:50:57+00:00",
+      "topic": "Product updates",
+      "excerpt": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes,…"
+    },
+    {
+      "id": "news-389e577095550bbb4c6c",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon Nova",
+        "Customer Solutions"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
+      "published": "2026-12-22T19:42:53+00:00",
+      "topic": "Announcements",
+      "excerpt": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and…"
+    },
+    {
+      "id": "news-b633fb25d60ca413c03e",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "category": "Announcements",
+      "tags": [
+        "Announcements",
+        "AWS Quick",
+        "Intermediate (200)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey",
+      "published": "2026-12-22T19:38:45+00:00",
+      "topic": "Announcements",
+      "excerpt": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and…"
+    },
+    {
+      "id": "news-67fe3dcec7d1c71eb771",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.75.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+      "published": "2026-12-22T19:29:29+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
+    },
+    {
+      "id": "news-485b3725f878d0a2ea3e",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "category": "Product",
+      "tags": [
+        "Product"
+      ],
+      "source": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "2026-12-22T19:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "id": "news-97907c0bf6815f280491",
+      "provider": "Anthropic",
+      "feed": "claude-python",
+      "title": "Claude Python SDK · v2.25.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "published": "2026-12-22T18:33:11+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Claude Python SDK"
+      ]
+    },
+    {
+      "id": "news-f956ba8ff4f6aa6c4372",
+      "provider": "Cloudflare",
+      "feed": "cloudflare-ai",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "category": "AI",
+      "tags": [
+        "AI",
+        "API Shield",
+        "Attacks",
+        "Cloudforce One",
+        "LLM",
+        "Security",
+        "Threat Intelligence",
+        "WAF",
+        "Zero Trust"
+      ],
+      "source": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+      "published": "2026-12-22T17:10:18+00:00",
+      "topic": "Developer updates",
+      "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is…"
+    },
+    {
+      "id": "news-05d43112a359f656bda6",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "category": "Amazon Bedrock AgentCore",
+      "tags": [
+        "Amazon Bedrock AgentCore",
+        "Announcements",
+        "Intermediate (200)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+      "published": "2026-12-22T16:48:34+00:00",
+      "topic": "Product updates",
+      "excerpt": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to…"
+    },
+    {
+      "id": "news-8c5cdd962aa40cff00a6",
+      "provider": "Mistral AI",
+      "feed": "mistral-python",
+      "title": "Mistral Python SDK · python - v3.14.0 - 2026-12-22 12:16:08",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/mistralai/client-python/releases/tag/v3.14.0",
+      "published": "2026-12-22T16:26:09+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Mistral Python SDK"
+      ]
+    },
+    {
+      "id": "news-f172d50d3ce0c02d1ad0",
+      "provider": "Mistral AI",
+      "feed": "mistral-python",
+      "title": "Mistral Python SDK · python - v3.13.0 - 2026-12-21 18:18:58",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/mistralai/client-python/releases/tag/v3.13.0",
+      "published": "2026-12-22T16:26:07+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "Mistral Python SDK"
+      ]
+    },
     {
       "id": "news-9e7f9c1012a5e4fc6a25",
       "provider": "LangChain",
@@ -273,6 +454,34 @@
       "published": "2026-12-22T12:00:42+00:00",
       "topic": "Announcements",
       "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
+    },
+    {
+      "id": "news-c44d3e040edc0c0a4066",
+      "provider": "ElevenLabs",
+      "feed": "elevenlabs",
+      "title": "What is code-switching? Transcribing mixed-language speech",
+      "category": "Resources",
+      "tags": [
+        "Resources"
+      ],
+      "source": "https://elevenlabs.io/blog/code-switching-for-mixed-language-speech",
+      "published": "2026-12-22T12:00:00+00:00",
+      "topic": "Announcements",
+      "excerpt": "Learn what code-switching is, its main types, and why it trips up speech recognition. See how Scribe transcribes mixed-language audio in batch and…"
+    },
+    {
+      "id": "news-bcb138e2775990be6991",
+      "provider": "OpenAI",
+      "feed": "openai",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "category": "Safety and Alignment",
+      "tags": [
+        "Safety and Alignment"
+      ],
+      "source": "https://openai.com/index/openai-safety-cases-update",
+      "published": "2026-12-22T12:00:00+00:00",
+      "topic": "Product updates",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
     },
     {
       "id": "news-7671d2b5b45dc10fb4e5",
@@ -397,54 +606,6 @@
       "published": "2026-12-21T19:01:49+00:00",
       "topic": "Product updates",
       "excerpt": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n…"
-    },
-    {
-      "id": "news-d2096e0d252338baf69f",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon Bedrock",
-        "Amazon Redshift",
-        "Technical How-to"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
-      "published": "2026-12-21T19:00:09+00:00",
-      "topic": "Announcements",
-      "excerpt": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that…"
-    },
-    {
-      "id": "news-a5f3fd9c45c2d89f94bf",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Cyber security LLM training and long-context inference at TrendAI",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon SageMaker AI",
-        "Customer Solutions"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
-      "published": "2026-12-21T18:57:41+00:00",
-      "topic": "Announcements",
-      "excerpt": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting…"
-    },
-    {
-      "id": "news-5d9ac9548a57a0decb41",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-      "category": "Foundational (100)",
-      "tags": [
-        "Foundational (100)",
-        "Technical How-to"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
-      "published": "2026-12-21T18:55:13+00:00",
-      "topic": "Announcements",
-      "excerpt": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All…"
     },
     {
       "id": "news-67626c11204e8ab4f9de",
@@ -758,22 +919,6 @@
       "published": "2026-12-18T19:18:01+00:00",
       "topic": "Deprecations",
       "excerpt": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask…"
-    },
-    {
-      "id": "news-8e3588543d0830415f20",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Introducing GLM 5.4 on Amazon Bedrock",
-      "category": "Amazon Bedrock",
-      "tags": [
-        "Amazon Bedrock",
-        "Announcements",
-        "Intermediate (200)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
-      "published": "2026-12-18T19:10:24+00:00",
-      "topic": "Product updates",
-      "excerpt": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try…"
     },
     {
       "id": "news-808fdc0857f1583ed89e",
@@ -1442,20 +1587,6 @@
       "excerpt": "Learn which AI agent use cases in banking to automate first, how to score each journey, and how to scale with Accenture and…"
     },
     {
-      "id": "news-2fa3352710a910fa2e40",
-      "provider": "ElevenLabs",
-      "feed": "elevenlabs",
-      "title": "Introducing Apps in ElevenCreative",
-      "category": "Product",
-      "tags": [
-        "Product"
-      ],
-      "source": "https://elevenlabs.io/blog/elevencreative-apps",
-      "published": "2026-12-17T12:00:00+00:00",
-      "topic": "Product updates",
-      "excerpt": "Turn repeat creative workflows into custom tools anyone on your team can run. Choose from hundreds of ready-made Apps or build your own…"
-    },
-    {
       "id": "news-dda3a2003a9ca67077fb",
       "provider": "Open WebUI",
       "feed": "open-webui",
@@ -1794,18 +1925,6 @@
       "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
     },
     {
-      "id": "news-620dd4cd8a62a45fc010",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "published": "2026-12-16T00:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
-    },
-    {
       "id": "news-20de76c0ddd261760973",
       "provider": "GitHub",
       "feed": "github-copilot",
@@ -1861,20 +1980,6 @@
       "source": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
       "published": "2026-12-15T18:01:30+00:00",
       "topic": "Announcements"
-    },
-    {
-      "id": "news-e86aae62215a24bc76a7",
-      "provider": "OpenAI",
-      "feed": "openai",
-      "title": "Dynamic Weird Machine Programming",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "source": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published": "2026-12-15T18:00:00+00:00",
-      "topic": "Announcements",
-      "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than…"
     },
     {
       "id": "news-a1bd67d3452098ef5127",
@@ -2104,22 +2209,6 @@
       "published": "2026-12-14T17:00:41+00:00",
       "topic": "Announcements",
       "excerpt": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re…"
-    },
-    {
-      "id": "news-52a80f46cd3ba42c31af",
-      "provider": "OpenAI",
-      "feed": "openai-python",
-      "title": "OpenAI Python SDK · v3.69.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
-      "published": "2026-12-14T15:30:50+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "OpenAI Python SDK"
-      ]
     },
     {
       "id": "news-c15bef7450e2c4bc4043",
@@ -2545,22 +2634,6 @@
       ]
     },
     {
-      "id": "news-f4d915acb5aecba78ebc",
-      "provider": "Anthropic",
-      "feed": "claude-python",
-      "title": "Claude Python SDK · v2.17.0",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
-      "published": "2026-12-03T18:31:03+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Claude Python SDK"
-      ]
-    },
-    {
       "id": "news-1ccb733e36ad74d30546",
       "provider": "Mistral AI",
       "feed": "mistral",
@@ -2683,23 +2756,6 @@
       "excerpt": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to…"
     },
     {
-      "id": "news-48f77c7f1bb0ee4556cc",
-      "provider": "Cloudflare",
-      "feed": "cloudflare-ai",
-      "title": "Post-quantum cryptography is still safe",
-      "category": "AI",
-      "tags": [
-        "AI",
-        "Cryptography",
-        "Post-Quantum",
-        "Research"
-      ],
-      "source": "https://blog.cloudflare.com/pq-is-still-safe",
-      "published": "2026-12-01T01:04:14+00:00",
-      "topic": "Announcements",
-      "excerpt": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than…"
-    },
-    {
       "id": "news-47bb3376ffa7931ebf73",
       "provider": "Mistral AI",
       "feed": "mistral",
@@ -2742,22 +2798,6 @@
       "products": [
         "Ollama"
       ]
-    },
-    {
-      "id": "news-48919c55052d9c9281a8",
-      "provider": "Cloudflare",
-      "feed": "cloudflare-ai",
-      "title": "Introducing Search for Agents",
-      "category": "Agents",
-      "tags": [
-        "Agents",
-        "AI",
-        "AI Search"
-      ],
-      "source": "https://blog.cloudflare.com/search-for-agents",
-      "published": "2026-11-25T14:00:00+00:00",
-      "topic": "Product updates",
-      "excerpt": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native…"
     },
     {
       "id": "news-5b89c1a6efb3434dde66",
@@ -2850,38 +2890,6 @@
       ],
       "source": "https://github.com/mistralai/client-python/releases/tag/v3.6.0",
       "published": "2026-11-23T17:39:56+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Mistral Python SDK"
-      ]
-    },
-    {
-      "id": "news-82bc2cd70887eb5e90cc",
-      "provider": "Mistral AI",
-      "feed": "mistral-python",
-      "title": "Mistral Python SDK · python - v3.5.0 - 2026-10-25 19:52:34",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/mistralai/client-python/releases/tag/v3.5.0",
-      "published": "2026-11-23T17:39:55+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "Mistral Python SDK"
-      ]
-    },
-    {
-      "id": "news-c97d78eecd7f2129d4e9",
-      "provider": "Mistral AI",
-      "feed": "mistral-python",
-      "title": "Mistral Python SDK · python - v3.4.0 - 2026-10-23 19:58:27",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/mistralai/client-python/releases/tag/v3.4.0",
-      "published": "2026-11-23T17:39:53+00:00",
       "topic": "Developer updates",
       "products": [
         "Mistral Python SDK"

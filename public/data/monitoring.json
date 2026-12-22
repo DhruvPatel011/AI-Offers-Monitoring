@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-22T17:00:44+00:00",
+  "checked": "2026-12-22T21:43:20+00:00",
   "runs": [
+    {
+      "checked": "2026-12-22T21:43:18+00:00",
+      "started": "2026-12-22T21:43:00+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 18.46
+    },
     {
       "checked": "2026-12-22T17:00:44+00:00",
       "started": "2026-12-22T17:00:24+00:00",
@@ -1851,17 +1858,24 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-22T17:00:44+00:00",
-      "lastSuccess": "2026-12-22T17:00:44+00:00",
+      "checked": "2026-12-22T21:43:20+00:00",
+      "lastSuccess": "2026-12-22T21:43:20+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-22T17:00:44+00:00",
-      "lastSuccess": "2026-12-22T17:00:44+00:00",
+      "checked": "2026-12-22T21:43:20+00:00",
+      "lastSuccess": "2026-12-22T21:43:20+00:00",
       "incidents": [
+        {
+          "id": "ajr2y78eq34b",
+          "title": "Cloudflare Email Sending Setup Issues",
+          "state": "investigating",
+          "updated": "2026-12-22T21:02:11+00:00",
+          "url": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b"
+        },
         {
           "id": "qknwl1v68721",
           "title": "Incorrect geo location for some Cloudflare WARP users",
@@ -1882,8 +1896,8 @@
   ],
   "apiModels": {
     "source": "https://openrouter.ai/api/v1/models",
-    "checked": "2026-12-21T18:16:40+00:00",
-    "lastSuccess": "2026-12-21T18:16:40+00:00",
+    "checked": "2026-12-22T21:43:20+00:00",
+    "lastSuccess": "2026-12-22T21:43:20+00:00",
     "records": [
       "google/gemma-4-26b-a4b-it:free",
       "google/gemma-4-31b-it:free",
@@ -1892,9 +1906,9 @@
       "nvidia/nemotron-3-ultra-550b-a55b:free",
       "nvidia/nemotron-3.5-lightning:free",
       "nvidia/nemotron-3.5-super-vl:free",
+      "particle-ai/particle-1:free",
       "prime-intellect/intellect-4:free",
       "recursive/flint-v1.1:free",
-      "scaledown/toolcall-fast:free",
       "scaledown/toolcall:free",
       "z-ai/glm-5.3:free"
     ],
@@ -1906,9 +1920,9 @@
       "nvidia/nemotron-3-ultra-550b-a55b:free": 1000000,
       "nvidia/nemotron-3.5-lightning:free": 1000000,
       "nvidia/nemotron-3.5-super-vl:free": 1000000,
+      "particle-ai/particle-1:free": 1048576,
       "prime-intellect/intellect-4:free": 1048576,
       "recursive/flint-v1.1:free": 262144,
-      "scaledown/toolcall-fast:free": 100000,
       "scaledown/toolcall:free": 1000000,
       "z-ai/glm-5.3:free": 1048576
     },
