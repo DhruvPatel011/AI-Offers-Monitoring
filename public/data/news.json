@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-22T21:43:18+00:00",
+  "checked": "2026-12-23T01:49:35+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,28 +36,28 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "",
-      "modified": "Tue, 22 Dec 2026 21:41:22 GMT"
+      "modified": "Tue, 22 Dec 2026 23:26:50 GMT"
     },
     {
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
-      "etag": "\"Ah4B3Q\"",
+      "etag": "\"Akm7Iw\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,8 +66,8 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "W/\"7ab6-uNwIQk9yXLaP4w7f+q0san3cZSQ\"",
       "modified": ""
@@ -76,8 +76,8 @@
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "W/\"2aa5d19821b457254c38834e29f5df79-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "W/\"9837b4f0db6cea9c31005af9fb311c0c\"",
       "modified": "Mon, 21 Dec 2026 17:00:22 GMT"
@@ -106,8 +106,8 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "\"b96bfe2ecf0662859c6cf932db9eb979\"",
       "modified": "Mon, 21 Dec 2026 21:03:59 GMT"
@@ -116,18 +116,18 @@
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
-      "etag": "W/\"79b3ca9d9dcdf914cbbf1a43dcef9e33238e21f5bc5b98cf264204889a754a50\"",
+      "etag": "W/\"3cb558f646138f5ae9439d52c776333cf66a79ffb5445ceb6b2dadf62c94d8a2\"",
       "modified": ""
     },
     {
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "W/\"577127d3bf5922f19cae3102e9cb24dcc4e4d36a19510d0d023e149f2ff4f7fa\"",
       "modified": ""
@@ -136,8 +136,8 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "W/\"49f1ab1a4d6960e8fa820a2ba318aa4d661ef640072c76f57d2d8633d543ccd8\"",
       "modified": ""
@@ -146,8 +146,8 @@
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "W/\"4e6515fb4b2c17cc09376197f1bb5fcb6c6f7bfbd939e21add68bdacb596224c\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
-      "etag": "W/\"c027265867bb1c5a45411248844c3fa8798a43ae855c893a79bf0673ddd60bac\"",
+      "etag": "W/\"8a0bb7cfd59fc673bf3542ebde6fd17acf8d92e63807fbea67382d5278e1065d\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
-      "etag": "W/\"920c2f154cb4b332b85c13c1bfd36fbf3d9abc67a07feabab07779b884bd6596\"",
+      "etag": "W/\"a5cebd8fb96fa1a7e8952819547559c89db1a769897ef2ff811a987e66223d85\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
-      "etag": "W/\"5e58d1811acd30ef7486f1a54145674fe7ab9c1b52a253ed4fd5249b4bc8795a\"",
+      "etag": "W/\"4a3e03678b98a765ed4afbd5882d6695a161024a71b477b37fcd9eea85d9219c\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
-      "etag": "W/\"5d1b945cfe2c3fd66783ad87cb08ff0d6f8d43200f4b3e0c4cc1225a10d900f4\"",
+      "etag": "W/\"fa9c2375f6bca6dfa97d5d777b20c407a9acc2105d84ffd0161474d17206bb20\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "W/\"52d55637e56cb593ba94140be9dd9908c65bed98d0681bc8cb5ba081c6172630\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "W/\"29521eac3fd6792e2e9872d82dc2e9d3b1798b9c89bd3a63089fcdd1fa2edf24\"",
       "modified": ""
@@ -226,14 +226,79 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-22T21:43:18+00:00",
-      "lastSuccess": "2026-12-22T21:43:18+00:00",
+      "checked": "2026-12-23T01:49:35+00:00",
+      "lastSuccess": "2026-12-23T01:49:35+00:00",
       "error": null,
       "etag": "W/\"c45ab1b375801df5f14413a1b39620ef59f2fd82defdfe00048afffa88bfc953\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-bdfdd89e7a336e4dda03",
+      "provider": "OpenAI",
+      "feed": "openai-python",
+      "title": "OpenAI Python SDK · v3.76.0",
+      "category": "Release notes",
+      "tags": [
+        "Release notes"
+      ],
+      "source": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
+      "published": "2026-12-23T00:37:11+00:00",
+      "topic": "Developer updates",
+      "products": [
+        "OpenAI Python SDK"
+      ]
+    },
+    {
+      "id": "news-68528b694e405a53ce2f",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "category": "Amazon Bedrock AgentCore",
+      "tags": [
+        "Amazon Bedrock AgentCore",
+        "Amazon SageMaker AI",
+        "Customer Solutions",
+        "Intermediate (200)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "published": "2026-12-22T23:26:22+00:00",
+      "topic": "Announcements",
+      "excerpt": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore…"
+    },
+    {
+      "id": "news-216f30a3fac952d30efe",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "category": "Amazon Bedrock",
+      "tags": [
+        "Amazon Bedrock",
+        "Customer Solutions",
+        "Intermediate (200)"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
+      "published": "2026-12-22T23:03:22+00:00",
+      "topic": "Announcements",
+      "excerpt": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock…"
+    },
+    {
+      "id": "news-f104d5e32f2602b08381",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon Bedrock",
+        "Technical How-to"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
+      "published": "2026-12-22T22:45:37+00:00",
+      "topic": "Announcements",
+      "excerpt": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic…"
+    },
     {
       "id": "news-cb9bb8557ff3099be40b",
       "provider": "AWS",
@@ -543,39 +608,6 @@
       "excerpt": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture…"
     },
     {
-      "id": "news-df07f0946063f670d3a1",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "category": "Amazon Bedrock",
-      "tags": [
-        "Amazon Bedrock",
-        "Announcements",
-        "Intermediate (200)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
-      "published": "2026-12-21T19:58:28+00:00",
-      "topic": "Model releases",
-      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each…"
-    },
-    {
-      "id": "news-0cad844ca666f567bbbd",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon Bedrock",
-        "Amazon Bedrock AgentCore",
-        "Customer Solutions"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
-      "published": "2026-12-21T19:48:44+00:00",
-      "topic": "Announcements",
-      "excerpt": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle.…"
-    },
-    {
       "id": "news-bfaecbca47a232d9a888",
       "provider": "Anthropic",
       "feed": "claude-python",
@@ -590,22 +622,6 @@
       "products": [
         "Claude Python SDK"
       ]
-    },
-    {
-      "id": "news-b99044d568ce43858f3d",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-      "category": "Amazon EC2",
-      "tags": [
-        "Amazon EC2",
-        "Best Practices",
-        "Intermediate (200)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
-      "published": "2026-12-21T19:01:49+00:00",
-      "topic": "Product updates",
-      "excerpt": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n…"
     },
     {
       "id": "news-67626c11204e8ab4f9de",
@@ -2128,22 +2144,6 @@
       "source": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
       "published": "2026-12-15T09:55:26+00:00",
       "topic": "Announcements"
-    },
-    {
-      "id": "news-b6c79cf27a648a9057f8",
-      "provider": "OpenAI",
-      "feed": "openai-python",
-      "title": "OpenAI Python SDK · v3.69.1",
-      "category": "Release notes",
-      "tags": [
-        "Release notes"
-      ],
-      "source": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
-      "published": "2026-12-14T22:08:00+00:00",
-      "topic": "Developer updates",
-      "products": [
-        "OpenAI Python SDK"
-      ]
     },
     {
       "id": "news-d43fb9f901ee73c09ce8",
