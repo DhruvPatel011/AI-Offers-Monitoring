@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-24T09:31:45+00:00",
+  "checked": "2026-12-24T11:46:51+00:00",
   "runs": [
+    {
+      "checked": "2026-12-24T11:46:50+00:00",
+      "started": "2026-12-24T11:46:33+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 17.46
+    },
     {
       "checked": "2026-12-24T09:31:43+00:00",
       "started": "2026-12-24T09:31:26+00:00",
@@ -1942,24 +1949,17 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-24T09:31:45+00:00",
-      "lastSuccess": "2026-12-24T09:31:45+00:00",
+      "checked": "2026-12-24T11:46:51+00:00",
+      "lastSuccess": "2026-12-24T11:46:51+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-24T09:31:45+00:00",
-      "lastSuccess": "2026-12-24T09:31:45+00:00",
+      "checked": "2026-12-24T11:46:51+00:00",
+      "lastSuccess": "2026-12-24T11:46:51+00:00",
       "incidents": [
-        {
-          "id": "dhbos9v47xo3",
-          "title": "Increased HTTP 522 Errors in Frankfurt, Germany",
-          "state": "identified",
-          "updated": "2026-12-24T09:28:26+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3"
-        },
         {
           "id": "qknwl1v68721",
           "title": "Incorrect geo location for some Cloudflare WARP users",
