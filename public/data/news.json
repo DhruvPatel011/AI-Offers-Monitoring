@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-23T21:40:03+00:00",
+  "checked": "2026-12-24T01:59:49+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,28 +36,28 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "",
-      "modified": "Wed, 23 Dec 2026 21:01:37 GMT"
+      "modified": "Thu, 24 Dec 2026 01:38:10 GMT"
     },
     {
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
-      "etag": "\"Mp7V3w\"",
+      "etag": "\"lAt5xQ\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,8 +66,8 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "W/\"7ab6-uNwIQk9yXLaP4w7f+q0san3cZSQ\"",
       "modified": ""
@@ -76,8 +76,8 @@
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "W/\"2aa5d19821b457254c38834e29f5df79-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "W/\"9837b4f0db6cea9c31005af9fb311c0c\"",
       "modified": "Mon, 21 Dec 2026 17:00:22 GMT"
@@ -106,8 +106,8 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "\"b96bfe2ecf0662859c6cf932db9eb979\"",
       "modified": "Mon, 21 Dec 2026 21:03:59 GMT"
@@ -116,8 +116,8 @@
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "W/\"1c7dd316972e27e5149d38930374a74aa9fb4518906f2deb3f0a37c3fb30de10\"",
       "modified": ""
@@ -126,8 +126,8 @@
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "W/\"577127d3bf5922f19cae3102e9cb24dcc4e4d36a19510d0d023e149f2ff4f7fa\"",
       "modified": ""
@@ -136,18 +136,18 @@
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
-      "etag": "W/\"3468ca448d73e4b74f83dd3ec568dba86ed2c57ff91378a97ed81204461040eb\"",
+      "etag": "W/\"908c46e5c70967b1ceedeb5fe99881617289a572c1d981559b06fc5d257c0bf0\"",
       "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "W/\"4e6515fb4b2c17cc09376197f1bb5fcb6c6f7bfbd939e21add68bdacb596224c\"",
       "modified": ""
@@ -156,8 +156,8 @@
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "W/\"7a2bc8f8dcb9b7e16da444acf2c1dbe1b23310bcad586abda374177f48111f03\"",
       "modified": ""
@@ -166,48 +166,48 @@
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
-      "etag": "W/\"f933a9107e8c75d9a7146c2fbd0dca9cfb76c1b2c1c43b715da49d7f68feed74\"",
+      "etag": "W/\"148fe0681d01fd015444dee0d60a14eaac8471be2478eea751cee450d86069e0\"",
       "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
-      "etag": "W/\"91e4c7f6d3937da483f0ef2110adef9646c2cfb984c477eec13263c707a62b51\"",
+      "etag": "W/\"ffbc56936f6e2d1674973a98dcc99c031a6852c100de65d455ed05f8baf5fe93\"",
       "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
-      "etag": "W/\"471074f8f3443741d195aea25d3071d9d8a90049aef2d8d26c0a20afc4b98757\"",
+      "etag": "W/\"ed59f9722f0280c2a772b48303e6d554fd0bc7554ebccdd91782a8a5478aeb3e\"",
       "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
-      "etag": "W/\"8fd398e6be95a6255cd8088204b5e94fc0195e1a51b9d20defffff5932988571\"",
+      "etag": "W/\"48c97cbcd97dd1f7163a78ed4e19f7965cda1ef84f7b62c8d451c8ef0c421edd\"",
       "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "W/\"421756d95cac644faf4b91ecf43947346883b6287b306841c9285e749eaaef4c\"",
       "modified": ""
@@ -216,8 +216,8 @@
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "W/\"29521eac3fd6792e2e9872d82dc2e9d3b1798b9c89bd3a63089fcdd1fa2edf24\"",
       "modified": ""
@@ -226,14 +226,61 @@
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2026-12-23T21:40:03+00:00",
-      "lastSuccess": "2026-12-23T21:40:03+00:00",
+      "checked": "2026-12-24T01:59:49+00:00",
+      "lastSuccess": "2026-12-24T01:59:49+00:00",
       "error": null,
       "etag": "W/\"c45ab1b375801df5f14413a1b39620ef59f2fd82defdfe00048afffa88bfc953\"",
       "modified": ""
     }
   ],
   "records": [
+    {
+      "id": "news-efa8d64e48766e1a38c3",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "category": "Advanced (300)",
+      "tags": [
+        "Advanced (300)",
+        "Amazon Bedrock AgentCore",
+        "Announcements"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "published": "2026-12-24T01:38:04+00:00",
+      "topic": "Announcements",
+      "excerpt": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses,…"
+    },
+    {
+      "id": "news-653960bd3bfae658c0f5",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "category": "AWS Quick",
+      "tags": [
+        "AWS Quick",
+        "Customer Solutions"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
+      "published": "2026-12-23T23:54:25+00:00",
+      "topic": "Announcements",
+      "excerpt": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask…"
+    },
+    {
+      "id": "news-88968487788986926ec3",
+      "provider": "AWS",
+      "feed": "aws-ml",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "category": "AWS Quick",
+      "tags": [
+        "AWS Quick",
+        "Foundational (100)",
+        "Thought Leadership"
+      ],
+      "source": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
+      "published": "2026-12-23T21:52:19+00:00",
+      "topic": "Announcements",
+      "excerpt": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using…"
+    },
     {
       "id": "news-cc7e7e3933abac72a2bd",
       "provider": "Cloudflare",
@@ -411,38 +458,6 @@
       "excerpt": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes,…"
     },
     {
-      "id": "news-389e577095550bbb4c6c",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
-      "category": "Advanced (300)",
-      "tags": [
-        "Advanced (300)",
-        "Amazon Nova",
-        "Customer Solutions"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
-      "published": "2026-12-22T19:42:53+00:00",
-      "topic": "Announcements",
-      "excerpt": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and…"
-    },
-    {
-      "id": "news-b633fb25d60ca413c03e",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
-      "category": "Announcements",
-      "tags": [
-        "Announcements",
-        "AWS Quick",
-        "Intermediate (200)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey",
-      "published": "2026-12-22T19:38:45+00:00",
-      "topic": "Announcements",
-      "excerpt": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and…"
-    },
-    {
       "id": "news-67fe3dcec7d1c71eb771",
       "provider": "OpenAI",
       "feed": "openai-python",
@@ -509,22 +524,6 @@
       "published": "2026-12-22T17:10:18+00:00",
       "topic": "Developer updates",
       "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is…"
-    },
-    {
-      "id": "news-05d43112a359f656bda6",
-      "provider": "AWS",
-      "feed": "aws-ml",
-      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-      "category": "Amazon Bedrock AgentCore",
-      "tags": [
-        "Amazon Bedrock AgentCore",
-        "Announcements",
-        "Intermediate (200)"
-      ],
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
-      "published": "2026-12-22T16:48:34+00:00",
-      "topic": "Product updates",
-      "excerpt": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to…"
     },
     {
       "id": "news-8c5cdd962aa40cff00a6",
