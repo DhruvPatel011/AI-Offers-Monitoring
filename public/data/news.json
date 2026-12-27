@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2026-12-27T14:03:43+00:00",
+  "checked": "2026-12-27T17:27:47+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2026-12-27T14:03:43+00:00",
-      "lastSuccess": "2026-12-27T14:03:43+00:00",
+      "checked": "2026-12-27T17:27:47+00:00",
+      "lastSuccess": "2026-12-27T17:27:47+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2026-12-27T14:03:43+00:00",
-      "lastSuccess": "2026-12-27T14:03:43+00:00",
+      "checked": "2026-12-27T17:27:47+00:00",
+      "lastSuccess": "2026-12-27T17:27:47+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2026-12-27T14:03:43+00:00",
-      "lastSuccess": "2026-12-27T14:03:43+00:00",
+      "checked": "2026-12-27T17:27:47+00:00",
+      "lastSuccess": "2026-12-27T17:27:47+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,8 +36,8 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2026-12-27T14:03:43+00:00",
-      "lastSuccess": "2026-12-27T14:03:43+00:00",
+      "checked": "2026-12-27T17:27:47+00:00",
+      "lastSuccess": "2026-12-27T17:27:47+00:00",
       "error": null,
       "etag": "",
       "modified": "Thu, 24 Dec 2026 18:23:59 GMT"
@@ -46,18 +46,18 @@
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2026-12-27T14:03:43+00:00",
-      "lastSuccess": "2026-12-27T14:03:43+00:00",
+      "checked": "2026-12-27T17:27:47+00:00",
+      "lastSuccess": "2026-12-27T17:27:47+00:00",
       "error": null,
-      "etag": "\"th7OKQ\"",
+      "etag": "\"8f5Lqg\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2026-12-27T14:03:43+00:00",
-      "lastSuccess": "2026-12-27T14:03:43+00:00",
+      "checked": "2026-12-27T17:27:47+00:00",
+      "lastSuccess": "2026-12-27T17:27:47+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,8 +66,8 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2026-12-27T14:03:43+00:00",
-      "lastSuccess": "2026-12-27T14:03:43+00:00",
+      "checked": "2026-12-27T17:27:47+00:00",
+      "lastSuccess": "2026-12-27T17:27:47+00:00",
       "error": null,
       "etag": "W/\"7ab6-uNwIQk9yXLaP4w7f+q0san3cZSQ\"",
       "modified": ""
@@ -76,8 +76,8 @@
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2026-12-27T14:03:43+00:00",
-      "lastSuccess": "2026-12-27T14:03:43+00:00",
+      "checked": "2026-12-27T17:27:47+00:00",
+      "lastSuccess": "2026-12-27T17:27:47+00:00",
       "error": null,
       "etag": "W/\"2aa5d19821b457254c38834e29f5df79-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2026-12-27T14:03:43+00:00",
-      "lastSuccess": "2026-12-27T14:03:43+00:00",
+      "checked": "2026-12-27T17:27:47+00:00",
+      "lastSuccess": "2026-12-27T17:27:47+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2026-12-27T14:03:43+00:00",
-      "lastSuccess": "2026-12-27T14:03:43+00:00",
+      "checked": "2026-12-27T17:27:47+00:00",
+      "lastSuccess": "2026-12-27T17:27:47+00:00",
       "error": null,
       "etag": "W/\"9837b4f0db6cea9c31005af9fb311c0c\"",
       "modified": "Mon, 21 Dec 2026 17:00:22 GMT"
@@ -106,8 +106,8 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2026-12-27T14:03:43+00:00",
-      "lastSuccess": "2026-12-27T14:03:43+00:00",
+      "checked": "2026-12-27T17:27:47+00:00",
+      "lastSuccess": "2026-12-27T17:27:47+00:00",
       "error": null,
       "etag": "\"b96bfe2ecf0662859c6cf932db9eb979\"",
       "modified": "Mon, 21 Dec 2026 21:03:59 GMT"
@@ -246,6 +246,17 @@
     }
   ],
   "records": [
+    {
+      "id": "news-626a9cf1fa76876d35b8",
+      "provider": "Google",
+      "feed": "deepmind",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "category": "Announcement",
+      "tags": [],
+      "source": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "published": "2026-12-27T14:50:31+00:00",
+      "topic": "Announcements"
+    },
     {
       "id": "news-e36f690d84a54e22ada3",
       "provider": "LangChain",
@@ -2335,17 +2346,6 @@
       "products": [
         "Claude Python SDK"
       ]
-    },
-    {
-      "id": "news-a66c1182f9780ed0e404",
-      "provider": "Google",
-      "feed": "deepmind",
-      "title": "Accurate, robust transcription for real-world audio",
-      "category": "Announcement",
-      "tags": [],
-      "source": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "published": "2026-12-10T17:06:40+00:00",
-      "topic": "Announcements"
     },
     {
       "id": "news-f2b8fd3b28cd3345ae8e",
