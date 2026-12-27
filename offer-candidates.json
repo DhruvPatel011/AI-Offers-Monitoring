@@ -6,9 +6,29 @@
       "provider": "Claude",
       "title": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and t",
       "firstSeen": "2026-12-03T18:20:45+00:00",
-      "lastSeen": "2026-12-27T21:30:46+00:00",
+      "lastSeen": "2026-12-27T23:20:31+00:00",
       "reason": "Awaiting campaign review",
       "lastChecked": "2026-12-27T19:13:36+00:00",
+      "verification": "unverified"
+    },
+    {
+      "url": "https://www.airtel.in/mobile/terms-conditions",
+      "provider": "Airtel / Adobe",
+      "title": "Airtel Adobe Express Premium",
+      "firstSeen": "2026-12-27T23:20:31+00:00",
+      "lastSeen": "2026-12-27T23:20:31+00:00",
+      "lastChecked": "2026-12-27T23:20:31+00:00",
+      "reason": "Official terms could not be reverified",
+      "verification": "unverified"
+    },
+    {
+      "url": "https://www.airtel.in/airtel-app/faq",
+      "provider": "Perplexity / Airtel",
+      "title": "Airtel Perplexity Pro",
+      "firstSeen": "2026-12-27T23:20:31+00:00",
+      "lastSeen": "2026-12-27T23:20:31+00:00",
+      "lastChecked": "2026-12-27T23:20:31+00:00",
+      "reason": "Official terms could not be reverified",
       "verification": "unverified"
     },
     {
@@ -107,9 +127,9 @@
       "title": "Bharti Airtel, one of India’s leading telecommunications service providers announced that it is the first telecom service provider to offer uninterrupted 5G connectivity across the ten new stations of",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified",
-      "lastChecked": "2026-12-27T14:03:41+00:00"
+      "lastChecked": "2026-12-27T23:20:31+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/10-2024/airtel-becomes-the-first-service-provider-to-offer-seamless-connectivity-along-punes-newly-constructed-metro-route",
@@ -117,9 +137,9 @@
       "title": "Bharti Airtel (“Airtel”), one of India’s leading telecommunications service providers, announced that its commuters can enjoy uninterrupted and seamless connectivity on the newly inaugurated North-Sou",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified",
-      "lastChecked": "2026-12-27T14:03:41+00:00"
+      "lastChecked": "2026-12-27T23:20:31+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/10-2023/airtel-collaborates-with-microsoft-to-enable-integrated-calling-through-microsoft-teams",
@@ -127,9 +147,9 @@
       "title": "Bharti Airtel (“Airtel”), one of India’s leading telecommunications service providers, today, announced that it has partnered with Microsoft to offer Indian organizations calling services over Microso",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified",
-      "lastChecked": "2026-12-27T14:03:40+00:00"
+      "lastChecked": "2026-12-27T23:20:31+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/10-2021/airtel-conducts-indias-first-rural-5g-trial-in-partnership-with-ericsson",
@@ -147,9 +167,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s leading telecommunications service provider, today announced a special festive offer for its customers as part of its newly launched #AirtelThanks program. All Airtel",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified",
-      "lastChecked": "2026-12-27T14:03:41+00:00"
+      "lastChecked": "2026-12-27T23:20:31+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/10-2017/airtel-partners-with-device-manufacturers-to-offer-4g-smartphones-for-the-price-of-a-feature-phone",
@@ -157,9 +177,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, and Karbonn Mobiles, a popular Indian smartphone brand, today announced a partnership to bring an affordable 4G smartpho",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified",
-      "lastChecked": "2026-12-27T14:03:40+00:00"
+      "lastChecked": "2026-12-27T23:20:31+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/10-2017/airtel-partners-with-celkon-offer-4g-smartphone-at-rs-1349",
@@ -167,9 +187,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, today announced a partnership with Celkon, a leading Indian manufacturer of mobile devices, to offer a full touchscreen ",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified",
-      "lastChecked": "2026-12-27T14:03:39+00:00"
+      "lastChecked": "2026-12-27T23:20:31+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/10-2017/airtel-offers-iphone-7-at-just-rs-7777",
@@ -177,9 +197,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecom services provider, today announced the launch of its latest digital innovation – the Online Store [www.airtel.in/onlinestore] that will offer a range ",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified",
-      "lastChecked": "2026-12-27T14:03:40+00:00"
+      "lastChecked": "2026-12-27T23:20:31+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/10-2017/airtel-launches-volte-services-in-gujarat",
@@ -187,9 +207,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, today announced the launch of its Voice over LTE (VoLTE) services across Gujarat. Airtel VoLTE, which works over 4G, wil",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified",
-      "lastChecked": "2026-12-27T14:03:39+00:00"
+      "lastChecked": "2026-12-27T23:20:31+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/10-2016/airtel-unveils-a-new-digital-gateway-with-its-myairtel-app",
@@ -197,9 +217,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, today announced the launch of an exciting new version of MyAirtel App that will offer the best of web to users through..",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified",
-      "lastChecked": "2026-12-27T10:33:52+00:00"
+      "lastChecked": "2026-12-27T23:20:31+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/10-2016/airtel-launches-v-fiber-to-deliver-superfast-broadband-to-digital-homes",
@@ -207,9 +227,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, today said that it has deployed ‘V-Fiber’ technology to offer superfast broadband speeds to its customers. ‘V-Fiber’ is ",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified",
-      "lastChecked": "2026-12-27T10:33:52+00:00"
+      "lastChecked": "2026-12-27T23:20:31+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/09-2024/airtel-nokia-and-mediatek-successfully-complete-trials-combining-the-efficient-use-of-tdd-and-fdd-bands-for-uplink-on-the-latest-generation-chipset",
@@ -217,9 +237,9 @@
       "title": "Airtel, MediaTek and Nokia today announced the successful completion of trials that efficiently combine TDD and FDD mid-band spectrum on a time basis utilising the latest generation chipset. The trial",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified",
-      "lastChecked": "2026-12-27T14:03:40+00:00"
+      "lastChecked": "2026-12-27T23:20:31+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/09-2024/airtel-digital-tvs-new-plan-offers-amazon-prime-benefits-to-customers",
@@ -247,9 +267,9 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, today announced the launch of its Voice over LTE (VoLTE) services in Mumbai. Airtel VoLTE, which works over 4G, will off",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified",
-      "lastChecked": "2026-12-27T10:33:53+00:00"
+      "lastChecked": "2026-12-27T23:20:31+00:00"
     },
     {
       "url": "https://www.airtel.in/press-release/08-2018/airtel-payments-and-bharti-axa-life-insurance-announce-first-of-its-kind-alliance-to-offer",
@@ -567,8 +587,8 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, today announced launch of ‘V-Fiber’ in Hyderabad, to offer superfast broadband to its customers. ‘V-Fiber’ is based on V",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
-      "lastChecked": "2026-12-27T10:33:52+00:00",
+      "reason": "HTTP 403 (access blocked)",
+      "lastChecked": "2026-12-27T23:20:31+00:00",
       "verification": "unverified"
     },
     {
@@ -577,8 +597,8 @@
       "title": "Bharti Airtel (“Airtel”), India’s largest telecommunications services provider, today announced launch of ‘V-Fiber’ in Bhopal, to offer superfast broadband to its customers. ‘V-Fiber’ is based on Vect",
       "firstSeen": "2026-12-04T03:42:35+00:00",
       "lastSeen": "2026-12-27T21:30:46+00:00",
-      "reason": "Awaiting campaign review",
-      "lastChecked": "2026-12-27T14:03:41+00:00",
+      "reason": "HTTP 403 (access blocked)",
+      "lastChecked": "2026-12-27T23:20:31+00:00",
       "verification": "unverified"
     },
     {
@@ -607,7 +627,7 @@
       "title": "Offer Details",
       "firstSeen": "2026-12-04T03:42:40+00:00",
       "lastSeen": "2026-12-04T03:42:40+00:00",
-      "lastChecked": "2026-12-27T21:30:43+00:00",
+      "lastChecked": "2026-12-27T23:20:27+00:00",
       "reason": "Awaiting campaign review",
       "verification": "unverified"
     },
@@ -617,8 +637,8 @@
       "title": "In a global first, Airtel provides 360 million Indians with free access to Adobe Express Premium",
       "firstSeen": "2026-12-04T03:42:40+00:00",
       "lastSeen": "2026-12-04T03:42:40+00:00",
-      "lastChecked": "2026-12-27T21:30:41+00:00",
-      "reason": "Awaiting campaign review",
+      "lastChecked": "2026-12-27T23:20:24+00:00",
+      "reason": "HTTP 403 (access blocked)",
       "verification": "unverified"
     },
     {
@@ -627,7 +647,7 @@
       "title": "Google One membership Offer terms",
       "firstSeen": "2026-12-04T03:42:40+00:00",
       "lastSeen": "2026-12-04T03:42:40+00:00",
-      "lastChecked": "2026-12-27T21:30:42+00:00",
+      "lastChecked": "2026-12-27T23:20:26+00:00",
       "reason": "Awaiting campaign review",
       "verification": "unverified"
     },
@@ -637,7 +657,7 @@
       "title": "Claim a Google One student offer",
       "firstSeen": "2026-12-03T18:20:45+00:00",
       "lastSeen": "2026-12-03T18:20:45+00:00",
-      "lastChecked": "2026-12-27T21:30:35+00:00",
+      "lastChecked": "2026-12-27T23:20:22+00:00",
       "reason": "Awaiting campaign review",
       "verification": "unverified"
     },
@@ -647,7 +667,7 @@
       "title": "Why is a coupon or promotion not available for my account?",
       "firstSeen": "2026-12-03T18:20:45+00:00",
       "lastSeen": "2026-12-03T18:20:45+00:00",
-      "lastChecked": "2026-12-27T21:30:35+00:00",
+      "lastChecked": "2026-12-27T23:20:22+00:00",
       "reason": "Awaiting campaign review",
       "verification": "unverified"
     },
@@ -657,7 +677,7 @@
       "title": "Google One Special Pricing Offer Terms",
       "firstSeen": "2026-12-03T18:20:45+00:00",
       "lastSeen": "2026-12-03T18:20:45+00:00",
-      "lastChecked": "2026-12-27T21:30:35+00:00",
+      "lastChecked": "2026-12-27T23:20:22+00:00",
       "reason": "Awaiting campaign review",
       "verification": "unverified"
     },
@@ -667,7 +687,7 @@
       "title": "GitHub Student Developer Pack",
       "firstSeen": "2026-12-03T18:20:45+00:00",
       "lastSeen": "2026-12-03T18:20:45+00:00",
-      "lastChecked": "2026-12-27T21:30:38+00:00",
+      "lastChecked": "2026-12-27T23:20:24+00:00",
       "reason": "Awaiting campaign review",
       "verification": "unverified"
     }
