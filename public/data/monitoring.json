@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-30T09:38:24+00:00",
+  "checked": "2026-12-30T17:50:28+00:00",
   "runs": [
+    {
+      "checked": "2026-12-30T17:50:26+00:00",
+      "started": "2026-12-30T17:50:03+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 23.71
+    },
     {
       "checked": "2026-12-30T09:38:22+00:00",
       "started": "2026-12-30T09:38:01+00:00",
@@ -2215,37 +2222,23 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-30T09:38:24+00:00",
-      "lastSuccess": "2026-12-30T09:38:24+00:00",
+      "checked": "2026-12-30T17:50:28+00:00",
+      "lastSuccess": "2026-12-30T17:50:28+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-30T09:38:24+00:00",
-      "lastSuccess": "2026-12-30T09:38:24+00:00",
+      "checked": "2026-12-30T17:50:28+00:00",
+      "lastSuccess": "2026-12-30T17:50:28+00:00",
       "incidents": [
-        {
-          "id": "0cff0oosv7m5",
-          "title": "Network Interconnect issues in Phoenix",
-          "state": "investigating",
-          "updated": "2026-12-30T08:50:20+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5"
-        },
         {
           "id": "qknwl1v68721",
           "title": "Incorrect geo location for some Cloudflare WARP users",
           "state": "investigating",
           "updated": "2026-12-21T15:35:44+00:00",
           "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
-        },
-        {
-          "id": "0ocqieaifg7h",
-          "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
-          "state": "identified",
-          "updated": "2026-11-11T05:05:06+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h"
         }
       ],
       "error": null
@@ -2253,8 +2246,8 @@
   ],
   "apiModels": {
     "source": "https://openrouter.ai/api/v1/models",
-    "checked": "2026-12-29T12:53:28+00:00",
-    "lastSuccess": "2026-12-29T12:53:28+00:00",
+    "checked": "2026-12-30T17:50:28+00:00",
+    "lastSuccess": "2026-12-30T17:50:28+00:00",
     "records": [
       "google/gemma-4-26b-a4b-it:free",
       "google/gemma-4-31b-it:free",
