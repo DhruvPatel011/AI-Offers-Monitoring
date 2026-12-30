@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "checked": "2026-12-30T01:59:34+00:00",
+  "checked": "2026-12-30T09:38:24+00:00",
   "runs": [
+    {
+      "checked": "2026-12-30T09:38:22+00:00",
+      "started": "2026-12-30T09:38:01+00:00",
+      "successful": 64,
+      "failed": 3,
+      "durationSeconds": 20.53
+    },
     {
       "checked": "2026-12-30T01:59:28+00:00",
       "started": "2026-12-30T01:59:11+00:00",
@@ -2208,23 +2215,23 @@
     {
       "provider": "GitHub",
       "url": "https://www.githubstatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-30T01:59:34+00:00",
-      "lastSuccess": "2026-12-30T01:59:34+00:00",
+      "checked": "2026-12-30T09:38:24+00:00",
+      "lastSuccess": "2026-12-30T09:38:24+00:00",
       "incidents": [],
       "error": null
     },
     {
       "provider": "Cloudflare",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents/unresolved.json",
-      "checked": "2026-12-30T01:59:34+00:00",
-      "lastSuccess": "2026-12-30T01:59:34+00:00",
+      "checked": "2026-12-30T09:38:24+00:00",
+      "lastSuccess": "2026-12-30T09:38:24+00:00",
       "incidents": [
         {
-          "id": "0f4y1p51axmn",
-          "title": "Errors on some R2 custom domains",
-          "state": "identified",
-          "updated": "2026-12-30T01:35:32+00:00",
-          "url": "https://www.cloudflarestatus.com/incidents/0f4y1p51axmn"
+          "id": "0cff0oosv7m5",
+          "title": "Network Interconnect issues in Phoenix",
+          "state": "investigating",
+          "updated": "2026-12-30T08:50:20+00:00",
+          "url": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5"
         },
         {
           "id": "qknwl1v68721",
