@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked": "2027-01-01T02:15:09+00:00",
+  "checked": "2027-01-01T10:20:17+00:00",
   "feeds": [
     {
       "id": "openai",
       "provider": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2027-01-01T02:15:09+00:00",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -16,8 +16,8 @@
       "id": "google",
       "provider": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2027-01-01T02:15:09+00:00",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -26,8 +26,8 @@
       "id": "github-copilot",
       "provider": "GitHub",
       "url": "https://blog.github.com/changelog/feed/",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2027-01-01T02:15:09+00:00",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -36,8 +36,8 @@
       "id": "aws-ml",
       "provider": "AWS",
       "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2027-01-01T02:15:09+00:00",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
       "error": null,
       "etag": "",
       "modified": "Thu, 31 Dec 2026 22:04:38 GMT"
@@ -46,18 +46,18 @@
       "id": "deepmind",
       "provider": "Google",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2027-01-01T02:15:09+00:00",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
       "error": null,
-      "etag": "\"7U86HA\"",
+      "etag": "\"Uk_rJw\"",
       "modified": ""
     },
     {
       "id": "cloudflare-ai",
       "provider": "Cloudflare",
       "url": "https://blog.cloudflare.com/tag/ai/rss/",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2027-01-01T02:15:09+00:00",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -66,8 +66,8 @@
       "id": "huggingface",
       "provider": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2027-01-01T02:15:09+00:00",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
       "error": null,
       "etag": "W/\"7ad8-1qoV/hgOZ6/+GXrBOdYAhPbKTJY\"",
       "modified": ""
@@ -76,8 +76,8 @@
       "id": "mistral",
       "provider": "Mistral AI",
       "url": "https://mistral.ai/news/rss",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2027-01-01T02:15:09+00:00",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
       "error": null,
       "etag": "W/\"2aa5d19821b457254c38834e29f5df79-ssl\"",
       "modified": ""
@@ -86,8 +86,8 @@
       "id": "elevenlabs",
       "provider": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/rss.xml",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2027-01-01T02:15:09+00:00",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
       "error": null,
       "etag": "",
       "modified": ""
@@ -96,8 +96,8 @@
       "id": "meta-ml",
       "provider": "Meta",
       "url": "https://engineering.fb.com/category/ml-applications/feed/",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2027-01-01T02:15:09+00:00",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
       "error": null,
       "etag": "W/\"437ba932d9ec76687a65c82312369123\"",
       "modified": "Mon, 28 Dec 2026 17:00:26 GMT"
@@ -106,8 +106,8 @@
       "id": "nvidia-dev",
       "provider": "NVIDIA",
       "url": "https://developer.nvidia.com/blog/feed/",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2027-01-01T02:15:09+00:00",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
       "error": null,
       "etag": "\"b96bfe2ecf0662859c6cf932db9eb979\"",
       "modified": "Mon, 21 Dec 2026 21:03:59 GMT"
@@ -116,133 +116,121 @@
       "id": "openai-python",
       "provider": "OpenAI",
       "url": "https://api.github.com/repos/openai/openai-python/releases?per_page=12",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2026-12-31T21:36:01+00:00",
-      "error": "HTTP 403 (access blocked)",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
+      "error": null,
       "etag": "W/\"d4cde6f5b2bd31991bf495f19c40751731dafc08ea12310f46bda483a8495014\"",
-      "modified": "",
-      "retryAfter": "2027-01-01T08:15:10+00:00"
+      "modified": ""
     },
     {
       "id": "claude-python",
       "provider": "Anthropic",
       "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=12",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2026-12-31T21:36:01+00:00",
-      "error": "HTTP 403 (access blocked)",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
+      "error": null,
       "etag": "W/\"577127d3bf5922f19cae3102e9cb24dcc4e4d36a19510d0d023e149f2ff4f7fa\"",
-      "modified": "",
-      "retryAfter": "2027-01-01T08:15:10+00:00"
+      "modified": ""
     },
     {
       "id": "gemini-python",
       "provider": "Google",
       "url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2026-12-31T21:36:01+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"fdc563d5f13c879d95702fa2a872da1c952deec89f75a65d2318be16e3020961\"",
-      "modified": "",
-      "retryAfter": "2027-01-01T08:15:10+00:00"
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
+      "error": null,
+      "etag": "W/\"8bba2117baa356209e7cfbc31a747f3603cec1174c007f539351aed022d23e3c\"",
+      "modified": ""
     },
     {
       "id": "transformers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=12",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2026-12-31T21:36:01+00:00",
-      "error": "HTTP 403 (access blocked)",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
+      "error": null,
       "etag": "W/\"53a40dcddcfbd2ce3f5dcb9b32ea25f7d50f7ab1de3a114a237bc3a53c77d5a9\"",
-      "modified": "",
-      "retryAfter": "2027-01-01T08:15:10+00:00"
+      "modified": ""
     },
     {
       "id": "diffusers",
       "provider": "Hugging Face",
       "url": "https://api.github.com/repos/huggingface/diffusers/releases?per_page=12",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2026-12-31T21:36:01+00:00",
-      "error": "HTTP 403 (access blocked)",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
+      "error": null,
       "etag": "W/\"f457152dca45ca915bd95495f49b797a5f98ce00e86539cae67a32a9a697e3bb\"",
-      "modified": "",
-      "retryAfter": "2027-01-01T08:15:10+00:00"
+      "modified": ""
     },
     {
       "id": "ollama",
       "provider": "Ollama",
       "url": "https://api.github.com/repos/ollama/ollama/releases?per_page=12",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2026-12-31T21:36:01+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"542b9d9b2581f02120be9aae9142c339f8095930b0c936cf378ddaf9f2f2978a\"",
-      "modified": "",
-      "retryAfter": "2027-01-01T08:15:10+00:00"
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
+      "error": null,
+      "etag": "W/\"cdd1de50e1addeaea97019f6ce07483373db21bdf6f533d6966b7dd8371bcbf6\"",
+      "modified": ""
     },
     {
       "id": "pytorch",
       "provider": "PyTorch",
       "url": "https://api.github.com/repos/pytorch/pytorch/releases?per_page=12",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2026-12-31T21:36:01+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"2d3a0a3131c7b98c741ee5f3241b080ca72b10c988dd3524f95abf202d3619ed\"",
-      "modified": "",
-      "retryAfter": "2027-01-01T08:15:10+00:00"
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
+      "error": null,
+      "etag": "W/\"4bd7ecf129a7bf4ef2f48b437da4289b6322af01969f0f46a41c7942fddf0ece\"",
+      "modified": ""
     },
     {
       "id": "vllm",
       "provider": "vLLM",
       "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=12",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2026-12-31T21:36:01+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"5273d80b2c01c2ef6d7a2e75a57009ac3ee62e798c830702dbf61b749d8457f6\"",
-      "modified": "",
-      "retryAfter": "2027-01-01T08:15:10+00:00"
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
+      "error": null,
+      "etag": "W/\"3c6fb3297a8430e5ee228da881185161d02583ec6deee1ae22b6a30d8705e5a4\"",
+      "modified": ""
     },
     {
       "id": "langchain",
       "provider": "LangChain",
       "url": "https://api.github.com/repos/langchain-ai/langchain/releases?per_page=12",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2026-12-31T21:36:01+00:00",
-      "error": "HTTP 403 (access blocked)",
-      "etag": "W/\"ffeb30991d69382a838b19608bc102755e8227162700425967220104f720d8d3\"",
-      "modified": "",
-      "retryAfter": "2027-01-01T08:15:10+00:00"
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
+      "error": null,
+      "etag": "W/\"263075f3536f58addaa53c10517dc698b0cc812591b4632bade6945453b6a9f4\"",
+      "modified": ""
     },
     {
       "id": "mcp-python",
       "provider": "Model Context Protocol",
       "url": "https://api.github.com/repos/modelcontextprotocol/python-sdk/releases?per_page=12",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2026-12-31T21:36:01+00:00",
-      "error": "HTTP 403 (access blocked)",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
+      "error": null,
       "etag": "W/\"e53e0ccd59f167567078b45bf98f852eece1a6a188d0ade47cb86c6c96690a9f\"",
-      "modified": "",
-      "retryAfter": "2027-01-01T08:15:10+00:00"
+      "modified": ""
     },
     {
       "id": "mistral-python",
       "provider": "Mistral AI",
       "url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2026-12-31T21:36:01+00:00",
-      "error": "HTTP 403 (access blocked)",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
+      "error": null,
       "etag": "W/\"29521eac3fd6792e2e9872d82dc2e9d3b1798b9c89bd3a63089fcdd1fa2edf24\"",
-      "modified": "",
-      "retryAfter": "2027-01-01T08:15:10+00:00"
+      "modified": ""
     },
     {
       "id": "open-webui",
       "provider": "Open WebUI",
       "url": "https://api.github.com/repos/open-webui/open-webui/releases?per_page=12",
-      "checked": "2027-01-01T02:15:09+00:00",
-      "lastSuccess": "2026-12-31T21:36:01+00:00",
-      "error": "HTTP 403 (access blocked)",
+      "checked": "2027-01-01T10:20:17+00:00",
+      "lastSuccess": "2027-01-01T10:20:17+00:00",
+      "error": null,
       "etag": "W/\"434b6ab60891524fa72f8a6f282090dd692dc2e0e48ba222568bfe18f359285e\"",
-      "modified": "",
-      "retryAfter": "2027-01-01T08:15:10+00:00"
+      "modified": ""
     }
   ],
   "records": [
